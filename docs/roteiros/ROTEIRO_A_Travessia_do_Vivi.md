@@ -5,7 +5,7 @@ Vivi sai sozinho da Vila dos Magos Negros. Mikoto lhe entrega um cristal que rea
 ## As três paradas
 
 1. **A trilha.** Vivi trava ao sair da vila. Quando volta a se mover, percebe que ninguém passou. Segue sozinho a pé pelo mapa-múndi.
-2. **A ponte de Conde Petie.** Vivi trava apoiado no parapeito. Quando a noite chega, um jovem anão e o sacerdote se aproximam. Vivi ajuda com a roda de um carro de pedra e descobre que o Duque lacrou a lista de passageiros da cargueira. Ele segue o último carro para embarcar escondido.
+2. **A ponte de Conde Petie.** Vivi trava apoiado no parapeito. Quando a noite chega, um jovem anão e o sacerdote se aproximam. Vivi ajuda com a roda de um carro de pedra e descobre que o Duque lacrou a lista de passageiros da cargueira. Dois guardas chegam para conferir a carga e impedem Vivi de passar. Vivi tenta conversar e luta quando encurralado. Assim que a passagem abre, o jovem anão segura o carro e ajuda Vivi a entrar escondido. Vivi repara que sua mão está tremendo e ainda se mexe.
 3. **O porão.** Vivi trava com a nave em movimento e volta a si quando os carregadores começam a descarregar. Um caixote escorrega. Ele se esquiva e foge para o cais em Alexandria. Dali, o jogador volta a controlar Vivi e pode seguir para a cozinha do castelo.
 
 O embarque e o porão são cenas fixas. O caixote fica fora de quadro e é sugerido pelo som, pela câmera e pela reação de Vivi.
@@ -16,7 +16,7 @@ O embarque e o porão são cenas fixas. O caixote fica fora de quadro e é suger
 |---|---|---|
 | Pista de Mikoto | Conversa já existente na Vila dos Magos | Bloco 37, IDs 367 e 368 |
 | Trilha e mapa-múndi | Campo 1450, cenário 12010, mapa-múndi 9000 | Textos existentes |
-| Ponte | Campo 1500, cenário 12010 | Bloco 32, IDs 396 a 406 |
+| Ponte e guardas | Campo 1500, cenário 12010. Batalha 271, grupo 0. | Bloco 32, IDs 396 a 413 |
 | Porão | Campo 504, cenário 12010, entrada 510 | Bloco 63, IDs 327 a 331 |
 | Desembarque | Campo 2458, cenário 12005, entrada 233 | Acesso existente à cozinha do castelo |
 
@@ -34,3 +34,9 @@ No mapa-múndi 9000, a fase 12010 com Vivi sozinho e a pé tem uma seleção pr�
 | Skeleton (201, grupo 2) | 8 | 400 | Fogo e Sagrado | 104 | 209 |
 
 O Hades importou e reexportou o mapa-múndi revisado. O teste em jogo deve verificar o ritmo dos encontros e com quanto HP, MP e itens Vivi chega ao cais.
+
+## Combate antes do embarque
+
+A patrulha tem dois soldados de nível 8 e 240 HP cada. O confronto começa em condição neutra e Vivi pode usar Sono para reduzir a pressão de dois adversários. Os soldados defendem a ordem de inspeção do Duque. O jovem anão usa o tempo ganho no confronto para preparar a carga.
+
+O combate foi compilado no Hades com retorno para a cena da ponte. Teste a transição de volta aos diálogos, o avanço para o porão e o controle no cais. A configuração de combate fica em `mod_fonte/mod_dados/travessia/BattlePatch.txt`.

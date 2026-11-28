@@ -53,9 +53,9 @@ Na raiz do repositório, com as exportações nessa pasta ou com seus caminhos c
 python mod_fonte/geradores/travessia.py --scripts mod_fonte/ato1_scripts.txt --textos mod_fonte/ato1_textos.txt --porao field_504.txt --textos-originais textos_63.txt --saida travessia-gerada
 ```
 
-O gerador escreve os dois arquivos novos em `travessia-gerada`. Para aplicar só os dois mapas e as falas da Travessia sobre o projeto atual, use também `--somente-travessia`. Nesse caso, importe `travessia_textos.txt` e `travessia_scripts.txt`, nessa ordem. Confira o log de cada importação. Para validar a exportação Steam, use uma pasta nova para evitar que o Hades substitua os arquivos já carregados pelo Memoria.
+O gerador escreve os dois arquivos novos em `travessia-gerada`. Para aplicar só os dois mapas e as falas da Travessia sobre o projeto atual, use também `--somente-travessia`. Nesse caso, importe `travessia_textos.txt` e `travessia_scripts.txt`, nessa ordem. Confira o log de cada importação. Para validar a exportação Steam, use uma pasta nova para evitar que o Hades substitua os arquivos já carregados pelo Memoria. Coloque também `mod_fonte/mod_dados/travessia/BattlePatch.txt` na raiz da pasta da Travessia. Esse ajuste vale para a batalha dos guardas na fase 12010. O `BattlePatch.txt` principal continua responsável pela Caverna de Gelo.
 
-Teste a rota com um save de antes de sair da Vila dos Magos. Passe pela trilha, veja Vivi no mapa-múndi, siga pela ponte e pelo porão até o cais. No cais, verifique se pode mover Vivi, abrir o menu e ir à cozinha.
+Teste a rota com um save de antes de sair da Vila dos Magos. Passe pela trilha, veja Vivi no mapa-múndi, siga pela ponte e pelo porão até o cais. Na ponte, confirme que aparecem dois guardas e que o diálogo continua após a vitória. No cais, verifique se pode mover Vivi, abrir o menu e ir à cozinha.
 
 ## Gerar o balanceamento da Travessia
 

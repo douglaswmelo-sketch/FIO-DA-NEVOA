@@ -34,6 +34,20 @@ BRIDGE = {
           "Priest\nThe Duke sealed the list. Not even\nthe captain can add a name. Next ship."),
     406: ("[VIVI]\nSe eu voltar agora, talvez\nnão consiga sair de novo.",
           "[VIVI]\nIf I go back now, I might\nnever make it out again."),
+    407: ("Dois guardas chegaram\npara conferir a última carga.",
+          "Two guards arrived\nto check the last load."),
+    408: ("Guarda\nA pedra passa. Passageiro sem nome, volta.",
+          "Guard\nThe stone goes through. No name, no passage."),
+    409: ("[VIVI]\nEu só preciso chegar a Alexandria.\nSe baixarem as armas, eu guardo o bastão.",
+          "[VIVI]\nI just need to get to Alexandria.\nLower your weapons and I'll put my staff away."),
+    410: ("Guarda\nMãos à vista. As duas.",
+          "Guard\nHands where I can see them. Both of them."),
+    411: ("Quando a passagem abriu, o jovem anão\njá tinha soltado a lona do carro.",
+          "When the way cleared, the little dwarf\nhad already loosened the tarp."),
+    412: ("Anão pequeno\nRally-ho! Eu seguro o carro.\nVocê só precisa subir.",
+          "Little dwarf\nRally-ho! I'll hold the cart.\nAll you have to do is climb in."),
+    413: ("[VIVI]\nMinha mão ainda tá tremendo.\nMas ela tá mexendo.",
+          "[VIVI]\nMy hand is still shaking.\nBut it's moving."),
 }
 
 HOLD = {
@@ -113,7 +127,8 @@ def new_texts(dialogue):
         lines = [f"#HW text {entry_id}\n"]
         for language in LANGUAGES:
             text = portuguese if language == "us" else english
-            tail = "UPLF" if 399 <= entry_id <= 406 and entry_id != 401 else None
+            anchored = (399 <= entry_id <= 406 and entry_id != 401) or entry_id in (409, 412, 413)
+            tail = "UPLF" if anchored else None
             lines.append(f"#HW language {language}\n{format_text(text, tail)}\n\n")
         entries.append("".join(lines))
     return "".join(entries).rstrip("\n")

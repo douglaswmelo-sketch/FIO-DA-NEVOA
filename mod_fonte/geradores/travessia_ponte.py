@@ -42,6 +42,17 @@ _MAIN = """    if ( General_ScenarioCounter == 12010 ) { // Travessia do Vivi: p
         WindowSyncEx( 6, 0, 128, 404 ) // Vivi
         WindowSyncEx( 13, 0, 128, 405 ) // Sacerdote
         WindowSyncEx( 6, 0, 128, 406 ) // Vivi decide embarcar
+        WindowSync( 0, 16, 407 ) // Dois guardas chegam para conferir a carga
+        WindowSync( 0, 16, 408 ) // Guarda
+        WindowSyncEx( 6, 0, 128, 409 ) // Vivi
+        WindowSync( 0, 16, 410 ) // Guarda
+        BattleEx( 1, 0, 271 ) // Dois guardas, forma fixa
+        Wait( 2 ) // Deixa Main_Reinit devolver os atores à cena
+        FadeFilter( 7, 16, 255, 0, 0, 0 )
+        Wait( 18 )
+        WindowSync( 0, 16, 411 ) // O jovem anao espera com o carro
+        WindowSyncEx( 12, 0, 128, 412 ) // Jovem anao
+        WindowSyncEx( 6, 0, 128, 413 ) // Vivi
         FadeFilter( 6, 24, 255, 0, 0, 0 )
         Wait( 25 )
         set VAR_GlobBool_167 = 1
@@ -56,6 +67,20 @@ _MAIN = """    if ( General_ScenarioCounter == 12010 ) { // Travessia do Vivi: p
         Field( 504 ) // Cargo Ship/Engine Room
         return
     }
+"""
+
+
+_REINIT = """#HW newfunction 10
+Function Main_Reinit
+    if ( General_ScenarioCounter == 12010 ) {
+        set VAR_GlobBool_158 = 0
+        DisableMove(  )
+        DisableMenu(  )
+        SetTriangleFlagMask( 127 )
+    }
+    return
+
+
 """
 
 
@@ -144,7 +169,7 @@ def patch_bridge(script: str) -> str:
 
     marker = "// Travessia do Vivi: ponte de Conde Petie"
     if marker in script:
-        if not all(fragment in script for fragment in (_MAIN, _VIVI_INIT, _VIVI_ACTIONS, _DWARFS)):
+        if not all(fragment in script for fragment in (_MAIN, _REINIT, _VIVI_INIT, _VIVI_ACTIONS, _DWARFS)):
             raise ValueError("A cena da ponte está modificada ou incompleta.")
         return script
 
@@ -153,18 +178,21 @@ def patch_bridge(script: str) -> str:
         r"(?:[^\n]*\n)*?^    \}\n"
     )
     main = "Function Main_Init\n"
+    first_entry = "#HW newentry 1\n"
     player = "Function Zidane_Init\n"
     next_entry = "#HW newentry PC1\n"
     original_branch = provisional.search(script)
     if (
-        any(script.count(anchor) != 1 for anchor in (main, player, next_entry))
+        any(script.count(anchor) != 1 for anchor in (main, first_entry, player, next_entry))
         or original_branch is None
         or original_branch.start() != script.index(main) + len(main)
+        or "#HW newfunction 10\n" in script[:script.index(first_entry)]
         or re.search(r"(?m)^#HW newentry (12|13)$", script)
     ):
         raise ValueError("A estrutura do campo 1500 diverge da cena provisória registrada.")
 
     script = provisional.sub(lambda _: _MAIN, script, count=1)
+    script = script.replace(first_entry, _REINIT + first_entry, 1)
     script = script.replace(player, player + _VIVI_INIT, 1)
     script = script.replace(next_entry, _VIVI_ACTIONS + next_entry, 1)
     return script.rstrip("\n") + "\n\n\n" + _DWARFS

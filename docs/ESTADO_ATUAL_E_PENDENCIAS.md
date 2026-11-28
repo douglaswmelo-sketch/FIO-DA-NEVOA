@@ -10,7 +10,7 @@ Contador da história (`General_ScenarioCounter`, "SC"). O jogo original termina
 | 12000 | Vila dos Magos: aula das estrelas (1462), cemitério e Mikoto (1453), vila livre, presentes, recados, minigames | 1450 a 1462 |
 | 12000 → 12010 | Sair da vila ("Partir?"), **parada fixa 1** (o corpo trava na trilha), sai no mapa-múndi a pé | 1450 |
 | 12010 | Mapa-múndi 9000 (sem transporte), Vivi anda até Conde Petie | mapa-múndi 9000 |
-| 12010 | Travessia revisada: parada na ponte de Conde Petie, conversa com os anões e embarque escondido | 1500 |
+| 12010 | Travessia revisada: parada na ponte de Conde Petie, conversa com os anões, combate contra dois guardas e embarque escondido | 1500 |
 | 12010 → 12005 | Travessia revisada: parada no porão, desembarque da carga, fuga e chegada ao cais de Alexandria | 504 → 2458 |
 | 12005 | Alexandria em reconstrução, livre; 36 falas novas de NPC; loja ajustada; saída para o mapa bloqueada | 2450 a 2458 |
 | 12005 | Ir ao castelo (beco 2453 ou doca 2458) leva à cozinha | 1810 (entrada 501) |
@@ -39,7 +39,7 @@ Níveis: Vivi 12, Quina entra no 13, Eiko no 14, Glin no 15. Equilíbrio da cave
    no mapa-múndi** (nunca foi visto no jogo; pode aparecer com tamanho errado ou como Zidane).
 9. Proteção de som ambiente antes de todo `Field()` (erro "Error Env Play() Slot=0").
 
-**Travessia revisada:** o Hades importou os novos scripts e textos e gerou uma pasta Steam de teste. O balanceamento do Novo Jogo recupera HP e MP depois de ajustar Vivi para o nível 12 e completa o estoque inicial até 8 Poções, 2 Hi-Potions e 2 Éteres. No trajeto solo a pé, os encontros continuam aleatórios. A distância percorrida aciona um sorteio exclusivo da rota entre Clipper e Skeleton, sempre um adversário por batalha. No mod, o baú da síntese rende 250 gil e o tesouro do cais rende 400 gil. A validação em jogo está pendente. Testar com um save antes da saída da Vila dos Magos ou com um Novo Jogo. Verificar o modelo de Vivi no mapa-múndi, as duas cenas novas, o controle no cais e o acesso à cozinha. Para a Caverna de Gelo, usar um save de antes da entrada.
+**Travessia revisada:** o Hades importou os novos scripts e textos e gerou uma pasta Steam de teste. O balanceamento do Novo Jogo recupera HP e MP depois de ajustar Vivi para o nível 12 e completa o estoque inicial até 8 Poções, 2 Hi-Potions e 2 Éteres. No trajeto solo a pé, os encontros continuam aleatórios. A distância percorrida aciona um sorteio exclusivo da rota entre Clipper e Skeleton, sempre um adversário por batalha. Antes do embarque, há uma batalha fixa contra os dois guardas do Duque, ajustada para Vivi solo. No mod, o baú da síntese rende 250 gil e o tesouro do cais rende 400 gil. A validação em jogo está pendente. Testar com um save antes da saída da Vila dos Magos ou com um Novo Jogo. Verificar o modelo de Vivi no mapa-múndi, o retorno da batalha dos guardas para a cena de embarque, o controle no cais e o acesso à cozinha. Para a Caverna de Gelo, usar um save de antes da entrada.
 
 ## 3. Bugs conhecidos ainda abertos
 
@@ -90,7 +90,7 @@ Bits do jogo original que o mod liga de propósito: 3458 a 3463 (eventos do Disc
 | 88 | Castelo de Alexandria | 121 a 144, 189 a 200 |
 | 943 | Lindblum | 515 a 526 |
 | 8 | Caverna de Gelo | 110 a 177 (164 a 176 = livro do Kuja e conversa; 177 = aviso de fim do ato) |
-| 32 | Conde Petie | 9, 54 e 55 (base provisória), 396 a 406 (ponte na revisão) |
+| 32 | Conde Petie | 9, 54 e 55 (base provisória), 396 a 413 (ponte e guardas na revisão) |
 | 63 | Nave de carga | 327 a 331 (porão na revisão) |
 | 946 | Alexandria Disco 4 | 123 a 237 (falas de NPC) |
 
