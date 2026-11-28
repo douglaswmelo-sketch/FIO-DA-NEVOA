@@ -17,7 +17,7 @@ Contador da história (`General_ScenarioCounter`, "SC"). O jogo original termina
 | 12005 | Lindblum: Eiko e Cid, Eiko entra; Vivi e Quina entram andando | 2150 (entrada 506) |
 | 12005 | Caverna de Gelo: entrada, exploração com o Vivi, Sopa Gelada (Quina aprende Frost), livro do Kuja com conversa | 300 a 307 |
 | 12005 | Cascata: soldados + Cavaleiro Sem Rosto, batalha (provisória: Valsa Negra 1 + Sealion, `Battle(1,21)`) | 308 (entrada 508) |
-| 12005 → 12060 | Fragmento de gelo, memória do Kuja, **Glin descongelado** e entra no grupo, escolha, "Fim do Ato 1 / Continua..." | 308 (entrada 509) |
+| 12005 → 12060 | Fragmento de gelo, memória do Kuja, **Glin descongelado**, primeira lição com Vivi e entrada no grupo, escolha, "Fim do Ato 1 / Continua..." | 308 (entrada 509) |
 | 12060 | Controle livre na caverna; saída para o mapa-múndi **bloqueada** com aviso (texto 177 do bloco 8) | 311 |
 
 Níveis: Vivi 12, Quina entra no 13, Eiko no 14, Glin no 15. Equilíbrio da caverna em `mod_fonte/mod_dados/BattlePatch.txt`.
@@ -37,6 +37,16 @@ Níveis: Vivi 12, Quina entra no 13, Eiko no 14, Glin no 15. Equilíbrio da cave
 8. Saída da vila → parada fixa → mapa-múndi 9000 → Conde Petie → Alexandria. **Maior risco: o modelo do Vivi
    no mapa-múndi** (nunca foi visto no jogo; pode aparecer com tamanho errado ou como Zidane).
 9. Proteção de som ambiente antes de todo `Field()` (erro "Error Env Play() Slot=0").
+
+**Primeira lição do Glin:** depois de derrotar o Cavaleiro na cascata, avançar a conversa até Glin dizer “Eu gosto. Obrigado, Vivi.” A lição vem antes do comentário da Eiko sobre o fragmento. A compilação no Hades foi verificada. O ritmo, a posição dos atores e a retomada da conversa ainda aguardam teste no jogo.
+
+Para gerar os arquivos de importação, execute na raiz do repositório:
+
+```sh
+python mod_fonte/geradores/licao_glin.py --scripts mod_fonte/campos/field_308.txt --textos mod_fonte/textos/bloco_8.txt --out build/licao_glin
+```
+
+O gerador também aceita os exports completos `ato1_scripts.txt` e `ato1_textos.txt`. Importe primeiro `licao_glin_textos.txt`, depois `licao_glin_campos.txt` no Hades. Para Steam, exporte o campo 308 e o bloco de texto 8 como um mod separado e coloque-o acima de `OFioDaNevoa` no Memoria. As falas novas usam português no idioma US e inglês nos seis restantes. As falas da caverna já instaladas vêm dos mods de base.
 
 **Antes de testar:** fechar e abrir o jogo; carregar um save de antes da Caverna de Gelo (ou um Novo Jogo).
 
@@ -94,7 +104,7 @@ Bits do jogo original que o mod liga de propósito: 3458 a 3463 (eventos do Disc
 | 37 | Vila dos Magos | 52, 53, 137, 247 a 261, 268, 291 a 298, 339 a 353, 362 a 371, 385, 386, 467 a 487 |
 | 88 | Castelo de Alexandria | 121 a 144, 189 a 200 |
 | 943 | Lindblum | 515 a 526 |
-| 8 | Caverna de Gelo | 110 a 177 (164 a 176 = livro do Kuja e conversa; 177 = aviso de fim do ato) |
+| 8 | Caverna de Gelo | 110 a 177 (164 a 176 = livro do Kuja e conversa; 177 = aviso de fim do ato) e 214 a 227 (primeira lição de Glin) |
 | 32 | Conde Petie | 9, 54, 55 (narração provisória da viagem) |
 | 946 | Alexandria Disco 4 | 123 a 237 (falas de NPC) |
 
