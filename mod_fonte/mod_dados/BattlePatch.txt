@@ -1,0 +1,154 @@
+== Battle: 22 ==
+= EnemyByName: Cave Imp =
+Level: 13
+MaxHP: 620
+Strength: 16
+Magic: 14
+WinExp: 160
+WinGil: 110
+= EnemyByName: Flan =
+Level: 14
+MaxHP: 700
+Strength: 14
+Magic: 17
+WinExp: 175
+WinGil: 120
+= EnemyByName: Wyerd =
+Level: 14
+MaxHP: 760
+Strength: 15
+Magic: 18
+WinExp: 190
+WinGil: 130
+
+== Battle: 23 ==
+= EnemyByName: Cave Imp =
+Level: 13
+MaxHP: 620
+Strength: 16
+Magic: 14
+WinExp: 160
+WinGil: 110
+= EnemyByName: Flan =
+Level: 14
+MaxHP: 700
+Strength: 14
+Magic: 17
+WinExp: 175
+WinGil: 120
+= EnemyByName: Wyerd =
+Level: 14
+MaxHP: 760
+Strength: 15
+Magic: 18
+WinExp: 190
+WinGil: 130
+
+== Battle: 24 ==
+= EnemyByName: Cave Imp =
+Level: 13
+MaxHP: 620
+Strength: 16
+Magic: 14
+WinExp: 160
+WinGil: 110
+= EnemyByName: Flan =
+Level: 14
+MaxHP: 700
+Strength: 14
+Magic: 17
+WinExp: 175
+WinGil: 120
+= EnemyByName: Wyerd =
+Level: 14
+MaxHP: 760
+Strength: 15
+Magic: 18
+WinExp: 190
+WinGil: 130
+
+== Battle: 27 ==
+= EnemyByName: Cave Imp =
+Level: 13
+MaxHP: 620
+Strength: 16
+Magic: 14
+WinExp: 160
+WinGil: 110
+= EnemyByName: Flan =
+Level: 14
+MaxHP: 700
+Strength: 14
+Magic: 17
+WinExp: 175
+WinGil: 120
+= EnemyByName: Wyerd =
+Level: 14
+MaxHP: 760
+Strength: 15
+Magic: 18
+WinExp: 190
+WinGil: 130
+
+== Battle: 28 ==
+= EnemyByName: Cave Imp =
+Level: 13
+MaxHP: 620
+Strength: 16
+Magic: 14
+WinExp: 160
+WinGil: 110
+= EnemyByName: Flan =
+Level: 14
+MaxHP: 700
+Strength: 14
+Magic: 17
+WinExp: 175
+WinGil: 120
+= EnemyByName: Wyerd =
+Level: 14
+MaxHP: 760
+Strength: 15
+Magic: 18
+WinExp: 190
+WinGil: 130
+
+== Battle: 29 ==
+= EnemyByName: Cave Imp =
+Level: 13
+MaxHP: 620
+Strength: 16
+Magic: 14
+WinExp: 160
+WinGil: 110
+= EnemyByName: Flan =
+Level: 14
+MaxHP: 700
+Strength: 14
+Magic: 17
+WinExp: 175
+WinGil: 120
+= EnemyByName: Wyerd =
+Level: 14
+MaxHP: 760
+Strength: 15
+Magic: 18
+WinExp: 190
+WinGil: 130
+
+== Battle: 21 ==
+= EnemyByName: Black Waltz 1 =
+Level: 18
+MaxHP: 4200
+Strength: 24
+Magic: 24
+Spirit: 20
+WinExp: 1600
+WinGil: 1000
+= EnemyByName: Sealion =
+Level: 17
+MaxHP: 2200
+Strength: 22
+Magic: 20
+WinExp: 900
+WinGil: 400

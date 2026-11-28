@@ -1,0 +1,572 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 1461 // Mage Village/Event
+#HW newentry 0
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 65535
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 65535
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    SetControlDirection( -16, 0 )
+    InitCode( 1, 0 ) // Code1
+    InitObject( 8, 0 ) // Zidane
+    InitObject( 5, 0 ) // Hippolady
+    InitObject( 6, 0 ) // Hippaul
+    InitObject( 4, 0 ) // Baku
+    SetTileColor( 14, 80, 80, 80 )
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    RunTileAnimation( 0, 1 )
+    SetTileAnimationFlags( 0, 16 )
+    SetTileAnimationSpeed( 0, 53 )
+    SetTileColor( 14, 80, 80, 80 )
+    MoveCamera( 160, 112, 1, 8 )
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 1, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 2 )
+    return
+
+
+#HW newfunction 1
+Function Main_Loop
+    WindowAsync( 0, 16, 313 ) // "This man had longed to find his birthplace ever since he was a small child."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    FadeFilter( 6, 64, VAR_GlobUInt8_17, 48, 64, 64 )
+    WindowAsync( 0, 16, 314 ) // "His birthplace.  A place he only remembered in his dreams..."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    MoveCamera( 250, 112, 90, 0 )
+    Wait( 80 )
+    RunScript( 2, 6, 11 ) // Hippaul
+    RunScript( 2, 8, 12 ) // Zidane
+    Wait( 10 )
+    RunScript( 2, 5, 11 ) // Hippolady
+    WindowAsync( 0, 16, 315 ) // "Why...?"
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 5 )
+    RunScript( 2, 6, 13 ) // Hippaul
+    WindowAsync( 0, 16, 316 ) // "He wanted to know more about himself, maybe.  About his parents, the house where he was born..."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    RunScript( 2, 5, 13 ) // Hippolady
+    WindowAsync( 0, 16, 317 ) // "One day, the man left the home of his adoptive father and went on a quest to find the answer."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    RunScript( 2, 8, 14 ) // Zidane
+    WindowAsync( 0, 16, 318 ) // "His only clue was the blue light he saw in his dreams..."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    RunScript( 2, 8, 15 ) // Zidane
+    Wait( 15 )
+    WindowAsync( 0, 16, 319 ) // "A blue light?"
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    while ( GetEntryPosX(250) < 650 ) {
+        Wait( 1 )
+    }
+    MoveCamera( 288, 112, 38, 0 )
+    while ( GetEntryPosX(250) < 900 ) {
+        Wait( 1 )
+    }
+    RunSharedScript( 2 ) // Entry2
+    WindowAsync( 0, 16, 320 ) // "Yeah.  He thought it might be a memory of his birthplace. An ocean, maybe...?"
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 15 )
+    TerminateEntry( 5 ) // Hippolady
+    TerminateEntry( 6 ) // Hippaul
+    WindowAsync( 0, 16, 321 ) // "Did he find it?"
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 5 )
+    WindowAsync( 0, 16, 322 ) // "Hey, you’re jumping ahead. A lot of things happened along the way."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    WaitSharedScript(  )
+    FadeFilter( 6, 64, VAR_GlobUInt8_17, 48, 64, 64 )
+    RunScript( 2, 8, 16 ) // Zidane
+    WindowAsync( 0, 16, 323 ) // "Alright, we can skip ahead... No, he never found it."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 5 )
+    WindowAsync( 0, 16, 324 ) // "How could he? His only clue was a colored light."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 5 )
+    RunScript( 2, 8, 17 ) // Zidane
+    MoveCamera( 160, 112, 128, 0 )
+    Wait( 20 )
+    RunSharedScript( 2 ) // Entry2
+    Wait( 5 )
+    WindowAsync( 0, 16, 325 ) // "So he went back to the home of his adoptive father..."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 5 )
+    ReturnEntryFunctions( 8 ) // Zidane
+    RunScript( 2, 8, 18 ) // Zidane
+    Wait( 10 )
+    WaitSharedScript(  )
+    SetFieldCamera( 1 )
+    MoveCamera( 208, 144, 1, 0 )
+    RunScript( 2, 4, 19 ) // Baku
+    Wait( 5 )
+    FadeFilter( 6, 64, VAR_GlobUInt8_17, 24, 32, 32 )
+    WindowAsync( 0, 16, 326 ) // "What do you think his father did when he came home?"
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 5 )
+    WindowAsync( 0, 16, 327 ) // "...Welcomed him home?"
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    TimedTurnEx( 4, AngleOfVector(( GetEntryPosX(8) - GetEntryPosX(4) ), ( GetEntryPosY(8) - GetEntryPosY(4) )), 16 ) // Baku
+    RunSharedScript( 3 ) // Entry3
+    Wait( 5 )
+    WindowAsync( 0, 16, 328 ) // "No way!The father raised his fist and beat the son he had worked so hard to raise..."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 10 )
+    RunScriptSync( 2, 8, 20 ) // Zidane
+    MoveInstantEx( 4, -4632, -1253 ) // Baku
+    TurnInstantEx( 4, 71 ) // Baku
+    WaitSharedScript(  )
+    FadeFilter( 6, 64, VAR_GlobUInt8_17, 24, 32, 32 )
+    RunScript( 2, 8, 21 ) // Zidane
+    Wait( 5 )
+    WindowAsync( 0, 16, 333 ) // "Why?"
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 5 )
+    WindowAsync( 0, 16, 334 ) // "I don’t know..."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 5 )
+    RunScript( 2, 8, 22 ) // Zidane
+    Wait( 5 )
+    WindowAsync( 0, 16, 335 ) // "But you know what surprised him even more?"
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 5 )
+    while ( GetEntryScriptLevel(8) <= 2 ) {
+        Wait( 1 )
+    }
+    TimedTurnEx( 4, AngleOfVector(( GetEntryPosX(8) - GetEntryPosX(4) ), ( GetEntryPosY(8) - GetEntryPosY(4) )), 16 ) // Baku
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    WindowAsync( 0, 16, 336 ) // "The father smiled, after beating up his son!Can you believe that? He just gave his son a beating.But this is what the man thought when he saw his father smile..."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 10 )
+    WindowAsync( 0, 16, 337 ) // "This is my home. This is the place I call home."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 10 )
+    WindowAsync( 0, 16, 338 ) // "The man is still looking for his birthplace.  But he already has a home. Maybe..."
+    RaiseWindows(  )
+    WaitWindow( 0 )
+    Wait( 1 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+    }
+    set General_FieldEntrance = 0
+    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+        set Field_AmbientSoundState1 = 3
+    }
+    if ( Field_AmbientSoundState2 < 9 ) {
+        set Field_AmbientSoundState2 = 3
+    }
+    Field( 1453 ) // Mage Village/Cemetery
+    return
+
+
+#HW newentry 1
+#HW locals
+allocate 2
+#HW endlocals
+
+#HW newfunction 0
+Function Code1_Init
+    return
+
+
+#HW newfunction 1
+Function Code1_Loop
+    set VAR_LocUInt8_1 = ( VAR_LocUInt8_1 + 1 )
+    set VAR_LocUInt8_0 = ( ( Sin(( VAR_LocUInt8_1 << 2 )) >> 8 ) + 108 )
+    SetTileColor( 24, VAR_LocUInt8_0, VAR_LocUInt8_0, VAR_LocUInt8_0 )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 2
+#HW newfunction 0
+Function Entry2_Init
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 64, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 65 )
+    TerminateEntry( 255 ) // This
+    return
+
+
+#HW newentry 3
+#HW newfunction 0
+Function Entry3_Init
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    TerminateEntry( 255 ) // This
+    return
+
+
+#HW newentry 4
+#HW newfunction 0
+Function Baku_Init
+    set VAR_GlobInt16_0 = 61551
+    set VAR_GlobInt16_4 = 63346
+    set VAR_GlobInt16_6 = 12
+    set VAR_GlobInt16_2 = 65355
+    SetModel( 5464, 112 ) // Baku
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 780 ) // Idle
+    SetWalkAnimation( 779 ) // Walk
+    SetRunAnimation( 774 ) // Run
+    SetLeftAnimation( 776 ) // Turn_L
+    SetRightAnimation( 775 ) // Turn_R
+    SetObjectLogicalSize( 26, 26, 37 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 96, 61 )
+    SetObjectFlags( 14 )
+    SetObjectSize( 255, 80, 80, 80 ) // This
+    return
+
+
+#HW newfunction 19
+Function Baku_19
+    SetObjectFlags( 7 )
+    return
+
+
+#HW newentry 5
+#HW newfunction 0
+Function Hippolady_Init
+    set VAR_GlobInt16_0 = 1824
+    set VAR_GlobInt16_4 = 63798
+    set VAR_GlobInt16_6 = 66
+    set VAR_GlobInt16_2 = 0
+    SetModel( 123, 100 ) // Hippolady
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 704 ) // Idle
+    SetWalkAnimation( 648 ) // Walk
+    SetRunAnimation( 652 ) // Run
+    SetLeftAnimation( 649 ) // Turn_L
+    SetRightAnimation( 650 ) // Turn_R
+    SetObjectLogicalSize( 32, 32, 45 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 64, 1 )
+    SetObjectFlags( 7 )
+    SetHeadFocusMask( 128, 128 )
+    return
+
+
+#HW newfunction 11
+Function Hippolady_11
+    SetWalkSpeed( 30 )
+    InitWalk(  )
+    Walk( 1103, -1670 )
+    InitWalk(  )
+    Walk( 58, -727 )
+    return
+
+
+#HW newfunction 13
+Function Hippolady_13
+    SetWalkSpeed( 30 )
+    InitWalk(  )
+    Walk( -1136, -554 )
+    return
+
+
+#HW newentry 6
+#HW newfunction 0
+Function Hippaul_Init
+    set VAR_GlobInt16_0 = 1783
+    set VAR_GlobInt16_4 = 63775
+    set VAR_GlobInt16_6 = 68
+    set VAR_GlobInt16_2 = 0
+    SetModel( 52, 75 ) // Hippaul
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 1235 ) // Idle
+    SetWalkAnimation( 1233 ) // Walk
+    SetRunAnimation( 1231 ) // Run
+    SetLeftAnimation( 1232 ) // Turn_L
+    SetRightAnimation( 1229 ) // Turn_R
+    SetObjectLogicalSize( 26, 26, 37 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 4, 1 )
+    SetObjectFlags( 7 )
+    SetHeadFocusMask( 128, 128 )
+    return
+
+
+#HW newfunction 11
+Function Hippaul_11
+    SetWalkSpeed( 60 )
+    InitWalk(  )
+    Walk( -538, -352 )
+    TurnTowardObject( 5, 32 ) // Hippolady
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 13
+Function Hippaul_13
+    SetWalkSpeed( 60 )
+    TimedTurn( Angle(64067, 13), 32 )
+    WaitTurn(  )
+    InitWalk(  )
+    Walk( -1469, 13 )
+    return
+
+
+#HW newentry 7
+#HW newfunction 0
+Function Entry7_Init
+    Wait( 2 )
+    RaiseWindows(  )
+    TerminateEntry( 255 ) // This
+    return
+
+
+#HW newentry PC0
+#HW newfunction 0
+Function Zidane_Init
+    set VAR_GlobInt16_0 = 97
+    set VAR_GlobInt16_4 = 6585
+    set VAR_GlobInt16_6 = 135
+    set VAR_GlobInt16_2 = 0
+    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    DefinePlayerCharacter(  )
+    SetHeadFocusMask( 128, 128 )
+    EnableHeadFocus( 1 )
+    return
+
+
+#HW newfunction 12
+Function Zidane_12
+    TimedTurn( 10, 16 )
+    WaitTurn(  )
+    SetWalkSpeed( 30 )
+    InitWalk(  )
+    Walk( 95, 345 )
+    return
+
+
+#HW newfunction 14
+Function Zidane_14
+    Wait( 10 )
+    TimedTurn( 152, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 15
+Function Zidane_15
+    SetWalkTurnSpeed( 16 )
+    SetWalkSpeed( 60 )
+    Wait( 10 )
+    TimedTurn( 230, 16 )
+    WaitTurn(  )
+    Wait( 10 )
+    InitWalk(  )
+    Walk( 682, -1452 )
+    InitWalk(  )
+    Walk( 1236, -1671 )
+    InitWalk(  )
+    Walk( 1840, -1764 )
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newfunction 16
+Function Zidane_16
+    TurnInstant( 64 )
+    SetObjectFlags( 7 )
+    SetWalkSpeed( 30 )
+    InitWalk(  )
+    Walk( 1840, -1764 )
+    InitWalk(  )
+    Walk( 283, -1383 )
+    SetStandAnimation( 148 ) // Idle
+    RunAnimation( 148 ) // Idle
+    WaitAnimation(  )
+    Wait( 10 )
+    return
+
+
+#HW newfunction 17
+Function Zidane_17
+    SetStandAnimation( 148 ) // Idle
+    RunAnimation( 148 ) // Idle
+    WaitAnimation(  )
+    InitWalk(  )
+    Walk( -4330, 3615 )
+    return
+
+
+#HW newfunction 18
+Function Zidane_18
+    CreateObject( -2629, -664 )
+    TurnInstant( 33 )
+    Wait( 30 )
+    InitWalk(  )
+    Walk( -3049, -1062 )
+    return
+
+
+#HW newfunction 20
+Function Zidane_20
+    CreateObject( -3872, -978 )
+    Wait( 5 )
+    RunSoundCode3( 53248, 2813, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    WindowAsync( 1, 128, 329 ) // "<Wham!>"
+    RaiseWindows(  )
+    Wait( 15 )
+    RunSoundCode3( 53248, 2814, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    WindowAsync( 2, 128, 330 ) // "<Pow!>"
+    RaiseWindows(  )
+    Wait( 15 )
+    RunSoundCode3( 53248, 2813, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    WindowAsync( 3, 128, 331 ) // "<Whack!>"
+    RaiseWindows(  )
+    Wait( 15 )
+    RunSoundCode3( 53248, 2814, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    WindowAsync( 4, 128, 332 ) // "<Bam!>"
+    RaiseWindows(  )
+    WaitWindow( 4 )
+    CreateObject( -3872, -978 )
+    TurnInstant( 125 )
+    return
+
+
+#HW newfunction 21
+Function Zidane_21
+    SetWalkSpeed( 60 )
+    InitWalk(  )
+    Walk( -3356, -1033 )
+    TurnTowardObject( 4, 16 ) // Baku
+    WaitTurn(  )
+    RunAnimation( 148 ) // Idle
+    WaitAnimation(  )
+    return
+
+
+#HW newfunction 22
+Function Zidane_22
+    InitWalk(  )
+    Walk( -4657, -764 )
+    TurnTowardObject( 4, 32 ) // Baku
+    WaitTurn(  )
+    RunAnimation( 7302 ) // Talk_3_1
+    WaitAnimation(  )
+    RunAnimation( 7320 ) // Talk_3_3
+    WaitAnimation(  )
+    return

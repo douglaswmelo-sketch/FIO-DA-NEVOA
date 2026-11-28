@@ -1,0 +1,7551 @@
+#HW filetype TEXT
+
+#HW fileid 8 // Ice Cavern
+#HW universal 0
+#HW language us
+[STRT=58,9][TBLE=41,82,88,93,98,104,110,116,121,126,132,139,145,152,158,163,169,175,183,190,196,202,209,217,223,229,236,244,251,258,265,272,279,285,292,300,307,315,323,329,339,350,] Ruby
+Kupo
+Mosh
+Mosco
+Monty
+Mogpi
+Mois
+Gumo
+Kumop
+Moodon
+Mogki
+Moonte
+Mogmi
+Atla
+Grimo
+Nazna
+Mogrich
+Mochos
+Monev
+Mopli
+Serino
+Mogrody
+Mozme
+Kuppo
+Mogryo
+Mogmatt
+Suzuna
+Mocchi
+Mojito
+Mogsam
+Mimoza
+Mooel
+Moolan
+Mogtaka
+Kumool
+Mogrika
+Moorock
+Noggy
+Stiltzkin
+Artemicion
+Mogribs
+
+#HW language en
+[STRT=58,9][TBLE=41,82,88,93,98,104,110,116,121,126,132,139,145,152,158,163,169,175,183,190,196,202,209,217,223,229,236,244,251,258,265,272,279,285,292,300,307,315,323,329,339,350,] Ruby
+Kupo
+Mosh
+Mosco
+Monty
+Mogpi
+Mois
+Gumo
+Kumop
+Moodon
+Mogki
+Moonte
+Mogmi
+Atla
+Grimo
+Nazna
+Mogrich
+Mochos
+Monev
+Mopli
+Serino
+Mogrody
+Mozme
+Kuppo
+Mogryo
+Mogmatt
+Suzuna
+Mocchi
+Mojito
+Mogsam
+Mimoza
+Mooel
+Moolan
+Mogtaka
+Kumool
+Mogrika
+Moorock
+Noggy
+Stiltzkin
+Artemicion
+Mogribs
+
+#HW language jp
+[STRT=67,9][TBLE=41,82,86,89,94,98,103,108,112,116,121,126,130,134,138,142,146,150,156,161,165,169,173,179,183,187,190,196,200,204,209,214,218,222,226,230,235,240,246,251,259,267,]ルビィ
+クポ
+モッシュ
+モスコ
+モンティ
+モグッピ
+モイス
+グーモ
+クモップ
+モードン
+モック
+モンテ
+モグミ
+アトラ
+グリモ
+ナズナ
+モグリッヒ
+モチョス
+モアナ
+モプリ
+セリノ
+モグノスケ
+モズメ
+クッポ
+モモ
+モグノシン
+スズナ
+モッキ
+モジート
+モングル
+ミモザ
+モエル
+モラン
+モンド
+クモーレ
+モリシア
+モーロック
+モゲレオ
+スティルツキン
+アルテミシオン
+モグエンド
+
+#HW language de
+[STRT=67,9][TBLE=41,82,87,92,99,105,111,118,123,128,135,141,146,152,161,167,173,180,190,197,205,211,218,229,239,245,250,258,265,271,276,284,291,296,302,308,315,323,330,337,346,359,]Ruby
+Kupo
+Moschu
+Mosko
+Monty
+Mogpuh
+Mois
+Gumo
+Kumopp
+Modon
+Mock
+Monte
+Moguline
+Atura
+Grimo
+Nazuna
+Mogmichel
+Mochos
+Mohanna
+Mopri
+Serino
+Mognoffsky
+Mogryzuma
+Kuppo
+Momo
+Mogonov
+Suzuna
+Mocki
+Mojo
+Mogpock
+Mimosa
+Moel
+Moran
+Mondo
+Kulmog
+Morissa
+Molock
+Moglea
+Stilzkin
+Mogrymillian
+Mogendo
+
+#HW language fr
+[STRT=69,9][TBLE=41,82,88,94,100,108,117,123,130,136,143,150,155,167,174,180,186,193,201,210,216,223,231,241,250,257,263,273,280,286,293,305,312,319,326,335,343,351,358,367,377,389,]Rubis
+Coubo
+Mogta
+Mogiano
+Moglière
+Mogpy
+Mogice
+Geumo
+Geumop
+Mogdon
+Mokk
+Mogtesquieu
+Mogmix
+Hatra
+Glimo
+Nazuna
+Mogrich
+Mogovsky
+Mogna
+Mogton
+Cellino
+Mognosuke
+Mogrilla
+Koubbo
+Momog
+Mognoshin
+Suzuna
+Moggi
+Mogvin
+Mogtherlant
+Mimosa
+Mogère
+Mogran
+Mogtaron
+Geumora
+Mogrice
+Mogroc
+Mogueréo
+Steelskin
+Hartemision
+Mogend
+
+#HW language it
+[STRT=63,9][TBLE=41,82,89,94,102,108,114,122,127,132,140,147,153,159,166,171,178,185,195,202,208,214,221,231,238,244,249,260,267,273,279,286,293,298,304,310,317,326,334,342,351,361,]Carmen
+Kupò
+Monsciù
+Mosco
+Monty
+Moguppi
+Moìs
+Gumo
+Kumoppu
+Moldon
+Mokku
+Montè
+Mogumi
+Atra
+Gulimo
+Nazuna
+Mogurigli
+Mocios
+Moana
+Moprì
+Selino
+Mogunoske
+Mozume
+Kuppo
+Momo
+Mogunoscin
+Suzuna
+Mokki
+Mogit
+Mongul
+Mimosa
+Moel
+Moran
+Mondù
+Kumore
+Moliscia
+Morokku
+Mogeleo
+Stilzkin
+Artemisio
+Moguendo
+
+#HW language sp
+[STRT=56,9][TBLE=41,82,87,92,98,103,109,116,122,127,134,140,145,151,158,163,170,176,185,192,198,205,212,221,229,235,240,247,254,259,266,272,276,281,287,292,299,307,314,321,330,339,]Ruby
+Kupó
+Moshu
+Mumi
+Monty
+Mogupi
+Moisu
+Gumo
+Kumopu
+Monín
+Mock
+Mondy
+Mogumi
+Atla
+Gurimo
+Nazna
+Mogurich
+Rigumo
+Moana
+Mopuri
+Celine
+Mogupepe
+Moguita
+Kuppo
+Momo
+Moguro
+Suzume
+Moki
+Mojito
+Mogly
+Moa
+Moel
+Morán
+Momi
+Kumori
+Morisha
+Moroki
+Morito
+Stilzkin
+Artemito
+Mogufín
+
+#HW universal 1
+#HW language us
+[STRT=47,3][TBLE=3,6,15,23,] table10
+table11
+table12
+
+#HW language en
+[STRT=47,3][TBLE=3,6,15,23,] table10
+table11
+table12
+
+#HW language jp
+[STRT=11,3][TBLE=3,6,8,10,]あ
+い
+う
+
+#HW language de
+[STRT=7,3][TBLE=3,6,8,10,]a
+i
+u
+
+#HW language fr
+[STRT=7,3][TBLE=3,6,8,10,]A
+B
+C
+
+#HW language it
+[STRT=7,3][TBLE=3,6,8,10,]A
+I
+U
+
+#HW language sp
+[STRT=7,3][TBLE=3,6,8,10,]a
+i
+u
+
+#HW universal 2
+#HW language us
+[STRT=47,3][TBLE=3,6,15,23,] table20
+table21
+table22
+
+#HW language en
+[STRT=47,3][TBLE=3,6,15,23,] table20
+table21
+table22
+
+#HW language jp
+[STRT=11,3][TBLE=3,6,8,10,]あ
+い
+う
+
+#HW language de
+[STRT=7,3][TBLE=3,6,8,10,]a
+i
+u
+
+#HW language fr
+[STRT=7,3][TBLE=3,6,8,10,]A
+B
+C
+
+#HW language it
+[STRT=7,3][TBLE=3,6,8,10,]A
+I
+U
+
+#HW language sp
+[STRT=7,3][TBLE=3,6,8,10,]a
+i
+u
+
+#HW universal 3
+#HW language us
+[STRT=137,9][MPOS=20,16][PCHM=7,6][WDTH=0,2,6,0,-1,5,146,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]“Can I help you, kupo?”
+[CHOO][MOVE=18,0]Save
+[MOVE=18,0]Tent
+[MOVE=18,0]Mognet
+[MOVE=18,0]Mogshop
+[MOVE=18,0]Switch party members
+[MOVE=18,0][B880E0][HSHD]Debug[C8C8C8][HSHD]
+[MOVE=18,0]Cancel[TIME=-1]
+
+#HW language en
+[STRT=137,9][MPOS=20,16][PCHM=7,6][WDTH=0,2,6,0,-1,5,146,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]“Can I help you, kupo?”
+[CHOO][MOVE=18,0]Save
+[MOVE=18,0]Tent
+[MOVE=18,0]Mognet
+[MOVE=18,0]Mogshop
+[MOVE=18,0]Switch party members
+[MOVE=18,0][B880E0][HSHD]Debug[C8C8C8][HSHD]
+[MOVE=18,0]Cancel[TIME=-1]
+
+#HW language jp
+[STRT=102,9][MPOS=20,16][PCHM=7,6][WDTH=0,2,6,0,-1,5,110,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]「何かご用クポ?  
+[CHOO]  セーブ
+  テント
+  モグネット  
+  モグショップ  
+  パーティー編成  
+  [B880E0][HSHD]DEBUG  [C8C8C8][HSHD]
+  なんでもない  [TIME=-1]
+
+#HW language de
+[STRT=67,9][MPOS=20,16][PCHM=7,6][WDTH=0,6,6,0,-1,1,79,-1,3,73,-1,4,82,-1,5,182,-1][IMME][FEED=2][TEXT=0,0]:
+[FEED=4]Was gibt’s?
+[CHOO][MOVE=18,0]Speichern.
+[MOVE=18,0]Zelt.
+[MOVE=18,0]Mog-Net.
+[MOVE=18,0]Mog-Shop.
+[MOVE=18,0]Gruppenmitglieder wechseln.
+[MOVE=18,0][B880E0][HSHD]Debug[C8C8C8][HSHD].
+[MOVE=18,0]Nichts.[TIME=-1]
+
+#HW language fr
+[STRT=159,9][MPOS=20,16][PCHM=7,6][WDTH=0,10,6,0,-1][IMME][FEED=2][TEXT=0,0] :
+[FEED=4]Qu’est-ce que tu me veux ?
+[CHOO][MOVE=18,0]Sauvegarde
+[MOVE=18,0]Tente
+[MOVE=18,0]Mog-poste
+[MOVE=18,0]Mog-boutique
+[MOVE=18,0]Former l’équipe
+[MOVE=18,0][B880E0][HSHD]DEBUG[C8C8C8][HSHD]
+[MOVE=18,0]Annuler[TIME=-1]
+
+#HW language it
+[STRT=102,9][MPOS=20,16][PCHM=7,6][WDTH=0,2,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]─Che vuoi, kupò?
+[CHOO][MOVE=18,0]Salvare
+[MOVE=18,0]Tenda
+[MOVE=18,0]Mogu-net
+[MOVE=18,0]Mogu-shop
+[MOVE=18,0]Cambio membri
+[MOVE=18,0][B880E0][HSHD]DEBUG[C8C8C8][HSHD]
+[MOVE=18,0]Niente[TIME=-1]
+
+#HW language sp
+[STRT=143,9][MPOS=20,16][PCHM=7,6][WDTH=0,2,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]─¿Qué deseas, KUPÓ?    
+[CHOO][MOVE=18,0]Guardar.
+[MOVE=18,0]Tienda de lona.
+[MOVE=18,0]MoguRed.    
+[MOVE=18,0]MoguTienda.    
+[MOVE=18,0]Cambiar miembros.
+[MOVE=18,0][B880E0][HSHD]DEBUG    [C8C8C8][HSHD]
+[MOVE=18,0]Nada.    [TIME=-1]
+
+#HW universal 4
+#HW language us
+[STRT=87,4][MPOS=30,26][PCHC=2,1][WDTH=0,2,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]“Save, kupo?”
+[CHOO][MOVE=18,0]Save
+[MOVE=18,0]Don’t save[TIME=-1]
+
+#HW language en
+[STRT=87,4][MPOS=30,26][PCHC=2,1][WDTH=0,2,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]“Save, kupo?”
+[CHOO][MOVE=18,0]Save
+[MOVE=18,0]Don’t save[TIME=-1]
+
+#HW language jp
+[STRT=100,4][MPOS=30,26][PCHC=2,1][WDTH=0,2,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]「セーブするクポ? 
+[CHOO]  セーブする
+  セーブしない[TIME=-1]
+
+#HW language de
+[STRT=101,4][MPOS=30,26][PCHC=2,1][WDTH=0,6,6,0,-1][IMME][FEED=2][TEXT=0,0]:
+[FEED=4]Speichern, kupo?
+[CHOO][MOVE=18,0]Ja.
+[MOVE=18,0]Nein.[TIME=-1]
+
+#HW language fr
+[STRT=140,4][MPOS=30,26][PCHC=2,1][WDTH=0,10,6,0,-1][IMME][FEED=2][TEXT=0,0] :
+[FEED=4]On sauvegarde, coubo ?
+[CHOO][MOVE=18,0]Oui
+[MOVE=18,0]Non[TIME=-1]
+
+#HW language it
+[STRT=86,4][MPOS=30,26][PCHC=2,1][WDTH=0,2,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]─Salvo, kupò?
+[CHOO][MOVE=18,0]Sì
+[MOVE=18,0]No[TIME=-1]
+
+#HW language sp
+[STRT=160,4][MPOS=30,26][PCHC=2,1][WDTH=0,2,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]─¿Deseas guardar, KUPÓ?  
+[CHOO][MOVE=18,0]Sí.
+[MOVE=18,0]No.[TIME=-1]
+
+#HW universal 5
+#HW language us
+[STRT=158,5][MPOS=30,26][PCHC=2,1][WDTH=0,2,6,0,-1,0,123,64,7,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]“Rest inside a tent, kupo?”
+[FEED=4](Tent(s) Remaining=[NUMB=7])[FEED=4]
+[CHOO][MOVE=18,0]Rest
+[MOVE=18,0]Don’t rest[TIME=-1]
+
+#HW language en
+[STRT=158,5][MPOS=30,26][PCHC=2,1][WDTH=0,2,6,0,-1,0,123,64,7,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]“Rest inside a tent, kupo?”
+[FEED=4](Tent(s) Remaining=[NUMB=7])[FEED=4]
+[CHOO][MOVE=18,0]Rest
+[MOVE=18,0]Don’t rest[TIME=-1]
+
+#HW language jp
+[STRT=110,5][MPOS=30,26][PCHC=2,1][WDTH=0,2,6,0,-1,0,98,64,7,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]「テントで休むクポ? 
+[FEED=4](残りテント数=[NUMB=7]個)[FEED=4]
+[CHOO]  休む
+  休まない[TIME=-1]
+
+#HW language de
+[STRT=140,5][MPOS=30,26][PCHC=2,1][WDTH=0,6,6,0,-1,0,140,64,7,-1][IMME][FEED=2][TEXT=0,0]:
+[FEED=4]Zelt benutzen, kupo?
+[FEED=4](Verbleibende Zelte = [NUMB=7])[FEED=4]
+[CHOO][MOVE=18,0]Ja.
+[MOVE=18,0]Nein.[TIME=-1]
+
+#HW language fr
+[STRT=166,5][MPOS=30,26][PCHC=2,1][WDTH=0,10,6,0,-1,0,150,64,7,-1][IMME][FEED=2][TEXT=0,0] :
+[FEED=4]Tu veux te reposer, coubo ?
+[FEED=4](Tente(s) restante(s) = [NUMB=7])[FEED=4]
+[CHOO][MOVE=18,0]Oui, un peu.
+[MOVE=18,0]Pas question.[TIME=-1]
+
+#HW language it
+[STRT=150,5][MPOS=30,26][PCHC=2,1][WDTH=0,2,6,0,-1,0,105,64,7,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]─Ti riposi in tenda, kupò?
+[FEED=4](Tende rimaste: [NUMB=7])[FEED=4]
+[CHOO][MOVE=18,0]Sì
+[MOVE=18,0]No[TIME=-1]
+
+#HW language sp
+[STRT=155,6][MPOS=30,26][PCHC=2,1][WDTH=0,2,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]─¿Quieres descansar en
+una Tienda de lona, KUPÓ?  
+[FEED=4](Tienes [NUMB=7].)[FEED=4]
+[CHOO][MOVE=18,0]Sí.
+[MOVE=18,0]No.[TIME=-1]
+
+#HW universal 6
+#HW language us
+[STRT=195,2][TAIL=UPR][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+“You don’t have any tents, kupo!”
+
+#HW language en
+[STRT=195,2][TAIL=UPR][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+“You don’t have any tents, kupo!”
+
+#HW language jp
+[STRT=139,2][TAIL=UPR][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+「テントを持ってないクポ〜ッ!
+
+#HW language de
+[STRT=138,2][TAIL=UPR][WDTH=0,4,6,0,-1][IMME][TEXT=0,0]:
+Keine Zelte dabei, kupo!
+
+#HW language fr
+[STRT=127,2][TAIL=UPR][WDTH=0,8,6,0,-1][IMME][TEXT=0,0] :
+Tu n’as pas de Tente !
+
+#HW language it
+[STRT=126,2][TAIL=UPR][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+─Non hai tende, kupò!
+
+#HW language sp
+[STRT=239,2][TAIL=UPR][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+─¡No tienes ninguna Tienda de lona, KUPÓ!
+
+#HW universal 7
+#HW language us
+[STRT=99,1][TAIL=UPR][IMME]Let’s save, kupo![TIME=20]
+
+#HW language en
+[STRT=99,1][TAIL=UPR][IMME]Let’s save, kupo![TIME=20]
+
+#HW language jp
+[STRT=82,1][TAIL=UPR][IMME]セーブするクポッ![TIME=20]
+
+#HW language de
+[STRT=116,1][TAIL=UPR][IMME]Ich speichere, kupo![TIME=20]
+
+#HW language fr
+[STRT=128,1][TAIL=UPR][IMME]Allez, on sauvegarde ![TIME=20]
+
+#HW language it
+[STRT=148,1][TAIL=UPR][IMME]Via col salvataggio, kupò![TIME=20]
+
+#HW language sp
+[STRT=103,1][TAIL=UPR][IMME]¡A guardar, KUPÓ![TIME=20]
+
+#HW universal 8
+#HW language us
+[STRT=197,5][MPOS=30,26][PCHM=3,2][WDTH=0,2,6,0,-1,1,95,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]“What do you want to do?  Kupo?”
+[CHOO][MOVE=18,0]Give [TEXT=0,0] a letter
+[MOVE=18,0]Read mail
+[MOVE=18,0]Cancel[TIME=-1]
+
+#HW language en
+[STRT=197,5][MPOS=30,26][PCHM=3,2][WDTH=0,2,6,0,-1,1,95,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]“What do you want to do?  Kupo?”
+[CHOO][MOVE=18,0]Give [TEXT=0,0] a letter
+[MOVE=18,0]Read mail
+[MOVE=18,0]Cancel[TIME=-1]
+
+#HW language jp
+[STRT=99,5][MPOS=30,26][PCHM=3,2][WDTH=0,2,6,0,-1,1,99,6,0,-1,2,174,-1,3,104,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]「どうするクポ?  
+[CHOO]  [TEXT=0,0]に手紙を渡す  
+  いままでに届いた手紙を読む  
+  なんでもない  [TIME=-1]
+
+#HW language de
+[STRT=142,5][MPOS=30,26][PCHM=3,2][WDTH=0,6,6,0,-1,1,177,6,0,-1,2,201,-1][IMME][FEED=2][TEXT=0,0]:
+[FEED=4]Stets zu Diensten, kupo!
+[CHOO][MOVE=18,0]An [TEXT=0,0] einen Brief überreichen.
+[MOVE=18,0]Bisher empfangene Briefe lesen.
+[MOVE=18,0]Nichts.[TIME=-1]
+
+#HW language fr
+[STRT=166,5][MPOS=30,26][PCHM=3,2][WDTH=0,10,6,0,-1,1,137,6,0,-1][IMME][FEED=2][TEXT=0,0] :
+[FEED=4]Qu’est-ce que tu vas faire ?
+[CHOO][MOVE=18,0]Donner une lettre à [TEXT=0,0].
+[MOVE=18,0]Lire les lettres reçues.
+[MOVE=18,0]Annuler.[TIME=-1]
+
+#HW language it
+[STRT=94,5][MPOS=30,26][PCHM=3,2][WDTH=0,2,6,0,-1,1,145,6,0,-1,2,173,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]─Che fai, kupò?
+[CHOO][MOVE=18,0]Consegno la lettera a [TEXT=0,0]
+[MOVE=18,0]Leggo una lettera ricevuta
+[MOVE=18,0]Niente[TIME=-1]
+
+#HW language sp
+[STRT=182,5][MPOS=30,26][PCHM=3,2][WDTH=0,2,6,0,-1,1,165,6,0,-1,2,185,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]─¿Qué quieres hacer, KUPÓ?    
+[CHOO][MOVE=18,0]Entregarle la carta a [TEXT=0,0].    
+[MOVE=18,0]Leer las cartas recibidas.    
+[MOVE=18,0]Nada.    [TIME=-1]
+
+#HW universal 9
+#HW language us
+[STRT=110,1][IMME][B880E0][HSHD]Error:Mog command
+
+#HW language en
+[STRT=110,1][IMME][B880E0][HSHD]Error:Mog command
+
+#HW language jp
+[STRT=161,1][IMME][B880E0][HSHD]ERROR:MOG＿COMMAND
+
+#HW language de
+[STRT=124,1][IMME][B880E0][HSHD]ERROR: Mog Kommando
+
+#HW language fr
+[STRT=156,1][IMME][B880E0][HSHD]ERREUR : COMMANDE DE MOG
+
+#HW language it
+[STRT=120,1][IMME][B880E0][HSHD]ERROR: MOG COMMAND
+
+#HW language sp
+[STRT=120,1][IMME][B880E0][HSHD]ERROR: MOG COMMAND
+
+#HW universal 10
+#HW language us
+[STRT=88,2][IMME][B880E0][HSHD]Old letter data.
+Erasing...
+
+#HW language en
+[STRT=88,2][IMME][B880E0][HSHD]Old letter data.
+Erasing...
+
+#HW language jp
+[STRT=242,2][IMME][B880E0][HSHD]バージョンがふるい手紙データをおもちのようなので
+さくじょします•••ごめんなさい
+
+#HW language de
+[STRT=34,1]debug
+
+#HW language fr
+[STRT=253,2][IMME][B880E0][HSHD]Vous avez de vieilles lettres.
+Elles seront effacées sans votre permission.
+
+#HW language it
+[STRT=154,2][IMME][B880E0][HSHD]Hai delle vecchie lettere.
+Scusa, ma devo buttartele!
+
+#HW language sp
+[STRT=34,1]debug
+
+#HW universal 11
+#HW language us
+[STRT=100,1][TAIL=LOL][IMME][FEED=4]You have no mail[FEED=4][TIME=-1]
+
+#HW language en
+[STRT=100,1][TAIL=LOL][IMME][FEED=4]You have no mail[FEED=4][TIME=-1]
+
+#HW language jp
+[STRT=190,1][TAIL=LOL][IMME][FEED=4]いま、預かっている手紙は、ありません[FEED=4][TIME=-1]
+
+#HW language de
+[STRT=160,1][TAIL=LOL][IMME][FEED=2]Keine Briefe in Verwahrung.[FEED=2][TIME=-1]
+
+#HW language fr
+[STRT=214,1][TAIL=LOL][IMME][FEED=4]Vous n’avez aucune lettre à donner.[FEED=4][TIME=-1]
+
+#HW language it
+[STRT=189,1][TAIL=LOL][IMME][FEED=4]Nessuna lettera da consegnare.[FEED=4][TIME=-1]
+
+#HW language sp
+[STRT=145,1][TAIL=LOL][IMME][FEED=4]No tienes ninguna carta.[FEED=4][TIME=-1]
+
+#HW universal 12
+#HW language us
+[STRT=160,1][TAIL=LOL][WDTH=0,160,6,2,6,3,-1][IMME][FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD][FEED=4][TIME=-1]
+
+#HW language en
+[STRT=160,1][TAIL=LOL][WDTH=0,160,6,2,6,3,-1][IMME][FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD][FEED=4][TIME=-1]
+
+#HW language jp
+[STRT=151,1][TAIL=LOL][WDTH=0,151,6,2,6,3,-1][IMME][FEED=4][68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD]への手紙を預かっています[FEED=4][TIME=-1]
+
+#HW language de
+[STRT=201,1][TAIL=LOL][WDTH=0,201,6,2,6,3,-1][IMME][FEED=2]Einen Brief von [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD] in Verwahrung.[FEED=2][TIME=-1]
+
+#HW language fr
+[STRT=178,1][TAIL=LOL][WDTH=0,178,6,2,6,3,-1][IMME][FEED=4]Vous portez une lettre de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW language it
+[STRT=156,1][TAIL=LOL][WDTH=0,156,6,2,6,3,-1][IMME][FEED=4]Consegna la lettera di [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW language sp
+[STRT=164,1][TAIL=LOL][WDTH=0,164,6,2,6,3,-1][IMME][FEED=4]Tienes una carta de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW universal 13
+#HW language us
+[STRT=160,2][TAIL=LOL][WDTH=0,160,6,2,6,3,-1,0,160,6,4,6,5,-1][IMME][FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD][FEED=4]
+[FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD][FEED=4][TIME=-1]
+
+#HW language en
+[STRT=160,2][TAIL=LOL][WDTH=0,160,6,2,6,3,-1,0,160,6,4,6,5,-1][IMME][FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD][FEED=4]
+[FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD][FEED=4][TIME=-1]
+
+#HW language jp
+[STRT=151,2][TAIL=LOL][WDTH=0,151,6,2,6,3,-1,0,151,6,4,6,5,-1][IMME][FEED=4][68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD]への手紙を預かっています[FEED=4]
+[FEED=4][68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD]への手紙を預かっています[FEED=4][TIME=-1]
+
+#HW language de
+[STRT=201,2][TAIL=LOL][WDTH=0,201,6,2,6,3,-1,0,201,6,4,6,5,-1][IMME][FEED=2]Einen Brief von [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD] in Verwahrung.[FEED=2]
+[FEED=2]Einen Brief von [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD] in Verwahrung.[FEED=2][TIME=-1]
+
+#HW language fr
+[STRT=178,2][TAIL=LOL][WDTH=0,178,6,2,6,3,-1,0,178,6,4,6,5,-1][IMME][FEED=4]Vous portez une lettre de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Vous portez une lettre de [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW language it
+[STRT=156,2][TAIL=LOL][WDTH=0,156,6,2,6,3,-1,0,156,6,4,6,5,-1][IMME][FEED=4]Consegna la lettera di [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Consegna la lettera di [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW language sp
+[STRT=164,2][TAIL=LOL][WDTH=0,164,6,2,6,3,-1,0,164,6,4,6,5,-1][IMME][FEED=4]Tienes una carta de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Tienes una carta de [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW universal 14
+#HW language us
+[STRT=160,3][TAIL=LOL][WDTH=0,160,6,2,6,3,-1,0,160,6,4,6,5,-1,0,160,6,6,6,7,-1][IMME][FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD][FEED=4]
+[FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD][FEED=4]
+[FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD][FEED=4][TIME=-1]
+
+#HW language en
+[STRT=160,3][TAIL=LOL][WDTH=0,160,6,2,6,3,-1,0,160,6,4,6,5,-1,0,160,6,6,6,7,-1][IMME][FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD][FEED=4]
+[FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD][FEED=4]
+[FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD][FEED=4][TIME=-1]
+
+#HW language jp
+[STRT=151,3][TAIL=LOL][WDTH=0,151,6,2,6,3,-1,0,151,6,4,6,5,-1,0,151,6,6,6,7,-1][IMME][FEED=4][68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD]への手紙を預かっています[FEED=4]
+[FEED=4][68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD]への手紙を預かっています[FEED=4]
+[FEED=4][68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD]への手紙を預かっています[FEED=4][TIME=-1]
+
+#HW language de
+[STRT=201,3][TAIL=LOL][WDTH=0,201,6,2,6,3,-1,0,201,6,4,6,5,-1,0,201,6,6,6,7,-1][IMME][FEED=2]Einen Brief von [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD] in Verwahrung.[FEED=2]
+[FEED=2]Einen Brief von [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD] in Verwahrung.[FEED=2]
+[FEED=2]Einen Brief von [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD] in Verwahrung.[FEED=2][TIME=-1]
+
+#HW language fr
+[STRT=178,3][TAIL=LOL][WDTH=0,178,6,2,6,3,-1,0,178,6,4,6,5,-1,0,178,6,6,6,7,-1][IMME][FEED=4]Vous portez une lettre de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Vous portez une lettre de [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Vous portez une lettre de [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW language it
+[STRT=156,3][TAIL=LOL][WDTH=0,156,6,2,6,3,-1,0,156,6,4,6,5,-1,0,156,6,6,6,7,-1][IMME][FEED=4]Consegna la lettera di [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Consegna la lettera di [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Consegna la lettera di [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW language sp
+[STRT=164,3][TAIL=LOL][WDTH=0,164,6,2,6,3,-1,0,164,6,4,6,5,-1,0,164,6,6,6,7,-1][IMME][FEED=4]Tienes una carta de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Tienes una carta de [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Tienes una carta de [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW universal 15
+#HW language us
+[STRT=100,1][TAIL=UPR][IMME][FEED=4]You have no mail[FEED=4][TIME=-1]
+
+#HW language en
+[STRT=100,1][TAIL=UPR][IMME][FEED=4]You have no mail[FEED=4][TIME=-1]
+
+#HW language jp
+[STRT=190,1][TAIL=UPR][IMME][FEED=4]いま、預かっている手紙は、ありません[FEED=4][TIME=-1]
+
+#HW language de
+[STRT=160,1][TAIL=UPR][IMME][FEED=2]Keine Briefe in Verwahrung.[FEED=2][TIME=-1]
+
+#HW language fr
+[STRT=214,1][TAIL=UPR][IMME][FEED=4]Vous n’avez aucune lettre à donner.[FEED=4][TIME=-1]
+
+#HW language it
+[STRT=189,1][TAIL=UPR][IMME][FEED=4]Nessuna lettera da consegnare.[FEED=4][TIME=-1]
+
+#HW language sp
+[STRT=145,1][TAIL=UPR][IMME][FEED=4]No tienes ninguna carta.[FEED=4][TIME=-1]
+
+#HW universal 16
+#HW language us
+[STRT=160,1][WDTH=0,160,6,2,6,3,-1][FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD][FEED=4][TIME=-1]
+
+#HW language en
+[STRT=160,1][WDTH=0,160,6,2,6,3,-1][FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD][FEED=4][TIME=-1]
+
+#HW language jp
+[STRT=151,1][TAIL=UPR][WDTH=0,151,6,2,6,3,-1][IMME][FEED=4][68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD]への手紙を預かっています[FEED=4][TIME=-1]
+
+#HW language de
+[STRT=197,1][TAIL=UPR][WDTH=0,197,6,2,6,3,-1][IMME][FEED=2]Einen Brief von [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] an[68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD] in Verwahrung.[FEED=2][TIME=-1]
+
+#HW language fr
+[STRT=178,1][TAIL=UPR][WDTH=0,178,6,2,6,3,-1][IMME][FEED=4]Vous portez une lettre de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW language it
+[STRT=156,1][TAIL=UPR][WDTH=0,156,6,2,6,3,-1][IMME][FEED=4]Consegna la lettera di [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW language sp
+[STRT=164,1][TAIL=UPR][WDTH=0,164,6,2,6,3,-1][IMME][FEED=4]Tienes una carta de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW universal 17
+#HW language us
+[STRT=160,2][TAIL=LOL][WDTH=0,160,6,2,6,3,-1,0,160,6,4,6,5,-1][IMME][FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD][FEED=4]
+[FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD][FEED=4][TIME=-1]
+
+#HW language en
+[STRT=160,2][TAIL=LOL][WDTH=0,160,6,2,6,3,-1,0,160,6,4,6,5,-1][IMME][FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD][FEED=4]
+[FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD][FEED=4][TIME=-1]
+
+#HW language jp
+[STRT=151,2][TAIL=UPR][WDTH=0,151,6,2,6,3,-1,0,151,6,4,6,5,-1][IMME][FEED=4][68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD]への手紙を預かっています[FEED=4]
+[FEED=4][68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD]への手紙を預かっています[FEED=4][TIME=-1]
+
+#HW language de
+[STRT=201,2][TAIL=UPR][WDTH=0,201,6,2,6,3,-1,0,201,6,4,6,5,-1][IMME][FEED=2]Einen Brief von [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD] in Verwahrung.[FEED=2]
+[FEED=2]Einen Brief von [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD] in Verwahrung.[FEED=2][TIME=-1]
+
+#HW language fr
+[STRT=178,2][TAIL=UPR][WDTH=0,178,6,2,6,3,-1,0,178,6,4,6,5,-1][IMME][FEED=4]Vous portez une lettre de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Vous portez une lettre de [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW language it
+[STRT=156,2][TAIL=UPR][WDTH=0,156,6,2,6,3,-1,0,156,6,4,6,5,-1][IMME][FEED=4]Consegna la lettera di [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Consegna la lettera di [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW language sp
+[STRT=164,2][TAIL=UPR][WDTH=0,164,6,2,6,3,-1,0,164,6,4,6,5,-1][IMME][FEED=4]Tienes una carta de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Tienes una carta de [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW universal 18
+#HW language us
+[STRT=160,3][TAIL=LOL][WDTH=0,160,6,2,6,3,-1,0,160,6,4,6,5,-1,0,160,6,6,6,7,-1][IMME][FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD][FEED=4]
+[FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD][FEED=4]
+[FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD][FEED=4][TIME=-1]
+
+#HW language en
+[STRT=160,3][TAIL=LOL][WDTH=0,160,6,2,6,3,-1,0,160,6,4,6,5,-1,0,160,6,6,6,7,-1][IMME][FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD][FEED=4]
+[FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD][FEED=4]
+[FEED=4]You have a letter from [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD][FEED=4][TIME=-1]
+
+#HW language jp
+[STRT=151,3][TAIL=UPR][WDTH=0,151,6,2,6,3,-1,0,151,6,4,6,5,-1,0,151,6,6,6,7,-1][IMME][FEED=4][68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD]への手紙を預かっています[FEED=4]
+[FEED=4][68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD]への手紙を預かっています[FEED=4]
+[FEED=4][68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD]への手紙を預かっています[FEED=4][TIME=-1]
+
+#HW language de
+[STRT=201,3][TAIL=UPR][WDTH=0,201,6,2,6,3,-1,0,201,6,4,6,5,-1,0,201,6,6,6,7,-1][IMME][FEED=2]Einen Brief von [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD] in Verwahrung.[FEED=2]
+[FEED=2]Einen Brief von [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD] in Verwahrung.[FEED=2]
+[FEED=2]Einen Brief von [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD] in Verwahrung.[FEED=2][TIME=-1]
+
+#HW language fr
+[STRT=178,3][TAIL=UPR][WDTH=0,178,6,2,6,3,-1,0,178,6,4,6,5,-1,0,178,6,6,6,7,-1][IMME][FEED=4]Vous portez une lettre de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Vous portez une lettre de [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Vous portez une lettre de [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW language it
+[STRT=156,3][TAIL=UPR][WDTH=0,156,6,2,6,3,-1,0,156,6,4,6,5,-1,0,156,6,6,6,7,-1][IMME][FEED=4]Consegna la lettera di [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Consegna la lettera di [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Consegna la lettera di [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW language sp
+[STRT=164,3][TAIL=UPR][WDTH=0,164,6,2,6,3,-1,0,164,6,4,6,5,-1,0,164,6,6,6,7,-1][IMME][FEED=4]Tienes una carta de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Tienes una carta de [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].[FEED=4]
+[FEED=4]Tienes una carta de [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD].[FEED=4][TIME=-1]
+
+#HW universal 19
+#HW language us
+[STRT=116,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“I want mail!  Kupo!”
+
+#HW language en
+[STRT=116,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“I want mail!  Kupo!”
+
+#HW language jp
+[STRT=114,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「お手紙こないかな〜?
+
+#HW language de
+[STRT=167,2][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Ich hätte so gern einen Brief!
+
+#HW language fr
+[STRT=151,3][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Il y a longtemps que
+je n’ai pas eu de courrier.
+
+#HW language it
+[STRT=130,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Niente lettere, kupò?
+
+#HW language sp
+[STRT=164,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Ojalá llegue alguna carta...
+
+#HW universal 20
+#HW language us
+[STRT=241,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“I haven’t received any mail lately, kupo.”
+
+#HW language en
+[STRT=241,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“I haven’t received any mail lately, kupo.”
+
+#HW language jp
+[STRT=213,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「なんだか最近、お手紙がこなくなったクポ〜
+
+#HW language de
+[STRT=213,3][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+In letzter Zeit bekomme ich überhaupt
+keine Briefe mehr, kupo〜!
+
+#HW language fr
+[STRT=147,4][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Il y a de moins en moins de
+courrier en ce moment.
+Mais pourcoubo ?
+
+#HW language it
+[STRT=133,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Ultimamente non
+arrivano lettere, kupò!
+
+#HW language sp
+[STRT=218,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Últimamente no llegan cartas, KUPÓ...
+
+#HW universal 21
+#HW language us
+[STRT=138,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Artemicion is delivering
+ mail again, kupo.”
+
+#HW language en
+[STRT=138,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Artemicion is delivering
+ mail again, kupo.”
+
+#HW language jp
+[STRT=148,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「アルテミシオンがお手紙を配達
+してくれるようになったクポ〜
+
+#HW language de
+[STRT=193,3][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Mogrymillian hilft uns jetzt bei der
+Zustellung der Briefe, kupo〜.
+
+#HW language fr
+[STRT=176,3][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Hartemision commence à porter
+notre courrier !
+
+#HW language it
+[STRT=199,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─È Artemisio che si occupa
+della consegna delle lettere, kupò!
+
+#HW language sp
+[STRT=161,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─A partir de ahora Artemito
+repartirá las cartas, KUPÓ.
+
+#HW universal 22
+#HW language us
+[STRT=159,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Thanks for helping out with
+ the mail, kupo!”
+
+#HW language en
+[STRT=159,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Thanks for helping out with
+ the mail, kupo!”
+
+#HW language jp
+[STRT=158,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「いままでお手紙を配達してくれて
+どうもありがとクポッ!
+
+#HW language de
+[STRT=193,3][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Danke für die hilfreiche Zustellung
+der Briefe, kupo!
+
+#HW language fr
+[STRT=126,3][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Merci beaucoubo pour
+ce que tu as fait !
+
+#HW language it
+[STRT=199,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Grazie per esserti occupato
+della consegna delle lettere, kupò!
+
+#HW language sp
+[STRT=177,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¡Muchas gracias por repartir
+las cartas hasta ahora, KUPÓ!
+
+#HW universal 23
+#HW language us
+[STRT=60,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Oh, no[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=60,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Oh, no[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=63,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「おろおろ[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=56,2][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Kuppola[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=46,2][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Holala[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=77,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Oh, oh, oh[SPED=2]...[SPED=-1]
+
+#HW language sp
+[STRT=45,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¡Oh...!
+
+#HW universal 24
+#HW language us
+[STRT=155,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Oh, I love Mognet!  Kupo!”
+
+#HW language en
+[STRT=155,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Oh, I love Mognet!  Kupo!”
+
+#HW language jp
+[STRT=159,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「モグネットってワクワクするクポ〜
+
+#HW language de
+[STRT=157,3][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Die Sache mit dem Mog-Net
+ist richtig aufregend, kupo!
+
+#HW language fr
+[STRT=212,2][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Mog-poste... coubooom... coubooom !
+
+#HW language it
+[STRT=149,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Forte il Mogu-net, kupò!
+
+#HW language sp
+[STRT=206,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¡Qué fantástica la MoguRed, KUPÓ!
+
+#HW universal 25
+#HW language us
+[STRT=100,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“What’s Mognet?”
+
+#HW language en
+[STRT=100,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“What’s Mognet?”
+
+#HW language jp
+[STRT=164,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「モグネットって何なのかしらクポ?
+
+#HW language de
+[STRT=159,3][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Was es wohl mit diesem
+Mog-Net auf sich hat, kupo?
+
+#HW language fr
+[STRT=230,2][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Qu’est-ce que ça veut dire Mog-poste ?
+
+#HW language it
+[STRT=149,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Cos’è il Mogu-net, kupò?
+
+#HW language sp
+[STRT=176,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¿Qué será la MoguRed, KUPÓ?
+
+#HW universal 26
+#HW language us
+[STRT=93,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Thanks, kupo!”
+
+#HW language en
+[STRT=93,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Thanks, kupo!”
+
+#HW language jp
+[STRT=79,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「ありがとクポッ!
+
+#HW language de
+[STRT=52,2][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Dankupo!
+
+#HW language fr
+[STRT=105,2][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Merci beaucoubo !
+
+#HW language it
+[STRT=87,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Grazie, kupò!
+
+#HW language sp
+[STRT=99,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¡Gracias, KUPÓ!
+
+#HW universal 27
+#HW language us
+[STRT=167,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“I’ll give you this in exchange
+ for delivery!”
+
+#HW language en
+[STRT=167,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“I’ll give you this in exchange
+ for delivery!”
+
+#HW language jp
+[STRT=99,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「届けてくれたお礼に
+これをあげるクポッ!
+
+#HW language de
+[STRT=143,2][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Nimm das zum Dank, kupo!
+
+#HW language fr
+[STRT=120,3][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Merci pour ton aide !
+Garde ça !
+
+#HW language it
+[STRT=104,4][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Ti do questo per
+ringraziarti della
+consegna, kupò!
+
+#HW language sp
+[STRT=203,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¡Toma, es una muestra de gratitud
+por haberme traído la carta, KUPÓ!
+
+#HW universal 28
+#HW language us
+[STRT=175,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“I have a favor to ask, kupo!”
+
+#HW language en
+[STRT=181,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“I have a favour to ask, kupo!”
+
+#HW language jp
+[STRT=95,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「お願いがあるクポ!
+
+#HW language de
+[STRT=94,2][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Eine Bitte, kupo!
+
+#HW language fr
+[STRT=247,2][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Ecoubo, j’aurais une chose à te demander !
+
+#HW language it
+[STRT=95,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Devo chiederti
+un favore, kupò!
+
+#HW language sp
+[STRT=161,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Quiero pedirte algo, KUPÓ.
+
+#HW universal 29
+#HW language us
+[STRT=204,4][TAIL=UPR][PCHC=2,1][WDTH=0,0,6,0,-1,0,204,6,1,-1][IMME][TEXT=0,0]
+“I want you to deliver a letter to [TEXT=0,1]!”
+[CHOO][MOVE=18,0]Okay
+[MOVE=18,0]No way
+
+#HW language en
+[STRT=204,4][TAIL=UPR][PCHC=2,1][WDTH=0,0,6,0,-1,0,204,6,1,-1][IMME][TEXT=0,0]
+“I want you to deliver a letter to [TEXT=0,1]!”
+[CHOO][MOVE=18,0]Okay
+[MOVE=18,0]No way
+
+#HW language jp
+[STRT=132,4][TAIL=UPR][PCHC=2,1][WDTH=0,0,6,0,-1,0,132,6,1,-1][IMME][TEXT=0,0]
+「[TEXT=0,1]に手紙を渡してほしいクポ!
+[CHOO]  引き受ける
+  引き受けない
+
+#HW language de
+[STRT=150,4][TAIL=UPR][PCHC=2,1][WDTH=0,4,6,0,-1,0,150,6,1,-1][IMME][TEXT=0,0]:
+Übergebt diesen Brief an [TEXT=0,1].
+[CHOO][MOVE=18,0]Gerne.
+[MOVE=18,0]Keine Zeit.
+
+#HW language fr
+[STRT=167,4][TAIL=UPR][PCHC=2,1][WDTH=0,8,6,0,-1,0,167,6,1,-1][IMME][TEXT=0,0] :
+Peux-tu porter ma lettre à [TEXT=0,1] ?
+[CHOO][MOVE=18,0]OK !
+[MOVE=18,0]Pas possible.
+
+#HW language it
+[STRT=113,5][TAIL=UPR][PCHC=2,1][WDTH=0,0,6,0,-1,0,96,6,1,-1][IMME][TEXT=0,0]
+─Consegneresti una
+lettera a [TEXT=0,1], kupò?
+[CHOO][MOVE=18,0]Sì
+[MOVE=18,0]No
+
+#HW language sp
+[STRT=162,5][TAIL=UPR][PCHC=2,1][WDTH=0,0,6,0,-1,0,110,6,1,-1][IMME][TEXT=0,0]
+─Quisiera que le entregaras
+una carta a [TEXT=0,1], KUPÓ.
+[CHOO][MOVE=18,0]Aceptar.
+[MOVE=18,0]No aceptar.
+
+#HW universal 30
+#HW language us
+[STRT=205,3][TAIL=UPR][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+“I want you to deliver my letter, but
+ you can’t hold any more, kupo.”
+
+#HW language en
+[STRT=205,3][TAIL=UPR][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+“I want you to deliver my letter, but
+ you can’t hold any more, kupo.”
+
+#HW language jp
+[STRT=162,3][TAIL=UPR][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+「手紙を配達してほしいけど、
+それ以上、持てないようだクポ……
+
+#HW language de
+[STRT=229,3][TAIL=UPR][WDTH=0,4,6,0,-1][IMME][TEXT=0,0]:
+Noch mehr Briefe können nicht
+in Verwahrung genommen werden, kupo...
+
+#HW language fr
+[STRT=232,3][TAIL=UPR][WDTH=0,8,6,0,-1][IMME][TEXT=0,0] :
+Je voudrais te confier une lettre, mais
+on dirait que tu ne peux plus en porter...
+
+#HW language it
+[STRT=193,4][TAIL=UPR][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+─Volevo chiederti di consegnarmi
+questa lettera, ma mi pare che più
+di così non puoi portarne, kupò!
+
+#HW language sp
+[STRT=217,4][TAIL=UPR][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+─Quisiera encargarte que entregaras
+una carta, pero me parece que ya no
+puedes llevar más, KUPÓ...
+
+#HW universal 31
+#HW language us
+[STRT=121,5][PCHC=4,3][WDTH=1,187,6,2,6,3,-1,2,188,6,4,6,5,-1,3,189,6,6,6,7,-1][IMME]Throw away a letter?
+[CHOO][MOVE=18,0]Throw away a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD]
+[MOVE=18,0]Throw away a letter from [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD]
+[MOVE=18,0]Throw away a letter from [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD]
+[MOVE=18,0]Don’t throw away
+
+#HW language en
+[STRT=121,5][PCHC=4,3][WDTH=1,187,6,2,6,3,-1,2,188,6,4,6,5,-1,3,189,6,6,6,7,-1][IMME]Throw away a letter?
+[CHOO][MOVE=18,0]Throw away a letter from [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD]
+[MOVE=18,0]Throw away a letter from [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD]
+[MOVE=18,0]Throw away a letter from [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] to [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD]
+[MOVE=18,0]Don’t throw away
+
+#HW language jp
+[STRT=93,5][PCHC=4,3][WDTH=1,122,6,2,6,3,-1,2,123,6,4,6,5,-1,3,124,6,6,6,7,-1,4,107,-1][IMME]手紙を捨てますか?
+[CHOO]  [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD]への手紙を捨てる
+  [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD]への手紙を捨てる
+  [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD]から[68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD]への手紙を捨てる
+  捨てるのはいやだ
+
+#HW language de
+[STRT=123,5][PCHC=4,3][WDTH=1,206,6,2,6,3,-1,2,207,6,4,6,5,-1,3,208,6,6,6,7,-1][IMME]Briefe wegschmeißen?
+[CHOO][MOVE=18,0]Den Brief von [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD] wegschmeißen.
+[MOVE=18,0]Den Brief von [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD] wegschmeißen.
+[MOVE=18,0]Den Brief von [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] an [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD] wegschmeißen.
+[MOVE=18,0]Nein.
+
+#HW language fr
+[STRT=108,5][PCHC=4,3][WDTH=1,142,6,2,6,3,-1,2,143,6,4,6,5,-1,3,144,6,6,6,7,-1,4,162,-1][IMME]Jeter des lettres ?
+[CHOO][MOVE=18,0]Jeter la lettre de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].
+[MOVE=18,0]Jeter la lettre de [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].
+[MOVE=18,0]Jeter la lettre de [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD].
+[MOVE=18,0]Je ne veux pas en jeter.
+
+#HW language it
+[STRT=111,5][PCHC=4,3][WDTH=1,153,6,2,6,3,-1,2,154,6,4,6,5,-1,3,155,6,6,6,7,-1,4,156,-1][IMME]Butti via le lettere?
+[CHOO][MOVE=18,0]Butto la lettera di [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] per [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD]
+[MOVE=18,0]Butto la lettera di [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] per [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD]
+[MOVE=18,0]Butto la lettera di [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] per [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD]
+[MOVE=18,0]Odio buttare le lettere!
+
+#HW language sp
+[STRT=201,5][PCHC=4,3][WDTH=1,109,6,2,6,3,-1,2,110,6,4,6,5,-1,3,111,6,6,6,7,-1][IMME]¿Quieres deshacerte de una carta?
+[CHOO][MOVE=18,0]La carta de [68C0D8][HSHD][TEXT=0,2][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,3][C8C8C8][HSHD].
+[MOVE=18,0]La carta de [68C0D8][HSHD][TEXT=0,4][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,5][C8C8C8][HSHD].
+[MOVE=18,0]La carta de [68C0D8][HSHD][TEXT=0,6][C8C8C8][HSHD] a [68C0D8][HSHD][TEXT=0,7][C8C8C8][HSHD].
+[MOVE=18,0]Ninguna.
+
+#HW universal 32
+#HW language us
+[STRT=144,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“That’s too bad, kupo[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=144,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“That’s too bad, kupo[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=85,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「ざんねんクポ[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=88,2][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Schade, kupo[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=61,2][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Dommage[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=97,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Peccato, kupò!
+
+#HW language sp
+[STRT=99,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Lástima, KUPÓ...
+
+#HW universal 33
+#HW language us
+[STRT=116,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“I’m so sad, kupo[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=116,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“I’m so sad, kupo[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=86,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「かなしいクポ[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=147,2][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Scha〜de, kupo[SPED=2]...[SPED=-1](schnüff)
+
+#HW language fr
+[STRT=128,2][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Je suis triste, coubo[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=127,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Che tristezza, kupò!
+
+#HW language sp
+[STRT=110,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Qué pena, KUPÓ...
+
+#HW universal 34
+#HW language us
+[STRT=198,2][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Kupo!  I’ll tell you about Mognet!”
+
+#HW language en
+[STRT=198,2][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Kupo!  I’ll tell you about Mognet!”
+
+#HW language jp
+[STRT=187,2][WDTH=0,0,6,0,-1][TEXT=0,0]
+「モグネットのコトを教えてあげるクポッ!
+
+#HW language de
+[STRT=245,2][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Ich kläre dich über das Mog-Net auf, kupo!
+
+#HW language fr
+[STRT=202,2][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Je vais t’explicoubo la Mog-poste !
+
+#HW language it
+[STRT=103,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Ti spiego cos’è
+il Mogu-net, kupò!
+
+#HW language sp
+[STRT=236,2][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¡Te explicaré qué es la MoguRed, KUPÓ!
+
+#HW universal 35
+#HW language us
+[STRT=153,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Mognet is a mail delivery
+ system between moogles!”
+
+#HW language en
+[STRT=153,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Mognet is a mail delivery
+ system between moogles!”
+
+#HW language jp
+[STRT=161,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+「モグネットは、ボクたちモーグリの
+お手紙ネットワークなのクポッ!
+
+#HW language de
+[STRT=224,3][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Das Mog-Net ist ein globaler Postdienst
+für Mogrys von Mogrys, kupo!
+
+#HW language fr
+[STRT=174,4][WDTH=0,8,6,0,-1][TEXT=0,0] :
+La Mog-poste, c’est un réseau
+de communication par courrier
+entre Mog !
+
+#HW language it
+[STRT=131,4][WDTH=0,0,6,0,-1][TEXT=0,0]
+─È un kupò-servizio di
+corrispondenza usato
+da noi moguri, kupò!
+
+#HW language sp
+[STRT=180,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Es la red de comunicación por
+correo de los moguris, KUPÓ.
+
+#HW universal 36
+#HW language us
+[STRT=153,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Mognet is a mail delivery
+ system between moogles!”
+
+#HW language en
+[STRT=153,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“Mognet is a mail delivery
+ system between moogles!”
+
+#HW language jp
+[STRT=175,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+「モグネットは、あたいたちモーグリの
+お手紙ネットワークなのクポッ!
+
+#HW language de
+[STRT=232,3][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Das Mog-Net ist für uns Mogrys gedacht,
+und ist ein weltweiter Postdienst, kupo!
+
+#HW language fr
+[STRT=186,4][WDTH=0,8,6,0,-1][TEXT=0,0] :
+La Mog-poste, c’est un réseau
+de distribution des lettres utilisé
+par les Mog !
+
+#HW language it
+[STRT=131,4][WDTH=0,0,6,0,-1][TEXT=0,0]
+─È un kupò-servizio di
+corrispondenza usato
+da noi moguri, kupò!
+
+#HW language sp
+[STRT=180,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Es la red de comunicación por
+correo de los moguris, KUPÓ.
+
+#HW universal 37
+#HW language us
+[STRT=191,4][WDTH=0,0,6,0,-1][TEXT=0,0]
+“We can send and receive letters
+ to and from moogles in other
+ locations!  Kupo!”
+
+#HW language en
+[STRT=191,4][WDTH=0,0,6,0,-1][TEXT=0,0]
+“We can send and receive letters
+ to and from moogles in other
+ locations!  Kupo!”
+
+#HW language jp
+[STRT=190,4][WDTH=0,0,6,0,-1][TEXT=0,0]
+「どこかのモーグリに手紙を渡したり、
+どこかのモーグリから手紙を受け取ったり
+することができるシステムなのクポッ!!
+
+#HW language de
+[STRT=211,4][WDTH=0,4,6,0,-1][TEXT=0,0]:
+So können wir von irgendeinem Mogry
+einen Brief erhalten oder ihn
+bitten, einen zuzustellen, kupo!
+
+#HW language fr
+[STRT=254,5][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Par exemple, grâce à cet excellent système,
+un Mog peut envoyer une lettre d’amour
+à sa copine Mog et elle peut à son tour
+lui répondre : Je suis désolée mais...
+
+#HW language it
+[STRT=134,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Si usa per spedire e
+ricevere lettere, kupò!
+
+#HW language sp
+[STRT=232,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¡Los mismos moguris nos encargamos de
+recibir y entregar las cartas, KUPÓ!
+
+#HW universal 38
+#HW language us
+[STRT=133,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“But delivery has been
+ very sporadic lately!”
+
+#HW language en
+[STRT=133,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“But delivery has been
+ very sporadic lately!”
+
+#HW language jp
+[STRT=201,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+「だけど最近、配達してくれるモーグリが
+なかなか来てくれないのクポ〜〜〜〜〜〜
+
+#HW language de
+[STRT=207,3][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Aber in letzter Zeit kommen nur noch
+selten Mogrys vorbei, kupo〜〜!
+
+#HW language fr
+[STRT=147,4][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Mais en ce moment,
+il y a de moins en moins de
+Mog facteurs...
+
+#HW language it
+[STRT=166,4][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Ma ultimamente non ho
+più visto in giro il moguri
+addetto alle consegne, kupò!
+
+#HW language sp
+[STRT=222,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Pero últimamente el moguri que está a
+cargo no viene nunca por aquí, KUPÓ...
+
+#HW universal 39
+#HW language us
+[STRT=163,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“So I want you to
+ help us deliver mail!  Kupo!”
+
+#HW language en
+[STRT=163,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“So I want you to
+ help us deliver mail!  Kupo!”
+
+#HW language jp
+[STRT=110,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+「だから、手紙の配達を
+お願いしたいのクポッ!
+
+#HW language de
+[STRT=150,3][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Dieser Brief muß unbedingt
+zugestellt werden, kupo!
+
+#HW language fr
+[STRT=163,3][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Alors, je voudrais te confier
+ma lettre !
+
+#HW language it
+[STRT=185,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Perciò vorrei chiederti di
+pensarci tu alla consegna, kupò!
+
+#HW language sp
+[STRT=165,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¡Por eso quiero pedirte
+que hagas de cartero, KUPÓ!
+
+#HW universal 40
+#HW language us
+[STRT=104,5][PCHC=3,2][WDTH=0,0,6,0,-1,3,170,-1][IMME][TEXT=0,0]
+“Will you help us?”
+[CHOO][MOVE=18,0]Sure
+[MOVE=18,0]No way
+[MOVE=18,0]Explain Mognet once again
+
+#HW language en
+[STRT=104,5][PCHC=3,2][WDTH=0,0,6,0,-1,3,170,-1][IMME][TEXT=0,0]
+“Will you help us?”
+[CHOO][MOVE=18,0]Sure
+[MOVE=18,0]No way
+[MOVE=18,0]Explain Mognet once again
+
+#HW language jp
+[STRT=163,5][PCHC=3,2][WDTH=0,0,6,0,-1,3,196,-1][IMME][TEXT=0,0]
+「手紙の配達をお願いできるクポ?
+[CHOO]  いいよ
+  いやだなぁ
+  モグネットについて、もう一度教えて!
+
+#HW language de
+[STRT=190,5][PCHC=3,2][WDTH=0,4,6,0,-1,3,251,-1][IMME][TEXT=0,0]:
+Es ist ganz, ganz dringend, kupo!
+[CHOO][MOVE=18,0]Gerne.
+[MOVE=18,0]Nee, keine Lust.
+[MOVE=18,0]Klär mich nochmal über das Mog-Net auf!
+
+#HW language fr
+[STRT=152,5][PCHC=3,2][WDTH=0,8,6,0,-1,2,162,-1,3,206,-1][IMME][TEXT=0,0] :
+Peux-tu porter ma lettre ?
+[CHOO][MOVE=18,0]OK, j’accepte.
+[MOVE=18,0]Non, je n’ai pas le temps.
+[MOVE=18,0]Dis-moi ce qu’est la Mog-poste !
+
+#HW language it
+[STRT=169,6][PCHC=3,2][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+─Ci puoi pensare tu alla
+consegna delle lettere, kupò?
+[CHOO][MOVE=18,0]Sì
+[MOVE=18,0]No
+[MOVE=18,0]Rispiegami il Mogu-net
+
+#HW language sp
+[STRT=158,5][PCHC=3,2][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+─¿Harás de cartero, KUPÓ?
+[CHOO][MOVE=18,0]Sí.
+[MOVE=18,0]No.
+[MOVE=18,0]Explícamelo de nuevo.
+
+#HW universal 41
+#HW language us
+[STRT=238,5][PCHC=3,2][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+“I’m begging you!  Please help us!  Kupo!”
+[CHOO][MOVE=18,0]Okay
+[MOVE=18,0]No way
+[MOVE=18,0]Explain Mognet once again
+
+#HW language en
+[STRT=238,5][PCHC=3,2][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+“I’m begging you!  Please help us!  Kupo!”
+[CHOO][MOVE=18,0]Okay
+[MOVE=18,0]No way
+[MOVE=18,0]Explain Mognet once again
+
+#HW language jp
+[STRT=190,5][PCHC=3,2][WDTH=0,0,6,0,-1,3,196,-1][IMME][TEXT=0,0]
+「そんなこと言わないでほしいクポ〜ッ!!
+[CHOO]  いいよ
+  いやだなぁ
+  モグネットについて、もう一度教えて!
+
+#HW language de
+[STRT=143,6][PCHC=3,2][WDTH=0,4,6,0,-1,3,251,-1][IMME][TEXT=0,0]:
+Och bitte, jeden Tag eine
+gute Tat, kupo〜〜!
+[CHOO][MOVE=18,0]Na gut.
+[MOVE=18,0]Nee, echt nicht.
+[MOVE=18,0]Klär mich nochmal über das Mog-Net auf!
+
+#HW language fr
+[STRT=239,6][PCHC=3,2][WDTH=0,8,6,0,-1][IMME][TEXT=0,0] :
+Mais tu exagères ! Si tu portais ma lettre,
+ce serait très gentil !
+[CHOO][MOVE=18,0]D’accord.
+[MOVE=18,0]N’insiste pas !
+[MOVE=18,0]Redis-moi ce qu’est la Mog-poste !
+
+#HW language it
+[STRT=126,5][PCHC=3,2][WDTH=0,0,6,0,-1,3,145,-1][IMME][TEXT=0,0]
+─Non dire così, kupò!
+[CHOO][MOVE=18,0]Va bene
+[MOVE=18,0]Non mi va
+[MOVE=18,0]Rispiegami il Mogu-net
+
+#HW language sp
+[STRT=172,5][PCHC=3,2][WDTH=0,0,6,0,-1][IMME][TEXT=0,0]
+─¡Te lo pido por favor, KUPÓ!
+[CHOO][MOVE=18,0]Está bien.
+[MOVE=18,0]Lo siento.
+[MOVE=18,0]Explícamelo de nuevo.
+
+#HW universal 42
+#HW language us
+[STRT=159,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“What’s Mognet?  I’ve never
+ even heard of it, kupo.”
+
+#HW language en
+[STRT=159,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“What’s Mognet?  I’ve never
+ even heard of it, kupo.”
+
+#HW language jp
+[STRT=204,2][WDTH=0,0,6,0,-1][TEXT=0,0]
+「モグネットって何クポ? 初めて聞くクポ?
+
+#HW language de
+[STRT=186,3][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Mog-Net, kupo? Noch nie davon
+gehört, kupo! Was ist das, kupo?
+
+#HW language fr
+[STRT=176,3][WDTH=0,8,6,0,-1][TEXT=0,0] :
+La Mog-poste ? C’est quoi ?
+J’en ai jamais entendu parler...
+
+#HW language it
+[STRT=168,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Cos’è il Mogu-net? Non ne
+hai mai sentito parlare, kupò?
+
+#HW language sp
+[STRT=200,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¿Qué es la MoguRed, KUPÓ? Nunca
+había oído hablar de ella, KUPÓ.
+
+#HW universal 43
+#HW language us
+[STRT=188,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“It sounds interesting, kupo!
+ I want you to deliver my letter!”
+
+#HW language en
+[STRT=188,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“It sounds interesting, kupo!
+ I want you to deliver my letter!”
+
+#HW language jp
+[STRT=170,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+「でも、なんだかキョウミがあるクポ!
+ためしにお手紙をお願いしたいクポ!
+
+#HW language de
+[STRT=236,3][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Aber hört sich interessant an, kupo!
+Bitte überbringe doch diesen Brief, kupo!
+
+#HW language fr
+[STRT=172,3][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Mais, ça a l’air intéressant.
+Puis-je te confier une lettre ?
+
+#HW language it
+[STRT=168,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Però ti interessa, vero? Fa
+una consegna di prova, kupò!
+
+#HW language sp
+[STRT=165,4][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¡Pero me parece una buena
+idea! ¡Me gustaría intentar
+mandar una carta, KUPÓ!
+
+#HW universal 44
+#HW language us
+[STRT=210,2][MPOS=30,26][PCHM=16,15][WDTH=0,2,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]“Which letter do you want to read?”
+[CHOO][MOVE=18,0]Where Is That Item!?
+[MOVE=18,0]Letter 01
+[MOVE=18,0]Letter 02
+[MOVE=18,0]Letter 03
+[MOVE=18,0]Letter 04
+[MOVE=18,0]Letter 05
+[MOVE=18,0]Letter 06
+[MOVE=18,0]Letter 07
+[MOVE=18,0]Letter 08
+[MOVE=18,0]Letter 09
+[MOVE=18,0]Letter 10
+[MOVE=18,0]Letter 11
+[MOVE=18,0]Letter 12
+[MOVE=18,0]Letter 13
+[MOVE=18,0]Letter 14
+[MOVE=18,0]Cancel[TIME=-1]
+
+#HW language en
+[STRT=210,2][MPOS=30,26][PCHM=16,15][WDTH=0,2,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]“Which letter do you want to read?”
+[CHOO][MOVE=18,0]Where Is That Item!?
+[MOVE=18,0]Letter 01
+[MOVE=18,0]Letter 02
+[MOVE=18,0]Letter 03
+[MOVE=18,0]Letter 04
+[MOVE=18,0]Letter 05
+[MOVE=18,0]Letter 06
+[MOVE=18,0]Letter 07
+[MOVE=18,0]Letter 08
+[MOVE=18,0]Letter 09
+[MOVE=18,0]Letter 10
+[MOVE=18,0]Letter 11
+[MOVE=18,0]Letter 12
+[MOVE=18,0]Letter 13
+[MOVE=18,0]Letter 14
+[MOVE=18,0]Cancel[TIME=-1]
+
+#HW language jp
+[STRT=132,2][MPOS=30,26][PCHM=16,15][WDTH=0,2,6,0,-1,1,134,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]「どの手紙を読むクポ?  
+[CHOO]  アレはどこにあるクポ!?
+  てがみ01
+  てがみ02
+  てがみ03
+  てがみ04
+  てがみ05
+  てがみ06
+  てがみ07
+  てがみ08
+  てがみ09
+  てがみ10
+  てがみ11
+  てがみ12
+  てがみ13
+  てがみ14
+  読まない[TIME=-1]
+
+#HW language de
+[STRT=154,2][MPOS=30,26][PCHM=16,15][WDTH=0,6,6,0,-1,1,181,-1][IMME][FEED=2][TEXT=0,0]:
+[FEED=4]Welchen Brief lesen, kupo?
+[CHOO][MOVE=18,0]Wo ist das Zeug bloß, kupo!?
+[MOVE=18,0]Brief 01
+[MOVE=18,0]Brief 02
+[MOVE=18,0]Brief 03
+[MOVE=18,0]Brief 04
+[MOVE=18,0]Brief 05
+[MOVE=18,0]Brief 06
+[MOVE=18,0]Brief 07
+[MOVE=18,0]Brief 08
+[MOVE=18,0]Brief 09
+[MOVE=18,0]Brief 10
+[MOVE=18,0]Brief 11
+[MOVE=18,0]Brief 12
+[MOVE=18,0]Brief 13
+[MOVE=18,0]Brief 14
+[MOVE=18,0]Nichts lesen.[TIME=-1]
+
+#HW language fr
+[STRT=157,2][MPOS=30,26][PCHM=16,15][WDTH=0,10,6,0,-1][IMME][FEED=2][TEXT=0,0] :
+[FEED=4]Quelle lettre veux-tu lire ?
+[CHOO][MOVE=18,0]Il est où celui-là ?
+[MOVE=18,0]Lettre 01
+[MOVE=18,0]Lettre 02
+[MOVE=18,0]Lettre 03
+[MOVE=18,0]Lettre 04
+[MOVE=18,0]Lettre 05
+[MOVE=18,0]Lettre 06
+[MOVE=18,0]Lettre 07
+[MOVE=18,0]Lettre 08
+[MOVE=18,0]Lettre 09
+[MOVE=18,0]Lettre 10
+[MOVE=18,0]Lettre 11
+[MOVE=18,0]Lettre 12
+[MOVE=18,0]Lettre 13
+[MOVE=18,0]Lettre 14
+[MOVE=18,0]C’est pas le moment ![TIME=-1]
+
+#HW language it
+[STRT=161,2][MPOS=30,26][PCHM=16,15][WDTH=0,2,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]─Quale lettera leggi, kupò?
+[CHOO][MOVE=18,0]Alla ricerca di ≪quello≫!
+[MOVE=18,0]Lettera 01
+[MOVE=18,0]Lettera 02
+[MOVE=18,0]Lettera 03
+[MOVE=18,0]Lettera 04
+[MOVE=18,0]Lettera 05
+[MOVE=18,0]Lettera 06
+[MOVE=18,0]Lettera 07
+[MOVE=18,0]Lettera 08
+[MOVE=18,0]Lettera 09
+[MOVE=18,0]Lettera 10
+[MOVE=18,0]Lettera 11
+[MOVE=18,0]Lettera 12
+[MOVE=18,0]Lettera 13
+[MOVE=18,0]Lettera 14
+[MOVE=18,0]Non leggo niente[TIME=-1]
+
+#HW language sp
+[STRT=208,2][MPOS=30,26][PCHM=16,15][WDTH=0,2,6,0,-1][IMME][FEED=2][TEXT=0,0]
+[FEED=4]─¿Qué carta quieres leer, KUPÓ?    
+[CHOO][MOVE=18,0]¿Dónde hay más de eso, KUPÓ?
+[MOVE=18,0]La carta 01.
+[MOVE=18,0]La carta 02.
+[MOVE=18,0]La carta 03.
+[MOVE=18,0]La carta 04.
+[MOVE=18,0]La carta 05.
+[MOVE=18,0]La carta 06.
+[MOVE=18,0]La carta 07.
+[MOVE=18,0]La carta 08.
+[MOVE=18,0]La carta 09.
+[MOVE=18,0]La carta 10.
+[MOVE=18,0]La carta 11.
+[MOVE=18,0]La carta 12.
+[MOVE=18,0]La carta 13.
+[MOVE=18,0]La carta 14.
+[MOVE=18,0]Ninguna.[TIME=-1]
+
+#HW universal 45
+#HW language us
+[STRT=183,5][TAIL=UPR][PCHC=2,1][WDTH=0,0,6,0,-1,0,112,6,1,-1][IMME][TEXT=0,0]
+“Hey, you gotta deliver a letter
+ to [TEXT=0,1] for me!  Kupo!”
+[CHOO][MOVE=18,0]Sure
+[MOVE=18,0]No way
+
+#HW language en
+[STRT=183,5][TAIL=UPR][PCHC=2,1][WDTH=0,0,6,0,-1,0,112,6,1,-1][IMME][TEXT=0,0]
+“Hey, you gotta deliver a letter
+ to [TEXT=0,1] for me!  Kupo!”
+[CHOO][MOVE=18,0]Sure
+[MOVE=18,0]No way
+
+#HW language jp
+[STRT=166,5][TAIL=UPR][PCHC=2,1][WDTH=0,0,6,0,-1,0,107,6,1,-1][IMME][TEXT=0,0]
+「[TEXT=0,1]に手紙を届けさらして
+ほしいやんけワレクポ〜〜〜〜〜ッ!
+[CHOO]  届ける
+  いやだ
+
+#HW language de
+[STRT=183,5][TAIL=UPR][PCHC=2,1][WDTH=0,4,6,0,-1,0,149,6,1,-1][IMME][TEXT=0,0]:
+Seid mal so gut und bringt [TEXT=0,1]
+diesen Brief von mir, alles kupo?
+[CHOO][MOVE=18,0]Geht klar!
+[MOVE=18,0]Laß mal gut sein...
+
+#HW language fr
+[STRT=167,4][TAIL=UPR][PCHC=2,1][WDTH=0,8,6,0,-1,0,167,6,1,-1][IMME][TEXT=0,0] :
+Veux-tu porter ma lettre à [TEXT=0,1] ?
+[CHOO][MOVE=18,0]D’accord.
+[MOVE=18,0]J’ai pas le temps.
+
+#HW language it
+[STRT=155,5][TAIL=UPR][PCHC=2,1][WDTH=0,0,6,0,-1,0,119,6,1,-1][IMME][TEXT=0,0]
+─Porteresti questa lettera
+a [TEXT=0,1], per favore kupò?
+[CHOO][MOVE=18,0]Sì
+[MOVE=18,0]No
+
+#HW language sp
+[STRT=200,5][TAIL=UPR][PCHC=2,1][WDTH=0,0,6,0,-1,0,175,6,1,-1][IMME][TEXT=0,0]
+─¡Me gustaría que le llevaras esta
+carta a [TEXT=0,1], porfa, porfa, KUPÓÓ!
+[CHOO][MOVE=18,0]Está bien.
+[MOVE=18,0]No.
+
+#HW universal 46
+#HW language us
+[STRT=223,13][WDTH=0,55,6,1,6,0,-1][SPED=255][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3][68C0D8][HSHD]From [TEXT=0,1] to [TEXT=0,0][C8C8C8][HSHD]
+
+
+Kupo!  Long time no see!  How are you?
+
+Just a word of warning...
+I think Queen Brahne is up to something.
+You should be careful, too, Chipo!
+Kupo!
+
+By the way, I saw a boy wearing
+a tall, pointy hat today.
+Fashion is weird these days.
+
+#HW language en
+[STRT=223,13][WDTH=0,55,6,1,6,0,-1][SPED=255][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3][68C0D8][HSHD]From [TEXT=0,1] to [TEXT=0,0][C8C8C8][HSHD]
+
+
+Kupo!  Long time no see!  How are you?
+
+Just a word of warning...
+I think Queen Brahne is up to something.
+You should be careful, too, Chipo!
+Kupo!
+
+By the way, I saw a boy wearing
+a tall, pointy hat today.
+Fashion is weird these days.
+
+#HW language jp
+[STRT=190,14][WDTH=0,75,6,1,6,0,-1][SPED=255][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3][68C0D8][HSHD][TEXT=0,1]から、[TEXT=0,0]への手紙[C8C8C8][HSHD]
+
+
+久しぶりクポ! 元気にしているクポ?
+
+ところで最近、ブラネ女王が何かたくら
+んでいるみたいクポ……、こわいクポ……
+チポも気をつけたほうがよいかもしれな
+いクポ!
+
+ところで、今日、とんがり帽子をかぶっ
+た変わった男の子に出会ったクポ! は
+じめてみる服装だったクポ
+
+
+#HW language de
+[STRT=254,14][WDTH=0,53,6,1,6,0,-1][SPED=255][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3]Von [68C0D8][HSHD][TEXT=0,1] an [TEXT=0,0][C8C8C8][HSHD].
+
+
+Lange ist’s her, kupo! Na, alles kupo bei dir?
+
+Übrigens scheint Königin Brane irgend etwas
+im Schilde zu führen, kupo. Ich habe Angst,
+kupo... Du solltest besser auch auf der Hut
+sein, kupo!
+
+Übrigens, heute habe ich so einen komischen
+Jungen mit Zipfelmütze getroffen, kupo! Hab’
+so eine Aufmachung noch nie gesehen, kupo!
+
+
+#HW language fr
+[STRT=233,15][WDTH=0,77,6,1,6,0,-1][SPED=255][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3]Lettre de [68C0D8][HSHD][TEXT=0,1][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,0][C8C8C8][HSHD]
+
+
+Salut, tu vas bien ?
+
+Il me semble que la reine Branet
+tente de faire quelque chose de mal.
+C’est terrible !
+Attention Tipo !
+
+Au fait, aujourd’hui j’ai vu un garçon
+avec un chapeau pointu.
+Et puis son habit était vraiment unicoubo.
+Il n’est peut-être pas d’ici.
+
+
+#HW language it
+[STRT=197,13][WDTH=0,58,6,1,-1,0,77,6,0,-1,0,43,6,0,-1,0,60,6,1,-1][SPED=255][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=2][68C0D8][HSHD]Mittente: [TEXT=0,1]
+[MOVE=18,0][MOVE=18,0]
+Destinatario: [TEXT=0,0][C8C8C8][HSHD]
+
+  Caro [TEXT=0,0],
+è una vita che non ti vedo. Come
+stai? Io bene, ma ho un po’ paura.
+Sai, credo che la regina Brahne
+stia tramando qualcosa, kupò.
+Oggi ho visto persino uno strano
+tipo col cappello da Merlino, kupò!
+             [TEXT=0,1]  
+
+
+#HW language sp
+[STRT=222,0][WDTH=0,93,6,1,6,0,-1][SPED=255][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3]Carta de [68C0D8][HSHD][TEXT=0,1][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,0][C8C8C8][HSHD]
+
+
+¡Cuánto tiempo, KUPÓ! ¿Cómo estás?
+
+Yo estoy bien, pero tengo un poco de
+miedo porque creo que la reina Brahne
+está tramando algo, KUPÓ...
+¡Mejor que tú también te andes con
+mil ojos, KUPÓ!
+
+A propósito, hoy he visto a un chico
+con un sombrero puntiagudo. Parecía
+un poco raro, KUPÓ. ¡Es la primera vez
+que veo a alguien vestido así, KUPÓ!
+
+
+#HW universal 47
+#HW language us
+[STRT=90,3][TAIL=UPR][WDTH=0,0,6,0,-1,0,90,6,1,-1][TEXT=0,0]
+“A letter from [TEXT=0,1]?
+ Thanks, dude!”
+
+#HW language en
+[STRT=90,3][TAIL=UPR][WDTH=0,0,6,0,-1,0,90,6,1,-1][TEXT=0,0]
+“A letter from [TEXT=0,1]?
+ Thanks, dude!”
+
+#HW language jp
+[STRT=143,3][TAIL=UPR][WDTH=0,0,6,0,-1,0,69,6,1,-1][TEXT=0,0]
+「[TEXT=0,1]からの手紙?
+おおきにやんけワレクポ〜〜ッ!
+
+#HW language de
+[STRT=186,3][TAIL=UPR][WDTH=0,4,6,0,-1,0,82,6,1,-1][TEXT=0,0]:
+Ein Brief von [TEXT=0,1]?
+Korrekt von dir, vielen Dankupo!
+
+#HW language fr
+[STRT=105,3][TAIL=UPR][WDTH=0,8,6,0,-1,0,89,6,1,-1][TEXT=0,0] :
+Une lettre de [TEXT=0,1] ?
+Merci beaucoubo !
+
+#HW language it
+[STRT=165,3][TAIL=UPR][WDTH=0,0,6,0,-1,0,102,6,1,-1][TEXT=0,0]
+─Una lettera da [TEXT=0,1]?
+Come sono felice, kupò kupò!
+
+#HW language sp
+[STRT=147,3][TAIL=UPR][WDTH=0,0,6,0,-1,0,100,6,1,-1][TEXT=0,0]
+─¿Una carta de [TEXT=0,1]?
+¡Gracias, gracias, KUPÓÓ!
+
+#HW universal 48
+#HW language us
+[STRT=256,10][WDTH=0,55,6,1,6,0,-1,0,256,6,0,-1][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3][68C0D8][HSHD]From [TEXT=0,1] to [TEXT=0,0][C8C8C8][HSHD]
+
+
+I understand!  Kupo!  Mognet will
+function again once we have some!
+
+I think [TEXT=0,0] would know!Kupo!  Where is that item?
+
+We need it to repair Mognet!
+
+
+#HW language en
+[STRT=196,11][WDTH=0,55,6,1,6,0,-1,0,110,6,0,-1][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3][68C0D8][HSHD]From [TEXT=0,1] to [TEXT=0,0][C8C8C8][HSHD]
+
+
+I understand!  Kupo!  Mognet will
+function again once we have some!
+
+I think [TEXT=0,0] would know!
+Kupo!  Where is that item?
+
+We need it to repair Mognet!
+
+
+#HW language jp
+[STRT=224,11][WDTH=0,75,6,1,6,0,-1,0,180,6,0,-1][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3][68C0D8][HSHD][TEXT=0,1]から、[TEXT=0,0]への手紙[C8C8C8][HSHD]
+
+
+ 分かったクポ!
+ モグネットは、アレがあれば復活するクポ!
+
+ [TEXT=0,0]だったら、きっと知ってると思うクポ!
+ アレはどこにあるクポ!?
+
+ アレさえあれば、モグネットは復活するのクポ!
+
+
+#HW language de
+[STRT=189,14][WDTH=0,53,6,1,6,0,-1,0,135,6,0,-1][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3]Von [68C0D8][HSHD][TEXT=0,1] an [TEXT=0,0][C8C8C8][HSHD].
+
+
+Jetzt weiß ich Bescheid, kupo!
+Wir brauchen dieses Zeug, um das
+Mog-Net zu reparieren, kupo!
+
+Ich denke, [TEXT=0,0] weiß, wo wir
+es finden können, kupo!!
+
+Haben wir es erst einmal, dann
+ist das Mog-Net schnell wieder
+flott gemacht, kupo!
+
+
+#HW language fr
+[STRT=225,11][WDTH=0,77,6,1,6,0,-1][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3]Lettre de [68C0D8][HSHD][TEXT=0,1][C8C8C8][HSHD] à [68C0D8][HSHD][TEXT=0,0][C8C8C8][HSHD]
+
+
+J’ai compris enfin !
+La Mog-poste va marcher de nouveau
+grâce à ça !
+Je pense que tu sais ce que c’est !
+Où peut-on en trouver ?
+
+S’il y en avait, la Mog-poste revivrait !
+
+
+#HW language it
+[STRT=185,11][WDTH=0,58,6,1,-1,0,77,6,0,-1,0,43,6,0,-1,0,68,6,1,-1][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3][68C0D8][HSHD]Mittente: [TEXT=0,1]
+[MOVE=18,0][MOVE=18,0]
+Destinatario: [TEXT=0,0][C8C8C8][HSHD]
+
+  Caro [TEXT=0,0],
+ho capito che se trovo un po’ di
+≪quello≫ riattiverò il Mogu-net.
+Sono sicuro che tu lo sai dove
+posso trovarlo. O sbaglio, kupò?
+               [TEXT=0,1]  
+
+
+#HW language sp
+[STRT=200,12][WDTH=0,93,6,1,6,0,-1,0,152,6,0,-1][ICON=27][XTAB=0][YADD=16][ICON=28][YADD=8][XTAB=0][ICON=29][YSUB=8][FEED=4][SPED=3]Carta de [68C0D8][HSHD][TEXT=0,1][C8C8C8][HSHD] para [68C0D8][HSHD][TEXT=0,0][C8C8C8][HSHD]
+
+
+  ¡He visto la luz, KUPÓ!
+  ¡La MoguRed necesita “eso” para
+  volver a funcionar, KUPÓ!
+
+  [TEXT=0,0], ¿dónde hay más de eso?
+  ¡Seguro que tú lo sabes, KUPÓ! 
+  ¡Si lo conseguimos la MoguRed se
+  arreglará, KUPÓ!
+
+
+#HW universal 49
+#HW language us
+[STRT=168,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“They gotta tell me more than
+ ‘that item’!  Kupo!!!”
+
+#HW language en
+[STRT=168,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+“They gotta tell me more than
+ ‘that item’!  Kupo!!!”
+
+#HW language jp
+[STRT=224,2][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+「アレだけじゃ分からへんやんけワレクポ〜〜ッ!!
+
+#HW language de
+[STRT=208,3][TAIL=UPR][WDTH=0,4,6,0,-1][TEXT=0,0]:
+Haben wir was erst einmal!? Das
+„Zeug”, um was geht’s da eigentlich?
+
+#HW language fr
+[STRT=206,2][TAIL=UPR][WDTH=0,8,6,0,-1][TEXT=0,0] :
+De quoi il parle exactement, coubo ?
+
+#HW language it
+[STRT=150,4][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Se mi dice solo
+≪quello≫, come posso
+capire di che parla, kupò?
+
+#HW language sp
+[STRT=193,3][TAIL=UPR][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¡Venga a hablarme de “eso”, y
+yo no sé a qué se refiere, KUPÓÓ!
+
+#HW universal 50
+#HW language us
+[STRT=25,1]Test
+
+#HW language en
+[STRT=25,1]Test
+
+#HW language jp
+[STRT=58,1]テストです。
+
+#HW language de
+[STRT=94,1]Dies ist ein Test.
+
+#HW language fr
+[STRT=25,1]Test
+
+#HW language it
+[STRT=34,1]debug
+
+#HW language sp
+[STRT=34,1]debug
+
+#HW universal 51
+#HW language us
+[STRT=19,1]Null
+
+#HW language en
+[STRT=19,1]Null
+
+#HW language jp
+[STRT=39,1]NULL
+
+#HW language de
+[STRT=19,1]Null
+
+#HW language fr
+[STRT=26,1]Nulle
+
+#HW language it
+[STRT=34,1]debug
+
+#HW language sp
+[STRT=34,1]debug
+
+#HW universal 52
+#HW language us
+[STRT=167,5][TAIL=DEFT][WDTH=0,61,64,0,64,1,-1][IMME][D06050][HSHD]Error [C8B040][HSHD]Set Scenario Counter()
+[68C0D8][HSHD]Old=[NUMB=0], New=[NUMB=1]
+Choose Seq=[NUMB=2][C8C8C8][HSHD]
+[DBTN=START]: Overwrite
+[DBTN=SELECT]: Skip[TIME=-1]
+
+#HW language en
+[STRT=167,5][TAIL=DEFT][WDTH=0,61,64,0,64,1,-1][IMME][D06050][HSHD]Error [C8B040][HSHD]Set Scenario Counter()
+[68C0D8][HSHD]Old=[NUMB=0], New=[NUMB=1]
+Choose Seq=[NUMB=2][C8C8C8][HSHD]
+[DBTN=START]: Overwrite
+[DBTN=SELECT]: Skip[TIME=-1]
+
+#HW language jp
+[STRT=258,5][TAIL=DEFT][IMME][D06050][HSHD]ERROR [C8B040][HSHD]SET＿SCENARIO＿COUNTER()
+[68C0D8][HSHD]OLD=[NUMB=0]、 NEW=[NUMB=1]
+CHOOSE SEQ=[NUMB=2][C8C8C8][HSHD]
+[DBTN=START]:Overwrite
+[DBTN=SELECT]:Skip[TIME=-1]
+
+#HW language de
+[STRT=176,5][TAIL=DEFT][WDTH=0,79,64,0,64,1,-1][IMME][D06050][HSHD]ERROR [C8B040][HSHD]SET SCENARIO COUNTER0
+[68C0D8][HSHD]ALT = [NUMB=0], NEU = [NUMB=1]
+SEQUENZ WÄHLEN: [NUMB=2][C8C8C8][HSHD]
+[DBTN=START]: Überschreiben.
+[DBTN=SELECT]: Überspringen.[TIME=-1]
+
+#HW language fr
+[STRT=203,5][TAIL=DEFT][WDTH=0,115,64,0,64,1,-1][IMME][D06050][HSHD]Erreur [C8B040][HSHD]Entrer Scénario Compteur ()
+[68C0D8][HSHD]Vieux = [NUMB=0], Nouveau = [NUMB=1]
+Choisir une séquance = [NUMB=2][C8C8C8][HSHD]
+[DBTN=START]: Ecraser
+[DBTN=SELECT]: Sauter[TIME=-1]
+
+#HW language it
+[STRT=34,1]debug
+
+#HW language sp
+[STRT=34,1]debug
+
+#HW universal 53
+#HW language us
+[STRT=94,2][TAIL=DEFT][IMME][D06050][HSHD]Error [C8B040][HSHD]Env Play()
+[68C0D8][HSHD]Slot=[NUMB=2]
+
+#HW language en
+[STRT=94,2][TAIL=DEFT][IMME][D06050][HSHD]Error [C8B040][HSHD]Env Play()
+[68C0D8][HSHD]Slot=[NUMB=2]
+
+#HW language jp
+[STRT=149,2][TAIL=DEFT][IMME][D06050][HSHD]ERROR [C8B040][HSHD]ENV＿PLAY()
+[68C0D8][HSHD]SLOT=[NUMB=2]
+
+#HW language de
+[STRT=98,2][TAIL=DEFT][WDTH=0,84,64,2,-1][IMME][D06050][HSHD]ERROR [C8B040][HSHD]ENV PLAY0
+[68C0D8][HSHD]STECKPLATZ = [NUMB=2]
+
+#HW language fr
+[STRT=108,2][TAIL=DEFT][IMME][D06050][HSHD]Erreur [C8B040][HSHD]ENV PLAY ()
+[68C0D8][HSHD]fente = [NUMB=2]
+
+#HW language it
+[STRT=34,1]debug
+
+#HW language sp
+[STRT=34,1]debug
+
+#HW universal 54
+#HW language us
+[STRT=69,3][TAIL=DEFT][WDTH=0,69,14,0,-1][IMME]
+ Received [ITEM=0]! 
+
+
+#HW language en
+[STRT=69,3][TAIL=DEFT][WDTH=0,69,14,0,-1][IMME]
+ Received [ITEM=0]! 
+
+
+#HW language jp
+[STRT=81,3][TAIL=DEFT][WDTH=0,81,14,0,-1][IMME] 
+ [ITEM=0]を手にいれた 
+ 
+
+#HW language de
+[STRT=55,3][TAIL=DEFT][WDTH=0,55,14,0,-1][IMME]
+[ITEM=0] erhalten.
+
+
+#HW language fr
+[STRT=95,3][TAIL=DEFT][WDTH=0,95,14,0,-1][IMME][MOVE=18,0]
+[CENT=95,14,0][MOVE=18,0]Obtenu : [ITEM=0] ![MOVE=18,0]
+[MOVE=18,0]
+
+#HW language it
+[STRT=69,3][TAIL=DEFT][WDTH=0,69,14,0,-1][IMME]
+ Ottenuto: [ITEM=0]! 
+
+
+#HW language sp
+[STRT=151,4][TAIL=DEFT][WDTH=0,16,14,0,-1][IMME]  
+  Has obtenido un objeto:  
+[CENT=16,14,0]  [ITEM=0]  
+  
+
+#HW universal 55
+#HW language us
+[STRT=100,3][TAIL=DEFT][WDTH=0,100,14,0,-1][IMME]
+ Received [ITEM=0][C8B040][HSHD] Card[C8C8C8][HSHD]! 
+
+
+#HW language en
+[STRT=100,3][TAIL=DEFT][WDTH=0,100,14,0,-1][IMME]
+ Received [ITEM=0][C8B040][HSHD] Card[C8C8C8][HSHD]! 
+
+
+#HW language jp
+[STRT=117,3][TAIL=DEFT][WDTH=0,117,14,0,-1][IMME] 
+ [ITEM=0][C8B040][HSHD]のカード[C8C8C8][HSHD]を手にいれた 
+ 
+
+#HW language de
+[STRT=94,3][TAIL=DEFT][WDTH=0,94,14,0,-1][IMME]
+[ITEM=0][C8B040][HSHD]-Karte[C8C8C8][HSHD] erhalten.
+
+
+#HW language fr
+[STRT=131,3][TAIL=DEFT][WDTH=0,131,14,0,-1][IMME][MOVE=18,0]
+[CENT=131,14,0][MOVE=18,0]Obtenu : [C8B040][HSHD]Carte[C8C8C8][HSHD] [ITEM=0] ![MOVE=18,0]
+[MOVE=18,0]
+
+#HW language it
+[STRT=105,3][TAIL=DEFT][WDTH=0,105,14,0,-1][IMME]
+ Ottenuto: [C8B040][HSHD]carta [ITEM=0][C8C8C8][HSHD]! 
+
+
+#HW language sp
+[STRT=152,4][TAIL=DEFT][WDTH=0,16,14,0,-1][IMME]  
+  Has obtenido una carta:  
+  [CENT=16,14,0][ITEM=0]  
+  
+
+#HW universal 56
+#HW language us
+[STRT=86,3][TAIL=DEFT][WDTH=0,86,64,0,-1][IMME]
+ Received [C8B040][HSHD][NUMB=0] Gil[C8C8C8][HSHD]! 
+
+
+#HW language en
+[STRT=86,3][TAIL=DEFT][WDTH=0,86,64,0,-1][IMME]
+ Received [C8B040][HSHD][NUMB=0] Gil[C8C8C8][HSHD]! 
+
+
+#HW language jp
+[STRT=102,3][TAIL=DEFT][WDTH=0,102,64,0,-1][IMME] 
+ [C8B040][HSHD][NUMB=0]ギル[C8C8C8][HSHD]を手にいれた 
+ 
+
+#HW language de
+[STRT=72,3][TAIL=DEFT][WDTH=0,72,64,0,-1][IMME]
+[C8B040][HSHD][NUMB=0] Gil[C8C8C8][HSHD] erhalten.
+
+
+#HW language fr
+[STRT=128,3][TAIL=DEFT][WDTH=0,128,64,0,-1][IMME][MOVE=18,0]
+[CENT=128,64,0][MOVE=18,0]Obtenu : [C8B040][HSHD][NUMB=0] gil(s)[C8C8C8][HSHD] ![MOVE=18,0]
+[MOVE=18,0]
+
+#HW language it
+[STRT=92,3][TAIL=DEFT][WDTH=0,92,64,0,-1][IMME]
+ Ottenuto: [C8B040][HSHD][NUMB=0] guil[C8C8C8][HSHD]! 
+
+
+#HW language sp
+[STRT=143,3][TAIL=DEFT][WDTH=0,143,64,0,-1][IMME]  
+  Has obtenido [C8B040][HSHD][NUMB=0] guil(es)[C8C8C8][HSHD].  
+  
+
+#HW universal 57
+#HW language us
+[STRT=125,3][TAIL=DEFT][IMME]
+ Cannot hold more Gil. 
+
+
+#HW language en
+[STRT=125,3][TAIL=DEFT][IMME]
+ Cannot hold more Gil. 
+
+
+#HW language jp
+[STRT=134,3][TAIL=DEFT][IMME] 
+ ギルをこれ以上もてない 
+ 
+
+#HW language de
+[STRT=58,3][TAIL=DEFT][IMME]
+Zu viel Gil.
+
+
+#HW language fr
+[STRT=213,3][TAIL=DEFT][IMME][MOVE=18,0]
+[MOVE=18,0]Impossible d’avoir plus de gils ![MOVE=18,0]
+[MOVE=18,0]
+
+#HW language it
+[STRT=175,3][TAIL=DEFT][IMME]
+ Non puoi possedere altri guil! 
+
+
+#HW language sp
+[STRT=173,3][TAIL=DEFT][IMME]  
+  No puedes tener más guiles.  
+  
+
+#HW universal 58
+#HW language us
+[STRT=139,3][TAIL=DEFT][WDTH=0,139,14,0,-1][IMME]
+ Cannot carry another [ITEM=0]. 
+
+
+#HW language en
+[STRT=139,3][TAIL=DEFT][WDTH=0,139,14,0,-1][IMME]
+ Cannot carry another [ITEM=0]. 
+
+
+#HW language jp
+[STRT=113,3][TAIL=DEFT][WDTH=0,113,14,0,-1][IMME] 
+ [ITEM=0]をこれ以上もてない 
+ 
+
+#HW language de
+[STRT=151,4][TAIL=DEFT][WDTH=0,61,14,0,-1][IMME]
+[ITEM=0] kann nicht
+mehr aufgenommen werden.
+
+
+#HW language fr
+[STRT=205,4][TAIL=DEFT][IMME][MOVE=18,0]
+[CENT=44,14,0][MOVE=18,0][ITEM=0] :[MOVE=18,0]
+[CENT=205][MOVE=18,0]Impossible d’en prendre plus ![MOVE=18,0]
+[MOVE=18,0]
+
+#HW language it
+[STRT=151,4][TAIL=DEFT][WDTH=0,58,14,0,-1][IMME]
+ Non puoi possedere altre 
+ unità di [ITEM=0]! 
+
+
+#HW language sp
+[STRT=151,4][TAIL=DEFT][WDTH=0,91,14,0,-1][IMME]  
+[CENT=151]  No puedes tener más de  
+[CENT=91,14,0]  este objeto: [ITEM=0]  
+
+
+#HW universal 59
+#HW language us
+[STRT=145,3][TAIL=DEFT][IMME]
+ Cannot hold more [C8B040][HSHD]Cards[C8C8C8][HSHD]. 
+
+
+#HW language en
+[STRT=145,3][TAIL=DEFT][IMME]
+ Cannot hold more [C8B040][HSHD]Cards[C8C8C8][HSHD]. 
+
+
+#HW language jp
+[STRT=139,3][TAIL=DEFT][IMME] 
+ [C8B040][HSHD]カード[C8C8C8][HSHD]をこれ以上もてない 
+ 
+
+#HW language de
+[STRT=155,4][TAIL=DEFT][IMME]
+[C8B040][HSHD]-Karte[C8C8C8][HSHD] kann nicht
+ mehr aufgenommen werden.
+
+
+#HW language fr
+[STRT=205,4][TAIL=DEFT][IMME][MOVE=18,0]
+[CENT=82][MOVE=18,0][C8B040][HSHD]Cartes[C8C8C8][HSHD] :[MOVE=18,0]
+[CENT=205][MOVE=18,0]Impossible d’en prendre plus ![MOVE=18,0]
+[MOVE=18,0]
+
+#HW language it
+[STRT=196,3][TAIL=DEFT][IMME]
+ Non puoi possedere altre [C8B040][HSHD]carte[C8C8C8][HSHD]!  
+
+
+#HW language sp
+[STRT=179,3][TAIL=DEFT][IMME]  
+  No puedes tener más [C8B040][HSHD]cartas[C8C8C8][HSHD].  
+
+
+#HW universal 60
+#HW language us
+[STRT=120,3][TAIL=DEFT][IMME]
+ Nothing more inside. 
+
+
+#HW language en
+[STRT=120,3][TAIL=DEFT][IMME]
+ Nothing more inside. 
+
+
+#HW language jp
+[STRT=124,3][TAIL=DEFT][IMME] 
+ もう何も入っていない 
+ 
+
+#HW language de
+[STRT=94,3][TAIL=DEFT][IMME]
+Nichts mehr drin.
+
+
+#HW language fr
+[STRT=102,3][TAIL=DEFT][IMME][MOVE=18,0]
+[MOVE=18,0]C’est vide ![MOVE=18,0]
+[MOVE=18,0]
+
+#HW language it
+[STRT=90,3][TAIL=DEFT][IMME]
+ Ormai è vuoto! 
+
+
+#HW language sp
+[STRT=141,3][TAIL=DEFT][IMME]  
+  No contiene nada más.  
+  
+
+#HW universal 61
+#HW language us
+[STRT=125,3][TAIL=DEFT][IMME]
+ Nothing more to find. 
+
+
+#HW language en
+[STRT=125,3][TAIL=DEFT][IMME]
+ Nothing more to find. 
+
+
+#HW language jp
+[STRT=124,3][TAIL=DEFT][IMME] 
+ もう何も見つからない 
+ 
+
+#HW language de
+[STRT=123,3][TAIL=DEFT][IMME]
+Nichts mehr zu finden.
+
+
+#HW language fr
+[STRT=135,3][TAIL=DEFT][IMME][MOVE=18,0]
+[MOVE=18,0]Il n’y a plus rien ![MOVE=18,0]
+[MOVE=18,0]
+
+#HW language it
+[STRT=148,3][TAIL=DEFT][IMME]
+ Non troverai nient’altro! 
+
+
+#HW language sp
+[STRT=163,3][TAIL=DEFT][IMME]  
+  No encontrarás nada más.  
+  
+
+#HW universal 62
+#HW language us
+[STRT=50,1][TAIL=LOR][CENT=50][B880E0][HSHD]Skip FMV
+
+#HW language en
+[STRT=50,1][TAIL=LOR][CENT=50][B880E0][HSHD]Skip FMV
+
+#HW language jp
+[STRT=95,1][TAIL=LOR][CENT=95][B880E0][HSHD] SKIP FMV 
+
+#HW language de
+[STRT=104,1][TAIL=LOR][CENT=104][B880E0][HSHD]FMV überspringen.
+
+#HW language fr
+[STRT=111,1][TAIL=LOR][CENT=111][B880E0][HSHD][MOVE=18,0]SAUTE[MOVE=18,0]FMV[MOVE=18,0]
+
+#HW language it
+[STRT=34,1]debug
+
+#HW language sp
+[STRT=34,1]debug
+
+#HW universal 63
+#HW language us
+[STRT=82,3][IMME][68C0D8][HSHD]
+ HP restored! 
+
+
+#HW language en
+[STRT=82,3][IMME][68C0D8][HSHD]
+ HP restored! 
+
+
+#HW language jp
+[STRT=80,3][IMME][68C0D8][HSHD]
+ HP全回復!! 
+
+
+#HW language de
+[STRT=138,3][IMME][68C0D8][HSHD]
+Komplettheilung der HP!!
+
+
+#HW language fr
+[STRT=204,3][IMME][68C0D8][HSHD]
+[MOVE=18,0]Récupération de tous les HP ![MOVE=18,0]
+
+
+#HW language it
+[STRT=93,3][IMME][68C0D8][HSHD]
+ HP al massimo!! 
+
+
+#HW language sp
+[STRT=87,3][IMME][68C0D8][HSHD]
+  ¡VIT al tope!  
+
+
+#HW universal 64
+#HW language us
+[STRT=83,3][IMME][68C0D8][HSHD]
+ MP restored! 
+
+
+#HW language en
+[STRT=83,3][IMME][68C0D8][HSHD]
+ MP restored! 
+
+
+#HW language jp
+[STRT=81,3][IMME][68C0D8][HSHD]
+ MP全回復!! 
+
+
+#HW language de
+[STRT=139,3][IMME][68C0D8][HSHD]
+Komplettheilung der MP!!
+
+
+#HW language fr
+[STRT=205,3][IMME][68C0D8][HSHD]
+[MOVE=18,0]Récupération de tous les MP ![MOVE=18,0]
+
+
+#HW language it
+[STRT=94,3][IMME][68C0D8][HSHD]
+ MP al massimo!! 
+
+
+#HW language sp
+[STRT=85,3][IMME][68C0D8][HSHD]
+  ¡PM al tope!  
+
+
+#HW universal 65
+#HW language us
+[STRT=125,3][IMME][68C0D8][HSHD]
+ HP and MP restored! 
+
+
+#HW language en
+[STRT=125,3][IMME][68C0D8][HSHD]
+ HP and MP restored! 
+
+
+#HW language jp
+[STRT=108,3][IMME][68C0D8][HSHD]
+ HP/MP全回復!! 
+
+
+#HW language de
+[STRT=159,3][IMME][68C0D8][HSHD]
+Komplettheilung der HP/MP!!
+
+
+#HW language fr
+[STRT=239,3][IMME][68C0D8][HSHD]
+[MOVE=18,0]Récupération de tous les HP et MP ![MOVE=18,0]
+
+
+#HW language it
+[STRT=114,3][IMME][68C0D8][HSHD]
+ HP/MP al massimo!! 
+
+
+#HW language sp
+[STRT=117,3][IMME][68C0D8][HSHD]
+  ¡VIT y PM al tope!  
+
+
+#HW universal 66
+#HW language us
+[STRT=147,4][IMME][68C0D8][HSHD]
+ HP and MP restored! 
+ Status effects removed! 
+
+
+#HW language en
+[STRT=147,4][IMME][68C0D8][HSHD]
+ HP and MP restored! 
+ Status effects removed! 
+
+
+#HW language jp
+[STRT=109,4][IMME][68C0D8][HSHD]
+ HP/MP全回復!! 
+ ステータス全回復!! 
+
+
+#HW language de
+[STRT=238,4][IMME][68C0D8][HSHD]
+Komplettheilung der HP/MP!!
+Alle Zustandsveränderungen aufgehoben!!
+
+
+#HW language fr
+[STRT=239,4][IMME][68C0D8][HSHD]
+[MOVE=18,0]Récupération de tous les HP et MP ![MOVE=18,0]
+[MOVE=18,0]Guérison de toutes les anomalies ![MOVE=18,0]
+
+
+#HW language it
+[STRT=114,4][IMME][68C0D8][HSHD]
+ HP/MP al massimo!! 
+ Status guariti!! 
+
+
+#HW language sp
+[STRT=121,4][IMME][68C0D8][HSHD]
+  ¡VIT y PM al tope!  
+  ¡Estados curados!  
+
+
+#HW universal 67
+#HW language us
+[STRT=211,6][IMME][D06050][HSHD]
+Party Del Error
+You don’t have anyone in your party.
+Switch all members, or use
+Party Set or Party Macro.
+
+
+#HW language en
+[STRT=211,6][IMME][D06050][HSHD]
+Party Del Error
+You don’t have anyone in your party.
+Switch all members, or use
+Party Set or Party Macro.
+
+
+#HW language jp
+[STRT=280,6][IMME][D06050][HSHD]
+PARTY＿DEL ERROR
+ このままではパーティが0人です
+ メンバーすべてを いれかえるばあいは
+ PAETY＿SETか パーティマクロをつかってください 
+
+
+#HW language de
+[STRT=253,6][IMME][D06050][HSHD]
+PARTY DEL ERROR
+Die Gruppe besteht aus 0 Mitgliedern. Sollen
+alle Gruppenmitglieder ausgetauscht werden,
+bitte PARTY SET oder Partymakro benutzen.
+
+
+#HW language fr
+[STRT=235,6][IMME][D06050][HSHD]
+Erreur[MOVE=18,0]Equipe effacée
+[MOVE=18,0]Votre équipe n’a plus de membre.
+[MOVE=18,0]Pour changer un membre de l’équipe,
+[MOVE=18,0]utilisez les macro ou les PAETY SET[MOVE=18,0]
+
+
+#HW language it
+[STRT=34,1]debug
+
+#HW language sp
+[STRT=34,1]debug
+
+#HW universal 68
+#HW language us
+[STRT=37,1]Zidane
+
+#HW language en
+[STRT=37,1]Zidane
+
+#HW language jp
+[STRT=28,1]ジタン
+
+#HW language de
+[STRT=37,1]Zidane
+
+#HW language fr
+[STRT=42,1]Djidane
+
+#HW language it
+[STRT=30,1]Gidan
+
+#HW language sp
+[STRT=28,1]Yitán
+
+#HW universal 69
+#HW language us
+[STRT=36,1]??????
+
+#HW language en
+[STRT=36,1]??????
+
+#HW language jp
+[STRT=66,1]??????
+
+#HW language de
+[STRT=36,1]??????
+
+#HW language fr
+[STRT=18,1]???
+
+#HW language it
+[STRT=36,1]??????
+
+#HW language sp
+[STRT=42,1]???????
+
+#HW universal 70
+#HW language us
+[STRT=38,1]Garnet
+
+#HW language en
+[STRT=38,1]Garnet
+
+#HW language jp
+[STRT=46,1]ガーネット
+
+#HW language de
+[STRT=38,1]Garnet
+
+#HW language fr
+[STRT=38,1]Grenat
+
+#HW language it
+[STRT=38,1]Garnet
+
+#HW language sp
+[STRT=38,1]Garnet
+
+#HW universal 71
+#HW language us
+[STRT=41,1]Dagger
+
+#HW language en
+[STRT=41,1]Dagger
+
+#HW language jp
+[STRT=29,1]ダガー
+
+#HW language de
+[STRT=15,1]Lili
+
+#HW language fr
+[STRT=35,1]Dagga
+
+#HW language it
+[STRT=28,1]Daga
+
+#HW language sp
+[STRT=28,1]Daga
+
+#HW universal 72
+#HW language us
+[STRT=20,1]Vivi
+
+#HW language en
+[STRT=20,1]Vivi
+
+#HW language jp
+[STRT=20,1]ビビ
+
+#HW language de
+[STRT=20,1]Vivi
+
+#HW language fr
+[STRT=20,1]Bibi
+
+#HW language it
+[STRT=20,1]Vivi
+
+#HW language sp
+[STRT=20,1]Vivi
+
+#HW universal 73
+#HW language us
+[STRT=41,1]Steiner
+
+#HW language en
+[STRT=41,1]Steiner
+
+#HW language jp
+[STRT=48,1]スタイナー
+
+#HW language de
+[STRT=41,1]Steiner
+
+#HW language fr
+[STRT=41,1]Steiner
+
+#HW language it
+[STRT=41,1]Steiner
+
+#HW language sp
+[STRT=41,1]Steiner
+
+#HW universal 74
+#HW language us
+[STRT=34,1]Freya
+
+#HW language en
+[STRT=34,1]Freya
+
+#HW language jp
+[STRT=38,1]フライヤ
+
+#HW language de
+[STRT=35,1]Freija
+
+#HW language fr
+[STRT=39,1]Freyja
+
+#HW language it
+[STRT=30,1]Flyer
+
+#HW language sp
+[STRT=35,1]Freija
+
+#HW universal 75
+#HW language us
+[STRT=30,1]Quina
+
+#HW language en
+[STRT=30,1]Quina
+
+#HW language jp
+[STRT=29,1]クイナ
+
+#HW language de
+[STRT=30,1]Quina
+
+#HW language fr
+[STRT=42,1]Kweena
+
+#HW language it
+[STRT=30,1]Quina
+
+#HW language sp
+[STRT=30,1]Quina
+
+#HW universal 76
+#HW language us
+[STRT=24,1]Eiko
+
+#HW language en
+[STRT=24,1]Eiko
+
+#HW language jp
+[STRT=29,1]エーコ
+
+#HW language de
+[STRT=24,1]Eiko
+
+#HW language fr
+[STRT=24,1]Eiko
+
+#HW language it
+[STRT=24,1]Eiko
+
+#HW language sp
+[STRT=24,1]Eiko
+
+#HW universal 77
+#HW language us
+[STRT=45,1]Amarant
+
+#HW language en
+[STRT=45,1]Amarant
+
+#HW language jp
+[STRT=58,1]サラマンダー
+
+#HW language de
+[STRT=48,1]Mahagon
+
+#HW language fr
+[STRT=40,1]Tarask
+
+#HW language it
+[STRT=45,1]Amarant
+
+#HW language sp
+[STRT=45,1]Amarant
+
+#HW universal 78
+#HW language us
+[STRT=29,1]Cinna
+
+#HW language en
+[STRT=29,1]Cinna
+
+#HW language jp
+[STRT=20,1]シナ
+
+#HW language de
+[STRT=29,1]Cinna
+
+#HW language fr
+[STRT=23,1]Cina
+
+#HW language it
+[STRT=40,1]Er Cina
+
+#HW language sp
+[STRT=29,1]Cinna
+
+#HW universal 79
+#HW language us
+[STRT=40,1]Marcus
+
+#HW language en
+[STRT=40,1]Marcus
+
+#HW language jp
+[STRT=38,1]マーカス
+
+#HW language de
+[STRT=40,1]Marcus
+
+#HW language fr
+[STRT=40,1]Markus
+
+#HW language it
+[STRT=40,1]Marcus
+
+#HW language sp
+[STRT=40,1]Marcus
+
+#HW universal 80
+#HW language us
+[STRT=30,1]Blank
+
+#HW language en
+[STRT=30,1]Blank
+
+#HW language jp
+[STRT=37,1]ブランク
+
+#HW language de
+[STRT=30,1]Blank
+
+#HW language fr
+[STRT=33,1]Frank
+
+#HW language it
+[STRT=30,1]Blank
+
+#HW language sp
+[STRT=30,1]Blank
+
+#HW universal 81
+#HW language us
+[STRT=42,1]Beatrix
+
+#HW language en
+[STRT=42,1]Beatrix
+
+#HW language jp
+[STRT=55,1]ベアトリクス
+
+#HW language de
+[STRT=42,1]Beatrix
+
+#HW language fr
+[STRT=33,1]Beate
+
+#HW language it
+[STRT=42,1]Beatrix
+
+#HW language sp
+[STRT=42,1]Beatrix
+
+#HW universal 82
+#HW language us
+[STRT=160,2][ZDNE]
+“This must be the cavern[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=160,2][ZDNE]
+“This must be the cavern[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=110,2][ZDNE]
+「これがその洞窟か[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=111,2][ZDNE]:
+Ist das die Höhle[SPED=2]...[SPED=-1]?
+
+#HW language fr
+[STRT=207,2][ZDNE] :
+Ça doit être la grotte dont parlait[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=126,2][ZDNE]
+─È questa la grotta[SPED=2]...[SPED=-1]
+
+#HW language sp
+[STRT=161,2][ZDNE]
+─Parece que hemos llegado.
+
+#HW universal 83
+#HW language us
+[STRT=54,2][WDTH=0,0,17,-1][VIVI]
+“U-Um[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=54,2][WDTH=0,0,17,-1][VIVI]
+“U-Um[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=66,2][WDTH=0,0,17,-1][VIVI]
+「あ、あの[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=56,2][WDTH=0,4,17,-1][VIVI]:
+Also, äh[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=31,2][WDTH=0,8,17,-1][VIVI] :
+Euh[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=73,2][VIVI]
+─M-Ma voi[SPED=2]...[SPED=-1]
+
+#HW language sp
+[STRT=66,2][WDTH=0,0,17,-1][VIVI]
+─O... oye...
+
+#HW universal 84
+#HW language us
+[STRT=81,2][WDTH=0,81,17,-1][ZDNE]
+“What’s up, [VIVI]?”
+
+#HW language en
+[STRT=81,2][WDTH=0,81,17,-1][ZDNE]
+“What’s up, [VIVI]?”
+
+#HW language jp
+[STRT=67,2][WDTH=0,0,16,-1,0,67,17,-1][ZDNE]
+「どうした、[VIVI]?
+
+#HW language de
+[STRT=52,2][WDTH=0,4,16,-1,0,52,17,-1][ZDNE]:
+Is’ was, [VIVI]?
+
+#HW language fr
+[STRT=124,2][WDTH=0,124,17,-1][ZDNE] :
+Qu’est-ce qu’il y a, [VIVI] ?
+
+#HW language it
+[STRT=66,2][WDTH=0,0,16,-1,0,66,17,-1][ZDNE]
+─Che c’è, [VIVI]?
+
+#HW language sp
+[STRT=51,2][WDTH=0,0,16,-1,0,51,17,-1][ZDNE]
+─¿Qué, [VIVI]?
+
+#HW universal 85
+#HW language us
+[STRT=243,2][VIVI]
+“Have you ever heard of the [68C0D8][HSHD]Ice Cavern[C8C8C8][HSHD]?”
+
+#HW language en
+[STRT=243,2][VIVI]
+“Have you ever heard of the [68C0D8][HSHD]Ice Cavern[C8C8C8][HSHD]?”
+
+#HW language jp
+[STRT=129,2][VIVI]
+「[68C0D8][HSHD]氷の洞窟[C8C8C8][HSHD]って、知ってる?
+
+#HW language de
+[STRT=105,3][VIVI]:
+Kennt ihr die [68C0D8][HSHD]Höhle
+des ewigen Eises[C8C8C8][HSHD]?
+
+#HW language fr
+[STRT=189,2][VIVI] :
+Tu connais la [68C0D8][HSHD]Grotte des Glaces[C8C8C8][HSHD] ?
+
+#HW language it
+[STRT=108,3][VIVI]
+─C-Conoscete l-la
+[68C0D8][HSHD]grotta di ghiaccio[C8C8C8][HSHD]?
+
+#HW language sp
+[STRT=124,3][VIVI]
+─¿Has oído hablar de
+la [68C0D8][HSHD]Caverna del Hielo[C8C8C8][HSHD]?
+
+#HW universal 86
+#HW language us
+[STRT=107,3][ZDNE]
+“Sure[SPED=2]...[SPED=-1]
+ Is this the place?”
+
+#HW language en
+[STRT=107,3][ZDNE]
+“Sure[SPED=2]...[SPED=-1]
+ Is this the place?”
+
+#HW language jp
+[STRT=160,3][ZDNE]
+「ああ、聞いたことはあるけど[SPED=2]……[SPED=-1]
+ここがそうなのか?
+
+#HW language de
+[STRT=136,3][ZDNE]:
+Yep, schon mal gehört[SPED=2]...[SPED=-1]
+Ist sie das etwa?
+
+#HW language fr
+[STRT=137,3][ZDNE] :
+J’en ai entendu parler[SPED=2]...[SPED=-1]
+Ce serait ici ?
+
+#HW language it
+[STRT=97,3][ZDNE]
+─Ne ho sentito
+parlare. Perché?
+
+#HW language sp
+[STRT=106,2][ZDNE]
+─Sí... ¿Será esta?
+
+#HW universal 87
+#HW language us
+[STRT=220,3][VIVI]
+“I think so[SPED=2]...[SPED=-1]
+ It’s supposed to be near Evil Forest.”
+
+#HW language en
+[STRT=220,3][VIVI]
+“I think so[SPED=2]...[SPED=-1]
+ It’s supposed to be near Evil Forest.”
+
+#HW language jp
+[STRT=173,3][VIVI]
+「うん、たぶん[SPED=2]……[SPED=-1]
+魔の森に近いところにあるらしいんだ
+
+#HW language de
+[STRT=184,4][VIVI]:
+Ja, ich glaube schon[SPED=2]...[SPED=-1] Auf jeden
+Fall soll sie sich in der Nähe des
+Verwunschenen Waldes befinden.
+
+#HW language fr
+[STRT=213,3][VIVI] :
+Hum, peut-être[SPED=2]...[SPED=-1] Il paraît qu’elle est
+à côté de la Forêt Maudite.
+
+#HW language it
+[STRT=183,3][VIVI]
+─D-Dovrebbe essere questa: è
+vicina alla f-foresta del m-male.
+
+#HW language sp
+[STRT=130,4][VIVI]
+─Creo que sí... Me han
+dicho que está cerca
+del Bosque Maldito.
+
+#HW universal 88
+#HW language us
+[STRT=116,2]Garnet
+“[SPED=2]...[SPED=-1]I’ve heard of it.”
+
+#HW language en
+[STRT=116,2]Garnet
+“[SPED=2]...[SPED=-1]I’ve heard of it.”
+
+#HW language jp
+[STRT=177,2]ガーネット
+「[SPED=2]……[SPED=-1]わたくしも聞いたことがあります
+
+#HW language de
+[STRT=204,3]Garnet:
+[SPED=2]...[SPED=-1]Erzählungen über diese Höhle sind
+mir auch schon zu Ohren gekommen.
+
+#HW language fr
+[STRT=194,2]Grenat :
+J’en ai entendu parler, moi aussi[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=120,2]Garnet
+─Anch’io la conosco!
+
+#HW language sp
+[STRT=117,3]Garnet
+─Yo también he oído
+hablar de ella.
+
+#HW universal 89
+#HW language us
+[STRT=180,3]Garnet
+“It’s supposed to be a beautiful
+ place, covered in ice.”
+
+#HW language en
+[STRT=180,3]Garnet
+“It’s supposed to be a beautiful
+ place, covered in ice.”
+
+#HW language jp
+[STRT=197,2]ガーネット
+「氷におおわれた美しい場所だそうですね
+
+#HW language de
+[STRT=169,3]Garnet:
+Es soll ein wundersamer Ort
+sein, vollständig in Eis gehüllt.
+
+#HW language fr
+[STRT=215,3]Grenat :
+On dit que c’est une magnifique grotte
+tapissée de glace.
+
+#HW language it
+[STRT=140,4]Garnet
+─Ho letto che è coperta
+da ghiacci perenni...
+Immagino sia incantevole.
+
+#HW language sp
+[STRT=164,3]Garnet
+─Dicen que es un paraje muy
+hermoso, cubierto de hielo.
+
+#HW universal 90
+#HW language us
+[STRT=117,3][VIVI]
+“My grandpa told me
+ about this place.”
+
+#HW language en
+[STRT=117,3][VIVI]
+“My grandpa told me
+ about this place.”
+
+#HW language jp
+[STRT=145,3][VIVI]
+「ボクもおじいちゃんから
+話を聞いただけなんだけど[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=173,4][VIVI]:
+Alles, was ich weiß, sind nur
+Geschichten, die mir mein
+Großvater erzählt hat, aber[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=138,3][VIVI] :
+Grand-père m’a raconté
+des histoires dessus[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=141,3][VIVI]
+─A-Anch’io ne ho sentito
+p-parlare dal n-nonno!
+
+#HW language sp
+[STRT=118,2][VIVI]
+─Mi abuelo me dijo...
+
+#HW universal 91
+#HW language us
+[STRT=208,3][VIVI]
+“He said the cavern takes travelers
+ to the top of the Mist.”
+
+#HW language en
+[STRT=208,3][VIVI]
+“He said the cavern takes travelers
+ to the top of the Mist.”
+
+#HW language jp
+[STRT=145,3][VIVI]
+「ここは“霧”の下から
+上まで続いてる洞窟なんだって
+
+#HW language de
+[STRT=166,3][VIVI]:
+...die Höhle soll bis hoch über
+die Nebelschicht führen.
+
+#HW language fr
+[STRT=173,3][VIVI] :
+Elle commence sous la ”Brume”
+et finit au dessus...
+
+#HW language it
+[STRT=203,3][VIVI]
+─Mi h-ha detto che la g-grotta
+a-attraversa la coltre di “nebbia”.
+
+#HW language sp
+[STRT=158,3][VIVI]
+─... que esta caverna llega
+hasta arriba de la “niebla”.
+
+#HW universal 92
+#HW language us
+[STRT=180,3][WDTH=0,180,17,-1][STNR]
+“Bravo!  Master [VIVI]’s grandfather
+ must be quite a scholar!”
+
+#HW language en
+[STRT=180,3][WDTH=0,180,17,-1][STNR]
+“Bravo!  Master [VIVI]’s grandfather
+ must be quite a scholar!”
+
+#HW language jp
+[STRT=141,3][WDTH=0,141,17,-1][STNR]
+「素晴らしい!
+[VIVI]殿のおじい様は博識ですなっ!
+
+#HW language de
+[STRT=154,4][WDTH=0,144,17,-1][STNR]:
+Das ist ja großartig! Euer
+Großvater ist wohl ein sehr
+gelehrter Mann, Meister [VIVI]!
+
+#HW language fr
+[STRT=187,3][WDTH=0,187,17,-1][STNR] :
+Magnifique ! Votre Grand-père
+était un grand savant, Monsieur [VIVI].
+
+#HW language it
+[STRT=112,3][WDTH=0,107,17,-1][STNR]
+─Che HOMO SAPIENS
+suo nonno, signor [VIVI]!
+
+#HW language sp
+[STRT=131,3][STNR]
+─¡Espléndido! ¡Bendito
+sea su abuelo!
+
+#HW universal 93
+#HW language us
+[STRT=135,3][STNR]
+“We must thank him upon
+ escaping the Mist!”
+
+#HW language en
+[STRT=135,3][STNR]
+“We must thank him upon
+ escaping the Mist!”
+
+#HW language jp
+[STRT=176,3][STNR]
+「“霧”を脱したあかつきには、
+是非とも感謝の言葉をお伝えせねば!
+
+#HW language de
+[STRT=225,6][STNR]:
+Wenn wir den Nebel durchstoßen haben
+und uns endlich wieder die Strahlen der
+Sonne wärmen, richtet Eurem Großvater
+doch bitte bei passender Gelegenheit
+meinen aufrichtigsten Dank aus!
+
+#HW language fr
+[STRT=229,3][STNR] :
+Quand nous serons sortis de la ”Brume”,
+vous lui ferez part de mon admiration !
+
+#HW language it
+[STRT=150,3][STNR]
+─Se usciremo salvi di qui,
+mi piacerebbe conoscerlo.
+
+#HW language sp
+[STRT=138,4][STNR]
+─Cuando hayamos salido
+de la “niebla” debemos
+darle las gracias.
+
+#HW universal 94
+#HW language us
+[STRT=214,3][VIVI]
+“My grandpa used to teach me lots of
+ things, but he passed away[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=214,3][VIVI]
+“My grandpa used to teach me lots of
+ things, but he passed away[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=132,4][VIVI]
+「おじいちゃんからは
+いろいろ教えてもらったけど
+もう死んじゃったんだ[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=148,4][VIVI]:
+Großvater hat mich viel
+gelehrt, aber leider ist er
+bereits verstorben[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=146,4][VIVI] :
+Grand-père m’a appris
+beaucoup de choses, mais
+il est mort[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=123,4][VIVI]
+─Il n-nonno mi ha
+insegnato tante cose,
+ma[SPED=2]...[SPED=-1] ora è in c-cielo.
+
+#HW language sp
+[STRT=123,4][VIVI]
+─Mi abuelo me enseñó
+muchas cosas, pero
+ya está muerto...
+
+#HW universal 95
+#HW language us
+[STRT=147,3][STNR]
+“Oh[SPED=2]...[SPED=-1]
+ Forgive my indiscretion.”
+
+#HW language en
+[STRT=147,3][STNR]
+“Oh[SPED=2]...[SPED=-1]
+ Forgive my indiscretion.”
+
+#HW language jp
+[STRT=166,3][STNR]
+「そ、それは[SPED=2]……[SPED=-1]
+知らなかったとはいえ、失礼致した
+
+#HW language de
+[STRT=158,4][STNR]:
+Das[SPED=2]... ...[SPED=-1]Das wußte
+ich nicht. Bitte verzeiht
+meine überflüssigen Worte...
+
+#HW language fr
+[STRT=198,3][STNR] :
+Je... Euh[SPED=2]...[SPED=-1]
+Je ne savais pas, pardonnez-moi...
+
+#HW language it
+[STRT=108,3][STNR]
+─Sono costernato.
+Non lo sapevo...
+
+#HW language sp
+[STRT=117,3][WDTH=0,82,17,-1][STNR]
+─Lo... lo siento... No
+lo sabía, don [VIVI].
+
+#HW universal 96
+#HW language us
+[STRT=133,2][VIVI]
+“Don’t worry about it.”
+
+#HW language en
+[STRT=133,2][VIVI]
+“Don’t worry about it.”
+
+#HW language jp
+[STRT=148,2][VIVI]
+「ううん、気にしなくてもいいよ
+
+#HW language de
+[STRT=93,3][VIVI]:
+Schon gut, mach
+dir nichts draus.
+
+#HW language fr
+[STRT=180,2][VIVI] :
+C’est pas grave, t’inquiète pas.
+
+#HW language it
+[STRT=115,2][VIVI]
+─N-Non fa n-niente.
+
+#HW language sp
+[STRT=116,2][VIVI]
+─No es nada, señor.
+
+#HW universal 97
+#HW language us
+[STRT=213,3][VIVI]
+“My grandpa was the one who told me
+ to go out and see the world.”
+
+#HW language en
+[STRT=213,3][VIVI]
+“My grandpa was the one who told me
+ to go out and see the world.”
+
+#HW language jp
+[STRT=163,3][VIVI]
+「それに、おじいちゃんは、
+ボクに世界を見て来いって言ったし
+
+#HW language de
+[STRT=177,4][VIVI]:
+Außerdem sagte mir Großvater,
+ich solle losziehen und die
+große weite Welt kennenlernen.
+
+#HW language fr
+[STRT=150,3][VIVI] :
+Grand-père voulait
+que je découvre le monde.
+
+#HW language it
+[STRT=175,3][VIVI]
+─Il n-nonno mi d-diceva c-che
+dovevo v-vedere il m-mondo...
+
+#HW language sp
+[STRT=0,1]
+
+#HW universal 98
+#HW language us
+[STRT=113,3][ZDNE]
+“Well...why don’t we
+ go inside?”
+
+#HW language en
+[STRT=113,3][ZDNE]
+“Well...why don’t we
+ go inside?”
+
+#HW language jp
+[STRT=122,3][ZDNE]
+「ま、とにかく
+行ってみるしかねえな[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=174,4][ZDNE]:
+Recht hatte dein Großvater!
+Dann laß uns mal mit dieser
+großen weiten Höhle anfangen!
+
+#HW language fr
+[STRT=59,3][WDTH=0,8,16,-1][ZDNE] :
+Allez,
+on y va[SPED=2]...[SPED=-1]!
+
+#HW language it
+[STRT=101,2][ZDNE]
+─Allora entriamo?
+
+#HW language sp
+[STRT=118,3][ZDNE]
+─De todos modos, la
+caverna nos espera.
+
+#HW universal 99
+#HW language us
+[STRT=141,3]Garnet
+“Oh[SPED=2]...[SPED=-1]!
+ What a beautiful place!”
+
+#HW language en
+[STRT=141,3]Garnet
+“Oh[SPED=2]...[SPED=-1]!
+ What a beautiful place!”
+
+#HW language jp
+[STRT=149,3]ガーネット
+「まぁ[SPED=2]……[SPED=-1]
+なんて美しいところなのでしょう
+
+#HW language de
+[STRT=105,3]Garnet:
+Hach[SPED=2]...[SPED=-1] Welch
+berückende Idylle.
+
+#HW language fr
+[STRT=140,3]Grenat :
+Oooh[SPED=2]...[SPED=-1]
+Quel endroit magnifique !
+
+#HW language it
+[STRT=135,3]Garnet
+─Ma questo luogo è una
+meraviglia della natura!
+
+#HW language sp
+[STRT=101,3]Garnet
+─Oh... Es un lugar
+realmente bello...
+
+#HW universal 100
+#HW language us
+[STRT=209,3]Garnet
+“Seeing the actual cavern is so much
+ better than reading about it!”
+
+#HW language en
+[STRT=209,3]Garnet
+“Seeing the actual cavern is so much
+ better than reading about it!”
+
+#HW language jp
+[STRT=151,3]ガーネット
+「うわさには聞いていましたが、
+これほどまでに美しいとは[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=240,4]Garnet:
+Ich hörte ja, wie schön es hier sein soll,
+aber in natura übertrifft dieser Ort selbst
+die ausgeschmücktesten Erzählungen[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=226,3]Grenat :
+J’en avais entendu parler, mais c’est
+encore plus beau que je ne l’imaginais[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=148,3]Garnet
+─Non immaginavo quanto
+stupendo potesse essere!
+
+#HW language sp
+[STRT=109,3]Garnet
+─Aún más de lo que
+había imaginado.
+
+#HW universal 101
+#HW language us
+[STRT=215,3]Garnet
+“Oh, how pretty[SPED=2]...[SPED=-1]
+ I wonder what kind of flower this is?”
+
+#HW language en
+[STRT=215,3]Garnet
+“Oh, how pretty[SPED=2]...[SPED=-1]
+ I wonder what kind of flower this is?”
+
+#HW language jp
+[STRT=135,3]ガーネット
+「きれいな花[SPED=2]……[SPED=-1]
+なんていう名前なのかしら?
+
+#HW language de
+[STRT=157,3]Garnet:
+Diese prachtvollen Blumen[SPED=2]...[SPED=-1]
+Wie die wohl heißen mögen?
+
+#HW language fr
+[STRT=155,3]Grenat :
+Quelles jolies fleurs[SPED=2]...[SPED=-1]
+Comment s’appellent-elles ?
+
+#HW language it
+[STRT=135,3]Garnet
+─Che fiori profumati!
+Quale sarà il loro nome?
+
+#HW language sp
+[STRT=159,3]Garnet
+─Qué flores tan hermosas...
+¿Cómo se llamarán?
+
+#HW universal 102
+#HW language us
+[STRT=176,3][TAIL=UPLF][STNR]
+“Princess!
+ Please, don’t touch anything!”
+
+#HW language en
+[STRT=176,3][TAIL=UPLF][STNR]
+“Princess!
+ Please, don’t touch anything!”
+
+#HW language jp
+[STRT=160,3][TAIL=UPLF][STNR]
+「姫さま!
+むやみにさわってはなりませんぞ!
+
+#HW language de
+[STRT=173,3][TAIL=UPLF][STNR]:
+Prinzessin! Nicht anfassen, die
+Pflanzen könnten giftig sein!
+
+#HW language fr
+[STRT=100,3][TAIL=UPLF][STNR] :
+Princesse !
+N’y touchez pas !
+
+#HW language it
+[STRT=154,3][TAIL=UPLF][STNR]
+─Principessa, non siate
+imprudente! Non li toccate!
+
+#HW language sp
+[STRT=141,3][TAIL=UPLF][STNR]
+─¡Princesa, os aconsejo
+que no las toquéis!
+
+#HW universal 103
+#HW language us
+[STRT=116,3][ZDNE]
+“Can we get moving?
+ I’m freezin’ here.”
+
+#HW language en
+[STRT=116,3][ZDNE]
+“Can we get moving?
+ I’m freezin’ here.”
+
+#HW language jp
+[STRT=140,3][ZDNE]
+「どうでもいいけどさ、
+寒いんだし、早く行こうぜ[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=213,4][ZDNE]:
+Ich find’ die Blümchen ja auch hübsch,
+aber vor allen Dingen find’ ich es hier
+irre kalt! Gehen wir vielleicht mal?
+
+#HW language fr
+[STRT=129,3][ZDNE] :
+C’est pas tout ça, mais
+on se les gèle ici[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=139,3][ZDNE]
+─Fa un freddo cane...
+Vi volete muovere, o no?
+
+#HW language sp
+[STRT=95,3][ZDNE]
+─¡Venga, vamos,
+que hace frío!
+
+#HW universal 104
+#HW language us
+[STRT=88,1]Hot!  Hot!  Hot!
+
+#HW language en
+[STRT=88,1]Hot!  Hot!  Hot!
+
+#HW language jp
+[STRT=107,1]あっついやんけクポ〜!
+
+#HW language de
+[STRT=125,1]Ich verglü〜〜he, kupo!
+
+#HW language fr
+[STRT=75,1]C’est chaud !
+
+#HW language it
+[STRT=108,1]Ahia! Brucio, kupò!
+
+#HW language sp
+[STRT=99,1]¡Me quemo, KUPÓ!
+
+#HW universal 105
+#HW language us
+[STRT=90,1]You bastards!!!
+
+#HW language en
+[STRT=90,1]You bastards!!!
+
+#HW language jp
+[STRT=121,1]何さらすんじゃワレクポ〜!
+
+#HW language de
+[STRT=134,3][IMME]Hast du etwa nicht mehr
+alle Bommel auf’m Kopp,
+du Zundelfrieder!?
+
+#HW language fr
+[STRT=172,1]Qu’est-ce coubo vous faites ?
+
+#HW language it
+[STRT=128,1]Che mi hai fatto, kupò?
+
+#HW language sp
+[STRT=139,1]¿Quién ha sido el gilip...?
+
+#HW universal 106
+#HW language us
+[STRT=119,2]Oh, I can move again!
+Thanks, kupo!
+
+#HW language en
+[STRT=119,2]Oh, I can move again!
+Thanks, kupo!
+
+#HW language jp
+[STRT=115,2]はっ、動けるやんけクポ!
+おおきにクポ〜!
+
+#HW language de
+[STRT=161,3]Hossa, jetzt bin ich ja
+wieder frei! Danke, Chef,
+bist echt schwer in Ordnung!
+
+#HW language fr
+[STRT=105,2]Je peux bouger !
+Merci beaucoubo !
+
+#HW language it
+[STRT=115,2]Finalmente mi muovo!
+Grazie tante, kupò!
+
+#HW language sp
+[STRT=140,2]Un momento... ¡Soy libre!
+¡Gracias, KUPOPÓ!
+
+#HW universal 107
+#HW language us
+[STRT=128,3][WDTH=0,84,17,-1][ZDNE]
+“[VIVI], hurry up, or
+ you’ll be left behind!”
+
+#HW language en
+[STRT=128,3][WDTH=0,84,17,-1][ZDNE]
+“[VIVI], hurry up, or
+ you’ll be left behind!”
+
+#HW language jp
+[STRT=125,3][WDTH=0,83,17,-1][ZDNE]
+「[VIVI]、何やってんだ!
+早くしないとおいていくぞ!
+
+#HW language de
+[STRT=154,4][WDTH=0,145,17,-1][ZDNE]:
+[VIVI], was dauert da so lange!
+Komm, sonst gehen wir noch
+ohne dich weiter!
+
+#HW language fr
+[STRT=109,3][WDTH=0,77,17,-1][ZDNE] :
+Traîne pas [VIVI] !
+On t’attendra pas !
+
+#HW language it
+[STRT=151,3][WDTH=0,81,17,-1][ZDNE]
+─Che fai, [VIVI]? Se
+non ti sbrighi, ti lascio qui!
+
+#HW language sp
+[STRT=95,3][WDTH=0,88,17,-1][ZDNE]
+─¿Qué haces, [VIVI]?
+¡Vamos, deprisa!
+
+#HW universal 108
+#HW language us
+[STRT=88,2][VIVI]
+“I[SPED=2]...[SPED=-1]I’m coming.”
+
+#HW language en
+[STRT=88,2][VIVI]
+“I[SPED=2]...[SPED=-1]I’m coming.”
+
+#HW language jp
+[STRT=64,2][WDTH=0,0,17,-1][VIVI]
+「う、うん[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=79,3][VIVI]:
+Ich, ich komme
+ja schon[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=32,2][WDTH=0,8,17,-1][VIVI] :
+Hum[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=61,2][WDTH=0,0,17,-1][VIVI]
+─B-Brrr...
+
+#HW language sp
+[STRT=93,2][VIVI]
+─Sí, ya... voy...
+
+#HW universal 109
+#HW language us
+[STRT=35,1]Oh no!
+
+#HW language en
+[STRT=35,1]Oh no!
+
+#HW language jp
+[STRT=43,1] あっ! 
+
+#HW language de
+[STRT=18,1][CENT=18]Ah!
+
+#HW language fr
+[STRT=22,1]Ah !
+
+#HW language it
+[STRT=47,1]Attento!
+
+#HW language sp
+[STRT=39,1]  ¡Ah!  
+
+#HW universal 110
+#HW language us
+[STRT=208,3][TAIL=UPLF][VIVI]
+Foi aqui que eu quase congelei.
+O Zidane me carregou nas costas.
+
+#HW language en
+[STRT=196,3][TAIL=UPLF][VIVI]
+This is where I almost froze.
+Zidane carried me on his back.
+
+#HW language jp
+[STRT=135,3][OFFT=0,300,0][STNR]
+「[VIVI]殿〜!
+だ、大丈夫でありますか〜?
+
+#HW language de
+[STRT=131,3][OFFT=0,300,0][STNR]:
+Meister [VIVI]〜!
+Se-seid Ihr in Ordnung?
+
+#HW language fr
+[STRT=72,3][OFFT=0,300,0][WDTH=0,8,19,-1,0,62,17,-1][STNR] :
+Monsieur [VIVI] !
+Ca... Ca va ?
+
+#HW language it
+[STRT=64,3][OFFT=0,300,0][WDTH=0,0,19,-1,0,45,17,-1][STNR]
+─Sta bene,
+signor [VIVI]?
+
+#HW language sp
+[STRT=73,3][OFFT=0,300,0][WDTH=0,56,17,-1][STNR]
+─¡Don [VIVI]...!
+¿Estáis bien?
+
+#HW universal 111
+#HW language us
+[STRT=152,3][TAIL=UPRF][EIKO]
+Ele faz muito isso, né?
+Carregar os outros.
+
+#HW language en
+[STRT=158,3][TAIL=UPRF][EIKO]
+He does that a lot, huh?
+Carrying everyone.
+
+#HW language jp
+[STRT=101,3][OFFT=0,300,0][TAIL=LORF][ZDNE]
+「おっさ〜ん!
+大丈夫[WAIT=10]…[WAIT=10]…[WAIT=10]じゃないな
+
+#HW language de
+[STRT=106,4][OFFT=0,300,0][TAIL=LORF][ZDNE]:
+Mensch Alter!
+Alles klar[WAIT=10]...[WAIT=10] ...[WAIT=10]?
+Wohl eher weniger.
+
+#HW language fr
+[STRT=136,3][OFFT=0,300,0][TAIL=LORF][ZDNE] :
+Hé ! Papi !
+Ca va[WAIT=10]...[WAIT=10] pas...[WAIT=10] on dirait.
+
+#HW language it
+[STRT=101,4][OFFT=0,300,0][TAIL=LORF][ZDNE]
+─Guerriero!
+Ti si ammacca l’
+armatura di latta!
+
+#HW language sp
+[STRT=131,3][OFFT=0,300,0][TAIL=LORF][ZDNE]
+─¡Eh, soldado! ¿Estás
+bien...?[WAIT=10] Parece que no.
+
+#HW universal 112
+#HW language us
+[STRT=53,2][TAIL=UPLF][VIVI]
+[SPED=2]...[SPED=-1]Faz.
+
+#HW language en
+[STRT=59,2][TAIL=UPLF][VIVI]
+[SPED=2]...[SPED=-1]Yeah.
+
+#HW language jp
+[STRT=148,2][OFFT=0,300,0][TAIL=LORF][ZDNE]
+「ふたりとも何やってんだよ[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=167,2][OFFT=0,300,0][TAIL=LORF][ZDNE]:
+Was ist los mit euch beiden[SPED=2]...[SPED=-1]?
+
+#HW language fr
+[STRT=199,2][OFFT=0,300,0][TAIL=LORF][ZDNE] :
+Qu’est-ce qui leur arrive encore[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=64,3][OFFT=0,300,0][TAIL=LORF][WDTH=0,0,16,-1][ZDNE]
+─Che fate?
+Alzatevi!
+
+#HW language sp
+[STRT=122,2][OFFT=0,300,0][TAIL=LORF][ZDNE]
+─¿Qué os pasa, tíos?
+
+#HW universal 113
+#HW language us
+[STRT=251,3][TAIL=UPLF][QUIN]
+Aqui frio. Comida congelada dura muito.
+Eu gosto daqui.
+
+#HW language en
+[STRT=245,3][TAIL=UPLF][QUIN]
+Cold here. Frozen food last long time.
+I like this place.
+
+#HW language jp
+[STRT=115,3][ZDNE]
+「おっさん!
+寝てる場合じゃねぇだろ!
+
+#HW language de
+[STRT=177,4][ZDNE]:
+Alter! Das ist jetzt aber nicht
+grade der günstigste Zeitpunkt
+für ein Nickerchen!
+
+#HW language fr
+[STRT=137,3][ZDNE] :
+Hé ! C’est pas le moment
+de dormir, mon vieux !
+
+#HW language it
+[STRT=93,3][ZDNE]
+─Non è proprio
+l’ora di dormire!
+
+#HW language sp
+[STRT=89,3][ZDNE]
+─¡Cabo! ¡No es
+hora de dormir!
+
+#HW universal 114
+#HW language us
+[STRT=233,3][TAIL=UPRF][EIKO]
+O cristal está brilhando mais forte.
+O fragmento está lá no fundo.
+
+#HW language en
+[STRT=208,3][TAIL=UPRF][EIKO]
+The crystal is glowing brighter.
+The fragment is deep inside.
+
+#HW language jp
+[STRT=56,2][WDTH=0,0,16,-1][ZDNE]
+「おっさん!!
+
+#HW language de
+[STRT=10,2][WDTH=0,4,16,-1,0,10,19,-1][ZDNE]:
+[STNR]!!
+
+#HW language fr
+[STRT=59,2][WDTH=0,8,16,-1][ZDNE] :
+Oh ! PAPI !
+
+#HW language it
+[STRT=97,2][ZDNE]
+─Sull’aaaattenti!
+
+#HW language sp
+[STRT=77,2][ZDNE]
+─¡Coroneeel!
+
+#HW universal 115
+#HW language us
+[STRT=177,2][TAIL=UPLF][VIVI]
+Vamos. Fiquem perto de mim.
+
+#HW language en
+[STRT=177,2][TAIL=UPLF][VIVI]
+Let's go. Stay close to me.
+
+#HW language jp
+[STRT=84,2][ZDNE]
+「[SPED=2]……[SPED=-1]ちっ、ダメか
+
+#HW language de
+[STRT=90,3][ZDNE]:
+[SPED=2]...[SPED=-1]Keine Chance,
+die sind K.O.
+
+#HW language fr
+[STRT=78,2][WDTH=0,8,16,-1][ZDNE] :
+Rien à faire[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=57,2][WDTH=0,0,16,-1][ZDNE]
+─Macchè!
+
+#HW language sp
+[STRT=106,2][ZDNE]
+─¡Pche! Es inútil...
+
+#HW universal 116
+#HW language us
+[STRT=227,3][TAIL=UPLF]Soldado
+O fragmento é propriedade do Duque.
+Afastem-se.
+
+#HW language en
+[STRT=220,3][TAIL=UPLF]Soldier
+That fragment belongs to the Duke.
+Stand back.
+
+#HW language jp
+[STRT=103,2][ZDNE]
+「あっ! ガーネットも!
+
+#HW language de
+[STRT=127,2][ZDNE]:
+Oh nein! Garnet auch!?
+
+#HW language fr
+[STRT=143,2][ZDNE] :
+Ah non, Grenat ! Pas toi !
+
+#HW language it
+[STRT=90,2][ZDNE]
+─Anche Garnet!
+
+#HW language sp
+[STRT=133,2][ZDNE]
+─¡Garnet! ¿Tú también?
+
+#HW universal 117
+#HW language us
+[STRT=251,2][TAIL=UPRF][EIKO]
+Propriedade? Ele nem é dono da caverna!
+
+#HW language en
+[STRT=251,2][TAIL=UPRF][EIKO]
+Belongs?! He doesn't even own the cave!
+
+#HW language jp
+[STRT=89,3][OFFT=0,300,0][ZDNE]
+「ガーネット〜?
+[SPED=2]……[SPED=-1]こっちもダメか
+
+#HW language de
+[STRT=64,3][OFFT=0,300,0][WDTH=0,4,16,-1][ZDNE]:
+Garne〜t?
+[SPED=2]...[SPED=-1]Auch K.O.
+
+#HW language fr
+[STRT=131,3][OFFT=0,300,0][ZDNE] :
+Grenat ?
+Rien à faire, non plus[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=129,2][OFFT=0,300,0][ZDNE]
+─Principessa, cos’hai?
+
+#HW language sp
+[STRT=123,3][OFFT=0,300,0][ZDNE]
+─Garnet, despierta...
+... No hay tu tía.
+
+#HW universal 118
+#HW language us
+[STRT=134,3][TAIL=UPLF]Cavaleiro Sem Rosto
+Ordem recebida.
+Eliminar obstáculos.
+
+#HW language en
+[STRT=134,3][TAIL=UPLF]Faceless Knight
+Order received.
+Eliminate obstacles.
+
+#HW language jp
+[STRT=155,3][OFFT=0,300,0][ZDNE]
+「[SPED=4]ちくしょう……
+[SPED=2]オレまで眠くなってきちまった……
+
+#HW language de
+[STRT=144,3][OFFT=0,300,0][ZDNE]:
+[SPED=4]Mist verdammter...
+[SPED=2]Ich kipp’ auch gleich um...
+
+#HW language fr
+[STRT=111,3][OFFT=0,300,0][ZDNE] :
+[SPED=4]Bon sang...
+[SPED=2]Je m’endors aussi...
+
+#HW language it
+[STRT=92,3][OFFT=0,300,0][ZDNE]
+─Accidenti... Ho
+sonno[SPED=4] anch’io...
+
+#HW language sp
+[STRT=141,3][OFFT=0,300,0][ZDNE]
+─Mecachis... Me ha dado
+sueño a mí también...
+
+#HW universal 119
+#HW language us
+[STRT=134,3][TAIL=UPLF][VIVI]
+Essa voz[SPED=2]...[SPED=-1]
+Ele é um mago negro?
+
+#HW language en
+[STRT=127,3][TAIL=UPLF][VIVI]
+That voice[SPED=2]...[SPED=-1]
+Is he a black mage?
+
+#HW language jp
+[STRT=120,2][OFFT=0,300,0][ZDNE]
+「[SPED=2]なんだ、今の音は……?
+
+#HW language de
+[STRT=111,3][OFFT=0,300,0][ZDNE]:
+[SPED=2]Was war das grade
+für ein Geräusch...?
+
+#HW language fr
+[STRT=132,2][OFFT=0,300,0][ZDNE] :
+[SPED=2]C’était quoi ce bruit...?
+
+#HW language it
+[STRT=125,2][OFFT=0,300,0][ZDNE]
+─[SPED=2]Cos’è questo suono?
+
+#HW language sp
+[STRT=144,2][OFFT=0,300,0][ZDNE]
+─¿Qué ha sido ese ruido?
+
+#HW universal 120
+#HW language us
+[STRT=295,1][MPOS=12,140][FLIM]O Cavaleiro Sem Rosto recua e some na nevasca.
+
+#HW language en
+[STRT=301,1][MPOS=9,140][FLIM]The Faceless Knight retreats into the blizzard.
+
+#HW language jp
+[STRT=72,3][ZDNE]
+「[SPED=2]こっちか……
+何かあるな……[SPED=-1]
+
+#HW language de
+[STRT=147,3][ZDNE]:
+[SPED=2]Von da drüben etwa...?
+Irgendwas ist dort doch...[SPED=-1]
+
+#HW language fr
+[STRT=84,3][ZDNE] :
+[SPED=2]Par là...
+On dirait que...[SPED=-1]
+
+#HW language it
+[STRT=96,3][ZDNE]
+─[SPED=2]C’è qualcosa
+da questa parte.
+
+#HW language sp
+[STRT=96,2][ZDNE]
+─Venía de allá...
+
+#HW universal 121
+#HW language us
+[STRT=177,3][TAIL=UPRF][EIKO]
+Fugiu[SPED=2]...[SPED=-1] Vivi, o fragmento!
+Ali, preso no gelo!
+
+#HW language en
+[STRT=189,3][TAIL=UPRF][EIKO]
+He ran[SPED=2]...[SPED=-1] Vivi, the fragment!
+Over there, in the ice!
+
+#HW language jp
+[STRT=148,1] チッ、死んでなかったか[SPED=2]……[SPED=-1] 
+
+#HW language de
+[STRT=143,1]Bäh! Du lebst also noch[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=143,1]Tss ! Tu n’es pas mort[SPED=2]...[SPED=-1]?
+
+#HW language it
+[STRT=134,1]NoN SEi aNCoRa MoRTo?
+
+#HW language sp
+[STRT=135,1]  Conque sigues vivo...  
+
+#HW universal 122
+#HW language us
+[STRT=214,3][MPOS=53,110][FLIM]Kuja
+Uma Âncora para cada alma.
+Que trabalho meticuloso, Garland.
+
+#HW language en
+[STRT=196,3][MPOS=62,110][FLIM]Kuja
+An Anchor for every soul.
+Such meticulous work, Garland.
+
+#HW language jp
+[STRT=130,3]黒のワルツ1号
+「そのまま眠っていれば
+苦しまずに済んだものを[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=249,3]Schwarzer Tenor 1:
+Hättest du dich auch friedlich schlafen
+gelegt, hättest du es jetzt schon hinter dir.
+
+#HW language fr
+[STRT=123,3]Valseur 1 :
+Tu aurais eu moins mal
+si tu avais dormi[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=142,3]Walzer n°1
+─pErchÉ nOn dORmi?
+sOFfRirAi di MeNO, Ha hA!
+
+#HW language sp
+[STRT=119,3]Vals Negro 1
+─Te arrepentirás de
+haber despertado.
+
+#HW universal 123
+#HW language us
+[STRT=245,3][MPOS=37,110][FLIM]Kuja
+Mas soldados não precisam viver muito.
+Precisam apenas obedecer.
+
+#HW language en
+[STRT=208,3][MPOS=56,110][FLIM]Kuja
+But soldiers need not live long.
+They need only obey.
+
+#HW language jp
+[STRT=130,3][ZDNE]
+「この吹雪を起こしてるのは
+おまえなんだな?
+
+#HW language de
+[STRT=185,3][ZDNE]:
+Bist du etwa für dieses
+Schneegestöber verantwortlich?
+
+#HW language fr
+[STRT=156,3][ZDNE] :
+C’est toi qui as
+déclenché cette tempête ?!
+
+#HW language it
+[STRT=147,3][ZDNE]
+─Sei stato tu ad aver
+scatenato questa bufera?
+
+#HW language sp
+[STRT=108,3][ZDNE]
+─¡Esta ventisca la
+estás causando tú!
+
+#HW universal 124
+#HW language us
+[STRT=90,2][MPOS=115,110][FLIM]Kuja
+Um ano basta.
+
+#HW language en
+[STRT=127,2][MPOS=96,110][FLIM]Kuja
+One year is enough.
+
+#HW language jp
+[STRT=89,3]黒のワルツ1号
+「ククク[SPED=2]……[SPED=-1]
+そういうことだ[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=115,4]Schwarzer Tenor 1:
+Huhuhu[SPED=2]...[SPED=-1] Du bist gar
+nicht mal so dumm,
+wie du aussiehst[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=77,3]Valseur 1 :
+Hinhinhin[SPED=2]...[SPED=-1]
+Exactement[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=108,2]Walzer n°1
+─Ha hA Ha! CeRTo!
+
+#HW language sp
+[STRT=72,3]Vals Negro 1
+─Je je je...
+En efecto.
+
+#HW universal 125
+#HW language us
+[STRT=109,2][TAIL=UPLF][VIVI]
+Um ano[SPED=2]...[SPED=-1] basta?
+
+#HW language en
+[STRT=146,2][TAIL=UPLF][VIVI]
+One year[SPED=2]...[SPED=-1] is enough?
+
+#HW language jp
+[STRT=181,2][CENT=170]ひとり目は倒したようでごじゃるが、[WAIT=15]
+[CENT=181]他のふたりが姫を奪い返すでおじゃる!
+
+#HW language de
+[STRT=232,4][CENT=123]Den ersten hat dieser
+[CENT=144]Strolch besiegt, sag’ ich![WAIT=15]
+[CENT=202]Aber die anderen beiden schnappen
+[CENT=232]sich die Prinzessin ganz sicher, zag’ ich!
+
+#HW language fr
+[STRT=193,2][CENT=170]Vous en avez eu un, mais les 2[WAIT=15]
+[CENT=193]autres reprendront la Princesse !
+
+#HW language it
+[STRT=178,3]Uno l’hai già fatto secco ♪
+Altri 2 ci metteranno il becco ♪
+e Garnet tornerà al suo tetto ♪
+
+#HW language sp
+[STRT=187,3][CENT=152]Ha vencido a uno, pífate...[WAIT=15]
+[CENT=187]¡Pero los otros dos recuperarán
+[CENT=175]sin falta a la Princesa, páfate!
+
+#HW universal 126
+#HW language us
+[STRT=152,3][TAIL=UPLF][VIVI]
+Ele decidiu isso[SPED=2]...[SPED=-1]
+como se não fosse nada.
+
+#HW language en
+[STRT=134,3][TAIL=UPLF][VIVI]
+He decided that[SPED=2]...[SPED=-1]
+like it was nothing.
+
+#HW language jp
+[STRT=71,1] だ、誰だ? 
+
+#HW language de
+[STRT=79,1]Is-ist da wer?
+
+#HW language fr
+[STRT=68,1]Qui est là ?!
+
+#HW language it
+[STRT=56,1]Chi parla?
+
+#HW language sp
+[STRT=114,1]  ¿Quién diablos...?  
+
+#HW universal 127
+#HW language us
+[STRT=134,2][TAIL=UPRF][EIKO]
+Vivi! Você está bem?
+
+#HW language en
+[STRT=127,2][TAIL=UPRF][EIKO]
+Vivi! Are you okay?
+
+#HW language jp
+[STRT=78,2][ZDNE]
+「まあいいか[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=94,2][ZDNE]:
+Wie auch immer[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=115,2][ZDNE] :
+Bon, laisse tomber[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=35,2][WDTH=0,0,16,-1][ZDNE]
+─Boh!
+
+#HW language sp
+[STRT=112,2][ZDNE]
+─Bah, qué más da...
+
+#HW universal 128
+#HW language us
+[STRT=177,3][TAIL=UPLF][VIVI]
+Eu[SPED=2]...[SPED=-1] estou.
+Eu não estou travando mais.
+
+#HW language en
+[STRT=183,3][TAIL=UPLF][VIVI]
+I[SPED=2]...[SPED=-1] I am.
+I'm not freezing up anymore.
+
+#HW language jp
+[STRT=106,3][ZDNE]
+「それよりもあいつら
+死んでないだろうな?
+
+#HW language de
+[STRT=155,3][ZDNE]:
+Ich hoffe mal, die anderen
+sind nicht schon erfroren...
+
+#HW language fr
+[STRT=178,3][ZDNE] :
+Je ferais mieux d’aller voir si
+les autres sont encore vivants.
+
+#HW language it
+[STRT=160,3][ZDNE]
+─Piuttosto, meglio vedere
+se gli altri sono ancora vivi.
+
+#HW language sp
+[STRT=141,3][ZDNE]
+─Espero que aquellos no
+hayan estirado la pata...
+
+#HW universal 129
+#HW language us
+[STRT=196,3][TAIL=UPLF][QUIN]
+Ei! Tem alguém dentro do gelo.
+Parece Vivi, só que branco.
+
+#HW language en
+[STRT=171,3][TAIL=UPLF][QUIN]
+Hey! Someone inside ice.
+Look like Vivi, but white.
+
+#HW language jp
+[STRT=46,2][WDTH=0,32,16,-1]ガーネット
+「あ、[ZDNE]!
+
+#HW language de
+[STRT=42,2][WDTH=0,26,16,-1]Garnet:
+Oh, [ZDNE]!
+
+#HW language fr
+[STRT=46,2][WDTH=0,9,16,-1]Grenat :
+[ZDNE] !
+
+#HW language it
+[STRT=38,2][WDTH=0,15,16,-1]Garnet
+─[ZDNE]!
+
+#HW language sp
+[STRT=41,2][WDTH=0,41,16,-1]Garnet
+─¡Ah, [ZDNE]!
+
+#HW universal 130
+#HW language us
+[STRT=146,3][TAIL=UPRF][EIKO]
+Um mago[SPED=2]...[SPED=-1] branco?
+Eu nunca vi um desses.
+
+#HW language en
+[STRT=196,3][TAIL=UPRF][EIKO]
+A[SPED=2]...[SPED=-1] white mage?
+I've never seen one like that.
+
+#HW language jp
+[STRT=86,3][ZDNE]
+「や〜みなさん
+無事だったかい?
+
+#HW language de
+[STRT=152,5][ZDNE]:
+Na klasse! Bis auf ein paar
+Frostbeulen hier und da
+seht ihr ja alle schon
+wieder ganz munter aus!
+
+#HW language fr
+[STRT=132,3][ZDNE] :
+Oh, ça va ?
+Tout le monde va bien ?
+
+#HW language it
+[STRT=106,2][ZDNE]
+─State tutti bene?
+
+#HW language sp
+[STRT=109,3][ZDNE]
+─¡Hola, compañía!
+¿Estáis todos bien?
+
+#HW universal 131
+#HW language us
+[STRT=146,3][TAIL=UPLF][VIVI]
+Ele está preso.
+Igual eu quase fiquei.
+
+#HW language en
+[STRT=121,3][TAIL=UPLF][VIVI]
+He's trapped.
+Like I almost was.
+
+#HW language jp
+[STRT=137,3][TAIL=UPLF][STNR]
+「おい、貴様!
+いったい何が起こったのだ?
+
+#HW language de
+[STRT=128,3][TAIL=UPLF][STNR]:
+Hey, du! Was ist hier
+eigentlich vorgefallen!
+
+#HW language fr
+[STRT=119,3][TAIL=UPLF][STNR] :
+Brigand ! Dis-nous
+ce qu’il s’est passé !
+
+#HW language it
+[STRT=119,3][TAIL=UPLF][STNR]
+─Brutto delinquente!
+Cos’hai combinato?
+
+#HW language sp
+[STRT=105,3][TAIL=UPLF][STNR]
+─¿Qué ha pasado?
+¡Habla, truhán!
+
+#HW universal 132
+#HW language us
+[STRT=270,2][TAIL=UPLF][VIVI]
+O fragmento está brilhando pra ele também.
+
+#HW language en
+[STRT=233,2][TAIL=UPLF][VIVI]
+The fragment is glowing for him too.
+
+#HW language jp
+[STRT=140,2][ZDNE]
+「いや、大したことなかったよ
+
+#HW language de
+[STRT=187,2][ZDNE]:
+Pffh, eigentlich nix Besonderes...
+
+#HW language fr
+[STRT=83,2][ZDNE] :
+Rien de grave.
+
+#HW language it
+[STRT=50,2][WDTH=0,0,16,-1][ZDNE]
+─Niente!
+
+#HW language sp
+[STRT=96,2][ZDNE]
+─Pues nada, tío.
+
+#HW universal 133
+#HW language us
+[STRT=276,1][MPOS=22,140][FLIM]O fragmento aquece. O gelo começa a rachar.
+
+#HW language en
+[STRT=313,1][MPOS=8,140][FLIM]The fragment grows warm. The ice begins to crack.
+
+#HW language jp
+[STRT=141,2][TAIL=UPLF][STNR]
+「貴様、何か隠してるだろう?
+
+#HW language de
+[STRT=124,3][TAIL=UPLF][STNR]:
+...Du verheimlichst
+doch irgendwas, Kerl!
+
+#HW language fr
+[STRT=228,2][TAIL=UPLF][STNR] :
+Qu’est-ce que tu nous caches encore ?!
+
+#HW language it
+[STRT=133,2][TAIL=UPLF][STNR]
+─Mi nascondi qualcosa!
+
+#HW language sp
+[STRT=79,2][TAIL=UPLF][STNR]
+─¡No mientas!
+
+#HW universal 134
+#HW language us
+[STRT=72,2][TAIL=UPLF]Glin
+[SPED=2]...[SPED=-1]Quente.
+
+#HW language en
+[STRT=59,2][TAIL=UPLF]Glin
+[SPED=2]...[SPED=-1]Warm.
+
+#HW language jp
+[STRT=100,3][ZDNE]
+「何にもなかったって
+言ってるだろ?
+
+#HW language de
+[STRT=129,3][ZDNE]:
+Ich sagte doch, es war
+nichts Besonderes!
+
+#HW language fr
+[STRT=151,3][ZDNE] :
+Je te dis qu’il ne s’est rien
+passé, c’est clair, non ?!
+
+#HW language it
+[STRT=139,3][ZDNE]
+─Non è successo niente.
+Te l’ho già detto!
+
+#HW language sp
+[STRT=124,3][ZDNE]
+─Te digo que no ha
+pasado nada, hombre.
+
+#HW universal 135
+#HW language us
+[STRT=140,3][TAIL=UPLF]Glin
+Vocês são[SPED=2]...[SPED=-1] pessoas?
+Eu nunca vi pessoas.
+
+#HW language en
+[STRT=152,3][TAIL=UPLF]Glin
+Are you[SPED=2]...[SPED=-1] people?
+I've never seen people.
+
+#HW language jp
+[STRT=177,3][TAIL=UPLF][STNR]
+「[SPED=2]……[SPED=-1]貴様、ひょっとして
+姫さまに何かしたのではあるまいな?
+
+#HW language de
+[STRT=190,4][TAIL=UPLF][STNR]:
+[SPED=2]...[SPED=-1]Kerl, ...mich beschleicht das
+Gefühl, daß du vielleicht, während
+die Prinzessin bewußtlos...
+
+#HW language fr
+[STRT=236,3][TAIL=UPLF][STNR] :
+Si ça se trouve[SPED=2]...[SPED=-1]
+Qu’est-ce que tu as fait à la Princesse ?!
+
+#HW language it
+[STRT=158,3][TAIL=UPLF][STNR]
+─Hai fatto qualcosa
+alla principessa, farabutto?
+
+#HW language sp
+[STRT=127,3][TAIL=UPLF][STNR]
+─¡Si le has hecho algo
+a la Princesa, yo...!
+
+#HW universal 136
+#HW language us
+[STRT=189,3][TAIL=UPLF][VIVI]
+Eu sou o Vivi. Essa é a Eiko,
+e aquela é a Quina.
+
+#HW language en
+[STRT=152,3][TAIL=UPLF][VIVI]
+I'm Vivi. This is Eiko,
+and that's Quina.
+
+#HW language jp
+[STRT=108,3][ZDNE]
+「おいおい、おっさん
+かんべんしてくれよ[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=219,4][ZDNE]:
+Alter, nun mach mal halblang!
+Ich weiß ja nicht, was in deinem
+kranken Kopf so alles vorgeht, aber[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=70,3][WDTH=0,8,16,-1][ZDNE] :
+Holà ! Papi !
+Calme-toi[SPED=2]...[SPED=-1]!
+
+#HW language it
+[STRT=130,3][ZDNE]
+─Piantala, guerriero!
+Risparmiami la scenata.
+
+#HW language sp
+[STRT=193,2][ZDNE]
+─¡Hey! ¡Menos lobos, Caperucita!
+
+#HW universal 137
+#HW language us
+[STRT=196,3][TAIL=UPLF]Glin
+Vivi[SPED=2]...[SPED=-1] Eiko[SPED=2]...[SPED=-1] Quina.
+Nomes. Eu não tenho um desses.
+
+#HW language en
+[STRT=214,3][TAIL=UPLF]Glin
+Vivi[SPED=2]...[SPED=-1] Eiko[SPED=2]...[SPED=-1] Quina.
+Names. I don't have one of those.
+
+#HW language jp
+[STRT=140,3][TAIL=UPLF][WDTH=0,140,19,-1,0,116,16,-1]ガーネット
+「[STNR]、何もないと言ってるんです
+[ZDNE]に失礼ではないかしら?
+
+#HW language de
+[STRT=191,4][TAIL=UPLF][WDTH=0,124,19,-1]Garnet:
+[STNR], das reicht! Er sagte
+doch, es sei nichts gewesen. Wollt
+Ihr [ZDNE] etwa beleidigen?
+
+#HW language fr
+[STRT=200,3][TAIL=UPLF]Grenat :
+N’insistez pas [STNR],
+puisqu’il vous dit qu’il n’y a rien eu.
+
+#HW language it
+[STRT=187,4][TAIL=UPLF][WDTH=0,135,19,-1]Garnet
+─[STNR], non essere scortese
+con il signor [ZDNE]. Ti ha
+detto che non è successo niente.
+
+#HW language sp
+[STRT=129,4][TAIL=UPLF][WDTH=0,69,19,-1]Garnet
+─[STNR], no tenéis
+razón para desconfiar
+así de [ZDNE].
+
+#HW universal 138
+#HW language us
+[STRT=140,3][TAIL=UPLF]Glin
+Eu só lembro do frio.
+E de esperar.
+
+#HW language en
+[STRT=165,3][TAIL=UPLF]Glin
+I only remember the cold.
+And waiting.
+
+#HW language jp
+[STRT=102,2][TAIL=UPLF][STNR]
+「くっ[SPED=2]……[SPED=-1]わかりました
+
+#HW language de
+[STRT=133,3][TAIL=UPLF][STNR]:
+Aber[SPED=2]...[SPED=-1] Ich habe
+verstanden, Prinzessin.
+
+#HW language fr
+[STRT=143,2][TAIL=UPLF][STNR] :
+C[SPED=2]...[SPED=-1] Comme vous voudrez.
+
+#HW language it
+[STRT=120,2][TAIL=UPLF][STNR]
+─GRRR! Perdonatemi.
+
+#HW language sp
+[STRT=124,2][TAIL=UPLF][STNR]
+─Grrr... Sí, Princesa.
+
+#HW universal 139
+#HW language us
+[STRT=239,3][TAIL=UPRF][EIKO]
+Tem uma coisa bordada no chapéu dele.
+G[SPED=2]...[SPED=-1] L[SPED=2]...[SPED=-1] I[SPED=2]...[SPED=-1] N.
+
+#HW language en
+[STRT=245,3][TAIL=UPRF][EIKO]
+There's something stitched on his hat.
+G[SPED=2]...[SPED=-1] L[SPED=2]...[SPED=-1] I[SPED=2]...[SPED=-1] N.
+
+#HW language jp
+[STRT=162,3][TAIL=UPLF]ガーネット
+「まあ、みなさん無事で何よりです
+先を急ぎましょうか
+
+#HW language de
+[STRT=177,4][TAIL=UPLF]Garnet:
+Gut. Auf jeden Fall freut es
+mich, daß alle wohlauf sind. Ich
+denke, wir sollten weitergehen.
+
+#HW language fr
+[STRT=202,3][TAIL=UPLF]Grenat :
+Puisque tout le monde va bien,
+nous devrions repartir au plus vite.
+
+#HW language it
+[STRT=173,4][TAIL=UPLF]Garnet
+─La cosa più importante è che
+stiamo tutti bene. Proseguiamo
+per il nostro cammino adesso!
+
+#HW language sp
+[STRT=132,4][TAIL=UPLF]Garnet
+─Lo importante es
+que estamos todos
+bien. Sigamos adelante.
+
+#HW universal 140
+#HW language us
+[STRT=146,2][TAIL=UPLF][VIVI]
+Glin. Acho que é você.
+
+#HW language en
+[STRT=165,2][TAIL=UPLF][VIVI]
+Glin. I think that's you.
+
+#HW language jp
+[STRT=107,2][TAIL=UPLF][WDTH=0,107,16,-1]ガーネット
+「[ZDNE]、どうかしましたか?
+
+#HW language de
+[STRT=83,2][TAIL=UPLF][WDTH=0,83,16,-1]Garnet:
+[ZDNE], was habt Ihr?
+
+#HW language fr
+[STRT=158,2][TAIL=UPLF][WDTH=0,158,16,-1]Grenat :
+Quelque chose ne va pas, [ZDNE] ?
+
+#HW language it
+[STRT=92,3][TAIL=UPLF][WDTH=0,45,16,-1]Garnet
+─Cosa succede,
+signor [ZDNE]?
+
+#HW language sp
+[STRT=114,2][TAIL=UPLF][WDTH=0,114,16,-1]Garnet
+─[ZDNE], ¿algún problema?
+
+#HW universal 141
+#HW language us
+[STRT=103,3][TAIL=UPLF]Glin
+Glin. Eu gosto.
+Obrigado, Vivi.
+
+#HW language en
+[STRT=109,3][TAIL=UPLF]Glin
+Glin. I like it.
+Thank you, Vivi.
+
+#HW language jp
+[STRT=75,3][ZDNE]
+「い、いや
+なんでもねえよ
+
+#HW language de
+[STRT=98,3][ZDNE]:
+Hm? Ach,
+schon in Ordnung.
+
+#HW language fr
+[STRT=79,3][WDTH=0,8,16,-1][ZDNE] :
+Non, non...
+Tout va bien !
+
+#HW language it
+[STRT=99,2][ZDNE]
+─Niente, niente...
+
+#HW language sp
+[STRT=72,3][ZDNE]
+─N... no...
+¡No es nada!
+
+#HW universal 142
+#HW language us
+[STRT=233,3][TAIL=UPRF][EIKO]
+Ele tem o mesmo brilho do fragmento.
+Como se tivesse sido feito com ele.
+
+#HW language en
+[STRT=239,3][TAIL=UPRF][EIKO]
+He has the same glow as the fragment.
+Like he was made with it.
+
+#HW language jp
+[STRT=167,2][TAIL=UPLF]ガーネット
+「やっと“霧”の上に出られましたね!
+
+#HW language de
+[STRT=134,3][TAIL=UPLF]Garnet:
+Endlich befinden wir uns
+oberhalb des Nebels!
+
+#HW language fr
+[STRT=230,2][TAIL=UPLF]Grenat :
+Nous sommes enfin sortis de la ”Brume” !
+
+#HW language it
+[STRT=155,3][TAIL=UPLF]Garnet
+─Finalmente siamo
+arrivati sopra la “nebbia”!
+
+#HW language sp
+[STRT=125,3][TAIL=UPLF]Garnet
+─¡Al fin estamos por
+encima de la “niebla”!
+
+#HW universal 143
+#HW language us
+[STRT=251,3][TAIL=UPLF][VIVI]
+Glin, você quer vir com a gente?
+Eu posso te mostrar como tudo funciona.
+
+#HW language en
+[STRT=233,3][TAIL=UPLF][VIVI]
+Glin, do you want to come with us?
+I can show you how everything works.
+
+#HW language jp
+[STRT=157,2][TAIL=UPLF]ガーネット
+「やっぱり青空の下が一番ですね!
+
+#HW language de
+[STRT=156,3][TAIL=UPLF]Garnet:
+Es geht doch nichts über
+einen klaren, blauen Himmel!
+
+#HW language fr
+[STRT=163,3][TAIL=UPLF]Grenat :
+Il n’y a rien de plus agréable
+que la lumière du soleil !
+
+#HW language it
+[STRT=174,3][TAIL=UPLF]Garnet
+─L’azzurro del cielo è ciò che
+di più bello sia stato creato!
+
+#HW language sp
+[STRT=125,3][TAIL=UPLF]Garnet
+─¡Qué bueno es estar
+bajo el cielo azul!
+
+#HW universal 144
+#HW language us
+[STRT=214,3][TAIL=UPLF]Glin
+Quero! Eu quero aprender tudo.
+O que é essa coisa branca caindo?
+
+#HW language en
+[STRT=214,3][TAIL=UPLF]Glin
+Yes! I want to learn everything.
+What is that white stuff falling?
+
+#HW language jp
+[STRT=130,2][ZDNE]
+「おっ、あそこに村があるぜ
+
+#HW language de
+[STRT=171,2][ZDNE]:
+Sieh mal, da unten ist ein Dorf.
+
+#HW language fr
+[STRT=135,2][ZDNE] :
+Il y a un village là-bas !
+
+#HW language it
+[STRT=103,3][ZDNE]
+─Guardate, laggiù
+c’è un villaggio!
+
+#HW language sp
+[STRT=140,2][ZDNE]
+─Mirad... Hay una aldea.
+
+#HW universal 145
+#HW language us
+[STRT=127,3][TAIL=UPLF][QUIN]
+Neve. Não é comida.
+Eu já testei.
+
+#HW language en
+[STRT=103,3][TAIL=UPLF][QUIN]
+Snow. Not food.
+I already test.
+
+#HW language jp
+[STRT=154,3][OFFT=0,150,0][ZDNE]
+「な〜んかあの村って、
+前に見たことあるような気が[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=238,3][OFFT=0,150,0][ZDNE]:
+Hmm, ich habe irgendwie das Gefühl,
+dieses Dorf schon mal gesehen zu haben[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=107,3][OFFT=0,150,0][ZDNE] :
+Je crois bien que
+j’y suis déjà allé[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=116,3][OFFT=0,150,0][ZDNE]
+─Ho l’impressione
+di averlo già visto[SPED=2]...[SPED=-1]
+
+#HW language sp
+[STRT=92,3][OFFT=0,150,0][ZDNE]
+─Creo que la he
+visto antes...
+
+#HW universal 146
+#HW language us
+[STRT=251,3][TAIL=UPRF][EIKO]
+O fragmento funciona. Com mais alguns,
+dá pra deixar você estável para sempre.
+
+#HW language en
+[STRT=233,3][TAIL=UPRF][EIKO]
+The fragment works. With a few more,
+we can keep you stable forever.
+
+#HW language jp
+[STRT=142,3][OFFT=0,150,0][WDTH=0,80,16,-1]ガーネット
+「[ZDNE]はいろんな所に
+行ったことがあるんですね[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=221,3][OFFT=0,150,0]Garnet:
+Ihr seid wohl schon viel herumgekommen
+in Eurem Leben, nicht wahr[SPED=2]...[SPED=-1]?
+
+#HW language fr
+[STRT=112,3][OFFT=0,150,0]Grenat :
+Vous avez sûrement
+beaucoup voyagé[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=174,2][OFFT=0,150,0]Garnet
+─Avete viaggiato molto, vero?
+
+#HW language sp
+[STRT=150,3][OFFT=0,150,0]Garnet
+─Se diría que sois hombre
+de mundo, [ZDNE]...
+
+#HW universal 147
+#HW language us
+[STRT=258,3][TAIL=UPLF][QUIN]
+Então pronto! Pega os fragmentos,
+salva o Vivi, depois a gente vê o resto.
+
+#HW language en
+[STRT=233,3][TAIL=UPLF][QUIN]
+Then easy! Get fragments, save Vivi,
+we worry about rest later.
+
+#HW language jp
+[STRT=165,3][OFFT=0,150,0]ガーネット
+「わたくしが知っている世界は、
+すべて書物の中のことばかりですわ
+
+#HW language de
+[STRT=207,3][OFFT=0,150,0]Garnet:
+Die Welt, die ich kenne, befindet sich
+fast ausschließlich nur in Büchern.
+
+#HW language fr
+[STRT=188,3][OFFT=0,150,0]Grenat :
+Tout ce que je connais du monde,
+je l’ai lu dans les livres...
+
+#HW language it
+[STRT=177,3][OFFT=0,150,0]Garnet
+─Il mondo che io conosco,
+invece, è solo quello cartaceo.
+
+#HW language sp
+[STRT=132,4][OFFT=0,150,0]Garnet
+─El único mundo que yo
+conozco es el que he
+visto en los libros...
+
+#HW universal 148
+#HW language us
+[STRT=245,4][TAIL=UPRF][EIKO]
+Mas para salvar todos os magos negros,
+até as crianças da vila,
+precisaríamos de quase todos.
+
+#HW language en
+[STRT=189,4][TAIL=UPRF][EIKO]
+But to save every black mage,
+even the kids in the village,
+we'd need almost all of them.
+
+#HW language jp
+[STRT=162,3][OFFT=0,150,0][WDTH=0,162,16,-1]ガーネット
+「[ZDNE]が知っている村かもしれませんよ
+とにかく行ってみましょう
+
+#HW language de
+[STRT=184,4][OFFT=0,150,0]Garnet:
+Vielleicht seid Ihr ja schon mal in
+diesem Dorf gewesen. Wir sollten
+auf jeden Fall hingehen.
+
+#HW language fr
+[STRT=153,3][OFFT=0,150,0]Grenat :
+Vous connaissez peut-être
+ce village, alors allons-y !
+
+#HW language it
+[STRT=157,4][OFFT=0,150,0]Garnet
+─Voi ci sarete già stato,
+ma io, quel villaggio, voglio
+vederlo da vicino! Andiamo!
+
+#HW language sp
+[STRT=113,4][OFFT=0,150,0][WDTH=0,52,16,-1]Garnet
+─Puede que sea la
+aldea que conocéis,
+[ZDNE]. ¡Vamos!
+
+#HW universal 149
+#HW language us
+[STRT=189,3][TAIL=UPRF][EIKO]
+E o tal Duque está pegando
+os fragmentos antes da gente.
+
+#HW language en
+[STRT=165,3][TAIL=UPRF][EIKO]
+And that Duke is grabbing
+the fragments before us.
+
+#HW language jp
+[STRT=130,2][ZDNE]
+「おいおい、ちょっと待てよ!
+
+#HW language de
+[STRT=148,2][ZDNE]:
+Hey, hey, nicht so schnell!
+
+#HW language fr
+[STRT=79,2][WDTH=0,8,16,-1][ZDNE] :
+Hé ! Attends !
+
+#HW language it
+[STRT=83,2][ZDNE]
+─Ehi, aspetta!
+
+#HW language sp
+[STRT=150,2][ZDNE]
+─¡Espera Garnet, espera!
+
+#HW universal 150
+#HW language us
+[STRT=183,2][TAIL=UPLF][VIVI]
+Então a gente pega primeiro.
+
+#HW language en
+[STRT=152,2][TAIL=UPLF][VIVI]
+Then we get them first.
+
+#HW language jp
+[STRT=183,3][ZDNE]
+「ガーネットはお姫さまなんだぜ?
+それってどういうことかわかってんの?
+
+#HW language de
+[STRT=240,3][ZDNE]:
+Du bist eine Prinzessin, schon vergessen?
+Du weißt ja wohl, was das bedeutet, oder?
+
+#HW language fr
+[STRT=203,3][ZDNE] :
+T’es une princesse !
+Tu comprends ce que ça veut dire ?
+
+#HW language it
+[STRT=136,3][ZDNE]
+─Garnet, ricordati che
+sei stata rapita e che...
+
+#HW language sp
+[STRT=145,3][ZDNE]
+─Tú eres una princesa...
+¿Sabes qué significa eso?
+
+#HW universal 151
+#HW language us
+[STRT=239,3][TAIL=UPRF][EIKO]
+Vivi, você entendeu? Se esperarmos,
+pode não sobrar o bastante para você.
+
+#HW language en
+[STRT=251,3][TAIL=UPRF][EIKO]
+Vivi, do you get it? If we wait,
+there might not be enough left for you.
+
+#HW language jp
+[STRT=202,3][ZDNE]
+「今だって追っ手が来てるかもしれないし、
+姫だってことがバレたらいろいろ面倒だぜ
+
+#HW language de
+[STRT=249,4][ZDNE]:
+Hier wimmelt es vielleicht schon von Leuten,
+die dich suchen. Wenn also jemand merkt,
+daß du die Prinzessin bist, dann gute Nacht!
+
+#HW language fr
+[STRT=201,4][ZDNE] :
+On doit être poursuivi en ce moment
+et si on sait que t’es la princesse,
+ça va être la panique !
+
+#HW language it
+[STRT=158,4][ZDNE]
+─... qualcuno potrebbe
+seguirci. È troppo rischioso
+uscire così allo scoperto.
+
+#HW language sp
+[STRT=179,4][ZDNE]
+─Quizá nos estén persiguiendo.
+Si se sabe que eres princesa,
+estaremos en peligro.
+
+#HW universal 152
+#HW language us
+[STRT=202,2][TAIL=UPLF][VIVI]
+Eu já vi amigos demais pararem.
+
+#HW language en
+[STRT=208,2][TAIL=UPLF][VIVI]
+I've seen too many friends stop.
+
+#HW language jp
+[STRT=167,3][TAIL=UPLF][STNR]
+「貴様、なにを言うか!
+姫さまがコソコソする必要などない!
+
+#HW language de
+[STRT=212,4][TAIL=UPLF][STNR]:
+Was redest du da, Kerl! Irgendwelche
+Heimlichtuerei ist absolut unter der
+Würde der Prinzessin!
+
+#HW language fr
+[STRT=198,3][TAIL=UPLF][STNR] :
+Qu’est-ce que tu dis ?!
+La Princesse n’a pas à se cacher !
+
+#HW language it
+[STRT=197,3][TAIL=UPLF][STNR]
+─Che vuoi dire, irriverente! Una
+principessa non deve nascondersi!
+
+#HW language sp
+[STRT=140,4][TAIL=UPLF][STNR]
+─¿Qué dices, granuja?
+¡La Princesa no necesita
+esconderse ni fingir!
+
+#HW universal 153
+#HW language us
+[STRT=258,3][TAIL=UPLF][VIVI]
+Eu não quero viver muito tempo
+sabendo que podia ter salvado os outros.
+
+#HW language en
+[STRT=245,3][TAIL=UPLF][VIVI]
+I don't want to live a long time
+knowing I could have saved the others.
+
+#HW language jp
+[STRT=160,3][TAIL=UPLF][STNR]
+「我々はすぐに城に戻るのだから、
+そんなことは関係ないだろう!
+
+#HW language de
+[STRT=223,4][TAIL=UPLF][STNR]:
+Außerdem sind wir ohnehin schon halb
+auf dem Weg zurück ins Schloß,
+was spielt es dann schon für eine Rolle!
+
+#HW language fr
+[STRT=242,3][TAIL=UPLF][STNR] :
+Nous allons bientôt rentrer au château,
+il n’y a donc aucune raison de s’inquiéter !
+
+#HW language it
+[STRT=153,3][TAIL=UPLF][STNR]
+─Anche perché torneremo
+immediatamente al castello!
+
+#HW language sp
+[STRT=138,3][TAIL=UPLF][STNR]
+─Además, regresaremos
+de inmediato al castillo.
+
+#HW universal 154
+#HW language us
+[STRT=202,3][TAIL=UPLF][VIVI]
+Ou todos nós temos um futuro[SPED=2]...[SPED=-1]
+ou eu não aceito o meu.
+
+#HW language en
+[STRT=189,3][TAIL=UPLF][VIVI]
+Either we all get a future[SPED=2]...[SPED=-1]
+or I won't accept mine.
+
+#HW language jp
+[STRT=165,4][TAIL=UPLF][STNR]
+「それに、貴様のその態度は何だ?
+姫さまに対して無礼であろう!
+その呼び方も改めるのだ!
+
+#HW language de
+[STRT=246,4][TAIL=UPLF][STNR]:
+Und was bildest du dahergelaufener Bandit
+dir eigentlich ein, die Prinzessin zu duzen!
+Für dich heißt das „Ihre königliche Hoheit”!
+
+#HW language fr
+[STRT=134,4][TAIL=UPLF][STNR] :
+Et puis tu pourrais être
+poli avec la Princesse !
+Arrête de la tutoyer !
+
+#HW language it
+[STRT=179,3][TAIL=UPLF][STNR]
+─E poi, non prenderti tanta
+confidenza con lei, maleducato!
+
+#HW language sp
+[STRT=185,4][TAIL=UPLF][STNR]
+─A propósito, debes ser más
+respetuoso con la Princesa.
+¡Nada de llamarla por el nombre!
+
+#HW universal 155
+#HW language us
+[STRT=245,3][TAIL=UPLF]Glin
+Futuro[SPED=2]...[SPED=-1]
+Eu também quero aprender o que é isso.
+
+#HW language en
+[STRT=214,3][TAIL=UPLF]Glin
+Future[SPED=2]...[SPED=-1]
+I want to learn what that is too.
+
+#HW language jp
+[STRT=126,3][ZDNE]
+「おっさん、うるせえよ
+あんたにゃ関係ねえだろ?
+
+#HW language de
+[STRT=190,3][ZDNE]:
+Erspar mir dein Gesülze, Alter!
+Ich kann duzen, wen ich will, klar?
+
+#HW language fr
+[STRT=144,3][ZDNE] :
+De quoi je me mêle, papi !
+Ça te regarde pas !
+
+#HW language it
+[STRT=136,4][ZDNE]
+─Taci, guerriero dei
+miei stivali! Tu non
+c’entri in questa storia!
+
+#HW language sp
+[STRT=125,3][ZDNE]
+─¡Basta de sermones,
+tío! No es cosa tuya.
+
+#HW universal 156
+#HW language us
+[STRT=301,1][MPOS=9,140][FLIM]O cristal da Mikoto aponta para vários lugares.
+
+#HW language en
+[STRT=276,1][MPOS=22,140][FLIM]Mikoto's crystal points in many directions.
+
+#HW language jp
+[STRT=176,3][ZDNE]
+「だいたい、あんた何様のつもりだ?
+えらそうにしやがって[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=219,4][ZDNE]:
+Und wenn wir schon dabei sind, für wen
+hältst du dich eigentlich? Machst hier
+immer einen auf feiner Ritter, [SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=164,3][ZDNE] :
+Et d’abord, t’es qui toi
+pour me parler comme ça[SPED=2]...[SPED=-1]?!
+
+#HW language it
+[STRT=93,3][ZDNE]
+─Ma chi ti
+credi di essere?
+
+#HW language sp
+[STRT=153,3][ZDNE]
+─¿Quién te crees que eres
+para darme órdenes, eh?
+
+#HW universal 157
+#HW language us
+[STRT=84,1][MPOS=118,140][FLIM]Fim do Ato 1
+
+#HW language en
+[STRT=84,1][MPOS=118,140][FLIM]End of Act 1
+
+#HW language jp
+[STRT=114,2][TAIL=LOLF][NFOC][VIVI]
+「ふたりともやめてよー![TIME=-1]
+
+#HW language de
+[STRT=188,2][TAIL=LOLF][NFOC][VIVI]:
+Bitte! Hört auf, euch zu streiten![TIME=-1]
+
+#HW language fr
+[STRT=54,2][TAIL=LOLF][WDTH=0,8,17,-1][NFOC][VIVI] :
+Arrêtez ![TIME=-1]
+
+#HW language it
+[STRT=89,2][TAIL=LOLF][NFOC][VIVI]
+─S-Smettetela![TIME=-1]
+
+#HW language sp
+[STRT=95,2][TAIL=LOLF][NFOC][VIVI]
+─¡No os peleéis![TIME=-1]
+
+#HW universal 158
+#HW language us
+[STRT=78,1][MPOS=121,140][FLIM]Continua[SPED=2]...[SPED=-1]
+
+#HW language en
+[STRT=121,1][MPOS=99,140][FLIM]To be continued[SPED=2]...[SPED=-1]
+
+#HW language jp
+[STRT=127,2][TAIL=LORF][OFFT=0,150,0]ガーネット
+「ふたりともおやめなさい!
+
+#HW language de
+[STRT=192,2][TAIL=LORF][OFFT=0,150,0]Garnet:
+Hört sofort auf, Euch zu streiten!
+
+#HW language fr
+[STRT=131,2][TAIL=LORF][OFFT=0,150,0]Grenat :
+Cessez immédiatement !
+
+#HW language it
+[STRT=71,2][TAIL=LORF][OFFT=0,150,0]Garnet
+─Ora basta!
+
+#HW language sp
+[STRT=100,2][TAIL=LORF][OFFT=0,150,0]Garnet
+─¡Basta, los dos!
+
+#HW universal 159
+#HW language us
+Glin
+
+#HW language en
+Glin
+
+#HW language jp
+[STRT=183,3][TAIL=LORF][OFFT=0,150,0]ガーネット
+「[SPED=2]……[SPED=-1]それから[STNR]、
+わたくしは城に戻るつもりはありません
+
+#HW language de
+[STRT=214,3][TAIL=LORF][OFFT=0,150,0][WDTH=0,147,19,-1]Garnet:
+[SPED=2]...[SPED=-1]Und übrigens, [STNR], ich habe
+nicht vor, ins Schloß zurückzukehren.
+
+#HW language fr
+[STRT=198,4][TAIL=LORF][OFFT=0,150,0]Grenat :
+De plus, [STNR][SPED=2]...[SPED=-1]
+Je n’ai pas l’intention de retourner
+au château.
+
+#HW language it
+[STRT=146,4][TAIL=LORF][OFFT=0,150,0]Garnet
+─E poi, [STNR][SPED=2]...[SPED=-1]
+Non ho nessuna intenzione
+di ritornare al castello!
+
+#HW language sp
+[STRT=104,4][TAIL=LORF][OFFT=0,150,0][WDTH=0,40,19,-1]Garnet
+─[STNR]... No
+tengo intención de
+volver al castillo.
+
+#HW universal 160
+#HW language us
+[STRT=165,1][MPOS=77,140][FLIM]Glin entrou para o grupo!
+
+#HW language en
+[STRT=146,1][MPOS=87,140][FLIM]Glin joined the party!
+
+#HW language jp
+[STRT=165,3][TAIL=LORF][OFFT=0,150,0]ガーネット
+「でも、確かに『ガーネット』では
+何かと不都合がありそうですね[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=210,4][TAIL=LORF][OFFT=0,150,0]Garnet:
+Aber eines ist jedenfalls sicher:
+Ich sollte diese Reise tatsächlich
+nicht mehr als „Garnet” fortsetzen[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=251,3][TAIL=LORF][OFFT=0,150,0]Grenat :
+Et il est évident que mon prénom ne convient
+pas vraiment à notre situation[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=174,4][TAIL=LORF][OFFT=0,150,0]Garnet
+─Credo anch’io che il mio nome
+possa essere sconveniente in
+questa determinata situazione.
+
+#HW language sp
+[STRT=133,4][TAIL=LORF][OFFT=0,150,0]Garnet
+─Por otra parte, quizá
+sea peligroso que me
+llaméis Garnet...
+
+#HW universal 161
+#HW language us
+[STRT=118,3][TAIL=LORF][OFFT=0,150,0]Garnet
+“[ZDNE][SPED=2]...[SPED=-1]
+ What is this called?”
+
+#HW language en
+[STRT=118,3][TAIL=LORF][OFFT=0,150,0]Garnet
+“[ZDNE][SPED=2]...[SPED=-1]
+ What is this called?”
+
+#HW language jp
+[STRT=126,3][TAIL=LORF][OFFT=0,150,0][WDTH=0,73,16,-1]ガーネット
+「[SPED=2]……[SPED=-1]ところで[ZDNE]、
+これは何というのですか?
+
+#HW language de
+[STRT=170,3][TAIL=LORF][OFFT=0,150,0]Garnet:
+[SPED=2]...[SPED=-1]Sagt mal, [ZDNE], wie
+nennt sich das hier eigentlich?
+
+#HW language fr
+[STRT=161,3][TAIL=LORF][OFFT=0,150,0]Grenat :
+Dites-moi [ZDNE],
+comment appelle-t-on ceci ?
+
+#HW language it
+[STRT=182,3][TAIL=LORF][OFFT=0,150,0][WDTH=0,127,16,-1]Garnet
+─A proposito, signor [ZDNE],
+come si chiama la vostra spada?
+
+#HW language sp
+[STRT=110,3][TAIL=LORF][OFFT=0,150,0][WDTH=0,60,16,-1]Garnet
+─[ZDNE]... ¿Cómo
+se llama esta arma?
+
+#HW universal 162
+#HW language us
+[STRT=249,1][MPOS=90,140][FLIM]Dentro do baú: Sopa Gelada da Caverna!
+
+#HW language en
+[STRT=243,1][MPOS=90,140][FLIM]Inside the chest: Frozen Cavern Soup!
+
+#HW language jp
+[STRT=132,3][ZDNE]
+「そいつかい?
+そいつはダガーっていうんだ
+
+#HW language de
+[STRT=255,4][ZDNE]:
+Das Teil da? Na ja, das ist ein Dolch. Aber
+nicht irgendeiner, hehe. Ein sogenannter
+Liliendolch, extra scharf und schön verziert!
+
+#HW language fr
+[STRT=127,2][ZDNE] :
+Ça ? C'est une dague !
+
+#HW language it
+[STRT=133,2][ZDNE]
+─Questa? È una daga...
+
+#HW language sp
+[STRT=82,2][ZDNE]
+─Es una daga.
+
+#HW universal 163
+#HW language us
+[STRT=317,2][MPOS=90,140][FLIM][QUIN] provou na hora. “Língua congelou. Delícia!”
+[QUIN] aprendeu Frost!
+
+#HW language en
+[STRT=330,2][MPOS=90,140][FLIM][QUIN] tasted it at once. “Tongue froze. Delicious!”
+[QUIN] learned Frost!
+
+#HW language jp
+[STRT=111,4][ZDNE]
+「それくらいの長さの
+短い刀のことをみんな
+ダガーって呼んでるんだ
+
+#HW language de
+[STRT=176,3][ZDNE]:
+Weißt du, kurze Klingenwaffen,
+so wie diese, nennt man Dolche.
+
+#HW language fr
+[STRT=102,4][ZDNE] :
+Quand la lame a
+cette taille-là,
+c’est une dague...
+
+#HW language it
+[STRT=181,3][ZDNE]
+─È un termine generico per
+indicare la spada a lama sottile.
+
+#HW language sp
+[STRT=122,4][ZDNE]
+─Todas las armas de
+hoja corta como esta
+se llaman “dagas”.
+
+#HW universal 164
+#HW language us
+[STRT=280,2][MPOS=90,140][FLIM]Um livro aberto, preso no gelo.
+Uma página arrancada, com letra elegante[SPED=2]...[SPED=-1]
+
+#HW language en
+[STRT=249,2][MPOS=90,140][FLIM]An open book, stuck in the ice.
+A torn page, in elegant handwriting[SPED=2]...[SPED=-1]
+
+#HW language jp
+[STRT=197,4][ZDNE]
+「それよりも長いのをショートソード、
+両手持ちの大きい刀をブレード、
+ダガーより小さいのをナイフ、それから[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=266,4][ZDNE]:
+Etwas längere wären dann Kurzschwerter, die
+ganz großen, für die man beide Hände braucht,
+Zweihänder, und dann wären da noch[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=208,6][TAIL=UPLF][ZDNE] :
+Si la lame est un peu plus longue,
+c’est une épée courte, encore plus
+longue, c’est une épée à 2 mains,
+mais si c’est plus petit qu’une dague,
+c’est un couteau et[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=167,4][ZDNE]
+─Con la lama lunga si chiama
+“spadino”. Con la lama corta,
+invece, si chiama “coltello”.
+
+#HW language sp
+[STRT=162,5][TAIL=UPRF][ZDNE]
+─Después están las espadas
+cortas, los sables a dos
+manos, los cuchillos, que
+son más pequeños...
+
+#HW universal 165
+#HW language us
+[STRT=262,3][MPOS=90,130][VIVI]
+Essa letra[SPED=2]...[SPED=-1] é do Kuja.
+Ele sabia da Âncora antes de todo mundo.
+
+#HW language en
+[STRT=255,3][MPOS=90,130][VIVI]
+This handwriting[SPED=2]...[SPED=-1] it’s Kuja’s.
+He knew about the Anchor before anyone.
+
+#HW language jp
+[STRT=108,3][TAIL=LORF][OFFT=0,150,0]ガーネット
+「あ、いや[SPED=2]……[SPED=-1]
+よ、よく分かりましたわ
+
+#HW language de
+[STRT=131,3][TAIL=LORF][OFFT=0,150,0]Garnet:
+Äh, danke[SPED=2]...[SPED=-1]
+Ich glaube, das genügt.
+
+#HW language fr
+[STRT=109,3][TAIL=LORF][OFFT=0,150,0]Grenat :
+Ah, euh[SPED=2]...[SPED=-1]
+Merci, j’ai compris.
+
+#HW language it
+[STRT=113,2][TAIL=LORF][OFFT=0,150,0]Garnet
+─Ho capito, grazie.
+
+#HW language sp
+[STRT=103,3][TAIL=LORF][OFFT=0,150,0]Garnet
+─S... sí... Ya está
+bien, gracias.
+
+#HW universal 166
+#HW language us
+[STRT=243,3][MPOS=90,130][EIKO]
+Quebrou em cinco só pra ninguém usar?
+Que egoísta!
+
+#HW language en
+[STRT=280,3][MPOS=90,130][EIKO]
+He broke it in five so no one could use it?
+How selfish!
+
+#HW language jp
+[STRT=158,2][TAIL=LORF][OFFT=0,150,0]ガーネット
+「これはダガーというのですね[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=185,2][TAIL=LORF][OFFT=0,150,0]Garnet:
+Ein Liliendolch, habt Ihr gesagt[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=133,2][TAIL=LORF][OFFT=0,150,0]Grenat :
+Donc c’est une dague[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=148,2][TAIL=LORF][OFFT=0,150,0]Garnet
+─Allora si chiama “daga”!
+
+#HW language sp
+[STRT=109,3][TAIL=LORF][OFFT=0,150,0]Garnet
+─De modo que esto
+es una daga...
+
+#HW universal 167
+#HW language us
+[STRT=237,3][MPOS=90,130][QUIN]
+Gelo, chuva, areia, montanha, raiz.
+Parece receita. Eu gosto de receita.
+
+#HW language en
+[STRT=224,3][MPOS=90,130][QUIN]
+Ice, rain, sand, mountain, root.
+Sounds like recipe. I like recipe.
+
+#HW language jp
+[STRT=132,3][STNR]
+「姫さま! 小さくても武具、
+不用意に扱うと危険ですぞ!
+
+#HW language de
+[STRT=253,4][STNR]:
+Prinzessin! Der Dolch mag zwar klein sein,
+aber er ist trotzdem eine gefährliche Waffe!
+Schneidet Euch bitte nicht!
+
+#HW language fr
+[STRT=226,3][STNR] :
+Faites attention, Princesse !
+Même petite, une arme est dangereuse !
+
+#HW language it
+[STRT=133,3][STNR]
+─Principessa, potreste
+ferirvi! Mettetela giù!
+
+#HW language sp
+[STRT=145,4][STNR]
+─¡Con cuidado, Princesa!
+Un arma es un arma, por
+pequeña que sea.
+
+#HW universal 168
+#HW language us
+[STRT=231,3][MPOS=90,130][VIVI]
+Gelo[SPED=2]...[SPED=-1] é aqui. O cristal da Mikoto
+brilhou quando a gente entrou.
+
+#HW language en
+[STRT=237,3][MPOS=90,130][VIVI]
+Ice[SPED=2]...[SPED=-1] that’s here. Mikoto’s crystal
+glowed when we came in.
+
+#HW language jp
+[STRT=174,3][TAIL=LORF][OFFT=0,150,0]ガーネット
+「決めました!
+これからわたくしが名乗る名前は[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=206,4][TAIL=LORF][OFFT=0,150,0]Garnet:
+Liliendolch... Und Lilien waren ja
+schon immer meine Lieblingsblumen.
+Ich habe es! Nennt mich von nun an[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=169,3][TAIL=LORF][OFFT=0,150,0]Grenat :
+Très bien !
+Dorénavant, je m’appellerai[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=121,3][TAIL=LORF][OFFT=0,150,0]Garnet
+─Ho deciso! D’ora in
+poi il mio nome sarà[SPED=2]...[SPED=-1]
+
+#HW language sp
+[STRT=140,3][TAIL=LORF][OFFT=0,150,0]Garnet
+─¡Lo he decidido! Desde
+ahora me llamaréis...
+
+#HW universal 169
+#HW language us
+[STRT=249,3][MPOS=90,140][FLIM]“Terra guardava um mecanismo curioso:
+uma âncora que prende a alma ao corpo,
+mesmo quando o corpo quer se apagar.”
+
+#HW language en
+[STRT=274,3][MPOS=90,140][FLIM]“Terra kept a curious mechanism:
+an anchor that binds the soul to the body,
+even when the body wants to fade.”
+
+#HW language jp
+[STRT=157,3][TAIL=LORF][OFFT=0,150,0][WDTH=0,157,18,-1,0,101,16,-1]ガーネット
+「わたくしはこれから[DGGR]と名乗ります
+[ZDNE]、これでどうかしら?
+
+#HW language de
+[STRT=141,3][TAIL=LORF][OFFT=0,150,0][WDTH=0,141,18,-1,0,129,16,-1]Garnet:
+...Nennt mich von nun an [DGGR].
+[ZDNE], was haltet Ihr davon?
+
+#HW language fr
+[STRT=126,3][TAIL=LORF][OFFT=0,150,0][WDTH=0,126,16,-1]Grenat :
+...[DGGR] !
+Qu’en pensez-vous, [ZDNE] ?
+
+#HW language it
+[STRT=90,4][TAIL=LORF][OFFT=0,150,0][WDTH=0,30,18,-1,0,45,16,-1]Garnet
+─... [DGGR].
+Che ne pensate,
+signor [ZDNE]?
+
+#HW language sp
+[STRT=152,4][TAIL=LORF][OFFT=0,150,0][WDTH=0,101,18,-1]Garnet
+─Desde ahora me llamaréis
+[DGGR]. ¿Qué os parece,
+[ZDNE]?
+
+#HW universal 170
+#HW language us
+[STRT=231,3][MPOS=90,130][EIKO]
+Então um pedaço está nesta caverna,
+e os outros quatro pelo mundo.
+
+#HW language en
+[STRT=262,3][MPOS=90,130][EIKO]
+So one piece is in this cavern,
+and the other four are out in the world.
+
+#HW language jp
+[STRT=138,3][TAIL=LORF][OFFT=0,150,0][WDTH=0,138,18,-1,0,110,16,-1]ガーネット
+「では、これから[DGGR]と名乗ります
+[ZDNE]、これならどうかしら?
+
+#HW language de
+[STRT=184,3][TAIL=LORF][OFFT=0,150,0][WDTH=0,184,18,-1,0,129,16,-1]Garnet:
+Gut, dann nennt mich von nun an [DGGR].
+[ZDNE], was haltet Ihr davon?
+
+#HW language fr
+[STRT=137,3][TAIL=LORF][OFFT=0,150,0][WDTH=0,137,16,-1]Grenat :
+...[DGGR] !
+Cela vous convient-il, [ZDNE] ?
+
+#HW language it
+[STRT=90,4][TAIL=LORF][OFFT=0,150,0][WDTH=0,30,18,-1,0,45,16,-1]Garnet
+─... [DGGR].
+Che ne pensate,
+signor [ZDNE]?
+
+#HW language sp
+[STRT=130,3][TAIL=LORF][OFFT=0,150,0][WDTH=0,130,18,-1,0,85,16,-1]Garnet
+─Bien, entonces seré [DGGR].
+¿De acuerdo, [ZDNE]?
+
+#HW universal 171
+#HW language us
+[STRT=138,4][PCHC=2,1][IMME][ZDNE]
+“Is that okay with you?”
+[CHOO][MOVE=18,0]Yes
+[MOVE=18,0]No
+
+#HW language en
+[STRT=138,4][PCHC=2,1][IMME][ZDNE]
+“Is that okay with you?”
+[CHOO][MOVE=18,0]Yes
+[MOVE=18,0]No
+
+#HW language jp
+[STRT=134,4][PCHC=2,1][IMME][ZDNE]
+「本当にそれでいいのかい?
+[CHOO]  はい
+  いいえ
+
+#HW language de
+[STRT=149,4][PCHC=2,1][IMME][ZDNE]:
+Also ich finde den Namen...
+[CHOO][MOVE=18,0]...klasse!
+[MOVE=18,0]...nicht so passend.
+
+#HW language fr
+[STRT=86,4][PCHC=2,1][WDTH=1,113,-1,2,168,-1][IMME][ZDNE] :
+Je pense que...
+[CHOO][MOVE=18,0]...c’est parfait !
+[MOVE=18,0]...tu peux trouver mieux...
+
+#HW language it
+[STRT=72,4][PCHC=2,1][IMME][ZDNE]
+─Sei sicura?
+[CHOO][MOVE=18,0]Sì
+[MOVE=18,0]No
+
+#HW language sp
+[STRT=105,5][PCHC=2,1][IMME][ZDNE]
+─¿De verdad te
+gusta ese nombre?
+[CHOO][MOVE=18,0]Sí.
+[MOVE=18,0]No.
+
+#HW universal 172
+#HW language us
+[STRT=218,3][MPOS=90,130][VIVI]
+“Se eu precisar de mais tempo”[SPED=2]...[SPED=-1]
+Ele também tinha medo de parar.
+
+#HW language en
+[STRT=212,3][MPOS=90,130][VIVI]
+“If someday I need more time”[SPED=2]...[SPED=-1]
+He was scared of stopping too.
+
+#HW language jp
+[STRT=139,2][TAIL=LORF][OFFT=0,150,0]ガーネット
+「やっぱり違う名前にしますわ
+
+#HW language de
+[STRT=169,2][TAIL=LORF][OFFT=0,150,0]Garnet:
+Ja, ich glaube, Ihr habt recht.
+
+#HW language fr
+[STRT=177,2][TAIL=LORF][OFFT=0,150,0]Grenat :
+Je vais chercher autre chose !
+
+#HW language it
+[STRT=96,3][TAIL=LORF][OFFT=0,150,0]Garnet
+─Forse è
+meglio cambiarlo.
+
+#HW language sp
+[STRT=143,2][TAIL=LORF][OFFT=0,150,0]Garnet
+─No... Lo pensaré mejor.
+
+#HW universal 173
+#HW language us
+[STRT=150,3][MPOS=90,130][QUIN]
+Vivi não é igual Kuja.
+Vivi divide comida.
+
+#HW language en
+[STRT=131,3][MPOS=90,130][QUIN]
+Vivi not like Kuja.
+Vivi shares food.
+
+#HW language jp
+[STRT=124,2][TAIL=LORF][OFFT=0,150,0]ガーネット
+「えーっと、そうですね[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=150,2][TAIL=LORF][OFFT=0,150,0]Garnet:
+Hm, wie wäre es dann mit[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=84,2][TAIL=LORF][OFFT=0,150,0]Grenat :
+Alors, disons[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=55,2][TAIL=LORF][OFFT=0,150,0]Garnet
+─Allora[SPED=2]...[SPED=-1]
+
+#HW language sp
+[STRT=93,2][TAIL=LORF][OFFT=0,150,0]Garnet
+─Dejadme ver...
+
+#HW universal 174
+#HW language us
+[STRT=255,3][MPOS=90,140][FLIM]“Garland jamais me deixaria tocá-la.
+Então eu a levei. E a quebrei em cinco,
+para que ninguém a usasse contra mim.”
+
+#HW language en
+[STRT=243,3][MPOS=90,140][FLIM]“Garland would never let me touch it.
+So I took it. And broke it into five,
+so no one could use it against me.”
+
+#HW language jp
+[STRT=140,3][WDTH=0,83,18,-1][ZDNE]
+「よし、上等だぜ[DGGR]!
+あとはそのしゃべり方だな[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=186,4][WDTH=0,140,18,-1][ZDNE]:
+Ein absolut edler Name, [DGGR]!
+Jetzt müssen wir nur noch etwas
+mit deiner Sprechweise machen[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=198,3][ZDNE] :
+Impeccable, [DGGR] !
+Ensuite, il y a ta façon de parler[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=130,4][WDTH=0,72,18,-1][ZDNE]
+─Brava [DGGR]! Ma
+ora dovresti cambiare
+anche modo di parlare.
+
+#HW language sp
+[STRT=143,4][WDTH=0,76,18,-1][ZDNE]
+─¡Muy bien, [DGGR]!
+Ahora tienes que cambiar
+tu manera de hablar...
+
+#HW universal 175
+#HW language us
+[STRT=243,3][MPOS=90,140][FLIM]“Gelo, chuva, areia, montanha e raiz.
+Se um dia eu precisar de mais tempo,
+saberei onde procurar.”   K.
+
+#HW language en
+[STRT=237,3][MPOS=90,140][FLIM]“Ice, rain, sand, mountain and root.
+If someday I need more time,
+I will know where to look.”   K.
+
+#HW language jp
+[STRT=156,3][ZDNE]
+「オレみたいにさ、
+くだけた感じになれば文句なしだ
+
+#HW language de
+[STRT=230,4][ZDNE]:
+Versuch doch mal einfach, so frei von
+der Leber weg wie ich zu plaudern, nicht
+immer so vornehm und hochgestochen.
+
+#HW language fr
+[STRT=205,3][ZDNE] :
+Il faudrait que tu parles d’une façon
+plus naturelle, un peu comme moi.
+
+#HW language it
+[STRT=144,3][ZDNE]
+─Ce la fai a parlare
+come me, molto alla mano?
+
+#HW language sp
+[STRT=118,4][ZDNE]
+─Trata de hablar
+como nosotros, como
+la gente común.
+
+#HW universal 176
+#HW language us
+[STRT=224,3][MPOS=90,130][EIKO]
+Guarda essa página, Vivi.
+Aposto que ele deixou mais por aí.
+
+#HW language en
+[STRT=224,3][MPOS=90,130][EIKO]
+Keep that page, Vivi.
+I bet he left more of them around.
+
+#HW language jp
+[STRT=98,2][TAIL=LORF][OFFT=0,150,0][DGGR]
+「ええ、やってみます
+
+#HW language de
+[STRT=129,3][TAIL=LORF][OFFT=0,150,0][DGGR]:
+Ääh, gut. Ich werde mir
+redlich Mühe geben.
+
+#HW language fr
+[STRT=190,2][TAIL=LORF][OFFT=0,150,0][DGGR] :
+Très bien, je ferai de mon mieux !
+
+#HW language it
+[STRT=134,3][TAIL=LORF][OFFT=0,150,0][DGGR]
+─Sarà un po’ difficile,
+ma cercherò di imitarvi.
+
+#HW language sp
+[STRT=83,3][TAIL=LORF][OFFT=0,150,0][DGGR]
+─Lo intentaré,
+os lo prometo.
+
+#HW universal 177
+#HW language us
+[STRT=293,3][MPOS=90,140][FLIM]Aqui termina o Ato 1 de O Fio da Névoa.
+O caminho para fora da caverna abre no Ato 2.
+Salve com o moogle da caverna.
+
+#HW language en
+[STRT=280,3][MPOS=90,140][FLIM]This is the end of Act 1 of O Fio da Névoa.
+The way out of the cavern opens in Act 2.
+Save with the cavern moogle.
+
+#HW language jp
+[STRT=67,3][WDTH=0,0,16,-1][ZDNE]
+「違う違う[SPED=2]……[SPED=-1]
+そこは[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=172,3][ZDNE]:
+Nein, nein[SPED=2]...[SPED=-1] In einem Fall wie
+diesem sagst du zum Beispiel[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=72,3][WDTH=0,8,16,-1][ZDNE] :
+Non, non[SPED=2]...[SPED=-1]
+Il faut dire[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=160,3][ZDNE]
+─Ecco! Per esempio, in
+questo caso dovresti dire[SPED=2]...[SPED=-1]
+
+#HW language sp
+[STRT=80,3][ZDNE]
+─¡No, no...!
+Debes decir...
+
+#HW universal 178
+#HW language us
+[STRT=117,2][WDTH=0,117,17,-1][ZDNE]
+(What would [VIVI] say[SPED=2]...[SPED=-1]?)
+
+#HW language en
+[STRT=117,2][WDTH=0,117,17,-1][ZDNE]
+(What would [VIVI] say[SPED=2]...[SPED=-1]?)
+
+#HW language jp
+[STRT=125,2][WDTH=0,125,17,-1][ZDNE]
+([VIVI]なら何て言うかな[SPED=2]……[SPED=-1]?)
+
+#HW language de
+[STRT=121,3][WDTH=0,92,17,-1][ZDNE]:
+(Hmm, was würdest du
+wohl sagen, [VIVI][SPED=2]...[SPED=-1]?)
+
+#HW language fr
+[STRT=93,3][WDTH=0,93,17,-1][ZDNE] :
+([VIVI], qu’est-ce que
+t’aurais dit[SPED=2]...[SPED=-1]?)
+
+#HW language it
+[STRT=119,2][WDTH=0,119,17,-1][ZDNE]
+(Che cosa direbbe [VIVI]?)
+
+#HW language sp
+[STRT=98,2][WDTH=0,98,17,-1][ZDNE]
+(¿Cómo diría [VIVI]...?)
+
+#HW universal 179
+#HW language us
+[STRT=6,1][TAIL=UPRF][NFOC][CENT=6]?[TIME=-1]
+
+#HW language en
+[STRT=6,1][TAIL=UPRF][NFOC][CENT=6]?[TIME=-1]
+
+#HW language jp
+[STRT=40,1][TAIL=UPRF][NFOC] ?? [TIME=-1]
+
+#HW language de
+[STRT=12,1][TAIL=UPRF][NFOC][CENT=12]??[TIME=-1]
+
+#HW language fr
+[STRT=12,1][TAIL=UPRF][NFOC][CENT=12]??[TIME=-1]
+
+#HW language it
+[STRT=20,1][TAIL=UPRF][NFOC][CENT=20] ?? [TIME=-1]
+
+#HW language sp
+[STRT=28,1][TAIL=UPRF][NFOC]  ¿?  [TIME=-1]
+
+#HW universal 180
+#HW language us
+[STRT=67,3][WDTH=0,0,16,-1][ZDNE]
+“Just say[SPED=2]...[SPED=-1]
+ ‘Alrighty.’”
+
+#HW language en
+[STRT=67,3][WDTH=0,0,16,-1][ZDNE]
+“Just say[SPED=2]...[SPED=-1]
+ ‘Alrighty’.”
+
+#HW language jp
+[STRT=116,2][ZDNE]
+「『うん、がんばる』だな
+
+#HW language de
+[STRT=155,2][ZDNE]:
+„OK. Werde es versuchen!”
+
+#HW language fr
+[STRT=146,2][ZDNE] :
+”Hum ! Je vais essayer !”
+
+#HW language it
+[STRT=100,2][ZDNE]
+─“Ok! Ci provo!”
+
+#HW language sp
+[STRT=117,3][ZDNE]
+─Debes decir “Vale,
+haré lo que pueda”.
+
+#HW universal 181
+#HW language us
+[STRT=77,2][TAIL=LORF][OFFT=0,150,0][DGGR]
+“A-Alrighty!”
+
+#HW language en
+[STRT=77,2][TAIL=LORF][OFFT=0,150,0][DGGR]
+“A-Alrighty!”
+
+#HW language jp
+[STRT=120,2][TAIL=LORF][OFFT=0,150,0][DGGR]
+「[SPED=2]……[SPED=-1]う、うん、がんばる!
+
+#HW language de
+[STRT=167,2][TAIL=LORF][OFFT=0,150,0][DGGR]:
+[SPED=2]...[SPED=-1]O-OK. Werde es versuchen!
+
+#HW language fr
+[STRT=167,2][TAIL=LORF][OFFT=0,150,0][DGGR] :
+Euh[SPED=2]...[SPED=-1] Hum ! Je vais essayer !
+
+#HW language it
+[STRT=102,2][TAIL=LORF][OFFT=0,150,0][DGGR]
+─[SPED=2]...[SPED=-1] Ok! Ci provo!
+
+#HW language sp
+[STRT=170,2][TAIL=LORF][OFFT=0,150,0][DGGR]
+─... ¡Vale, haré lo que pueda!
+
+#HW universal 182
+#HW language us
+[STRT=180,2][TAIL=UPRF][ZDNE]
+“You’re getting the hang of it!”
+
+#HW language en
+[STRT=180,2][TAIL=UPRF][ZDNE]
+“You’re getting the hang of it!”
+
+#HW language jp
+[STRT=84,2][TAIL=UPRF][WDTH=0,84,18,-1][ZDNE]
+「その調子だぜ、[DGGR]!
+
+#HW language de
+[STRT=65,2][TAIL=UPRF][WDTH=0,4,16,-1,0,65,18,-1][ZDNE]:
+Das isses, [DGGR]!
+
+#HW language fr
+[STRT=123,2][TAIL=UPRF][WDTH=0,123,18,-1][ZDNE] :
+[DGGR] ?! C’est impeccable !
+
+#HW language it
+[STRT=82,2][TAIL=UPRF][ZDNE]
+─Brava, così!
+
+#HW language sp
+[STRT=62,2][TAIL=UPRF][WDTH=0,0,16,-1,0,62,18,-1][ZDNE]
+─¡Bravo, [DGGR]!
+
+#HW universal 183
+#HW language us
+[STRT=61,3][TAIL=UPRF][WDTH=0,0,16,-1][ZDNE]
+“Well[SPED=2]...[SPED=-1]
+ Let’s go.”
+
+#HW language en
+[STRT=61,3][TAIL=UPRF][WDTH=0,0,16,-1][ZDNE]
+“Well[SPED=2]...[SPED=-1]
+ Let’s go.”
+
+#HW language jp
+[STRT=83,3][TAIL=UPRF][ZDNE]
+「[SPED=2]……[SPED=-1]ってことで、
+そろそろ行くか!
+
+#HW language de
+[STRT=217,3][TAIL=UPRF][ZDNE]:
+[SPED=2]...[SPED=-1]Gut. Nachdem jetzt alles geklärt ist,
+wollen wir dann so langsam mal?
+
+#HW language fr
+[STRT=57,3][TAIL=UPRF][WDTH=0,8,16,-1][ZDNE] :
+Bon ben[SPED=2]...[SPED=-1]
+On y va ?!
+
+#HW language it
+[STRT=100,2][TAIL=UPRF][ZDNE]
+─Allora, andiamo!
+
+#HW language sp
+[STRT=129,2][TAIL=UPRF][ZDNE]
+─Y ahora, ¡en marcha!
+
+#HW universal 184
+#HW language us
+[STRT=125,2][ZDNE]
+“Huh?  What’s this[SPED=2]...[SPED=-1]?”
+
+#HW language en
+[STRT=125,2][ZDNE]
+“Huh?  What’s this[SPED=2]...[SPED=-1]?”
+
+#HW language jp
+[STRT=98,2][ZDNE]
+「ん? これは[SPED=2]……[SPED=-1]?
+
+#HW language de
+[STRT=127,2][ZDNE]:
+He? Was ist das nur[SPED=2]...[SPED=-1]?
+
+#HW language fr
+[STRT=47,2][WDTH=0,8,16,-1][ZDNE] :
+Tiens[SPED=2]...[SPED=-1]?
+
+#HW language it
+[STRT=97,2][ZDNE]
+─Ma che c’è qui?
+
+#HW language sp
+[STRT=89,2][ZDNE]
+─¿Mm? ¿Y esto?
+
+#HW universal 185
+#HW language us
+[STRT=136,2][ZDNE]
+“What a strange wall[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=136,2][ZDNE]
+“What a strange wall[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=138,2][ZDNE]
+「この壁、何か怪しいなぁ[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=130,3][ZDNE]:
+Irgendwas stimmt doch
+mit dieser Wand nicht[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=88,2][ZDNE] :
+C’est bizarre[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=163,3][ZDNE]
+─Questa parete di
+ghiaccio nasconde qualcosa!
+
+#HW language sp
+[STRT=102,3][ZDNE]
+─Esta pared es
+muy sospechosa...
+
+#HW universal 186
+#HW language us
+[STRT=224,2][ZDNE]
+“There’s gotta be something behind it.”
+
+#HW language en
+[STRT=224,2][ZDNE]
+“There’s gotta be something behind it.”
+
+#HW language jp
+[STRT=139,2][ZDNE]
+「何かありそうなんだけど[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=205,2][ZDNE]:
+Mir scheint, als wäre dahinter was[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=246,2][ZDNE] :
+On dirait qu’il y a quelque chose derrière[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=108,3][ZDNE]
+─Come faccio a
+scoprire cosa c’è?
+
+#HW language sp
+[STRT=99,3][ZDNE]
+─Parece que hay
+algo oculto...
+
+#HW universal 187
+#HW language us
+[STRT=48,2][WDTH=0,0,16,-1,0,48,17,-1][ZDNE]
+“Hey, [VIVI]!”
+
+#HW language en
+[STRT=48,2][WDTH=0,0,16,-1,0,48,17,-1][ZDNE]
+“Hey, [VIVI]!”
+
+#HW language jp
+[STRT=42,2][WDTH=0,0,16,-1,0,42,17,-1][ZDNE]
+「おい、[VIVI]!
+
+#HW language de
+[STRT=34,2][WDTH=0,4,16,-1,0,34,17,-1][ZDNE]:
+Hey, [VIVI]!
+
+#HW language fr
+[STRT=9,2][WDTH=0,8,16,-1,0,9,17,-1][ZDNE] :
+[VIVI] !
+
+#HW language it
+[STRT=93,3][WDTH=0,38,17,-1][ZDNE]
+─Ehi, [VIVI],
+vieni un po’ qua!
+
+#HW language sp
+[STRT=49,2][WDTH=0,0,16,-1,0,49,17,-1][ZDNE]
+─¡Oye, [VIVI]!
+
+#HW universal 188
+#HW language us
+[STRT=54,2][WDTH=0,0,17,-1][VIVI]
+“Y-Yes?”
+
+#HW language en
+[STRT=54,2][WDTH=0,0,17,-1][VIVI]
+“Y-Yes?”
+
+#HW language jp
+[STRT=89,2][VIVI]
+「えっ? な、何?
+
+#HW language de
+[STRT=135,2][VIVI]:
+J-ja? Was gibt es denn?
+
+#HW language fr
+[STRT=116,2][VIVI] :
+Qu’est-ce qu’il y a ?
+
+#HW language it
+[STRT=70,2][WDTH=0,0,17,-1][VIVI]
+─P-Perché?
+
+#HW language sp
+[STRT=72,2][WDTH=0,72,16,-1][VIVI]
+─Di... dime, [ZDNE].
+
+#HW universal 189
+#HW language us
+[STRT=138,3][ZDNE]
+“Can you break this wall
+ down with your magic?”
+
+#HW language en
+[STRT=138,3][ZDNE]
+“Can you break this wall
+ down with your magic?”
+
+#HW language jp
+[STRT=141,3][ZDNE]
+「おまえの魔法を
+この壁にぶっ放してみてくれよ
+
+#HW language de
+[STRT=169,4][ZDNE]:
+Meinst du, du könntest mal ein
+bißchen deine Magie auf diese
+Wand hier loslassen?
+
+#HW language fr
+[STRT=135,3][ZDNE] :
+Tu peux faire fondre
+ce truc avec ta magie ?
+
+#HW language it
+[STRT=184,3][ZDNE]
+─Per favore, prova ad usare la
+tua magia contro questa parete.
+
+#HW language sp
+[STRT=132,3][ZDNE]
+─Dale a esta pared
+con tu magia, ¿quieres?
+
+#HW universal 190
+#HW language us
+[STRT=70,1][WDTH=0,70,17,-1][VIVI]“Hiiiy-YAH!”
+
+#HW language en
+[STRT=70,1][WDTH=0,70,17,-1][VIVI]“Hiiiy-YAH!”
+
+#HW language jp
+[STRT=43,2][WDTH=0,0,17,-1][VIVI]
+「えいっ!
+
+#HW language de
+[STRT=34,2][WDTH=0,0,17,-1][VIVI]
+Eeiiih!
+
+#HW language fr
+[STRT=25,2][WDTH=0,8,17,-1][VIVI] :
+Oui !
+
+#HW language it
+[STRT=96,2][VIVI]
+─Eh? V-Va bene.
+
+#HW language sp
+[STRT=34,2][WDTH=0,0,17,-1][VIVI]
+─¡Ya!
+
+#HW universal 191
+#HW language us
+[STRT=33,1]Whoa!
+
+#HW language en
+[STRT=33,1]Whoa!
+
+#HW language jp
+[STRT=52,1] うおっ! 
+
+#HW language de
+[STRT=32,1]Boah!
+
+#HW language fr
+[STRT=37,1]Waoh !
+
+#HW language it
+[STRT=40,1] Uhao! 
+
+#HW language sp
+[STRT=30,1]¡Uau!
+
+#HW universal 192
+#HW language us
+[STRT=59,3][WDTH=0,0,16,-1][ZDNE]
+“I knew it!
+ See?”
+
+#HW language en
+[STRT=59,3][WDTH=0,0,16,-1][ZDNE]
+“I knew it!
+ See?”
+
+#HW language jp
+[STRT=131,3][ZDNE]
+「やっぱりな!
+絶対に何かあると思ったぜ!
+
+#HW language de
+[STRT=155,3][ZDNE]:
+War mir doch so! Ich wußte
+doch, daß dahinter was ist!
+
+#HW language fr
+[STRT=122,3][ZDNE] :
+Je savais bien qu’il y
+avait quelque chose !
+
+#HW language it
+[STRT=126,3][ZDNE]
+─Lo sapevo che
+nascondeva qualcosa!
+
+#HW language sp
+[STRT=108,3][ZDNE]
+─¡Sabía que había
+gato encerrado!
+
+#HW universal 193
+#HW language us
+[STRT=223,2][ZDNE]
+“There might be other walls like this[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=223,2][ZDNE]
+“There might be other walls like this[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=173,2][ZDNE]
+「この他にもあるかもしれないな[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=156,3][ZDNE]:
+Vielleicht gibt’s hier ja
+noch mehr solcher Stellen[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=244,2][ZDNE] :
+Il y a peut-être d’autres trucs comme ça[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=114,3][ZDNE]
+─Forse ce ne sono
+altri oltre a questo!
+
+#HW language sp
+[STRT=108,2][ZDNE]
+─Quizá haya más...
+
+#HW universal 194
+#HW language us
+[STRT=133,2][WDTH=0,133,17,-1][ZDNE]
+“I’m counting on you, [VIVI]!”
+
+#HW language en
+[STRT=133,2][WDTH=0,133,17,-1][ZDNE]
+“I’m counting on you, [VIVI]!”
+
+#HW language jp
+[STRT=116,2][WDTH=0,116,17,-1][ZDNE]
+「[VIVI]、その時はまた頼むぜ!
+
+#HW language de
+[STRT=159,3][WDTH=0,126,17,-1][ZDNE]:
+[VIVI], ich verlaß’ mich dann
+wieder auf dich, in Ordnung?
+
+#HW language fr
+[STRT=120,3][WDTH=0,120,17,-1][ZDNE] :
+Je compte sur toi
+pour t’en occuper, [VIVI] !
+
+#HW language it
+[STRT=91,3][WDTH=0,70,17,-1][ZDNE]
+─Se li troviamo,
+pensaci tu, [VIVI].
+
+#HW language sp
+[STRT=105,2][WDTH=0,105,17,-1][ZDNE]
+─¡Ya te avisaré, [VIVI]!
+
+#HW universal 195
+#HW language us
+[STRT=197,3][ZDNE]
+“I have to go down to get to
+ the treasure chest down there[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=197,3][ZDNE]
+“I have to go down to get to
+ the treasure chest down there[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=151,3][ZDNE]
+「下の宝箱を調べるには、
+下りないとダメなんだけどな[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=186,4][ZDNE]:
+Wenn wir an die Schatzkiste da
+unten ran wollen, müssen wir wohl
+irgendwo einen Abstieg suchen[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=181,3][ZDNE] :
+Pour fouiller le coffre d’en bas,
+il faut que je descende[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=163,4][ZDNE]
+─Per scoprire cosa c’è in
+quel forziere laggiù, bisogna
+scendere per forza[SPED=2]...[SPED=-1]
+
+#HW language sp
+[STRT=140,3][ZDNE]
+─Para mirar aquel cofre
+habría que bajar...
+
+#HW universal 196
+#HW language us
+[STRT=159,2][ZDNE]
+“It’s too high to jump off[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=159,2][ZDNE]
+“It’s too high to jump off[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=176,2][ZDNE]
+「飛び降りるにはちょっと危ないし[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=164,3][ZDNE]:
+Zum Runterspringen vielleicht
+einen Tick zu rutschig[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=186,2][ZDNE] :
+Sauter ? C’est trop dangereux[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=83,3][ZDNE]
+─Ma scendere
+è pericoloso...
+
+#HW language sp
+[STRT=97,3][ZDNE]
+─Saltar sería un
+poco peligroso...
+
+#HW universal 197
+#HW language us
+[STRT=181,2][ZDNE]
+“Can you try your magic here?”
+
+#HW language en
+[STRT=181,2][ZDNE]
+“Can you try your magic here?”
+
+#HW language jp
+[STRT=130,3][ZDNE]
+「おまえの魔法を
+ここにぶっ放してみてくれよ
+
+#HW language de
+[STRT=169,4][ZDNE]:
+Meinst du, du könntest mal ein
+bißchen deine Magie auf diese
+Wand hier loslassen?
+
+#HW language fr
+[STRT=150,2][ZDNE] :
+Démolis ça avec ta magie !
+
+#HW language it
+[STRT=193,3][ZDNE]
+─Prova ad usare la tua magia
+contro questa parete di ghiaccio!
+
+#HW language sp
+[STRT=170,2][ZDNE]
+─¿Puedes usar tu magia aquí?
+
+#HW universal 198
+#HW language us
+[STRT=110,2][ZDNE]
+“Yeah!  You rock!”
+
+#HW language en
+[STRT=110,2][ZDNE]
+“Yeah!  You rock!”
+
+#HW language jp
+[STRT=108,2][ZDNE]
+「さすが黒魔道士だぜ!
+
+#HW language de
+[STRT=124,3][ZDNE]:
+Unverkennbar ein
+Schwarzmagier, hehe!
+
+#HW language fr
+[STRT=132,2][ZDNE] :
+Ca c’est un Mage Noir !
+
+#HW language it
+[STRT=124,3][ZDNE]
+─Sei proprio un
+bravo maghetto nero!
+
+#HW language sp
+[STRT=138,3][ZDNE]
+─¡Qué bien que haya un
+mago negro en el grupo!
+
+#HW universal 199
+#HW language us
+[STRT=59,2][WDTH=0,0,17,-1][VIVI]
+“S-Sure!”
+
+#HW language en
+[STRT=59,2][WDTH=0,0,17,-1][VIVI]
+“S-Sure!”
+
+#HW language jp
+[STRT=51,2][WDTH=0,0,17,-1][VIVI]
+「う、うん!
+
+#HW language de
+[STRT=33,2][WDTH=0,4,17,-1][VIVI]:
+O-OK!
+
+#HW language fr
+[STRT=29,2][WDTH=0,8,17,-1][VIVI] :
+Hum !
+
+#HW language it
+[STRT=74,2][VIVI]
+─Va b-bene!
+
+#HW language sp
+[STRT=86,2][VIVI]
+─S... sí, claro.
+
+#HW universal 200
+#HW language us
+[STRT=137,3][WDTH=0,132,17,-1][ZDNE]
+“[VIVI], do you think you can
+ get him out of the ice?”
+
+#HW language en
+[STRT=137,3][WDTH=0,132,17,-1][ZDNE]
+“[VIVI], do you think you can
+ get him out of the ice?”
+
+#HW language jp
+[STRT=129,3][WDTH=0,129,17,-1][ZDNE]
+「[VIVI]、こいつが助かるように、
+手加減して魔法撃てるか?
+
+#HW language de
+[STRT=180,4][WDTH=0,180,17,-1][ZDNE]:
+[VIVI], wie wär’s, wenn du den Kleinen
+da befreist? Aber verseng ihm
+nicht gleich den ganzen Pelz!
+
+#HW language fr
+[STRT=119,3][WDTH=0,101,17,-1][ZDNE] :
+[VIVI], tu peux le sortir
+de là sans l’abîmer ?
+
+#HW language it
+[STRT=181,3][WDTH=0,128,17,-1][ZDNE]
+─[VIVI], credi di riuscire ad
+usare la tua magia per aiutarlo?
+
+#HW language sp
+[STRT=193,3][WDTH=0,137,17,-1][ZDNE]
+─[VIVI], ¿puedes controlar tu
+magia para que este tío se salve?
+
+#HW universal 201
+#HW language us
+[STRT=75,2][VIVI]
+“I can try[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=75,2][VIVI]
+“I can try[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=77,2][VIVI]
+「た、たぶん[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=87,2][VIVI]:
+Vie-vielleicht[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=75,2][WDTH=0,8,17,-1][VIVI] :
+Je sais pas[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=69,2][WDTH=0,0,17,-1][VIVI]
+─F-Forse[SPED=2]...[SPED=-1]
+
+#HW language sp
+[STRT=103,2][VIVI]
+─C... creo que sí.
+
+#HW universal 202
+#HW language us
+[STRT=196,2][ZDNE]
+“I think the fire was too strong[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=196,2][ZDNE]
+“I think the fire was too strong[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=125,2][ZDNE]
+「[SPED=2]……[SPED=-1]ちょっと失敗、かな?
+
+#HW language de
+[STRT=235,2][ZDNE]:
+[SPED=2]...[SPED=-1]Wohl ein bißchen danebengehauen, was?
+
+#HW language fr
+[STRT=151,2][ZDNE] :
+Apparemment, c’est raté[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=98,2][ZDNE]
+─Niente da fare?
+
+#HW language sp
+[STRT=157,2][ZDNE]
+─No te ha salido muy bien...
+
+#HW universal 203
+#HW language us
+[STRT=136,3][WDTH=0,136,17,-1][ZDNE]
+“I’m counting on you to
+ save others like him, [VIVI]!”
+
+#HW language en
+[STRT=136,3][WDTH=0,136,17,-1][ZDNE]
+“I’m counting on you to
+ save others like him, [VIVI]!”
+
+#HW language jp
+[STRT=148,3][WDTH=0,89,17,-1][ZDNE]
+「まあ、またこんなのがあったら
+[VIVI]、その時は頼むぜ!
+
+#HW language de
+[STRT=173,4][WDTH=0,105,17,-1][ZDNE]:
+Gut. Wenn das nächste Mal
+wieder so was ist, dann verlaß
+ich mich auf dich, [VIVI]!
+
+#HW language fr
+[STRT=134,3][ZDNE] :
+Je compte sur toi
+pour la prochaine fois !
+
+#HW language it
+[STRT=119,3][WDTH=0,71,17,-1][ZDNE]
+─Se capita di nuovo,
+pensaci tu, [VIVI]!
+
+#HW language sp
+[STRT=160,3][ZDNE]
+─Bueno, te llamaré cuando
+necesite tu ayuda de nuevo.
+
+#HW universal 204
+#HW language us
+[STRT=117,2][ZDNE]
+“[SPED=2]...[SPED=-1]What am I doing?”
+
+#HW language en
+[STRT=117,2][ZDNE]
+“[SPED=2]...[SPED=-1]What am I doing?”
+
+#HW language jp
+[STRT=126,2][ZDNE]
+「[SPED=2]……[SPED=-1]オレ、何やってんだ?
+
+#HW language de
+[STRT=186,2][ZDNE]:
+[SPED=2]...[SPED=-1]Was, was tue ich da eigentlich?
+
+#HW language fr
+[STRT=122,2][ZDNE] :
+Qu’est-ce que j’ai[SPED=2]...[SPED=-1]?
+
+#HW language it
+[STRT=115,2][ZDNE]
+─Che cos’ho fatto?!
+
+#HW language sp
+[STRT=177,2][ZDNE]
+─¿Qué diablos estoy haciendo?
+
+#HW universal 205
+#HW language us
+[STRT=121,3][ZDNE]
+“They’re gonna die if
+ if I leave them[SPED=2]...[SPED=-1]”
+
+#HW language en
+[STRT=121,3][ZDNE]
+“They’re gonna die if
+ if I leave them[SPED=2]...[SPED=-1]”
+
+#HW language jp
+[STRT=118,3][ZDNE]
+「あいつらほっといたら、
+死んじまうじゃねえか[SPED=2]……[SPED=-1]
+
+#HW language de
+[STRT=194,3][ZDNE]:
+Wenn ich die anderen zurücklasse,
+sterben sie vielleicht noch[SPED=2]...[SPED=-1]
+
+#HW language fr
+[STRT=102,3][ZDNE] :
+Ils vont peut-être
+tous mourir[SPED=2]...[SPED=-1]
+
+#HW language it
+[STRT=123,3][ZDNE]
+─Se se la prendono
+con calma, moriranno!
+
+#HW language sp
+[STRT=103,3][ZDNE]
+─¡Mis compañeros
+están en peligro!
+
+#HW universal 206
+#HW language us
+[STRT=168,2]Dali Villager
+“Don’t go inside the cavern!”
+
+#HW language en
+[STRT=168,2]Dali Villager
+“Don’t go inside the cavern!”
+
+#HW language jp
+[STRT=188,2]ダリ村の若者
+「この先の洞窟に入るのならやめときな!
+
+#HW language de
+[STRT=190,3]Jugendlicher aus Dali:
+Wenn Ihr vorhabt, durch die
+Höhle zu gehen, dann vergeßt es!
+
+#HW language fr
+[STRT=202,2]Jeune villageois :
+Il faut pas aller dans cette grotte !
+
+#HW language it
+[STRT=184,3]Giovane del villaggio di Dali
+─Lascia perdere! È meglio non
+entrare nella grotta di ghiaccio.
+
+#HW language sp
+[STRT=124,3]Joven de Dali
+─Si piensas entrar en
+la caverna, olvídalo.
+
+#HW universal 207
+#HW language us
+[STRT=171,3]Dali Villager
+“The ice is melting inside.
+ It might come crashing down.”
+
+#HW language en
+[STRT=171,3]Dali Villager
+“The ice is melting inside.
+ It might come crashing down.”
+
+#HW language jp
+[STRT=178,3]ダリ村の若者
+「中の氷が溶けだしてきてて、
+いつ崩れてもおかしくない状態なんだ
+
+#HW language de
+[STRT=208,5]Jugendlicher aus Dali:
+Das Eis da drinnen hat begonnen
+zu schmelzen, und kein Mensch
+kann genau sagen, ob die Höhle nicht
+vielleicht gleich zusammenbricht!
+
+#HW language fr
+[STRT=177,3]Jeune villageois :
+La glace se fissure de partout,
+ça risque de s’écrouler !
+
+#HW language it
+[STRT=198,3]Giovane del villaggio di Dali
+─Il ghiaccio si è sciolto e da
+un momento all’altro crollerà tutto!
+
+#HW language sp
+[STRT=162,4]Joven de Dali
+─El hielo ha empezado a
+derretirse, y se derrumbará
+en cualquier momento.
+
+#HW universal 208
+#HW language us
+[STRT=144,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“The ice inside is melting!
+ It’s dangerous!”
+
+#HW language en
+[STRT=144,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“The ice inside is melting!
+ It’s dangerous!”
+
+#HW language jp
+[STRT=116,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+「氷溶けてきとるで!
+中入ったら危ないどワレ!
+
+#HW language de
+[STRT=205,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+Das Eis da drinnen ist am Schmelzen!
+Ihr geht drauf, wenn ihr reingeht!
+
+#HW language fr
+[STRT=194,3][WDTH=0,8,6,0,-1][TEXT=0,0] :
+C’est dangereux d’entrer là !
+La glace est fissurée de partout !
+
+#HW language it
+[STRT=154,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─È pericoloso entrare, il
+ghiaccio si sta sciogliendo!
+
+#HW language sp
+[STRT=150,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─¡Se está derritiendo! ¡Si
+entras, serás aplastado!
+
+#HW universal 209
+#HW language us
+[STRT=98,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“I’m telling you,
+ don’t go inside.”
+
+#HW language en
+[STRT=98,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+“I’m telling you,
+ don’t go inside.”
+
+#HW language jp
+[STRT=109,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+「悪いこと言わんさけ、
+やめたほうがエエど
+
+#HW language de
+[STRT=172,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+Ich mein’s ja bloß gut mit euch,
+bleibt weg von der Höhle!
+
+#HW language fr
+[STRT=152,3][WDTH=0,8,6,0,-1][TEXT=0,0] :
+Je pense que vous devriez
+pas aller plus loin !
+
+#HW language it
+[STRT=117,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Dammi retta, è
+meglio lasciar stare!
+
+#HW language sp
+[STRT=140,3][WDTH=0,0,6,0,-1][TEXT=0,0]
+─Hazme caso... Detente,
+o te arrepentirás.
+
+#HW universal 210
+#HW language us
+[STRT=125,2][IMME][CENT=125]“Teach me, Mogster!”
+[CENT=49]Lesson 2
+
+#HW language en
+[STRT=125,2][IMME][CENT=125]“Teach me, Mogster!”
+[CENT=49]Lesson 2
+
+#HW language jp
+[STRT=129,2][IMME][CENT=129] おしえて! モグタロー!! 
+[CENT=62](2じかんめ)
+
+#HW language de
+[STRT=173,2][IMME][CENT=147]Mogmeier! Erleuchte uns!!
+[CENT=173](Die zweite Unterrichtsstunde)
+
+#HW language fr
+[STRT=128,2][IMME][CENT=128]Mogoo, dis-nous tout !
+[CENT=64](2e classe)
+
+#HW language it
+[STRT=114,2][IMME][CENT=114]Illuminaci, Mogutarò!
+[CENT=95](Secondo tempo)
+
+#HW language sp
+[STRT=144,2][IMME][CENT=144]  ¡Explícame, Mogutaro!  
+[CENT=117]  (Segunda lección)

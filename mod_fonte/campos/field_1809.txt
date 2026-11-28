@@ -1,0 +1,442 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 1809 // A. Castle/Guest Room
+#HW newentry 0
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 65535
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 65535
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    if ( General_FieldEntrance == 504 ) {
+        // O FIO DA NEVOA
+        DisableMove(  )
+        DisableMenu(  )
+        InitObject( 6, 0 ) // Varmont
+        RunSoundCode( 0, 30 ) // Play Music
+        while ( SyncSounds != 0 ) {
+            Wait( 1 )
+        }
+        set Field_MusicVolume = 125
+        RunSoundCode1( 16897, 30, Field_MusicVolume ) // Music Volume
+        set VAR_GlobBool_167 = 0
+        Wait( 2 )
+        if ( VAR_GlobUInt8_17 == 255 ) {
+            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+        }
+        CalculateScreenPosition( 250 ) // Player Character
+        FadeFilter( 7, 24, VAR_GlobUInt8_17, 0, 0, 0 )
+        return
+    }
+    SetControlDirection( 0, 0 )
+    InitCode( 1, 0 ) // Code1
+    InitObject( 5, 0 ) // Zidane
+    switchex 3 ( General_FieldEntrance ) {
+    case 314 ; 302:
+        InitRegion( 2, 0 ) // Region2
+        InitRegion( 3, 0 ) // Region3
+        ShowTile( 4, 0 )
+        EnablePath( 3, 1 )
+        ShowTile( 0, 1 )
+        EnablePath( 2, 0 )
+        ShowTile( 6, 1 )
+        ShowTile( 12, 0 )
+        EnablePath( 4, 1 )
+        EnablePath( 5, 1 )
+        ShowTile( 11, 0 )
+        break
+    case 303:
+        InitRegion( 4, 0 ) // Region4
+        ShowTile( 4, 1 )
+        EnablePath( 3, 0 )
+        ShowTile( 0, 0 )
+        EnablePath( 2, 1 )
+        ShowTile( 6, 0 )
+        ShowTile( 12, 1 )
+        EnablePath( 4, 0 )
+        EnablePath( 5, 0 )
+        ShowTile( 11, 0 )
+        break
+    }
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 56 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 56 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    return
+
+
+#HW newfunction 1
+Function Main_Loop
+    if ( General_FieldEntrance == 504 ) {
+        Wait( 30 )
+        RunScriptAsync( 2, 6, 20 )
+        Wait( 60 )
+        Wait( 20 )
+        WindowSyncEx( 6, 0, 128, 143 ) // Varmont: Gelo, chuva, areia, montanha e raiz
+        Wait( 15 )
+        WindowSyncEx( 6, 0, 128, 144 ) // Varmont: Kuja escondeu bem os seus brinquedos
+        Wait( 15 )
+        WindowSyncEx( 6, 0, 128, 189 ) // Varmont: um exercito que nunca para
+        Wait( 30 )
+        WindowSync( 0, 16, 190 ) // Do outro lado do castelo, o cristal no bolso do Vivi pulsa. (antes do escurecer: depois dele a janela ficava invisivel)
+        Wait( 20 )
+        if ( VAR_GlobUInt8_17 == 255 ) {
+            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+        }
+        CalculateScreenPosition( 250 ) // Player Character
+        FadeFilter( 6, 32, VAR_GlobUInt8_17, 255, 255, 255 )
+        Wait( 40 )
+        set VAR_GlobBool_167 = 1
+        RunSoundCode( 265, 65535 ) // Stop Current Music
+        set General_FieldEntrance = 505
+        if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+            set Field_AmbientSoundState1 = 3
+        }
+        if ( Field_AmbientSoundState2 < 9 ) {
+            set Field_AmbientSoundState2 = 3
+        }
+        Field( 1819 ) // A. Castle/Port
+    }
+    return
+
+
+#HW newentry 1
+#HW locals
+allocate 2
+#HW endlocals
+
+#HW newfunction 0
+Function Code1_Init
+    return
+
+
+#HW newfunction 1
+Function Code1_Loop
+    set VAR_LocUInt8_1 = ( VAR_LocUInt8_1 + 1 )
+    set VAR_LocUInt8_0 = ( ( Sin(( VAR_LocUInt8_1 << 2 )) / 240 ) + 180 )
+    SetTileColor( 7, VAR_LocUInt8_0, VAR_LocUInt8_0, VAR_LocUInt8_0 )
+    SetTileColor( 8, VAR_LocUInt8_0, VAR_LocUInt8_0, VAR_LocUInt8_0 )
+    set VAR_LocUInt8_0 = ( ( Sin(( VAR_LocUInt8_1 << 2 )) / 384 ) + 180 )
+    SetTileColor( 9, VAR_LocUInt8_0, VAR_LocUInt8_0, VAR_LocUInt8_0 )
+    set VAR_LocUInt8_0 = ( ( Sin(( VAR_LocUInt8_1 << 2 )) / 240 ) + 224 )
+    SetTileColor( 10, VAR_LocUInt8_0, VAR_LocUInt8_0, VAR_LocUInt8_0 )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 2
+#HW newfunction 0
+Function Region2_Init
+    SetRegion( ( 3889, -2799 ), ( 3949, -3309 ), ( 1800, -3343 ), ( 1800, -2773 ) )
+    return
+
+
+#HW newfunction 2
+Function Region2_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 1807 ) // A. Castle/Hallway
+    set VAR_GlobInt16_21 = 1807
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+    }
+    set General_FieldEntrance = 312
+    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+        set Field_AmbientSoundState1 = 3
+    }
+    if ( Field_AmbientSoundState2 < 9 ) {
+        set Field_AmbientSoundState2 = 3
+    }
+    Field( 1807 ) // A. Castle/Hallway
+    return
+
+
+#HW newentry 3
+#HW newfunction 0
+Function Region3_Init
+    SetRegion( ( -4192, -2793 ), ( -4192, -3363 ), ( -1800, -3500 ), ( -1800, -2600 ) )
+    return
+
+
+#HW newfunction 2
+Function Region3_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 1810 ) // A. Castle/Kitchen
+    set VAR_GlobInt16_21 = 1810
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+    }
+    set General_FieldEntrance = 312
+    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+        set Field_AmbientSoundState1 = 3
+    }
+    if ( Field_AmbientSoundState2 < 9 ) {
+        set Field_AmbientSoundState2 = 3
+    }
+    Field( 1810 ) // A. Castle/Kitchen
+    return
+
+
+#HW newentry 4
+#HW newfunction 0
+Function Region4_Init
+    SetRegion( ( -4192, -2793 ), ( -4192, -3363 ), ( -1800, -3500 ), ( -1800, -2600 ) )
+    return
+
+
+#HW newfunction 2
+Function Region4_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 1807 ) // A. Castle/Hallway
+    set VAR_GlobInt16_21 = 1807
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+    }
+    set General_FieldEntrance = 313
+    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+        set Field_AmbientSoundState1 = 3
+    }
+    if ( Field_AmbientSoundState2 < 9 ) {
+        set Field_AmbientSoundState2 = 3
+    }
+    Field( 1807 ) // A. Castle/Hallway
+    return
+
+
+#HW newentry PC0
+#HW newfunction 0
+Function Zidane_Init
+    switchex 2 ( General_FieldEntrance ) {
+    case 314:
+        set VAR_GlobInt16_0 = 63891
+        set VAR_GlobInt16_4 = 62577
+        set VAR_GlobInt16_6 = 192
+        break
+    case 303:
+        set VAR_GlobInt16_0 = 63891
+        set VAR_GlobInt16_4 = 62577
+        set VAR_GlobInt16_6 = 192
+        break
+    default:
+        set VAR_GlobInt16_0 = 1625
+        set VAR_GlobInt16_4 = 62577
+        set VAR_GlobInt16_6 = 64
+        break
+    }
+    SetModel( 98, 93 ) // Zidane
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 200 ) // Idle
+    SetWalkAnimation( 25 ) // Walk
+    SetRunAnimation( 38 ) // Run
+    SetLeftAnimation( 40 ) // Turn_L
+    SetRightAnimation( 41 ) // Turn_R
+    SetInactiveAnimation( 54 ) // Break1_Strch
+    SetObjectLogicalSize( 20, 24, 40 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 97, 61 )
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 923 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 25, 4, 912 ) // Add Sound
+    RunModelCode( 17, 25, 4, 923 ) // Add Secondary Sound
+    RunModelCode( 18, 25, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 923 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 25, 13, 912 ) // Add Sound
+    RunModelCode( 17, 25, 13, 923 ) // Add Secondary Sound
+    RunModelCode( 18, 25, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 923 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 38, 0, 912 ) // Add Sound
+    RunModelCode( 17, 38, 0, 923 ) // Add Secondary Sound
+    RunModelCode( 18, 38, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 923 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 38, 8, 912 ) // Add Sound
+    RunModelCode( 17, 38, 8, 923 ) // Add Secondary Sound
+    RunModelCode( 18, 38, 8, 1 ) // Sound Random Pitch
+    DefinePlayerCharacter(  )
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 1
+Function Zidane_Loop
+    Wait( 1 )
+    loop
+
+
+#HW newentry 6
+#HW newfunction 0
+Function Varmont_Init
+    set VAR_GlobInt16_0 = 1625
+    set VAR_GlobInt16_4 = 62577
+    set VAR_GlobInt16_6 = 64
+    SetModel( 177, 100 ) // Varmont
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 10357 ) // Idle
+    SetWalkAnimation( 10352 ) // Walk
+    SetRunAnimation( 10348 ) // Run
+    SetLeftAnimation( 10355 ) // Turn_L
+    SetRightAnimation( 10351 ) // Turn_R
+    SetObjectLogicalSize( 26, 26, 37 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 80, 0 )
+    SetWalkSpeed( 20 )
+    DefinePlayerCharacter(  )
+    return
+
+
+#HW newfunction 20
+Function Varmont_20
+    InitWalk(  )
+    Walk( 900, -2959 )
+    return

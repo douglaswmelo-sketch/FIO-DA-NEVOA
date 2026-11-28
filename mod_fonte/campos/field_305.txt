@@ -1,0 +1,519 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 305 // Ice Cavern/Ice Path
+#HW newentry 0
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 868
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 872
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    SetControlDirection( -12, -14 )
+    RunSPSCode( 0, 130, 202, 0, 0 ) // Load Sps
+    RunSPSCode( 1, 130, 204, 0, 0 ) // Load Sps
+    RunSPSCode( 2, 130, 206, 0, 0 ) // Load Sps
+    RunSPSCode( 3, 130, 208, 0, 0 ) // Load Sps
+    RunSPSCode( 0, 135, -1016, 227, 7265 ) // Set Position
+    RunSPSCode( 0, 140, 0, 0, 0 ) // Set Rotation
+    RunSPSCode( 0, 145, 8692, 0, 0 ) // Set Scale
+    RunSPSCode( 0, 155, 255, 0, 0 ) // Set Fade
+    RunSPSCode( 0, 160, -22, 0, 0 ) // Set Frame Rate
+    RunSPSCode( 0, 170, 0, 0, 0 ) // Set Depth Offset
+    RunSPSCode( 0, 156, 3, 0, 0 ) // Set Shader
+    RunSPSCode( 1, 135, -56, -96, 2248 ) // Set Position
+    RunSPSCode( 1, 140, 0, 0, 0 ) // Set Rotation
+    RunSPSCode( 1, 145, 3456, 0, 0 ) // Set Scale
+    RunSPSCode( 1, 155, 255, 0, 0 ) // Set Fade
+    RunSPSCode( 1, 160, 12, 0, 0 ) // Set Frame Rate
+    RunSPSCode( 1, 170, 0, 0, 0 ) // Set Depth Offset
+    RunSPSCode( 1, 156, 1, 0, 0 ) // Set Shader
+    RunSPSCode( 2, 135, -284, -42, 3435 ) // Set Position
+    RunSPSCode( 2, 140, 0, 0, 0 ) // Set Rotation
+    RunSPSCode( 2, 145, 8596, 0, 0 ) // Set Scale
+    RunSPSCode( 2, 155, 255, 0, 0 ) // Set Fade
+    RunSPSCode( 2, 160, 16, 0, 0 ) // Set Frame Rate
+    RunSPSCode( 2, 170, -200, 0, 0 ) // Set Depth Offset
+    RunSPSCode( 2, 156, 3, 0, 0 ) // Set Shader
+    RunSPSCode( 3, 135, -154, 572, 2373 ) // Set Position
+    RunSPSCode( 3, 140, 0, 0, 0 ) // Set Rotation
+    RunSPSCode( 3, 145, 2096, 0, 0 ) // Set Scale
+    RunSPSCode( 3, 155, 255, 0, 0 ) // Set Fade
+    RunSPSCode( 3, 160, 22, 0, 0 ) // Set Frame Rate
+    RunSPSCode( 3, 170, 0, 0, 0 ) // Set Depth Offset
+    RunSPSCode( 3, 156, 3, 0, 0 ) // Set Shader
+    InitObject( 6, 0 ) // Zidane
+    InitCode( 1, 0 ) // Code1
+    InitRegion( 3, 0 ) // Region3
+    InitRegion( 4, 0 ) // Region4
+    InitRegion( 2, 0 ) // Region2
+    RunSoundCode( 0, 60 ) // Play Music ; Ice Cavern
+    while ( SyncSounds != 0 ) {
+        Wait( 1 )
+    }
+    set Field_MusicVolume = 125
+    RunSoundCode1( 16897, 60, Field_MusicVolume ) // Music Volume ; Ice Cavern
+    set VAR_GlobBool_167 = 0
+    if ( General_ScenarioCounter == 2510 ) {
+        InitRegion( 5, 0 ) // Region5
+    }
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    set VAR_GlobUInt8_24 = 15
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 53 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 53 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    if ( General_ScenarioCounter >= 2520 ) {
+        if ( Field_AmbientSoundState1 < 9 ) {
+            set Field_AmbientSoundState1 = 2
+        }
+        RunSoundCode3( 53376, 868, 0, -128, 125 ) // Play Sound Res ; [Unknown Audio]
+        RunSoundCode3( 54145, 868, 0, -128, 125 ) // Sound Res Volume Intpl ; [Unknown Audio]
+        if ( Field_AmbientSoundState2 < 9 ) {
+            set Field_AmbientSoundState2 = 2
+        }
+        RunSoundCode3( 53440, 872, 0, -128, 0 ) // Play Sound Res channel 2 ; [Unknown Audio]
+        RunSoundCode3( 54145, 872, 0, -128, 0 ) // Sound Res Volume Intpl ; [Unknown Audio]
+    } else {
+        if ( Field_AmbientSoundState1 < 9 ) {
+            set Field_AmbientSoundState1 = 2
+        }
+        RunSoundCode3( 53376, 868, 0, -128, 125 ) // Play Sound Res ; [Unknown Audio]
+        RunSoundCode3( 54145, 868, 0, -128, 125 ) // Sound Res Volume Intpl ; [Unknown Audio]
+        if ( Field_AmbientSoundState2 < 9 ) {
+            set Field_AmbientSoundState2 = 2
+        }
+        RunSoundCode3( 53440, 872, 0, -128, 62 ) // Play Sound Res channel 2 ; [Unknown Audio]
+        RunSoundCode3( 54145, 872, 0, -128, 62 ) // Sound Res Volume Intpl ; [Unknown Audio]
+    }
+    return
+
+
+#HW newfunction 1
+Function Main_Loop
+    if ( General_ScenarioCounter >= 2520 ) {
+        RunSPSCode( 0, 130, -1, 0, 0 ) // Load Sps
+        RunSPSCode( 1, 130, -1, 0, 0 ) // Load Sps
+        RunSPSCode( 2, 130, -1, 0, 0 ) // Load Sps
+        RunSPSCode( 3, 130, -1, 0, 0 ) // Load Sps
+    }
+    return
+
+
+#HW newentry 1
+#HW locals
+allocate 11
+#HW endlocals
+
+#HW newfunction 0
+Function Code1_Init
+    return
+
+
+#HW newfunction 1
+Function Code1_Loop
+    if ( ( ( ( GetEntryPosX(6) - VAR_LocInt16_7 ) ^ ( 2 + ( GetEntryPosY(6) - VAR_LocInt16_9 ) ) ) ^ 2 ) == 0 ) {
+        set VAR_LocUInt8_0++
+        if ( VAR_LocUInt8_0 > 5 ) {
+            if ( VAR_GlobUInt8_24 & 1 ) {
+                RunSPSCode( 9, 130, 386, 0, 0 ) // Load Sps
+                RunSPSCode( 9, 140, 0, 0, 0 ) // Set Rotation
+                RunSPSCode( 9, 145, 1500, 0, 0 ) // Set Scale
+                RunSPSCode( 9, 155, 255, 0, 0 ) // Set Fade
+                RunSPSCode( 9, 160, 16, 0, 0 ) // Set Frame Rate
+                RunSPSCode( 9, 170, 0, 0, 0 ) // Set Depth Offset
+                RunSPSCode( 9, 156, 3, 0, 0 ) // Set Shader
+                set VAR_LocInt16_1 = ( GetEntryPosX(6) - ( ( Sin(GetEntryAngle(6)) * 80 ) >> 12 ) )
+                set VAR_LocInt16_3 = ( GetEntryPosZ(6) - 250 )
+                set VAR_LocInt16_5 = ( GetEntryPosY(6) - ( ( Cos(GetEntryAngle(6)) * 80 ) >> 12 ) )
+                RunSPSCode( 9, 135, VAR_LocInt16_1, VAR_LocInt16_3, VAR_LocInt16_5 ) // Set Position
+                set VAR_LocUInt8_0 = 0
+                while ( VAR_LocUInt8_0 < 66 ) {
+                    set VAR_LocInt16_3 = ( VAR_LocInt16_3 - 4 )
+                    RunSPSCode( 9, 135, VAR_LocInt16_1, VAR_LocInt16_3, VAR_LocInt16_5 ) // Set Position
+                    set VAR_LocUInt8_0 = ( VAR_LocUInt8_0 + 1 )
+                    Wait( 1 )
+                }
+                RunSPSCode( 9, 130, -1, 0, 0 ) // Load Sps
+                Wait( 60 )
+            }
+        }
+    } else {
+        set VAR_LocUInt8_0 = 0
+    }
+    set VAR_LocInt16_7 = GetEntryPosX(6)
+    set VAR_LocInt16_9 = GetEntryPosY(6)
+    Wait( 1 )
+    loop
+
+
+#HW newentry 2
+#HW newfunction 0
+Function Region2_Init
+    SetRegion( ( 1720, -447 ), ( 1720, -807 ), ( 710, -827 ), ( 911, -536 ) )
+    return
+
+
+#HW newfunction 2
+Function Region2_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_162 = 1
+    if ( General_ScenarioCounter < 2520 ) {
+        RunSoundCode3( 54145, 872, 0, 24, 0 ) // Sound Res Volume Intpl ; [Unknown Audio]
+    }
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 304 ) // Ice Cavern/Ice Path
+    set VAR_GlobInt16_21 = 304
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+        if ( Field_AmbientSoundState1 < 9 ) {
+            set Field_AmbientSoundState1 = 3
+        }
+        RunSoundCode1( 20864, 868, 0 ) // Stop Sound Res ; [Unknown Audio]
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+        if ( Field_AmbientSoundState2 < 9 ) {
+            set Field_AmbientSoundState2 = 3
+        }
+        RunSoundCode1( 20864, 872, 0 ) // Stop Sound Res ; [Unknown Audio]
+    }
+    set General_FieldEntrance = 5
+    Field( 304 ) // Ice Cavern/Ice Path
+    return
+
+
+#HW newentry 3
+#HW newfunction 0
+Function Region3_Init
+    SetRegion( ( -2983, 2393 ), ( -2921, 3104 ), ( -2202, 3442 ), ( -2113, 2396 ) )
+    return
+
+
+#HW newfunction 2
+Function Region3_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_162 = 1
+    set VAR_GlobBool_163 = 1
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 306 ) // Ice Cavern/Cave
+    set VAR_GlobInt16_21 = 306
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+        if ( Field_AmbientSoundState1 < 9 ) {
+            set Field_AmbientSoundState1 = 3
+        }
+        RunSoundCode1( 20864, 868, 0 ) // Stop Sound Res ; [Unknown Audio]
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+        if ( Field_AmbientSoundState2 < 9 ) {
+            set Field_AmbientSoundState2 = 3
+        }
+        RunSoundCode1( 20864, 872, 0 ) // Stop Sound Res ; [Unknown Audio]
+    }
+    set General_FieldEntrance = 5
+    Field( 306 ) // Ice Cavern/Cave
+    return
+
+
+#HW newentry 4
+#HW newfunction 0
+Function Region4_Init
+    SetRegion( ( -1787, 4577 ), ( -1703, 4219 ), ( -511, 3537 ), ( -496, 3900 ) )
+    return
+
+
+#HW newfunction 2
+Function Region4_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_162 = 1
+    set VAR_GlobBool_163 = 1
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 307 ) // Ice Cavern/Ice Path
+    set VAR_GlobInt16_21 = 307
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+        if ( Field_AmbientSoundState1 < 9 ) {
+            set Field_AmbientSoundState1 = 3
+        }
+        RunSoundCode1( 20864, 868, 0 ) // Stop Sound Res ; [Unknown Audio]
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+        if ( Field_AmbientSoundState2 < 9 ) {
+            set Field_AmbientSoundState2 = 3
+        }
+        RunSoundCode1( 20864, 872, 0 ) // Stop Sound Res ; [Unknown Audio]
+    }
+    set General_FieldEntrance = 5
+    Field( 307 ) // Ice Cavern/Ice Path
+    return
+
+
+#HW newentry 5
+#HW newfunction 0
+Function Region5_Init
+    SetRegion( ( 747, -522 ), ( 544, -820 ), ( -76, -736 ), ( 148, -420 ) )
+    return
+
+
+#HW newfunction 2
+Function Region5_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    RunScriptSync( 2, 6, 11 ) // Zidane
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    return
+
+
+#HW newentry PC0
+#HW newfunction 0
+Function Zidane_Init
+    switch 4 ( General_FieldEntrance ) from 4 {
+    case +0:
+        set VAR_GlobInt16_0 = 518
+        set VAR_GlobInt16_4 = 64869
+        set VAR_GlobInt16_6 = 96
+        set VAR_GlobInt16_2 = 358
+        break
+    case +2:
+        set VAR_GlobInt16_0 = 63892
+        set VAR_GlobInt16_4 = 2319
+        set VAR_GlobInt16_6 = 228
+        set VAR_GlobInt16_2 = 65452
+        break
+    case +3:
+        set VAR_GlobInt16_0 = 65458
+        set VAR_GlobInt16_4 = 2943
+        set VAR_GlobInt16_6 = 0
+        set VAR_GlobInt16_2 = 65372
+        break
+    default:
+        set VAR_GlobInt16_0 = 518
+        set VAR_GlobInt16_4 = 64869
+        set VAR_GlobInt16_6 = 96
+        set VAR_GlobInt16_2 = 358
+    }
+    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetInactiveAnimation( 912 ) // Break1
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    RunSoundCode( 4616, 913 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 913 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 913 ) // Add Sound
+    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 913 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 913 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 13, 913 ) // Add Sound
+    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 913 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 913 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 913 ) // Add Sound
+    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 913 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 913 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 8, 913 ) // Add Sound
+    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch
+    DefinePlayerCharacter(  )
+    return
+
+
+#HW newfunction 1
+Function Zidane_Loop
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 11
+Function Zidane_11
+    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 204 ) // "Zidane “...What am I doing?”"
+    [es] WindowAsync( 0, 128, 203 ) // " ─¿Qué diablos estoy haciendo?"
+    RunAnimation( 148 ) // Idle
+    WaitAnimation(  )
+    SetStandAnimation( 148 ) // Idle
+    WaitWindow( 0 )
+    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 205 ) // "Zidane “They’re gonna die if  if I leave them...”"
+    [es] WindowAsync( 0, 128, 204 ) // " ─¡Mis compañeros están en peligro!"
+    while ( GetEntryAnimFrame(255) != 0 ) {
+        Wait( 1 )
+    }
+    RunAnimation( 148 ) // Idle
+    WaitAnimation(  )
+    RunAnimation( 7003 ) // Think_2_3
+    WaitAnimation(  )
+    SetStandAnimation( 148 ) // Idle
+    CloseWindow( 0 )
+    TurnTowardPosition( -187, -529 )
+    WaitTurn(  )
+    InitWalk(  )
+    Walk( -187, -529 )
+    InitWalk(  )
+    Walk( -298, -216 )
+    return

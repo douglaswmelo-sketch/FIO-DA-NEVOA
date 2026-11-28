@@ -1,0 +1,1637 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 2454 // Alexandria/Steeple
+#HW newentry 0
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 275
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 65535
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    SetControlDirection( -24, 0 )
+    InitCode( 1, 0 ) // Code1
+    InitCode( 2, 0 ) // Code2
+    SetDialogProgression( 0 )
+    set VAR_GlobInt16_30 = 25
+    if ( General_ScenarioCounter < 10100 ) {
+        set VAR_GlobInt16_30 = 24
+    }
+    if ( General_ScenarioCounter >= 10400 ) {
+        set VAR_GlobInt16_30 = 26
+    }
+    switch 3 ( VAR_GlobInt16_30 ) from 24 {
+    case +0:
+        set VAR_GlobUInt8_24 = 0
+        InitObject( 15, 0 ) // Zidane
+        InitObject( 3, 0 ) // YoungWomanB
+        InitObject( 4, 0 ) // Pluto_KnightA
+        InitObject( 5, 0 ) // Lindblum_WorkerB
+        InitObject( 7, 0 ) // GrandpaB
+        InitObject( 8, 0 ) // Alexandrian_BoyB
+        InitObject( 9, 0 ) // Cat_Brown
+        InitObject( 10, 0 ) // Grandma
+        InitCode( 11, 0 ) // Code11
+        InitCode( 12, 0 ) // Code12
+        InitRegion( 13, 0 ) // Region13
+        InitRegion( 14, 0 ) // Region14
+        break
+    case +2:
+        set VAR_GlobUInt8_24 = 0
+        InitObject( 15, 0 ) // Zidane
+        InitObject( 3, 0 ) // YoungWomanB
+        InitObject( 4, 0 ) // Pluto_KnightA
+        InitObject( 5, 0 ) // Lindblum_WorkerB
+        InitObject( 7, 0 ) // GrandpaB
+        InitObject( 8, 0 ) // Alexandrian_BoyB
+        InitObject( 9, 0 ) // Cat_Brown
+        InitObject( 10, 0 ) // Grandma
+        InitCode( 11, 0 ) // Code11
+        InitCode( 12, 0 ) // Code12
+        InitRegion( 13, 0 ) // Region13
+        InitRegion( 14, 0 ) // Region14
+        break
+    }
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 68 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 68 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    if ( Field_AmbientSoundState1 < 9 ) {
+        set Field_AmbientSoundState1 = 2
+    }
+    RunSoundCode3( 53376, 275, 0, -128, 125 ) // Play Sound Res ; [Unknown Audio]
+    RunSoundCode3( 54145, 275, 0, -128, 125 ) // Sound Res Volume Intpl ; [Unknown Audio]
+    return
+
+
+#HW newfunction 10
+Function Main_Reinit
+    set VAR_GlobBool_159 = 0
+    RunScriptAsync( 0, 250, 11 ) // Player Character
+    if ( VAR_GlobBool_155 == 1 ) {
+        ATE( 1 )
+    }
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 68 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 68 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    return
+
+
+#HW newentry 1
+#HW locals
+allocate 1
+#HW endlocals
+
+#HW newfunction 0
+Function Code1_Init
+    set VAR_LocUInt8_0 = 1
+    return
+
+
+#HW newfunction 1
+Function Code1_Loop
+    set VAR_LocUInt8_0 = ( ( GetRandom >> 2 ) + 1 )
+    while ( VAR_LocUInt8_0 > 0 ) {
+        SetTileAnimationFrame( 0, 0 )
+        Wait( 4 )
+        SetTileAnimationFrame( 0, 1 )
+        Wait( 4 )
+        SetTileAnimationFrame( 0, 2 )
+        Wait( 4 )
+        SetTileAnimationFrame( 0, 4 )
+        Wait( 4 )
+        SetTileAnimationFrame( 0, 5 )
+        Wait( 4 )
+        set VAR_LocUInt8_0 = ( VAR_LocUInt8_0 - 1 )
+    }
+    set VAR_LocUInt8_0 = ( ( GetRandom >> 2 ) + 1 )
+    while ( VAR_LocUInt8_0 > 0 ) {
+        SetTileAnimationFrame( 0, 0 )
+        Wait( 5 )
+        SetTileAnimationFrame( 0, 1 )
+        Wait( 5 )
+        SetTileAnimationFrame( 0, 3 )
+        Wait( 5 )
+        SetTileAnimationFrame( 0, 4 )
+        Wait( 5 )
+        SetTileAnimationFrame( 0, 5 )
+        Wait( 5 )
+        set VAR_LocUInt8_0 = ( VAR_LocUInt8_0 - 1 )
+    }
+    set VAR_LocUInt8_0 = ( ( GetRandom >> 2 ) + 1 )
+    while ( VAR_LocUInt8_0 > 0 ) {
+        SetTileAnimationFrame( 0, 0 )
+        Wait( 6 )
+        SetTileAnimationFrame( 0, 1 )
+        Wait( 6 )
+        SetTileAnimationFrame( 0, 2 )
+        Wait( 6 )
+        SetTileAnimationFrame( 0, 4 )
+        Wait( 6 )
+        SetTileAnimationFrame( 0, 5 )
+        Wait( 6 )
+        set VAR_LocUInt8_0 = ( VAR_LocUInt8_0 - 1 )
+    }
+    set VAR_LocUInt8_0 = ( ( GetRandom >> 2 ) + 1 )
+    while ( VAR_LocUInt8_0 > 0 ) {
+        SetTileAnimationFrame( 0, 0 )
+        Wait( 5 )
+        SetTileAnimationFrame( 0, 1 )
+        Wait( 5 )
+        SetTileAnimationFrame( 0, 3 )
+        Wait( 5 )
+        SetTileAnimationFrame( 0, 4 )
+        Wait( 5 )
+        SetTileAnimationFrame( 0, 5 )
+        Wait( 5 )
+        set VAR_LocUInt8_0 = ( VAR_LocUInt8_0 - 1 )
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newentry 2
+#HW newfunction 0
+Function Code2_Init
+    return
+
+
+#HW newfunction 1
+Function Code2_Loop
+    set VAR_GlobBool_230 = 0
+    set VAR_GlobUInt8_24
+    Wait( 1 )
+    loop
+
+
+#HW newentry 3
+#HW newfunction 0
+Function YoungWomanB_Init
+    set VAR_GlobInt16_0 = 503
+    set VAR_GlobInt16_4 = 63727
+    set VAR_GlobInt16_6 = 239
+    set VAR_GlobInt16_2 = 0
+    SetModel( 51, 87 ) // YoungWomanB
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 1227 ) // Idle
+    SetWalkAnimation( 1221 ) // Walk
+    SetRunAnimation( 1220 ) // Run
+    SetLeftAnimation( 1223 ) // Turn_L
+    SetRightAnimation( 1219 ) // Turn_R
+    SetObjectLogicalSize( 20, 20, 30 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 0, 65 )
+    return
+
+
+#HW newfunction 1
+Function YoungWomanB_Loop
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function YoungWomanB_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    WindowSync( 2, 128, 237 ) // "Flower Girl “He’s handsome, but he’s not exactly  Mr. Personality...”"
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 8
+Function YoungWomanB_CardBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    if ( GetCardAmount >= 5 ) {
+        WindowSync( 0, 128, 238 ) // "Flower Girl “Let’s play a card game!” Yes No"
+        if ( !GetDialogChoice ) {
+            set VAR_GlobBool_160 = 1
+            RunSoundCode3( 53248, 3105, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+            RunSoundCode2( 34305, 0, 48, 0 ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 1 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            TetraMaster( 52 ) // Deck 52 - Fossil Roo...
+            set VAR_GlobBool_160 = 0
+            RunSoundCode2( 34305, 0, 32, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( Field_MusicVolume == 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+        }
+    } else {
+        WindowSync( 0, 128, 239 ) // "Flower Girl “You need to collect 5 cards!”"
+    }
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newentry 4
+#HW newfunction 0
+Function Pluto_KnightA_Init
+    set VAR_GlobInt16_0 = 559
+    set VAR_GlobInt16_4 = 63285
+    set VAR_GlobInt16_6 = 129
+    set VAR_GlobInt16_2 = 65526
+    SetModel( 5488, 87 ) // Pluto KnightA
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 521 ) // Idle
+    SetWalkAnimation( 5280 ) // Walk
+    SetRunAnimation( 5277 ) // Run
+    SetLeftAnimation( 5278 ) // Turn_L
+    SetRightAnimation( 5279 ) // Turn_R
+    SetObjectLogicalSize( 20, 20, 30 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 64, 1 )
+    MoveInstantXZY( VAR_GlobInt16_0, VAR_GlobInt16_2, VAR_GlobInt16_4 )
+    return
+
+
+#HW newfunction 1
+Function Pluto_KnightA_Loop
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function Pluto_KnightA_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    WindowSync( 2, 128, 234 ) // "Weimar, Pluto Knight VII “To have the chance to meet a  pretty flower like you in a destroyed city...  Oh, I’m the luckiest guy in the world!”"
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 8
+Function Pluto_KnightA_CardBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    if ( GetCardAmount >= 5 ) {
+        WindowSync( 0, 128, 235 ) // "Weimar, Pluto Knight VII “Y-You wanna play a card game?  I’m not very good, mind you...” Yes No"
+        if ( !GetDialogChoice ) {
+            set VAR_GlobBool_160 = 1
+            RunSoundCode3( 53248, 3105, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+            RunSoundCode2( 34305, 0, 48, 0 ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 1 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            TetraMaster( 53 ) // Deck 53 - Condee Petie...
+            set VAR_GlobBool_160 = 0
+            RunSoundCode2( 34305, 0, 32, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( Field_MusicVolume == 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+        }
+    } else {
+        WindowSync( 0, 128, 236 ) // "Weimar, Pluto Knight VII “Hey, even I know you need at least  5 cards to play a game.”"
+    }
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newentry 5
+#HW newfunction 0
+Function Lindblum_WorkerB_Init
+    set VAR_GlobInt16_0 = 1666
+    set VAR_GlobInt16_4 = 62149
+    set VAR_GlobInt16_6 = 16
+    set VAR_GlobInt16_2 = 680
+    SetModel( 600, 100 ) // Lindblum WorkerB
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2506 ) // Idle
+    SetWalkAnimation( 2515 ) // Walk
+    SetRunAnimation( 2508 ) // Run
+    SetLeftAnimation( 2513 ) // Turn_L
+    SetRightAnimation( 2511 ) // Turn_R
+    SetObjectLogicalSize( 20, 20, 30 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 64, 1 )
+    MoveInstantXZY( VAR_GlobInt16_0, VAR_GlobInt16_2, VAR_GlobInt16_4 )
+    set VAR_GlobInt16_33 = VAR_GlobInt16_0
+    set VAR_GlobInt16_35 = VAR_GlobInt16_2
+    set VAR_GlobInt16_37 = VAR_GlobInt16_4
+    set VAR_GlobUInt8_32 = 0
+    RunSharedScript( 6 ) // Entry6
+    SetObjectLogicalSize( 1, 10, 150 )
+    SetStandAnimation( 3480 ) // Sit_2
+    return
+
+
+#HW newfunction 1
+Function Lindblum_WorkerB_Loop
+    DisableShadow(  )
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function Lindblum_WorkerB_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WindowAsync( 0, 128, 223 ) // "Boatman “The city was completely destroyed  by the time I came back...”"
+    RunAnimation( 3484 ) // Sit_3
+    WaitAnimation(  )
+    SetStandAnimation( 2506 ) // Idle
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    WaitWindow( 0 )
+    WindowAsync( 0, 128, 224 ) // "Boatman “They must’ve known  I was away!”"
+    RunAnimation( 10647 ) // Dig_1
+    WaitAnimation(  )
+    RunAnimation( 10655 ) // Dig_3
+    WaitAnimation(  )
+    WaitWindow( 0 )
+    TimedTurn( 16, 32 )
+    WaitTurn(  )
+    RunAnimation( 3475 ) // Sit_1
+    WaitAnimation(  )
+    SetStandAnimation( 3480 ) // Sit_2
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 8
+Function Lindblum_WorkerB_CardBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    if ( GetCardAmount >= 5 ) {
+        WindowSync( 0, 128, 225 ) // "Boatman “You wanna play a card game?” Yes No"
+        if ( !GetDialogChoice ) {
+            set VAR_GlobBool_160 = 1
+            RunSoundCode3( 53248, 3105, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+            RunSoundCode2( 34305, 0, 48, 0 ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 1 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            TetraMaster( 49 ) // Deck 49 - Alexandria
+            set VAR_GlobBool_160 = 0
+            RunSoundCode2( 34305, 0, 32, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( Field_MusicVolume == 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+        }
+    } else {
+        WindowSync( 0, 128, 226 ) // "Boatman “You need at least 5 cards  to play a card game, buddy.”"
+    }
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    return
+
+
+#HW newentry 6
+#HW newfunction 0
+Function Entry6_Init
+    while ( 1 ) {
+        ShowTile( VAR_GlobUInt8_32, 0 )
+        ShowTile( 0, 1 )
+        set VAR_GlobUInt8_32 = 0
+        MoveInstantXZY( VAR_GlobInt16_33, VAR_GlobInt16_35 - 0, VAR_GlobInt16_37 )
+        Wait( 24 )
+        ShowTile( VAR_GlobUInt8_32, 0 )
+        ShowTile( 1, 1 )
+        set VAR_GlobUInt8_32 = 1
+        MoveInstantXZY( VAR_GlobInt16_33, VAR_GlobInt16_35 - 65525, VAR_GlobInt16_37 )
+        Wait( 8 )
+        ShowTile( VAR_GlobUInt8_32, 0 )
+        ShowTile( 2, 1 )
+        set VAR_GlobUInt8_32 = 2
+        MoveInstantXZY( VAR_GlobInt16_33, VAR_GlobInt16_35 - 65518, VAR_GlobInt16_37 )
+        Wait( 8 )
+        ShowTile( VAR_GlobUInt8_32, 0 )
+        ShowTile( 3, 1 )
+        set VAR_GlobUInt8_32 = 3
+        MoveInstantXZY( VAR_GlobInt16_33, VAR_GlobInt16_35 - 65518, VAR_GlobInt16_37 )
+        Wait( 8 )
+        ShowTile( VAR_GlobUInt8_32, 0 )
+        ShowTile( 4, 1 )
+        set VAR_GlobUInt8_32 = 4
+        MoveInstantXZY( VAR_GlobInt16_33, VAR_GlobInt16_35 - 65525, VAR_GlobInt16_37 )
+        Wait( 8 )
+        ShowTile( VAR_GlobUInt8_32, 0 )
+        ShowTile( 5, 1 )
+        set VAR_GlobUInt8_32 = 5
+        MoveInstantXZY( VAR_GlobInt16_33, VAR_GlobInt16_35 - 65525, VAR_GlobInt16_37 )
+        Wait( 16 )
+        ShowTile( VAR_GlobUInt8_32, 0 )
+        ShowTile( 4, 1 )
+        set VAR_GlobUInt8_32 = 4
+        MoveInstantXZY( VAR_GlobInt16_33, VAR_GlobInt16_35 - 65525, VAR_GlobInt16_37 )
+        Wait( 8 )
+        ShowTile( VAR_GlobUInt8_32, 0 )
+        ShowTile( 3, 1 )
+        set VAR_GlobUInt8_32 = 3
+        MoveInstantXZY( VAR_GlobInt16_33, VAR_GlobInt16_35 - 65518, VAR_GlobInt16_37 )
+        Wait( 8 )
+        ShowTile( VAR_GlobUInt8_32, 0 )
+        ShowTile( 2, 1 )
+        set VAR_GlobUInt8_32 = 2
+        MoveInstantXZY( VAR_GlobInt16_33, VAR_GlobInt16_35 - 65518, VAR_GlobInt16_37 )
+        Wait( 8 )
+        ShowTile( VAR_GlobUInt8_32, 0 )
+        ShowTile( 1, 1 )
+        set VAR_GlobUInt8_32 = 1
+        MoveInstantXZY( VAR_GlobInt16_33, VAR_GlobInt16_35 - 65525, VAR_GlobInt16_37 )
+        Wait( 8 )
+    }
+    TerminateEntry( 255 ) // This
+    return
+
+
+#HW newentry 7
+#HW newfunction 0
+Function GrandpaB_Init
+    set VAR_GlobInt16_0 = 719
+    set VAR_GlobInt16_4 = 61983
+    set VAR_GlobInt16_6 = 255
+    set VAR_GlobInt16_2 = 518
+    SetModel( 376, 87 ) // GrandpaB
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 617 ) // Idle
+    SetWalkAnimation( 629 ) // Walk
+    SetRunAnimation( 630 ) // Run
+    SetLeftAnimation( 12 ) // Turn_L
+    SetRightAnimation( 13 ) // Turn_R
+    SetObjectLogicalSize( 26, 26, 37 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 64, 1 )
+    return
+
+
+#HW newfunction 1
+Function GrandpaB_Loop
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function GrandpaB_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    WindowSync( 0, 128, 227 ) // "Retired Boatman “The water ish quite dirty right now.  I can’t even shee any fish shwimming  in there...”"
+    WindowSync( 0, 128, 228 ) // "Retired Boatman “Feeding the fish was my  favorite pashtime.”"
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 8
+Function GrandpaB_CardBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    if ( GetCardAmount >= 5 ) {
+        WindowSync( 0, 128, 229 ) // "Retired Boatman “You wanna play shum cardsh with thish old geezer?” Yes No"
+        if ( !GetDialogChoice ) {
+            set VAR_GlobBool_160 = 1
+            RunSoundCode3( 53248, 3105, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+            RunSoundCode2( 34305, 0, 48, 0 ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 1 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            TetraMaster( 50 ) // Deck 50 - Mage Village...
+            set VAR_GlobBool_160 = 0
+            RunSoundCode2( 34305, 0, 32, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( Field_MusicVolume == 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+        }
+    } else {
+        WindowSync( 0, 128, 230 ) // "Retired Boatman “You’ll need at leasht  5 cardsh to play, shunny!”"
+    }
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newentry 8
+#HW newfunction 0
+Function Alexandrian_BoyB_Init
+    set VAR_GlobInt16_0 = 63965
+    set VAR_GlobInt16_4 = 62312
+    set VAR_GlobInt16_6 = 210
+    set VAR_GlobInt16_2 = 535
+    SetModel( 34, 62 ) // Alexandrian BoyB
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 691 ) // Idle
+    SetWalkAnimation( 545 ) // Walk
+    SetRunAnimation( 543 ) // Run
+    SetLeftAnimation( 546 ) // Turn_L
+    SetRightAnimation( 544 ) // Turn_R
+    SetObjectLogicalSize( 14, 14, 22 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 64, 1 )
+    SetObjectSize( 255, 68, 68, 68 ) // This
+    return
+
+
+#HW newfunction 1
+Function Alexandrian_BoyB_Loop
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function Alexandrian_BoyB_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    WindowSync( 3, 128, 231 ) // "Tom “Can someone tell me how to  keep track of my kitty, Mittens?”"
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 8
+Function Alexandrian_BoyB_CardBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    if ( GetCardAmount >= 5 ) {
+        WindowSync( 0, 128, 232 ) // "Tom “Wanna play some cards?” Yes No"
+        if ( !GetDialogChoice ) {
+            set VAR_GlobBool_160 = 1
+            RunSoundCode3( 53248, 3105, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+            RunSoundCode2( 34305, 0, 48, 0 ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 1 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            TetraMaster( 51 ) // Deck 51 - Fossil Roo...
+            set VAR_GlobBool_160 = 0
+            RunSoundCode2( 34305, 0, 32, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( Field_MusicVolume == 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+        }
+    } else {
+        WindowSync( 0, 128, 233 ) // "Tom “Let’s play once you  get 5 cards!”"
+    }
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newentry 9
+#HW newfunction 0
+Function Cat_Brown_Init
+    set VAR_GlobInt16_0 = 64064
+    set VAR_GlobInt16_4 = 584
+    set VAR_GlobInt16_6 = 217
+    set VAR_GlobInt16_2 = 63326
+    SetModel( 624, 37 ) // Cat Brown
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 578 ) // Idle
+    SetWalkAnimation( 621 ) // Walk
+    SetRunAnimation( 619 ) // Run
+    SetLeftAnimation( 2050 ) // Turn_L
+    SetRightAnimation( 2044 ) // Turn_R
+    SetInactiveAnimation( 620 ) // Sleep
+    SetObjectLogicalSize( 14, 14, 22 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 64, 1 )
+    EnableHeadFocus( 0 )
+    MoveInstantXZY( VAR_GlobInt16_0, VAR_GlobInt16_2, VAR_GlobInt16_4 )
+    return
+
+
+#HW newfunction 1
+Function Cat_Brown_Loop
+    SetWalkSpeed( 7 )
+    TimedTurn( Angle(65458, 594), 16 )
+    WaitTurn(  )
+    RunAnimation( 579 ) // Groom
+    WaitAnimation(  )
+    InitWalk(  )
+    WalkXZY( -78, -2210, 594 )
+    RunAnimation( 576 ) // Yawn
+    WaitAnimation(  )
+    Wait( 10 + ( GetRandom / 2 ) )
+    RunAnimation( 2056 ) // Wash_Face
+    WaitAnimation(  )
+    RunAnimation( 2048 ) // Wash_Loop
+    WaitAnimation(  )
+    RunAnimation( 2057 ) // Wash_Idle
+    WaitAnimation(  )
+    Wait( 10 + ( GetRandom / 2 ) )
+    TimedTurn( Angle(64064, 584), 16 )
+    WaitTurn(  )
+    RunAnimation( 579 ) // Groom
+    WaitAnimation(  )
+    InitWalk(  )
+    WalkXZY( -1472, -2210, 584 )
+    RunAnimation( 576 ) // Yawn
+    WaitAnimation(  )
+    Wait( 10 + ( GetRandom / 2 ) )
+    RunAnimation( 2056 ) // Wash_Face
+    WaitAnimation(  )
+    RunAnimation( 2048 ) // Wash_Loop
+    WaitAnimation(  )
+    RunAnimation( 2057 ) // Wash_Idle
+    WaitAnimation(  )
+    Wait( 10 + ( GetRandom / 2 ) )
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function Cat_Brown_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    return
+
+
+#HW newentry 10
+#HW newfunction 0
+Function Grandma_Init
+    set VAR_GlobInt16_0 = 812
+    set VAR_GlobInt16_4 = 3350
+    set VAR_GlobInt16_6 = 189
+    set VAR_GlobInt16_2 = 0
+    SetModel( 10, 87 ) // Grandma
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 560 ) // Idle
+    SetWalkAnimation( 603 ) // Walk
+    SetRunAnimation( 605 ) // Run
+    SetLeftAnimation( 602 ) // Turn_L
+    SetRightAnimation( 607 ) // Turn_R
+    SetObjectLogicalSize( 32, 32, 45 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 64, 1 )
+    EnableTextureAnimation( 255, 0 ) // This
+    return
+
+
+#HW newfunction 1
+Function Grandma_Loop
+    SetWalkSpeed( 7 )
+    if ( ( GetRandom < 128 ) || ( GetEntryPosY(250) > 2000 ) ) {
+        Wait( 30 + ( GetRandom / 2 ) )
+        TimedTurn( Angle(831, 460), 16 )
+        WaitTurn(  )
+        InitWalk(  )
+        Walk( 831, 460 )
+        Wait( 30 + ( GetRandom / 2 ) )
+        TimedTurn( Angle(812, 3350), 16 )
+        WaitTurn(  )
+        InitWalk(  )
+        Walk( 812, 3350 )
+    } else {
+        Wait( 30 + ( GetRandom / 2 ) )
+        TimedTurn( Angle(64264, 4069), 16 )
+        WaitTurn(  )
+        InitWalk(  )
+        Walk( -1272, 4069 )
+        Wait( 30 + ( GetRandom / 2 ) )
+        TimedTurn( Angle(812, 3350), 16 )
+        WaitTurn(  )
+        InitWalk(  )
+        Walk( 812, 3350 )
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function Grandma_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    WindowSync( 0, 128, 220 ) // "Old Lady “I can’t sleep at night.  The attack was so terrifying...”"
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 8
+Function Grandma_CardBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    if ( GetCardAmount >= 5 ) {
+        WindowSync( 0, 128, 221 ) // "Old Lady “Let’s play a card game.” Yes No"
+        if ( !GetDialogChoice ) {
+            set VAR_GlobBool_160 = 1
+            RunSoundCode3( 53248, 3105, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+            RunSoundCode2( 34305, 0, 48, 0 ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 1 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            TetraMaster( 54 ) // Deck 54 - Condee Petie...
+            set VAR_GlobBool_160 = 0
+            RunSoundCode2( 34305, 0, 32, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( Field_MusicVolume == 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+        }
+    } else {
+        WindowSync( 0, 128, 222 ) // "Old Lady “You need 5 cards to play.”"
+    }
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newentry 11
+#HW locals
+allocate 2
+#HW endlocals
+
+#HW newfunction 0
+Function Code11_Init
+    RunSoundCode3( 53248, 614, 0, -128, 15 ) // Play Sound ; [Unknown Audio]
+    return
+
+
+#HW newfunction 1
+Function Code11_Loop
+    set VAR_LocInt16_0 = ( ( ( GetEntryPosY(250) + 500 ) / 20 ) * 65535 )
+    if ( VAR_LocInt16_0 < 15 ) {
+        set VAR_LocInt16_0 = 15
+    }
+    if ( VAR_LocInt16_0 > 127 ) {
+        set VAR_LocInt16_0 = 127
+    }
+    RunSoundCode3( 54017, 614, 0, 60, VAR_LocInt16_0 ) // Sound Adjust Volume ; [Unknown Audio]
+    Wait( 1 )
+    loop
+
+
+#HW newentry 12
+#HW locals
+allocate 4
+#HW endlocals
+
+#HW newfunction 0
+Function Code12_Init
+    return
+
+
+#HW newfunction 1
+Function Code12_Loop
+    if ( ( ( IsMovementEnabled == 1 ) && ( VARL_GenBool_7628 == 0 ) ) && ( VAR_GlobBool_145 == 0 ) ) {
+        set VAR_LocInt24_0 = ( ( ( ( ( GetEntryPosX(250) - 65503 ) / 8 ) * ( ( GetEntryPosX(250) - 65503 ) / 8 ) ) + ( ( ( GetEntryPosY(250) - 65213 ) / 8 ) * ( ( GetEntryPosY(250) - 65213 ) / 8 ) ) ) / 16 )
+        if ( ( VAR_LocInt24_0 < 40 ) && ( ( GetEntryPosZ(250) > 65347 ) && ( GetEntryPosZ(250) < 411 ) ) ) {
+            Bubble( 1 )
+            [us,uk,gr,fr,it,es] if ( IsButton(655360L) ) // Confirm|Moogle
+            [jp] if ( IsButton(589824L) ) { // Cancel|Moogle
+                set VAR_GlobBool_158 = 0
+                if ( VAR_GlobBool_159 == 1 ) {
+                    DisableMove(  )
+                    if ( VAR_GlobBool_144 == 0 ) {
+                        DisableMenu(  )
+                    } else {
+                        Wait( 1 )
+                    }
+                }
+                SetTriangleFlagMask( 127 )
+                set Treasure_PositionX = 65503
+                set Treasure_PositionY = 65213
+                set Treasure_PickupFlag = VARL_GenBool_7628
+                set Treasure_Item = 253
+                SetTextVariable( 0, 253 )
+                RunScriptSync( 2, 250, 12 ) // Player Character
+                if ( 1 ) {
+                    set VARL_GenBool_7628 = Treasure_PickupFlag
+                }
+                set VAR_GlobBool_158 = 1
+                if ( VAR_GlobBool_159 == 1 ) {
+                    if ( VAR_GlobBool_156 == 0 ) {
+                        EnableMove(  )
+                        SetTriangleFlagMask( 255 )
+                        if ( VAR_GlobBool_144 == 0 ) {
+                            EnableMenu(  )
+                        }
+                    }
+                }
+            }
+        }
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newentry 13
+#HW newfunction 0
+Function Region13_Init
+    SetRegion( ( -1048, 4163 ), ( -1048, 3623 ), ( -262, 3319 ), ( -364, 4135 ) )
+    return
+
+
+#HW newfunction 2
+Function Region13_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_162 = 1
+    set VAR_GlobBool_163 = 1
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 2453 ) // Alexandria/Alley
+    set VAR_GlobInt16_21 = 2453
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+        if ( Field_AmbientSoundState1 < 9 ) {
+            set Field_AmbientSoundState1 = 3
+        }
+        RunSoundCode1( 20864, 275, 0 ) // Stop Sound Res ; [Unknown Audio]
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+    }
+    set General_FieldEntrance = 211
+    Field( 2453 ) // Alexandria/Alley
+    return
+
+
+#HW newentry 14
+#HW newfunction 0
+Function Region14_Init
+    SetRegion( ( -327, -1240 ), ( -317, -1462 ), ( 151, -1458 ), ( 151, -1188 ) )
+    return
+
+
+#HW newfunction 2
+Function Region14_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    RunSoundCode3( 54145, 275, 0, 24, 0 ) // Sound Res Volume Intpl ; [Unknown Audio]
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 2456 ) // Alexandria/Steeple
+    set VAR_GlobInt16_21 = 2456
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+        if ( Field_AmbientSoundState1 < 9 ) {
+            set Field_AmbientSoundState1 = 3
+        }
+        RunSoundCode1( 20864, 275, 0 ) // Stop Sound Res ; [Unknown Audio]
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+    }
+    set General_FieldEntrance = 211
+    Field( 2456 ) // Alexandria/Steeple
+    return
+
+
+#HW newentry PC0
+#HW locals
+allocate 1
+#HW endlocals
+
+#HW newfunction 0
+Function Zidane_Init
+    switchex 5 ( General_FieldEntrance ) {
+    case 227:
+        set VAR_GlobInt16_0 = 187
+        set VAR_GlobInt16_4 = 65505
+        set VAR_GlobInt16_6 = 192
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        break
+    case 230:
+        set VAR_GlobInt16_0 = 200
+        set VAR_GlobInt16_4 = 13
+        set VAR_GlobInt16_6 = 192
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        break
+    case 212:
+        set VAR_GlobInt16_0 = 576
+        set VAR_GlobInt16_4 = 64301
+        set VAR_GlobInt16_6 = 199
+        set VAR_GlobInt16_2 = 0
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        break
+    case 111:
+        set VAR_GlobInt16_0 = 65413
+        set VAR_GlobInt16_4 = 3494
+        set VAR_GlobInt16_6 = 200
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        break
+    case 25:
+        set VAR_GlobInt16_0 = 775
+        set VAR_GlobInt16_4 = 62941
+        set VAR_GlobInt16_6 = 0
+        set VAR_GlobInt16_2 = 509
+        break
+    default:
+        set VAR_GlobInt16_0 = 775
+        set VAR_GlobInt16_4 = 62941
+        set VAR_GlobInt16_6 = 0
+        set VAR_GlobInt16_2 = 509
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        break
+    }
+    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetInactiveAnimation( 148 ) // Idle
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 912 ) // Add Sound
+    RunModelCode( 17, 571, 4, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 13, 912 ) // Add Sound
+    RunModelCode( 17, 571, 13, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 912 ) // Add Sound
+    RunModelCode( 17, 419, 0, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 8, 912 ) // Add Sound
+    RunModelCode( 17, 419, 8, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch
+    DefinePlayerCharacter(  )
+    return
+
+
+#HW newfunction 11
+Function Zidane_11
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 912 ) // Add Sound
+    RunModelCode( 17, 571, 4, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 13, 912 ) // Add Sound
+    RunModelCode( 17, 571, 13, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 912 ) // Add Sound
+    RunModelCode( 17, 419, 0, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 8, 912 ) // Add Sound
+    RunModelCode( 17, 419, 8, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch
+    return
+
+
+#HW newfunction 12
+Function Zidane_12
+    TimedTurn( Angle(Treasure_PositionX, Treasure_PositionY), 16 )
+    WaitTurn(  )
+    RunAnimation( 7020 ) // Hiza_1
+    WaitAnimation(  )
+    SetStandAnimation( 7024 ) // Hiza_2
+    if ( Treasure_PickupFlag == 0 ) {
+        if ( Treasure_Item == 29999 ) {
+            WindowSync( 7, 0, 71 ) // "  Received 0 Gil!  "
+        } else {
+            if ( Treasure_Item >= 1000 ) {
+                RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                set Treasure_Gil = ( Treasure_Item - 1000 )
+                if ( ( Treasure_Gil + GetGil ) > 9999999L ) {
+                    set Treasure_Gil = ( 9999999L - GetGil )
+                }
+                AddGil( Treasure_Gil )
+                SetTextVariable( 0, Treasure_Gil )
+                WindowSync( 7, 0, 71 ) // "  Received 0 Gil!  "
+                set Treasure_PickupFlag = 1
+            } else {
+                if ( ( GetItemCount(Treasure_Item) < 99 ) && ( Treasure_Item < 512 ) ) {
+                    RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                    set Treasure_PickupFlag = 1
+                    SetTextVariable( 0, Treasure_Item )
+                    AddItem( Treasure_Item, 1 )
+                    WindowSync( 7, 0, 69 ) // "  Received Item!  "
+                } else {
+                    if ( ( Treasure_Item >= 512 ) && ( GetCardAmount < 100 ) ) {
+                        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                        set Treasure_PickupFlag = 1
+                        SetTextVariable( 0, Treasure_Item )
+                        AddItem( Treasure_Item, 1 )
+                        WindowSync( 7, 0, 70 ) // "  Received Item Card!  "
+                    } else {
+                        SetTextVariable( 0, Treasure_Item )
+                        if ( Treasure_Item < 512 ) {
+                            WindowSync( 7, 0, 73 ) // "  Cannot carry another Item.  "
+                        } else {
+                            WindowSync( 7, 0, 74 ) // "  Cannot hold more Cards.  "
+                        }
+                    }
+                }
+            }
+        }
+    }
+    RunAnimation( 7022 ) // Hiza_3
+    WaitAnimation(  )
+    SetStandAnimation( 148 ) // Idle
+    return
+
+
+#HW newfunction 13
+Function Zidane_13
+    TurnInstant( Angle(GetFieldExitX, GetFieldExitY) )
+    RunAnimation( 2157 ) // Open_Door1
+    return
+
+
+#HW newfunction 14
+Function Zidane_14
+    SetWalkAnimation( 2155 ) // Open_Door2
+    SetWalkSpeed( 15 )
+    InitWalk(  )
+    MakeAnimationLoop( 3 )
+    Walk( GetFieldExitX, GetFieldExitY )
+    SetWalkSpeed( 30 )
+    InitWalk(  )
+    MakeAnimationLoop( 8 )
+    Walk( GetFieldExitX, GetFieldExitY )
+    SetWalkAnimation( 571 ) // Walk
+    InitWalk(  )
+    Walk( GetFieldExitX, GetFieldExitY )
+    return
+
+
+#HW newfunction 1
+Function Zidane_Loop
+    Wait( 1 )
+    loop

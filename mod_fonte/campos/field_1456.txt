@@ -1,0 +1,525 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 1456 // Mage Village/Wpn. Shop
+#HW newentry 0
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 65535
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 65535
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    SetControlDirection( 12, 4 )
+    InitCode( 1, 0 ) // Code1
+    InitObject( 9, 0 ) // Zidane
+    if ( ( General_ScenarioCounter < 9400 ) || ( General_ScenarioCounter >= 9990 ) ) {
+        InitObject( 2, 0 ) // Black_MageB
+    }
+    InitObject( 4, 0 ) // Owl
+    InitObject( 5, 0 ) // Owl
+    InitObject( 6, 0 ) // Owl
+    InitRegion( 8, 0 ) // Region8
+    InitRegion( 7, 0 ) // Region7
+    if ( ( General_ScenarioCounter >= 6212 ) && ( ( General_ScenarioCounter < 9400 ) || ( General_ScenarioCounter >= 9990 ) ) ) {
+        InitObject( 3, 0 ) // Black_MageD
+    }
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    RunSPSCode( 0, 130, 1036, 0, 0 ) // Load Sps
+    RunSPSCode( 0, 135, -248, -403, 375 ) // Set Position
+    RunSPSCode( 0, 140, 0, 0, 0 ) // Set Rotation
+    RunSPSCode( 0, 145, 1500, 0, 0 ) // Set Scale
+    RunSPSCode( 0, 155, 255, 0, 0 ) // Set Fade
+    RunSPSCode( 0, 160, 16, 0, 0 ) // Set Frame Rate
+    RunSPSCode( 0, 170, -100, 0, 0 ) // Set Depth Offset
+    RunSPSCode( 0, 156, 1, 0, 0 ) // Set Shader
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    return
+
+
+#HW newentry 1
+#HW locals
+allocate 2
+#HW endlocals
+
+#HW newfunction 0
+Function Code1_Init
+    return
+
+
+#HW newfunction 1
+Function Code1_Loop
+    set VAR_LocUInt8_1++
+    set VAR_LocUInt8_0 = ( ( Sin(( VAR_LocUInt8_1 << 2 )) >> 8 ) + 23 )
+    SetTileColor( 9, VAR_LocUInt8_0, VAR_LocUInt8_0, VAR_LocUInt8_0 )
+    set VAR_LocUInt8_0 = ( ( ( Sin(( VAR_LocUInt8_1 << 2 )) >> 8 ) + ( Sin(( VAR_LocUInt8_1 << 1 )) >> 9 ) ) + 71 )
+    SetTileColor( 10, VAR_LocUInt8_0, VAR_LocUInt8_0, VAR_LocUInt8_0 )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 2
+#HW locals
+allocate 2
+#HW endlocals
+
+#HW newfunction 0
+Function Black_MageB_Init
+    set VAR_GlobInt16_0 = 83
+    set VAR_GlobInt16_4 = 426
+    set VAR_GlobInt16_6 = 128
+    SetModel( 54, 87 ) // Black MageB
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 1285 ) // Idle
+    SetWalkAnimation( 1283 ) // Walk
+    SetRunAnimation( 1275 ) // Run
+    SetLeftAnimation( 1279 ) // Turn_L
+    SetRightAnimation( 1276 ) // Turn_R
+    SetObjectLogicalSize( 26, 26, 37 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 0, 65 )
+    SetWalkTurnSpeed( 255 )
+    SetObjectLogicalSize( 1, 26, 185 )
+    return
+
+
+#HW newfunction 1
+Function Black_MageB_Loop
+    if ( VARL_GenBool_2823 ) {
+        set VAR_LocInt8_1 = ( GetRandom % 3 )
+    } else {
+        set VAR_LocInt8_1 = ( GetRandom & 1 )
+    }
+    switch 3 ( VAR_LocInt8_1 ) from 0 {
+    case +0:
+        set VAR_GlobInt16_0 = 65508
+        set VAR_GlobInt16_4 = 658
+        set VAR_GlobInt16_6 = 124
+        break
+    case +1:
+        set VAR_GlobInt16_0 = 173
+        set VAR_GlobInt16_4 = 636
+        set VAR_GlobInt16_6 = 164
+        break
+    case +2:
+        set VAR_GlobInt16_0 = 84
+        set VAR_GlobInt16_4 = 336
+        set VAR_GlobInt16_6 = 0
+        break
+    }
+    if ( VAR_LocInt8_0 != VAR_LocInt8_1 ) {
+        InitWalk(  )
+        Walk( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+        TimedTurn( VAR_GlobInt16_6, 16 )
+        WaitTurn(  )
+        Wait( 60 )
+        set VAR_LocInt8_0 = VAR_LocInt8_1
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function Black_MageB_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    if ( General_ScenarioCounter < 9990 ) {
+        if ( !VARL_GenBool_2823 ) {
+            WindowSync( 0, 128, 127 ) // "Black Mage No. 239 “Welcome... Huh?”"
+        }
+        WindowSync( 0, 128, 128 ) // "Black Mage No. 239 “U-Um...  C-Can I help you?”"
+    } else {
+        WindowSync( 0, 128, 471 ) // "Black Mage No. 239 “...Welcome.”"
+    }
+    Wait( 3 )
+    Menu( 2, 9 )
+    Wait( 3 )
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    if ( !VARL_GenBool_2823 ) {
+        set VARL_GenBool_2823 = 1
+    }
+    return
+
+
+#HW newentry 3
+#HW newfunction 0
+Function Black_MageD_Init
+    set VAR_GlobInt16_0 = 544
+    set VAR_GlobInt16_4 = 65350
+    set VAR_GlobInt16_6 = 156
+    SetModel( 5468, 87 ) // Black MageD
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2029 ) // Idle
+    SetWalkAnimation( 2038 ) // Walk
+    SetRunAnimation( 2032 ) // Run
+    SetLeftAnimation( 2036 ) // Turn_L
+    SetRightAnimation( 2034 ) // Turn_R
+    SetObjectLogicalSize( 26, 26, 37 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 0, 65 )
+    return
+
+
+#HW newfunction 3
+Function Black_MageD_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    if ( General_ScenarioCounter < 9990 ) {
+        WindowSync( 0, 128, 129 ) // "Black Mage No. 78 “This is supposed to be a weapon shop.  What’s a weapon, anyway?”"
+    } else {
+        WindowSync( 0, 128, 472 ) // "Black Mage No. 78 “I never knew weapons were used to hurt  people.  But we have magic.  Why would we  need weapons?”"
+        WindowSync( 0, 128, 473 ) // "Black Mage No. 55 “Do you think weapons will disappear when  everyone is happy?  Does that mean  we won’t need magic, either?”"
+    }
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newentry 4
+#HW locals
+allocate 3
+#HW endlocals
+
+#HW newfunction 0
+Function Owl_Init
+    set VAR_GlobInt16_6 = 244
+    SetModel( 69, 0 ) // Owl
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2289 ) // Idle
+    SetWalkAnimation( 2285 ) // Fly
+    SetRunAnimation( 2285 ) // Fly
+    SetLeftAnimation( 2289 ) // Idle
+    SetRightAnimation( 2289 ) // Idle
+    SetObjectLogicalSize( 8, 8, 15 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 0, 65 )
+    SetPathing( 0 )
+    MoveInstantXZY( -664, -550, 260 )
+    SetHeadFocusMask( 4, 192 )
+    return
+
+
+#HW newfunction 11
+Function Owl_11
+    SetAnimationSpeed( 16 )
+    SetAnimationInOut( 6, 11 )
+    RunSoundCode3( 53248, 1393, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    RunAnimation( 2291 ) // Patapata
+    WaitAnimation(  )
+    SetAnimationInOut( 0, 255 )
+    set VAR_LocUInt8_2 = 0
+    while ( VAR_LocUInt8_2 < 3 ) {
+        RunSoundCode3( 53248, 1393, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        RunAnimation( 2291 ) // Patapata
+        WaitAnimation(  )
+        set VAR_LocUInt8_2++
+    }
+    SetAnimationSpeed( 32 )
+    set VAR_LocUInt8_2 = 0
+    while ( VAR_LocUInt8_2 < 5 ) {
+        RunSoundCode3( 53248, 1393, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        RunAnimation( 2291 ) // Patapata
+        WaitAnimation(  )
+        set VAR_LocUInt8_2++
+    }
+    SetAnimationFlags( 0, 0 )
+    SetAnimationInOut( 0, 5 )
+    RunSoundCode3( 53248, 1393, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    RunAnimation( 2291 ) // Patapata
+    WaitAnimation(  )
+    SetAnimationInOut( 0, 255 )
+    return
+
+
+#HW newentry 5
+#HW newfunction 0
+Function Owl_Init
+    SetModel( 69, 255 ) // Owl
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2289 ) // Idle
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    DisableShadow(  )
+    SetPathing( 0 )
+    MoveInstantXZY( -884, -23, 560 )
+    SetHeadFocusMask( 4, 0 )
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newentry 6
+#HW newfunction 0
+Function Owl_Init
+    SetModel( 69, 0 ) // Owl
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2289 ) // Idle
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    DisableShadow(  )
+    SetPathing( 0 )
+    SetHeadFocusMask( 128, 0 )
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newfunction 1
+Function Owl_Loop
+    MoveInstantXZY( GetEntryPosX(250), -200, GetEntryPosY(250) - 240 )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 7
+#HW newfunction 0
+Function Region7_Init
+    SetRegion( ( -658, 302 ), ( -594, 364 ), ( -459, 164 ), ( -626, -89 ) )
+    return
+
+
+#HW newfunction 3
+Function Region7_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobInt16_6 = ( ( GetEntryAngle(250) - AngleOfVector(( GetEntryPosX(4) - GetEntryPosX(250) ), ( GetEntryPosY(4) - GetEntryPosY(250) )) ) & 255 )
+    if ( ( VAR_GlobInt16_6 < 56 ) || ( VAR_GlobInt16_6 > 200 ) ) {
+        if ( GetEntryScriptLevel(4) > 2 ) {
+            RunScriptAsync( 2, 4, 11 ) // Owl
+        }
+    }
+    return
+
+
+#HW newentry 8
+#HW newfunction 0
+Function Region8_Init
+    SetRegion( ( 114, -1411 ), ( -156, -1411 ), ( -178, -1030 ), ( 122, -1030 ) )
+    return
+
+
+#HW newfunction 2
+Function Region8_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 1450 ) // Mage Village/Entrance
+    set VAR_GlobInt16_21 = 1450
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+    }
+    set General_FieldEntrance = 9
+    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+        set Field_AmbientSoundState1 = 3
+    }
+    if ( Field_AmbientSoundState2 < 9 ) {
+        set Field_AmbientSoundState2 = 3
+    }
+    Field( 1450 ) // Mage Village/Entrance
+    return
+
+
+#HW newentry PC0
+#HW newfunction 0
+Function Zidane_Init
+    switch 1 ( General_FieldEntrance ) from 5 {
+    case +0:
+        set VAR_GlobInt16_0 = 65520
+        set VAR_GlobInt16_4 = 64755
+        set VAR_GlobInt16_6 = 124
+        break
+    default:
+        set VAR_GlobInt16_0 = 65520
+        set VAR_GlobInt16_4 = 64755
+        set VAR_GlobInt16_6 = 124
+    }
+    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetInactiveAnimation( 912 ) // Break1
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    RunSoundCode( 4616, 915 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 923 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 915 ) // Add Sound
+    RunModelCode( 17, 571, 4, 923 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 915 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 923 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 13, 915 ) // Add Sound
+    RunModelCode( 17, 571, 13, 923 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 915 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 923 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 915 ) // Add Sound
+    RunModelCode( 17, 419, 0, 923 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 915 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 923 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 8, 915 ) // Add Sound
+    RunModelCode( 17, 419, 8, 923 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch
+    DefinePlayerCharacter(  )
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 1
+Function Zidane_Loop
+    Wait( 1 )
+    loop

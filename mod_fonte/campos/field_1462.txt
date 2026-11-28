@@ -1,0 +1,561 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 1462 // Mage Village/Event
+#HW newentry 0
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 65535
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 65535
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    SetControlDirection( -8, -8 )
+    InitCode( 1, 0 ) // Code1
+    InitObject( 7, 0 ) // Vivi
+    InitObject( 5, 0 ) // Black_MageB
+    InitObject( 9, 0 ) // Aluno2
+    SetFieldCamera( 0 )
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    ActivateTileAnimation( 0, 1 )
+    SetTileAnimationFlags( 0, 16 )
+    SetTileAnimationSpeed( 0, 128 )
+    MoveCamera( 160, 224, 1, 0 )
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 64, VAR_GlobUInt8_17, 0, 0, 0 )
+    set Field_MusicVolume = 0
+    RunSoundCode2( 34305, 0, 48, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+    set VAR_GlobBool_167 = 0
+    if ( 1 ) {
+        set VAR_GlobBool_167 = 1
+    }
+    RunSoundCode3( 53248, 1347, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    return
+
+
+#HW newfunction 1
+Function Main_Loop
+    // O FIO DA NEVOA - Ato 1, Cena 1: a aula das estrelas
+    Wait( 10 )
+    RunScriptAsync( 2, 5, 23 ) // Aluno 1 vira para o Vivi
+    RunScriptAsync( 2, 9, 23 ) // Aluno 2 vira para o Vivi
+    RunScriptAsync( 2, 7, 26 ) // Vivi vira para os alunos
+    Wait( 30 )
+    WindowSyncEx( 5, 0, 128, 291 ) // Aluno 1 ; "Vivi, por que algumas estrelas piscam e outras nao?"
+    Wait( 5 )
+    RunScriptSync( 2, 7, 23 ) // Vivi pensa
+    WindowSyncEx( 7, 0, 128, 292 ) // Vivi ; "Hmm... o Zidane me disse uma vez..."
+    Wait( 5 )
+    WindowSyncEx( 9, 0, 128, 293 ) // Aluno 2 ; "E as que nao piscam?"
+    Wait( 5 )
+    WindowSyncEx( 7, 0, 128, 294 ) // Vivi ; "Essas ja sabem que a gente esta olhando."
+    Wait( 10 )
+    RunScriptSync( 2, 7, 24 ) // Vivi levanta o olhar e congela
+    Wait( 120 )
+    WindowSyncEx( 5, 0, 128, 295 ) // Aluno 1 ; "...Vivi?"
+    Wait( 20 )
+    WindowSyncEx( 9, 0, 128, 296 ) // Aluno 2 ; "Vivi! Voce esta bem?"
+    RunScriptSync( 2, 7, 25 ) // Vivi volta ao normal
+    Wait( 5 )
+    WindowSyncEx( 7, 0, 128, 297 ) // Vivi ; "Ah... desculpem. Eu so estava pensando."
+    Wait( 10 )
+    WindowSyncEx( 7, 0, 128, 298 ) // Vivi ; "Ja esta tarde. Vamos voltar para a vila, ta bom?"
+    Wait( 10 )
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 64, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 65 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    set General_FieldEntrance = 0
+    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+        set Field_AmbientSoundState1 = 3
+    }
+    if ( Field_AmbientSoundState2 < 9 ) {
+        set Field_AmbientSoundState2 = 3
+    }
+    Field( 1453 ) // Mage Village/Cemetery
+    return
+
+
+#HW newentry 1
+#HW locals
+allocate 2
+#HW endlocals
+
+#HW newfunction 0
+Function Code1_Init
+    return
+
+
+#HW newfunction 1
+Function Code1_Loop
+    set VAR_LocUInt8_1 = ( VAR_LocUInt8_1 + 1 )
+    set VAR_LocUInt8_0 = ( ( ( Sin(( VAR_LocUInt8_1 << 2 )) >> 8 ) + ( Sin(( VAR_LocUInt8_1 << 3 )) >> 8 ) ) + 60 )
+    SetTileColor( 24, VAR_LocUInt8_0 - 4, VAR_LocUInt8_0 - 4, VAR_LocUInt8_0 - 4 )
+    SetTileColor( 25, VAR_LocUInt8_0 + 4, VAR_LocUInt8_0 + 4, VAR_LocUInt8_0 + 4 )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 2
+#HW newfunction 0
+Function Entry2_Init
+    Wait( 2 )
+    RaiseWindows(  )
+    TerminateEntry( 255 ) // This
+    return
+
+
+#HW newentry 3
+#HW newfunction 0
+Function Entry3_Init
+    Wait( 2 )
+    RaiseWindows(  )
+    Wait( 30 )
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 64, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 65 )
+    TerminateEntry( 255 ) // This
+    return
+
+
+#HW newentry 4
+#HW newfunction 0
+Function Entry4_Init
+    Wait( 2 )
+    RaiseWindows(  )
+    Wait( 30 )
+    RunSoundCode2( 38401, 65535, 128, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 64, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 65 )
+    TerminateEntry( 255 ) // This
+    return
+
+
+#HW newentry 5
+#HW newfunction 0
+Function Black_MageB_Init
+    set VAR_GlobInt16_0 = 300
+    set VAR_GlobInt16_4 = 63302
+    set VAR_GlobInt16_6 = 192
+    set VAR_GlobInt16_2 = 65527
+    SetModel( 54, 87 ) // Black MageB
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 1285 ) // Idle
+    SetWalkAnimation( 1283 ) // Walk
+    SetRunAnimation( 1275 ) // Run
+    SetLeftAnimation( 1279 ) // Turn_L
+    SetRightAnimation( 1276 ) // Turn_R
+    SetObjectLogicalSize( 26, 26, 37 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 0, 65 )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 23
+Function Black_MageB_23
+    TurnTowardObject( 7, 16 ) // Vivi
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 18
+Function Black_MageB_18
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newfunction 22
+Function Black_MageB_22
+    SetObjectFlags( 7 )
+    return
+
+
+#HW newentry PC0
+#HW newfunction 0
+Function Zidane_Init
+    set VAR_GlobInt16_0 = 3458
+    set VAR_GlobInt16_4 = 60065
+    set VAR_GlobInt16_6 = 208
+    set VAR_GlobInt16_2 = 121
+    SetModel( 98, 93 ) // Zidane
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 200 ) // Idle
+    SetWalkAnimation( 25 ) // Walk
+    SetRunAnimation( 38 ) // Run
+    SetLeftAnimation( 40 ) // Turn_L
+    SetRightAnimation( 41 ) // Turn_R
+    SetObjectLogicalSize( 20, 24, 40 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 97, 61 )
+    SetStandAnimation( 3514 ) // On_Bed
+    EnableHeadFocus( 0 )
+    MoveInstantXZY( VAR_GlobInt16_0, VAR_GlobInt16_2, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    DisableShadow(  )
+    DefinePlayerCharacter(  )
+    return
+
+
+#HW newfunction 17
+Function Zidane_17
+    SetStandAnimation( 3462 ) // On_Bed_Sleep_2
+    RunAnimation( 3526 ) // On_Bed_Sleep
+    WaitAnimation(  )
+    return
+
+
+#HW newfunction 18
+Function Zidane_18
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newfunction 22
+Function Zidane_22
+    SetAnimationFlags( 0, 0 )
+    SetStandAnimation( 3514 ) // On_Bed
+    SetObjectFlags( 7 )
+    return
+
+
+#HW newentry PC1
+#HW locals
+allocate 1
+#HW endlocals
+
+#HW newfunction 0
+Function Vivi_Init
+    set VAR_GlobInt16_0 = 40
+    set VAR_GlobInt16_4 = 63362
+    set VAR_GlobInt16_6 = 64
+    set VAR_GlobInt16_2 = 65528
+    SetModel( 8, 61 ) // Vivi
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    DefinePlayerCharacter(  )
+    return
+
+
+#HW newfunction 23
+Function Vivi_23
+    RunAnimation( 7017 ) // Think_1_1
+    WaitAnimation(  )
+    RunAnimation( 7005 ) // Think_1_3
+    WaitAnimation(  )
+    SetStandAnimation( 148 ) // Idle
+    return
+
+
+#HW newfunction 24
+Function Vivi_24
+    RunAnimation( 3084 ) // Look_Up_1
+    WaitAnimation(  )
+    SetStandAnimation( 3087 ) // Look_Up_2
+    Wait( 8 )
+    SetAnimationSpeed( 0 )
+    StopTextureAnimation( 255, 2 ) // This (para de piscar)
+    EnableTextureAnimation( 255, 0 ) // This (olhos fechados)
+    Wait( 9 )
+    return
+
+
+#HW newfunction 25
+Function Vivi_25
+    SetAnimationSpeed( 16 )
+    StopTextureAnimation( 255, 0 ) // This (abre os olhos)
+    EnableTextureAnimation( 255, 2 ) // This (volta a piscar)
+    RunAnimation( 3092 ) // Look_Up_3
+    WaitAnimation(  )
+    SetStandAnimation( 148 ) // Idle
+    RunAnimation( 910 ) // No
+    WaitAnimation(  )
+    return
+
+
+#HW newfunction 26
+Function Vivi_26
+    TurnTowardObject( 5, 16 ) // Black_MageB
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 12
+Function Vivi_12
+    TimedTurn( 79, 16 )
+    WaitTurn(  )
+    Wait( 10 )
+    InitWalk(  )
+    MakeAnimationLoop( 90 )
+    Walk( 965, -2761 )
+    CreateObject( 1092, -1554 )
+    TurnInstant( 48 )
+    return
+
+
+#HW newfunction 19
+Function Vivi_19
+    SetWalkSpeed( 30 )
+    InitWalk(  )
+    Walk( 657, -2144 )
+    InitWalk(  )
+    Walk( 297, -2234 )
+    InitWalk(  )
+    Walk( -153, -2174 )
+    SetStandAnimation( 7011 ) // Think_1_2
+    RunAnimation( 7017 ) // Think_1_1
+    WaitAnimation(  )
+    return
+
+
+#HW newfunction 20
+Function Vivi_20
+    SetStandAnimation( 148 ) // Idle
+    RunAnimation( 7005 ) // Think_1_3
+    WaitAnimation(  )
+    SetWalkSpeed( 15 )
+    SetWalkAnimation( 571 ) // Walk
+    InitWalk(  )
+    Walk( -500, -1772 )
+    set VAR_LocInt8_0 = 1
+    InitWalk(  )
+    Walk( -512, -1083 )
+    set VAR_LocInt8_0 = 2
+    InitWalk(  )
+    Walk( -386, -635 )
+    set VAR_LocInt8_0 = 3
+    InitWalk(  )
+    Walk( -795, -43 )
+    set VAR_LocInt8_0 = 4
+    InitWalk(  )
+    Walk( -991, 302 )
+    set VAR_LocInt8_0 = 5
+    return
+
+
+#HW newfunction 21
+Function Vivi_21
+    if ( VAR_LocInt8_0 < 3 ) {
+        InitWalk(  )
+        Walk( -386, -635 )
+    }
+    if ( VAR_LocInt8_0 < 4 ) {
+        InitWalk(  )
+        Walk( -795, -43 )
+    }
+    if ( VAR_LocInt8_0 < 5 ) {
+        InitWalk(  )
+        Walk( -991, 302 )
+    }
+    InitWalk(  )
+    Walk( -1414, 469 )
+    InitWalk(  )
+    Walk( -1702, 919 )
+    InitWalk(  )
+    Walk( -2060, 1179 )
+    InitWalk(  )
+    Walk( -2014, 1396 )
+    SetPathing( 0 )
+    InitWalk(  )
+    WalkXZY( -2014, 350, 1600 )
+    return
+
+
+#HW newentry PC2
+#HW newfunction 0
+Function Dagger_Init
+    set VAR_GlobInt16_0 = 1838
+    set VAR_GlobInt16_4 = 60567
+    set VAR_GlobInt16_6 = 153
+    set VAR_GlobInt16_2 = 65507
+    SetModel( 185, 91 ) // Dagger
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2089 ) // Idle
+    SetWalkAnimation( 2086 ) // Walk
+    SetRunAnimation( 2091 ) // Run
+    SetLeftAnimation( 2088 ) // Turn_L
+    SetRightAnimation( 2084 ) // Turn_R
+    SetObjectLogicalSize( 20, 26, 42 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 89, 4 )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 11
+Function Dagger_11
+    InitWalk(  )
+    Walk( 2284, -4559 )
+    TurnTowardObject( 7, 16 ) // Vivi
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 13
+Function Dagger_13
+    TimedTurn( 35, 16 )
+    WaitTurn(  )
+    InitWalk(  )
+    Walk( 2031, -4753 )
+    InitWalk(  )
+    Walk( 1843, -5226 )
+    TimedTurn( 194, 16 )
+    WaitTurn(  )
+    Wait( 5 )
+    return
+
+
+#HW newfunction 14
+Function Dagger_14
+    RunAnimation( 9806 ) // Talk_1_1
+    WaitAnimation(  )
+    RunAnimation( 9818 ) // Talk_1_3
+    WaitAnimation(  )
+    return
+
+
+#HW newfunction 15
+Function Dagger_15
+    SetStandAnimation( 1456 ) // Angry_1_2
+    RunAnimation( 1454 ) // Angry_1_1
+    WaitAnimation(  )
+    return
+
+
+#HW newfunction 16
+Function Dagger_16
+    SetStandAnimation( 2089 ) // Idle
+    RunAnimation( 1458 ) // Angry_1_3
+    WaitAnimation(  )
+    return
+
+
+#HW newfunction 18
+Function Dagger_18
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newfunction 22
+Function Dagger_22
+    SetObjectFlags( 7 )
+    SetStandAnimation( 1044 ) // On_Bed
+    MoveInstantXZY( 3458, -305, -5471 )
+    TurnInstant( 208 )
+    return
+
+
+#HW newentry 9
+#HW newfunction 0
+Function Aluno2_Init
+    set VAR_GlobInt16_0 = 560
+    set VAR_GlobInt16_4 = 63392
+    set VAR_GlobInt16_6 = 192
+    set VAR_GlobInt16_2 = 65527
+    SetModel( 662, 61 ) // Mago Branco (modelo 662 redirecionado)
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 23
+Function Aluno2_23
+    TurnTowardObject( 7, 16 ) // Vivi
+    WaitTurn(  )
+    return

@@ -1,0 +1,3576 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 1458 // Mage Village/Water Mil
+#HW newentry 0
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 1346
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 65535
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    SetControlDirection( 30, 32 )
+    if ( General_FieldEntrance != 1 ) {
+        InitObject( 12, 0 ) // Zidane
+        InitRegion( 10, 0 ) // Region10
+        if ( General_FieldEntrance != 5 ) {
+            InitRegion( 11, 0 ) // Region11
+        }
+    } else {
+        InitObject( 2, 0 ) // Black_MageA
+        InitObject( 17, 0 ) // Quina
+    }
+    if ( ( ( General_ScenarioCounter >= 6212 ) && ( General_ScenarioCounter < 9400 ) ) || ( General_ScenarioCounter >= 9990 ) ) {
+        InitObject( 3, 0 ) // Black_MageD
+    }
+    if ( General_ScenarioCounter == 9420 ) {
+        InitObject( 13, 0 ) // Vivi
+        InitObject( 2, 0 ) // Black_MageA
+    }
+    if ( ( General_ScenarioCounter < 9420 ) || ( General_ScenarioCounter >= 9450 ) ) {
+        set VAR_GlobBool_157 = 1
+        InitObject( 5, 0 ) // Moogle_Male
+        InitObject( 6, 0 ) // Moogle_Book
+        InitObject( 7, 0 ) // Moogle_QuillA
+        InitObject( 8, 0 ) // Moogle_LetterA
+        InitObject( 9, 0 ) // Tent
+    }
+    if ( General_FieldEntrance == 65535 ) {
+        InitObject( 13, 0 ) // Vivi
+        InitObject( 4, 0 ) // Black_MageB
+    } else {
+        RunSoundCode( 0, 82 ) // Play Music ; Black Mage Village
+        while ( SyncSounds != 0 ) {
+            Wait( 1 )
+        }
+        set Field_MusicVolume = 125
+        RunSoundCode1( 16897, 82, Field_MusicVolume ) // Music Volume ; Black Mage Village
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GenUInt16_236 & 8 ) {
+        set VAR_GenUInt16_236 &= 65527
+        set VAR_GenUInt16_236 |= 32
+    }
+    if ( VAR_GenUInt16_236 ) {
+        if ( General_FieldEntrance == 1 ) {
+            ATE( 0 )
+            set VAR_GlobBool_155 = 0
+            set VAR_GenInt8_238 = 0
+            set VAR_GenInt16_241 = 0
+        } else {
+            set VAR_GenInt16_239 = 7
+            InitCode( 1, 0 ) // Code1
+            set VAR_GlobBool_153 = 1
+            if ( VAR_GenUInt16_234 & 4 ) {
+                ATE( 0 )
+                set VAR_GlobBool_155 = 0
+                set VAR_GenInt8_238 = 0
+                set VAR_GenInt16_241 = 0
+            } else {
+                if ( VAR_GlobBool_153 == 1 ) {
+                    if ( VAR_GenUInt16_236 != 0 ) {
+                        ATE( 1 )
+                        set VAR_GlobBool_155 = 1
+                        set VAR_GenInt8_238 = 1
+                        set VAR_GenInt16_241 = VAR_GenUInt16_236
+                        if ( VAR_GenUInt16_251 != ( VAR_GenUInt16_251 | VAR_GenUInt16_236 ) ) {
+                            set VAR_GlobBool_152 = 1
+                        }
+                        set VAR_GenUInt16_251 |= VAR_GenUInt16_236
+                    } else {
+                        ATE( 0 )
+                        set VAR_GlobBool_155 = 0
+                        set VAR_GenInt8_238 = 0
+                        set VAR_GenInt16_241 = 0
+                    }
+                }
+            }
+        }
+    }
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    RunTileAnimation( 0, 0 )
+    SetTileAnimationFlags( 0, 16 )
+    SetTileAnimationSpeed( 0, 112 )
+    RunTileAnimation( 1, 0 )
+    SetTileAnimationFlags( 1, 16 )
+    SetTileAnimationSpeed( 1, 112 )
+    RunTileAnimation( 2, 0 )
+    SetTileAnimationFlags( 2, 16 )
+    SetTileAnimationSpeed( 2, 203 )
+    RunTileAnimationEx( 4, 4, 4 )
+    SetTileAnimationSpeed( 4, -112 )
+    if ( General_FieldEntrance == 65535 ) {
+        MoveCamera( 168, 128, 1, 8 )
+        Wait( 1 )
+        RunTileAnimationEx( 3, 0, 3 )
+        SetTileAnimationSpeed( 3, 112 )
+        RunSoundCode3( 53248, 1348, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        RunTileAnimationEx( 4, 4, 0 )
+        SetTileAnimationSpeed( 4, -112 )
+        Wait( 1 )
+    }
+    if ( General_FieldEntrance == 2 ) {
+        Wait( 1 )
+        RunTileAnimationEx( 4, 7, 7 )
+        SetTileAnimationSpeed( 4, 1024 )
+        Wait( 1 )
+    }
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    RunSoundCode3( 53248, 1343, 0, -128, 75 ) // Play Sound ; [Unknown Audio]
+    if ( Field_AmbientSoundState1 < 9 ) {
+        set Field_AmbientSoundState1 = 2
+    }
+    RunSoundCode3( 53376, 1346, 0, -128, 75 ) // Play Sound Res ; [Unknown Audio]
+    RunSoundCode3( 54145, 1346, 0, -128, 75 ) // Sound Res Volume Intpl ; [Unknown Audio]
+    return
+
+
+#HW newfunction 1
+Function Main_Loop
+    if ( ( General_ScenarioCounter < 9420 ) || ( General_ScenarioCounter >= 9450 ) ) {
+        while ( VARL_GlobBool_327 == 1 ) {
+            Wait( 1 )
+        }
+        if ( 1 ) {
+            set VARL_GlobBool_327 = 1
+            set VAR_GlobUInt8_32 = 1
+        } else {
+            set VAR_GlobUInt8_38 = 1
+        }
+        while ( VARL_GlobBool_327 == 1 ) {
+            Wait( 1 )
+        }
+        while ( VARL_GlobBool_327 == 1 ) {
+            Wait( 1 )
+        }
+        if ( 1 ) {
+            set VARL_GlobBool_327 = 1
+            set VAR_GlobUInt8_32 = 3
+        } else {
+            set VAR_GlobUInt8_38 = 3
+        }
+        while ( VARL_GlobBool_327 == 1 ) {
+            Wait( 1 )
+        }
+    }
+    if ( General_FieldEntrance == 1 ) {
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        RunScriptAsync( 2, 2, 11 ) // Black_MageA
+        RunSoundCode3( 53248, 1348, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        RunTileAnimationEx( 4, 4, 7 )
+        SetTileAnimationSpeed( 4, 112 )
+        EnablePath( 3, 0 )
+        Wait( 3 )
+        RunScriptSync( 2, 250, 12 ) // Player Character
+        while ( GetEntryScriptLevel(2) <= 2 ) {
+            Wait( 1 )
+        }
+        TerminateEntry( 2 ) // Black_MageA
+        RunScriptAsync( 2, 17, 13 ) // Quina
+        WindowSyncEx( 17, 0, 128, 142 ) // Quina ; "Quina “Why you run away?”"
+        while ( GetEntryScriptLevel(17) == 2 ) {
+            Wait( 1 )
+        }
+        TimedTurnEx( 17, 26, 16 ) // Quina
+        Wait( 5 )
+        WindowSyncEx( 17, 0, 128, 143 ) // Quina ; "Quina “I not do anything...  What you hiding?”"
+        WaitTurnEx( 17 ) // Quina
+        TimedTurnEx( 17, 194, 32 ) // Quina
+        WindowSyncEx( 17, 0, 128, 102 ) // Quina ; "!"
+        RunScriptAsync( 2, 17, 14 ) // Quina
+        WindowSyncEx( 17, 0, 128, 144 ) // Quina ; "Ooo!!!"
+        while ( GetEntryScriptLevel(17) == 2 ) {
+            Wait( 1 )
+        }
+        Wait( 15 )
+        RunAnimationEx( 17, 3232 ) // Quina ; Kun_Kun
+        WaitAnimationEx( 17 ) // Quina
+        Wait( 10 )
+        RunScriptSync( 2, 17, 15 ) // Quina
+        WindowSyncEx( 17, 0, 128, 145 ) // Quina ; "Quina “Is aroma...  Is delicious aroma!”"
+        RunScriptAsync( 2, 17, 16 ) // Quina
+        Wait( 20 )
+        set VAR_GenUInt16_234 |= ( 1 << ( VAR_GenInt16_239 - 5 ) )
+        switch 10 ( VAR_GenInt16_239 ) from 5 {
+        case +0:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1450 ) // Mage Village/Entrance
+            set VAR_GlobInt16_21 = 1450
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1450 ) // Mage Village/Entrance
+        case +1:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1451 ) // Mage Village/Pond
+            set VAR_GlobInt16_21 = 1451
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1451 ) // Mage Village/Pond
+        case +2:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1458 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1458
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1458 ) // Mage Village/Water Mil
+        case +3:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1459 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1459
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1459 ) // Mage Village/Water Mil
+        case +4:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1456 ) // Mage Village/Wpn. Shop
+            set VAR_GlobInt16_21 = 1456
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1456 ) // Mage Village/Wpn. Shop
+        case +6:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1455 ) // Mage Village/Synthesis
+            set VAR_GlobInt16_21 = 1455
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1455 ) // Mage Village/Synthesis
+        case +5:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1460 ) // Mage Village/Item Shop
+            set VAR_GlobInt16_21 = 1460
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1460 ) // Mage Village/Item Shop
+        case +7:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1454 ) // Mage Village/Inn
+            set VAR_GlobInt16_21 = 1454
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1454 ) // Mage Village/Inn
+        case +8:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1457 ) // Mage Village/Rooftop
+            set VAR_GlobInt16_21 = 1457
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1457 ) // Mage Village/Rooftop
+        case +9:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1452 ) // Mage Village/Cemetery
+            set VAR_GlobInt16_21 = 1452
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1452 ) // Mage Village/Cemetery
+        }
+    } else {
+        if ( General_FieldEntrance == 5 ) {
+            RunSoundCode3( 53248, 1348, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+            RunTileAnimationEx( 4, 4, 7 )
+            SetTileAnimationSpeed( 4, 112 )
+            EnablePath( 3, 0 )
+            Wait( 3 )
+            RunScriptSync( 2, 250, 12 ) // Player Character
+            InitRegion( 11, 0 ) // Region11
+            if ( General_ScenarioCounter == 9420 ) {
+                TimedTurnEx( 12, AngleOfVector(( GetEntryPosX(13) - GetEntryPosX(12) ), ( GetEntryPosY(13) - GetEntryPosY(12) )), 16 ) // Zidane
+                WindowSyncEx( 13, 0, 128, 404 ) // Vivi ; "Vivi “Hello.  Is anyone there?”"
+                Wait( 5 )
+                WindowSyncEx( 12, 0, 128, 405 ) // Zidane ; "Zidane “Vivi...”"
+                RunScript( 2, 13, 17 ) // Vivi
+                Wait( 8 )
+                WindowSyncEx( 13, 0, 128, 406 ) // Vivi ; "Vivi “Please!  Open the door!”"
+                Wait( 30 )
+                RunSoundCode3( 53248, 1978, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                Wait( 10 )
+                RunScript( 2, 13, 18 ) // Vivi
+                Wait( 2 )
+                WindowSyncEx( 12, 0, 128, 105 ) // Zidane ; "?"
+                RunSoundCode3( 53248, 633, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                RunTileAnimationEx( 3, 0, 3 )
+                SetTileAnimationSpeed( 3, 112 )
+                Wait( 2 )
+                RunScriptSync( 2, 2, 12 ) // Black_MageA
+                WindowSyncEx( 2, 0, 128, 408 ) // Black_MageA ; "It’s born!!!"
+                WindowSyncEx( 13, 0, 128, 106 ) // Vivi ; "!?"
+                Wait( 6 )
+                WindowSyncEx( 2, 0, 128, 409 ) // Black_MageA ; "Oh..."
+                RunScriptSync( 2, 2, 19 ) // Black_MageA
+                WindowSyncEx( 13, 0, 128, 410 ) // Vivi ; "Vivi “Wait!”"
+                RunScriptAsync( 2, 13, 19 ) // Vivi
+                Wait( 15 )
+                RunSoundCode3( 53248, 633, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                RunTileAnimationEx( 3, 3, 0 )
+                SetTileAnimationSpeed( 3, -112 )
+                if ( General_ScenarioCounter > 9430 ) {
+                    Wait( 10 )
+                    SetTextVariable( 0, General_ScenarioCounter )
+                    SetTextVariable( 1, 9430 )
+                    SetTextVariable( 2, VAR_GenInt8_28 )
+                    WindowAsync( 6, 0, 54 ) // "Error Set Scenario Counter() Old=0, New=0 Choose Seq=0 [BTN]: Overwrite [BTN]: Skip"
+                    RaiseWindows(  )
+                    while ( !( IsButton(1) || IsButton(8) ) ) { // Select ; Start
+                        Wait( 1 )
+                    }
+                    if ( IsButton(8) ) { // Start
+                        set General_ScenarioCounter = 9430
+                    }
+                    CloseWindow( 6 )
+                } else {
+                    set General_ScenarioCounter = 9430
+                }
+            }
+            set VAR_GlobBool_158 = 1
+            if ( VAR_GlobBool_159 == 1 ) {
+                if ( VAR_GlobBool_156 == 0 ) {
+                    EnableMove(  )
+                    SetTriangleFlagMask( 255 )
+                    if ( VAR_GlobBool_144 == 0 ) {
+                        EnableMenu(  )
+                    }
+                }
+            }
+        } else {
+            if ( General_FieldEntrance == 65535 ) {
+                Wait( 12 )
+                TimedTurnEx( 4, 31, 32 ) // Black_MageB
+                Wait( 40 )
+                RunScriptSync( 2, 13, 20 ) // Vivi
+                WindowSyncEx( 13, 0, 128, 424 ) // Vivi ; "Vivi “...You stayed behind because you were  worried about the chocobo egg.”"
+                Wait( 5 )
+                RunAnimationEx( 4, 1289 ) // Black_MageB ; No
+                Wait( 10 )
+                WindowSyncEx( 4, 0, 128, 425 ) // Black_MageB ; "Black Mage No. 288 “...I don’t know.”"
+                WindowSyncEx( 4, 0, 128, 426 ) // Black_MageB ; "Black Mage No. 288 “I wanted to follow Kuja  because I was so scared of dying.”"
+                WindowSyncEx( 4, 0, 128, 427 ) // Black_MageB ; "Black Mage No. 288 “But I couldn’t... I felt like I was  leaving something important behind.”"
+                Wait( 5 )
+                WindowSyncEx( 13, 0, 128, 245 ) // Vivi ; "......"
+                Wait( 5 )
+                RunScriptSync( 2, 13, 21 ) // Vivi
+                Wait( 5 )
+                WindowSyncEx( 13, 0, 128, 428 ) // Vivi ; "Vivi “I wanna ask you something.”"
+                Wait( 8 )
+                WindowSyncEx( 4, 0, 128, 429 ) // Black_MageB ; "Black Mage No. 288 “What is it?”"
+                Wait( 8 )
+                WindowSyncEx( 13, 0, 128, 430 ) // Vivi ; "Vivi “A-Am I gonna stop  pretty soon, too?”"
+                TimedTurnEx( 12, AngleOfVector(( GetEntryPosX(13) - GetEntryPosX(12) ), ( GetEntryPosY(13) - GetEntryPosY(12) )), 16 ) // Zidane
+                WindowSyncEx( 12, 0, 128, 103 ) // Zidane ; "!"
+                Wait( 10 )
+                RunAnimationEx( 4, 1289 ) // Black_MageB ; No
+                Wait( 10 )
+                WindowSyncEx( 4, 0, 128, 431 ) // Black_MageB ; "Black Mage No. 288 “I don’t know...”"
+                WindowSyncEx( 4, 0, 128, 432 ) // Black_MageB ; "Black Mage No. 288 “Kuja said the prototype  built before us would  last longer.”"
+                Wait( 8 )
+                WindowSyncEx( 13, 0, 128, 433 ) // Vivi ; "Vivi “But...I am gonna  stop eventually.”"
+                Wait( 8 )
+                WindowSyncEx( 4, 0, 128, 245 ) // Black_MageB ; "......"
+                Wait( 12 )
+                RunAnimationEx( 13, 910 ) // Vivi ; No
+                Wait( 6 )
+                WindowSyncEx( 13, 0, 128, 434 ) // Vivi ; "Vivi “...I was really confused  when my grandpa died.”"
+                WaitAnimationEx( 13 ) // Vivi
+                RunScript( 2, 13, 22 ) // Vivi
+                WindowSyncEx( 13, 0, 128, 435 ) // Vivi ; "Vivi “He told me, ‘Vivi, no need be sad.’  So I told myself, I can’t be sad.”"
+                WindowSyncEx( 13, 0, 128, 436 ) // Vivi ; "Vivi “That’s why I felt confused again  when I heard that everyone was stopping  around here.”"
+                WindowSyncEx( 13, 0, 128, 437 ) // Vivi ; "Vivi “I didn’t know what to do  or what to feel...”"
+                Wait( 5 )
+                RunScript( 2, 13, 23 ) // Vivi
+                Wait( 8 )
+                WindowSyncEx( 13, 0, 128, 438 ) // Vivi ; "Vivi “But when I saw Dagger crying  when her mom died,  I wasn’t confused anymore.”"
+                WindowSyncEx( 13, 0, 128, 439 ) // Vivi ; "Vivi “I was sad...”"
+                Wait( 8 )
+                TimedTurnEx( 13, AngleOfVector(( GetEntryPosX(4) - GetEntryPosX(13) ), ( GetEntryPosY(4) - GetEntryPosY(13) )), 16 ) // Vivi
+                Wait( 10 )
+                WindowSyncEx( 13, 0, 128, 440 ) // Vivi ; "Vivi “If I were just a puppet,  I never would’ve felt that way.”"
+                WaitTurnEx( 13 ) // Vivi
+                RunAnimationEx( 13, 910 ) // Vivi ; No
+                WindowSyncEx( 13, 0, 128, 441 ) // Vivi ; "Vivi “Mr. 288...  we aren’t puppets.  I know we aren’t.”"
+                Wait( 6 )
+                WaitAnimationEx( 13 ) // Vivi
+                Wait( 8 )
+                WindowSyncEx( 13, 0, 128, 442 ) // Vivi ; "...I hate him."
+                Wait( 8 )
+                RunAnimationEx( 13, 4249 ) // Vivi ; Angry_2
+                Wait( 3 )
+                WindowSyncEx( 13, 0, 128, 443 ) // Vivi ; "Vivi “I hate Kuja!!!  He’s turning everyone into  puppets just to kill people!!!”"
+                Wait( 10 )
+                WindowSyncEx( 13, 0, 128, 444 ) // Vivi ; "Vivi “If it weren’t for him, I know  everyone would understand someday.”"
+                Wait( 8 )
+                WaitAnimationEx( 13 ) // Vivi
+                RunAnimationEx( 13, 910 ) // Vivi ; No
+                Wait( 3 )
+                WindowSyncEx( 13, 0, 128, 445 ) // Vivi ; "Vivi “It’s not fair...”"
+                Wait( 5 )
+                WindowSyncEx( 12, 0, 128, 405 ) // Zidane ; "Zidane “Vivi...”"
+                Wait( 40 )
+                WindowSyncEx( 4, 0, 128, 446 ) // Black_MageB ; "Black Mage No. 288 “...Kuja’s secret palace is on the  eastern side of this continent.”"
+                RunScript( 2, 12, 24 ) // Zidane
+                TimedTurnEx( 12, AngleOfVector(( GetEntryPosX(4) - GetEntryPosX(12) ), ( GetEntryPosY(4) - GetEntryPosY(12) )), 16 ) // Zidane
+                WindowSyncEx( 12, 0, 128, 103 ) // Zidane ; "!"
+                WaitTurnEx( 12 ) // Zidane
+                Wait( 8 )
+                WindowSyncEx( 4, 0, 128, 447 ) // Black_MageB ; "Black Mage No. 288 “It’s buried under quicksand.  You’ll need a ship to get there.”"
+                Wait( 8 )
+                WindowSyncEx( 13, 0, 128, 448 ) // Vivi ; "Vivi “Thanks...”"
+                Wait( 8 )
+                Wait( 10 )
+                WindowSyncEx( 4, 0, 128, 449 ) // Black_MageB ; "Black Mage No. 288 “I hope we can become  strong like you someday...”"
+                RunScriptAsync( 2, 4, 19 ) // Black_MageB
+                RunSoundCode2( 38401, 65535, 128, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+                if ( VAR_GlobUInt8_17 == 255 ) {
+                    set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                }
+                CalculateScreenPosition( 250 ) // Player Character
+                FadeFilter( 6, 64, VAR_GlobUInt8_17, 255, 255, 255 )
+                Wait( 65 )
+                Wait( 65 )
+                if ( VAR_GlobBool_167 == 1 ) {
+                    RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                    set VAR_GlobBool_167 = 0
+                }
+                if ( VAR_GlobBool_162 == 0 ) {
+                    if ( Field_AmbientSoundState1 < 9 ) {
+                        set Field_AmbientSoundState1 = 3
+                    }
+                    RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+                }
+                if ( VAR_GlobBool_163 == 0 ) {
+                }
+                set General_FieldEntrance = 65534
+                Field( 1450 ) // Mage Village/Entrance
+            }
+        }
+    }
+    return
+
+
+#HW newentry 1
+#HW newfunction 0
+Function Code1_Init
+    return
+
+
+#HW newfunction 1
+Function Code1_Loop
+    if ( ( ( IsMovementEnabled == 1 ) && ( VAR_GenInt8_238 == 1 ) ) && ( VAR_GlobBool_152 == 1 ) ) {
+        set VAR_GlobBool_152 = 0
+        RunSoundCode3( 53248, 1350, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    }
+    [us,jp] if ( ( ( IsMovementEnabled == 1 ) && ( VAR_GenInt8_238 == 1 ) ) && IsButton(1) ) { // Select
+        set VAR_GlobBool_154 = 1
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        EnableDialogChoices( VAR_GenInt16_241 | 32768L, 0 )
+        [us,jp] WindowSync( 1, 64, 84 ) // "Select event Life On The Run Different Language Visitor, Not Invader Gourmand’s Nose Everyday Life Life Cycle Dummy Dummy Dummy Dummy Dummy Dummy Dummy Dummy Dummy Cancel"
+        switch 6 ( GetDialogChoice ) from 0 {
+        case +0:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1451 ) // Mage Village/Pond
+            set VAR_GlobInt16_21 = 1451
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [us,jp] WindowAsync( 0, 64, 85 ) // "Life On The Run"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1451 ) // Mage Village/Pond
+        case +1:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1452 ) // Mage Village/Cemetery
+            set VAR_GlobInt16_21 = 1452
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [us,jp] WindowAsync( 0, 64, 86 ) // "Different Language"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1452 ) // Mage Village/Cemetery
+        case +2:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1455 ) // Mage Village/Synthesis
+            set VAR_GlobInt16_21 = 1455
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [us,jp] WindowAsync( 0, 64, 87 ) // "Visitor, Not Invader"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1455 ) // Mage Village/Synthesis
+        case +3:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1458 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1458
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [us,jp] WindowAsync( 0, 64, 88 ) // "Gourmand’s Nose"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1458 ) // Mage Village/Water Mil
+        case +4:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1460 ) // Mage Village/Item Shop
+            set VAR_GlobInt16_21 = 1460
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [us,jp] WindowAsync( 0, 64, 89 ) // "Everyday Life"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1460 ) // Mage Village/Item Shop
+        case +5:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1459 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1459
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [us,jp] WindowAsync( 0, 64, 90 ) // "Life Cycle"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1459 ) // Mage Village/Water Mil
+        }
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        set VAR_GlobBool_154 = 0
+    }
+    [us,jp] Wait( 1 )
+    [us,jp] loop
+    [uk,gr,fr,it,es] if ( ( ( IsMovementEnabled == 1 ) && ( VAR_GenInt8_238 == 1 ) ) && IsButton(1) ) { // Select
+        set VAR_GlobBool_154 = 1
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        EnableDialogChoices( VAR_GenInt16_241 | 32768L, 0 )
+        [uk,gr,fr,it,es] WindowSync( 1, 64, 84 ) // "Select event Life On The Run Different Language Visitor, Not Invader Gourmand’s Nose Everyday Life Life Cycle Dummy Dummy Dummy Dummy Dummy Dummy Dummy Dummy Dummy Cancel"
+        switch 6 ( GetDialogChoice ) from 0 {
+        case +0:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1451 ) // Mage Village/Pond
+            set VAR_GlobInt16_21 = 1451
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [uk,gr,fr,it,es] WindowAsync( 0, 64, 85 ) // "Life On The Run"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1451 ) // Mage Village/Pond
+        case +1:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1452 ) // Mage Village/Cemetery
+            set VAR_GlobInt16_21 = 1452
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [uk,gr,fr,it,es] WindowAsync( 0, 64, 86 ) // "Different Language"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1452 ) // Mage Village/Cemetery
+        case +2:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            if ( VAR_GenInt16_239 == 14 ) {
+                set Field_MusicVolume = 125
+            }
+            RunSoundCode2( 34305, 0, 240, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            PreloadField( 5, 1455 ) // Mage Village/Synthesis
+            set VAR_GlobInt16_21 = 1455
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [uk,gr,fr,it,es] WindowAsync( 0, 64, 87 ) // "Visitor, Not Invader"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1455 ) // Mage Village/Synthesis
+        case +3:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            if ( VAR_GenInt16_239 == 14 ) {
+                set Field_MusicVolume = 125
+            }
+            RunSoundCode2( 34305, 0, 240, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            PreloadField( 5, 1458 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1458
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [uk,gr,fr,it,es] WindowAsync( 0, 64, 88 ) // "Gourmand’s Nose"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1458 ) // Mage Village/Water Mil
+        case +4:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            if ( VAR_GenInt16_239 == 14 ) {
+                set Field_MusicVolume = 125
+            }
+            RunSoundCode2( 34305, 0, 240, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            PreloadField( 5, 1460 ) // Mage Village/Item Shop
+            set VAR_GlobInt16_21 = 1460
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [uk,gr,fr,it,es] WindowAsync( 0, 64, 89 ) // "Everyday Life"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1460 ) // Mage Village/Item Shop
+        case +5:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            if ( VAR_GenInt16_239 == 14 ) {
+                set Field_MusicVolume = 125
+            }
+            RunSoundCode2( 34305, 0, 240, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            PreloadField( 5, 1459 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1459
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [uk,gr,fr,it,es] WindowAsync( 0, 64, 90 ) // "Life Cycle"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1459 ) // Mage Village/Water Mil
+        }
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        set VAR_GlobBool_154 = 0
+    }
+    [uk,gr,fr,it,es] Wait( 1 )
+    [uk,gr,fr,it,es] loop
+
+
+#HW newentry 2
+#HW newfunction 0
+Function Black_MageA_Init
+    if ( General_ScenarioCounter == 9420 ) {
+        set VAR_GlobInt16_0 = 4860
+        set VAR_GlobInt16_4 = 64810
+        set VAR_GlobInt16_6 = 45
+        set VAR_GlobInt16_2 = 65522
+    } else {
+        set VAR_GlobInt16_0 = 3167
+        set VAR_GlobInt16_4 = 64748
+        set VAR_GlobInt16_6 = 42
+    }
+    SetModel( 53, 87 ) // Black MageA
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 1257 ) // Idle
+    SetWalkAnimation( 1255 ) // Walk
+    SetRunAnimation( 1243 ) // Run
+    SetLeftAnimation( 1248 ) // Turn_L
+    SetRightAnimation( 1244 ) // Turn_R
+    SetObjectLogicalSize( 26, 26, 37 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 0, 65 )
+    if ( General_ScenarioCounter == 9420 ) {
+    }
+    return
+
+
+#HW newfunction 11
+Function Black_MageA_11
+    Wait( 10 )
+    SetWalkTurnSpeed( 0 )
+    SetWalkSpeed( 75 )
+    WindowAsync( 0, 128, 102 ) // "!"
+    SetAnimationInOut( 0, 12 )
+    RunAnimation( 1266 ) // Surprised
+    WaitAnimation(  )
+    InitWalk(  )
+    Walk( 3508, -948 )
+    RunSoundCode3( 53248, 633, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    RunTileAnimationEx( 3, 0, 3 )
+    SetTileAnimationSpeed( 3, 112 )
+    InitWalk(  )
+    Walk( 4608, -602 )
+    RunSoundCode3( 53248, 633, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    RunTileAnimationEx( 3, 3, 0 )
+    SetTileAnimationSpeed( 3, -112 )
+    return
+
+
+#HW newfunction 12
+Function Black_MageA_12
+    SetWalkSpeed( 60 )
+    InitWalk(  )
+    Walk( 3922, -873 )
+    return
+
+
+#HW newfunction 19
+Function Black_MageA_19
+    TurnInstant( Angle(4860, 64810) )
+    InitWalk(  )
+    MakeAnimationLoop( 60 )
+    Walk( 4860, -726 )
+    return
+
+
+#HW newentry 3
+#HW newfunction 0
+Function Black_MageD_Init
+    set VAR_GlobInt16_0 = 3097
+    set VAR_GlobInt16_4 = 64965
+    set VAR_GlobInt16_6 = 196
+    SetModel( 5468, 87 ) // Black MageD
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2029 ) // Idle
+    SetWalkAnimation( 2038 ) // Walk
+    SetRunAnimation( 2032 ) // Run
+    SetLeftAnimation( 2036 ) // Turn_L
+    SetRightAnimation( 2034 ) // Turn_R
+    SetObjectLogicalSize( 26, 26, 37 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 0, 65 )
+    return
+
+
+#HW newfunction 3
+Function Black_MageD_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    if ( General_ScenarioCounter < 9990 ) {
+        WindowSync( 0, 128, 163 ) // "Black Mage No. 55 “We built this shack to  accommodate our baby chocobo.”"
+        WaitTurn(  )
+        set VAR_GlobUInt8_16 = GetEntryAngle(255)
+        TimedTurn( Angle(GetEntryPosX(250), GetEntryPosY(250)), 32 )
+        WindowSync( 0, 128, 164 ) // "Black Mage No. 55 “Pretty nice, don’t you think?”"
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        TimedTurn( VAR_GlobUInt8_16, 16 )
+        WaitTurn(  )
+    } else {
+        WindowSync( 0, 128, 476 ) // "Black Mage No. 55 “I wonder how long we can look after  this chocobo shack...”"
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    return
+
+
+#HW newentry 4
+#HW newfunction 0
+Function Black_MageB_Init
+    set VAR_GlobInt16_0 = 2490
+    set VAR_GlobInt16_4 = 64147
+    set VAR_GlobInt16_6 = 191
+    set VAR_GlobInt16_2 = 65527
+    SetModel( 54, 87 ) // Black MageB
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 1285 ) // Idle
+    SetWalkAnimation( 1283 ) // Walk
+    SetRunAnimation( 1275 ) // Run
+    SetLeftAnimation( 1279 ) // Turn_L
+    SetRightAnimation( 1276 ) // Turn_R
+    SetObjectLogicalSize( 26, 26, 37 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 0, 65 )
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 907 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 1283, 8, 922 ) // Add Sound
+    RunModelCode( 17, 1283, 8, 907 ) // Add Secondary Sound
+    RunModelCode( 18, 1283, 8, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 907 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 1283, 8 + ( GetAnimDuration(1283) / 2 ), 922 ) // Add Sound ; Walk
+    RunModelCode( 17, 1283, 8 + ( GetAnimDuration(1283) / 2 ), 907 ) // Add Secondary Sound ; Walk
+    RunModelCode( 18, 1283, 8 + ( GetAnimDuration(1283) / 2 ), 1 ) // Sound Random Pitch ; Walk
+    return
+
+
+#HW newfunction 19
+Function Black_MageB_19
+    SetPathing( 0 )
+    InitWalk(  )
+    WalkXZY( 1503, 225, -2266 )
+    return
+
+
+#HW newentry 5
+#HW locals
+allocate 13
+#HW endlocals
+
+#HW newfunction 0
+Function Moogle_Male_Init
+    SetModel( 220, 50 ) // Moogle Male
+    CreateObject( 3201, -1270 )
+    TurnInstant( 128 )
+    SetStandAnimation( 2904 ) // Idle
+    SetWalkAnimation( 2927 ) // Walk
+    SetRunAnimation( 2907 ) // Run
+    SetLeftAnimation( 2923 ) // Turn_L
+    SetRightAnimation( 2911 ) // Turn_R
+    SetObjectLogicalSize( 14, 14, 22 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 4, 1 )
+    set VAR_LocUInt8_11 = 1
+    MoveInstantXZY( GetEntryPosX(255), -14, GetEntryPosY(255) )
+    SetPathing( 1 )
+    SetObjectFlags( 14 )
+    EnableHeadFocus( 0 )
+    SetJumpAnimation( 6503, 26, 30 ) // Save_Jump
+    set VAR_GlobUInt8_38 = 200
+    set VAR_GlobUInt8_37 = 24
+    set VAR_LocInt8_1 = 0
+    if ( VAR_LocInt8_1 == 0 ) {
+        set VAR_LocInt8_1 = 65535
+    }
+    return
+
+
+#HW newfunction 1
+Function Moogle_Male_Loop
+    switchex 20 ( VAR_GlobUInt8_32 ) {
+    case 2:
+        SetObjectFlags( 14 )
+        EnableHeadFocus( 0 )
+        break
+    case 1:
+        SetObjectFlags( 5 )
+        EnableHeadFocus( 3 )
+        break
+    case 3:
+        set VAR_LocUInt8_0 = 1
+        break
+    case 4:
+        set VAR_LocUInt8_0 = 0
+        break
+    case 101:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 102:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 103:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 104:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 105:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 106:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 107:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 108:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 109:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 110:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 111:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 112:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 113:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 114:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 115:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    case 116:
+        SetTextVariable( 0, VAR_GlobUInt8_37 )
+        break
+    }
+    set VARL_GlobBool_327 = 0
+    set VAR_GlobUInt8_32 = 0
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function Moogle_Male_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    SetTextVariable( 0, VAR_GlobUInt8_37 )
+    if ( VAR_LocUInt8_0 == 1 ) {
+        FollowFocus( 0 )
+        set VAR_GlobUInt8_39 = 65535
+        switch 9 ( VAR_GlobUInt8_38 ) from 201 {
+        case +0:
+            break
+        case +1:
+            break
+        case +2:
+            break
+        case +3:
+            break
+        case +4:
+            break
+        case +5:
+            break
+        case +6:
+            break
+        case +7:
+            break
+        case +8:
+            break
+        }
+        if ( VAR_GlobUInt8_38 == 200 ) {
+            RunScriptAsync( 4, 250, 28 ) // Player Character
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            WaitTurn(  )
+            set VAR_GlobUInt8_16 = GetEntryAngle(255)
+            TurnTowardObject( 250, 32 ) // Player Character
+            WaitTurn(  )
+            set VAR_LocUInt8_9 &= 127
+            set VAR_LocUInt8_10 = ( 71 | ( VARL_GlobBool_324 << 4 ) )
+            if ( VAR_LocInt8_1 >= 0 ) {
+                set VAR_LocUInt8_10 |= 8
+            }
+            while ( VAR_LocUInt8_9 < 128 ) {
+                RunSoundCode3( 53248, 1362, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                EnableDialogChoices( VAR_LocUInt8_10, VAR_LocUInt8_9 )
+                WindowAsync( 2, 8, 3 ) // "Token “Can I help you, kupo?” Save Tent Mognet Mogshop Switch party members Debug Cancel"
+                dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                    Wait( 1 )
+                }
+                CloseWindow( 2 )
+                [us,uk,gr,fr,it,es] if ( ( GetDialogChoice == 6 ) && IsButton(655360L) ) // Confirm|Moogle
+                [jp] if ( ( GetDialogChoice == 6 ) && IsButton(589824L) ) { // Cancel|Moogle
+                    RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                }
+                switch 6 ( GetDialogChoice ) from 0 {
+                case +0:
+                    RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                    set VAR_LocUInt8_9 = GetDialogChoice
+                    WindowAsync( 2, 8, 4 ) // "Token “Save, kupo?” Save Don’t save"
+                    dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                        Wait( 1 )
+                    }
+                    CloseWindow( 2 )
+                    [us,uk,gr,fr,it,es] if ( ( GetDialogChoice == 1 ) && IsButton(655360L) ) // Confirm|Moogle
+                    [jp] if ( ( GetDialogChoice == 1 ) && IsButton(589824L) ) { // Cancel|Moogle
+                        RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                    }
+                    if ( GetDialogChoice == 0 ) {
+                        SetTurnSpeed( 32 )
+                        set VAR_LocInt16_2 = GetEntryPosX(255)
+                        set VAR_LocInt16_4 = GetEntryPosZ(255)
+                        set VAR_LocInt16_6 = GetEntryPosY(255)
+                        EnableHeadFocus( 0 )
+                        RunAnimation( 6503 ) // Save_Jump
+                        RunSoundCode3( 53248, 1362, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                        Wait( 24 )
+                        RunSoundCode3( 53248, 2631, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                        DisableShadow(  )
+                        set VAR_LocUInt8_8 = 0
+                        while ( VAR_LocUInt8_8 <= 14 ) {
+                            MoveInstantXZY( VAR_LocInt16_2 + ( ( VAR_LocUInt8_8 * ( 2867 - VAR_LocInt16_2 ) ) / 14 ), VAR_LocInt16_4 + ( ( VAR_LocUInt8_8 * ( 65522 - VAR_LocInt16_4 ) ) / 14 ), VAR_LocInt16_6 + ( ( VAR_LocUInt8_8 * ( 64892 - VAR_LocInt16_6 ) ) / 14 ) )
+                            Wait( 1 )
+                            set VAR_LocUInt8_8++
+                        }
+                        RunScriptAsync( 4, 250, 29 ) // Player Character
+                        SetPathing( 1 )
+                        Wait( 1 )
+                        EnableShadow(  )
+                        WaitAnimation(  )
+                        TurnInstant( GetEntryAngle(255) + 128 )
+                        TurnTowardObject( 250, 32 ) // Player Character
+                        WaitTurn(  )
+                        WindowAsync( 1, 128, 7 ) // "Let’s save, kupo!"
+                        Wait( 12 )
+                        RunSoundCode3( 53248, 1362, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                        RunScriptAsync( 4, 6, 31 ) // Moogle_Book
+                        RunScriptAsync( 4, 7, 31 ) // Moogle_QuillA
+                        RunAnimation( 4645 ) // Save_Open
+                        Wait( 68 )
+                        set General_LoadedGame = 1
+                        Wait( 3 )
+                        Menu( 4, 0 )
+                        Wait( 3 )
+                        set General_LoadedGame = 0
+                        RunScriptAsync( 4, 6, 32 ) // Moogle_Book
+                        RunScriptAsync( 4, 7, 32 ) // Moogle_QuillA
+                        RunAnimation( 6503 ) // Save_Jump
+                        RunSoundCode3( 53248, 1362, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                        Wait( 24 )
+                        RunSoundCode3( 53248, 682, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                        DisableShadow(  )
+                        set VAR_LocUInt8_8 = 0
+                        while ( VAR_LocUInt8_8 <= 14 ) {
+                            MoveInstantXZY( 2867 + ( ( VAR_LocUInt8_8 * 334 ) / 14 ), 65522 + ( ( VAR_LocUInt8_8 * 0 ) / 14 ), 64892 + ( ( VAR_LocUInt8_8 * 64910 ) / 14 ) )
+                            Wait( 1 )
+                            set VAR_LocUInt8_8++
+                        }
+                        set VARL_GlobBool_322 = 1
+                        RunScriptAsync( 4, 250, 30 ) // Player Character
+                        SetPathing( 1 )
+                        Wait( 1 )
+                        EnableShadow(  )
+                        WaitAnimation(  )
+                        EnableHeadFocus( 3 )
+                        TurnInstant( GetEntryAngle(255) + 128 )
+                        TurnTowardObject( 250, 32 ) // Player Character
+                        WaitTurn(  )
+                        while ( VARL_GlobBool_322 ) {
+                            Wait( 1 )
+                        }
+                    }
+                    break
+                case +1:
+                    RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                    set VAR_LocUInt8_9 = GetDialogChoice
+                    if ( GetItemCount(253) == 0 ) {
+                        RunAnimation( 4973 ) // Jita_Vata
+                        WindowAsync( 1, 128, 6 ) // "Token “You don’t have any tents, kupo!”"
+                        dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                            Wait( 1 )
+                        }
+                        CloseWindow( 1 )
+                        WaitAnimation(  )
+                    } else {
+                        SetTextVariable( 7, GetItemCount(253) )
+                        WindowAsync( 1, 8, 5 ) // "Token “Rest inside a tent, kupo?” (Tent(s) Remaining=0) Rest Don’t rest"
+                        dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                            Wait( 1 )
+                        }
+                        CloseWindow( 1 )
+                        [us,uk,gr,fr,it,es] if ( ( GetDialogChoice == 1 ) && IsButton(655360L) ) // Confirm|Moogle
+                        [jp] if ( ( GetDialogChoice == 1 ) && IsButton(589824L) ) { // Cancel|Moogle
+                            RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                        }
+                        if ( GetDialogChoice == 0 ) {
+                            RunSoundCode3( 53248, 1363, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                            RunSoundCode2( 34305, 0, 64, 0 ) // All Musics Volume Intpl ; Battle
+                            if ( VAR_GlobUInt8_17 == 255 ) {
+                                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                            }
+                            CalculateScreenPosition( 250 ) // Player Character
+                            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+                            Wait( 16 )
+                            RunSoundCode3( 53248, 1230, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                            Wait( 8 )
+                            set General_TentRest = 1
+                            HideAllObjects(  )
+                            RunScriptAsync( 4, 9, 33 ) // Tent
+                            if ( GetHP(0) != 0 ) {
+                                SetHP( 0, GetHP(0) + ( ( GetMaxHP(0) + 1 ) / 2 ) )
+                                SetMP( 0, GetMP(0) + ( ( GetMaxMP(0) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(1) != 0 ) {
+                                SetHP( 1, GetHP(1) + ( ( GetMaxHP(1) + 1 ) / 2 ) )
+                                SetMP( 1, GetMP(1) + ( ( GetMaxMP(1) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(2) != 0 ) {
+                                SetHP( 2, GetHP(2) + ( ( GetMaxHP(2) + 1 ) / 2 ) )
+                                SetMP( 2, GetMP(2) + ( ( GetMaxMP(2) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(3) != 0 ) {
+                                SetHP( 3, GetHP(3) + ( ( GetMaxHP(3) + 1 ) / 2 ) )
+                                SetMP( 3, GetMP(3) + ( ( GetMaxMP(3) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(4) != 0 ) {
+                                SetHP( 4, GetHP(4) + ( ( GetMaxHP(4) + 1 ) / 2 ) )
+                                SetMP( 4, GetMP(4) + ( ( GetMaxMP(4) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(5) != 0 ) {
+                                SetHP( 5, GetHP(5) + ( ( GetMaxHP(5) + 1 ) / 2 ) )
+                                SetMP( 5, GetMP(5) + ( ( GetMaxMP(5) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(6) != 0 ) {
+                                SetHP( 6, GetHP(6) + ( ( GetMaxHP(6) + 1 ) / 2 ) )
+                                SetMP( 6, GetMP(6) + ( ( GetMaxMP(6) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(7) != 0 ) {
+                                SetHP( 7, GetHP(7) + ( ( GetMaxHP(7) + 1 ) / 2 ) )
+                                SetMP( 7, GetMP(7) + ( ( GetMaxMP(7) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(8) != 0 ) {
+                                SetHP( 8, GetHP(8) + ( ( GetMaxHP(8) + 1 ) / 2 ) )
+                                SetMP( 8, GetMP(8) + ( ( GetMaxMP(8) + 1 ) / 2 ) )
+                            }
+                            FadeFilter( 3, 32, VAR_GlobUInt8_17, 128, 96, 0 )
+                            Wait( 136 )
+                            RunSoundCode2( 34305, 0, 96, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+                            FadeFilter( 2, 32, VAR_GlobUInt8_17, 255, 255, 255 )
+                            Wait( 32 )
+                            SetObjectFlags( 5 )
+                            RunScriptAsync( 4, 9, 34 ) // Tent
+                            set General_TentRest = 0
+                            ShowAllObjects(  )
+                            if ( VAR_GlobUInt8_17 == 255 ) {
+                                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                            }
+                            CalculateScreenPosition( 250 ) // Player Character
+                            FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+                            Wait( 20 )
+                            RemoveItem( 253, 1 )
+                        }
+                    }
+                    break
+                case +2:
+                    RunAnimation( 4973 ) // Jita_Vata
+                    RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                    set VAR_LocUInt8_9 = GetDialogChoice
+                    if ( ( VARL_GenUInt8_1024 < 1 ) && ( ( ( VARL_GenUInt8_1034 != 0 ) || ( VARL_GenUInt8_1038 != 0 ) ) || ( VARL_GenUInt8_1042 != 0 ) ) ) {
+                        WindowSync( 0, 0, 10 ) // "Old letter data. Erasing..."
+                        set VARL_GenUInt8_1034 = 0
+                        set VARL_GenUInt8_1035 = 0
+                        set VARL_GenUInt8_1036 = 0
+                        set VARL_GenUInt8_1037 = 0
+                        set VARL_GenUInt8_1038 = 0
+                        set VARL_GenUInt8_1039 = 0
+                        set VARL_GenUInt8_1040 = 0
+                        set VARL_GenUInt8_1041 = 0
+                        set VARL_GenUInt8_1042 = 0
+                        set VARL_GenUInt8_1043 = 0
+                        set VARL_GenUInt8_1044 = 0
+                        set VARL_GenUInt8_1045 = 0
+                    }
+                    set VARL_GenUInt8_1024 = 1
+                    set VARL_GlobBool_321 = 0
+                    if ( ( VARL_GenBool_8511 == 0 ) && ( General_ScenarioCounter < 5990 ) ) {
+                        WindowSync( 1, 128, 34 ) // "Token “Kupo!  I’ll tell you about Mognet!”"
+                        if ( VAR_LocUInt8_11 ) {
+                            WindowSync( 1, 128, 35 ) // "Token “Mognet is a mail delivery  system between moogles!”"
+                        } else {
+                            WindowSync( 1, 128, 36 ) // "Token “Mognet is a mail delivery  system between moogles!”"
+                        }
+                        WindowSync( 1, 128, 37 ) // "Token “We can send and receive letters  to and from moogles in other  locations!  Kupo!”"
+                        WindowSync( 1, 128, 38 ) // "Token “But delivery has been  very sporadic lately!”"
+                        set VARL_GenBool_8511 = 1
+                    } else {
+                        if ( ( VARL_GenBool_8510 == 0 ) && ( VAR_GlobUInt8_37 == 36 ) ) {
+                            set VARL_GenBool_8510 = 1
+                            set VARL_GlobBool_321 = 1
+                            WindowSync( 1, 128, 42 ) // "Token “What’s Mognet?  I’ve never  even heard of it, kupo.”"
+                        }
+                    }
+                    set VARL_GlobBool_326 = 0
+                    set VAR_GlobUInt8_42 = 0
+                    set VAR_GlobUInt8_24 = 0
+                    dowhile ( VARL_GlobBool_326 == 1 ) {
+                        if ( VARL_GenUInt8_1034 != 0 ) {
+                            set VAR_GlobUInt8_24++
+                        }
+                        if ( VARL_GenUInt8_1038 != 0 ) {
+                            set VAR_GlobUInt8_24++
+                        }
+                        if ( VARL_GenUInt8_1042 != 0 ) {
+                            set VAR_GlobUInt8_24++
+                        }
+                        SetTextVariable( 2, VARL_GenUInt8_1036 )
+                        SetTextVariable( 3, VARL_GenUInt8_1037 )
+                        SetTextVariable( 4, VARL_GenUInt8_1040 )
+                        SetTextVariable( 5, VARL_GenUInt8_1041 )
+                        SetTextVariable( 6, VARL_GenUInt8_1044 )
+                        SetTextVariable( 7, VARL_GenUInt8_1045 )
+                        switch 14 ( VAR_GlobUInt8_24 + ( VARL_GlobBool_323 * 10 ) ) from 0 {
+                        case +0:
+                            WindowAsync( 5, 8, 11 ) // "You have no mail"
+                            break
+                        case +1:
+                            WindowAsync( 5, 8, 12 ) // "You have a letter from Token to Token"
+                            break
+                        case +2:
+                            WindowAsync( 5, 8, 13 ) // "You have a letter from Token to Token You have a letter from Token to Token"
+                            break
+                        case +3:
+                            WindowAsync( 5, 8, 14 ) // "You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token"
+                            break
+                        case +10:
+                            WindowAsync( 5, 8, 15 ) // "You have no mail"
+                            break
+                        case +11:
+                            WindowAsync( 5, 8, 16 ) // "You have a letter from Token to Token"
+                            break
+                        case +12:
+                            WindowAsync( 5, 8, 17 ) // "You have a letter from Token to Token You have a letter from Token to Token"
+                            break
+                        case +13:
+                            WindowAsync( 5, 8, 18 ) // "You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token"
+                            break
+                        }
+                        set VAR_GlobInt16_33 = 0
+                        if ( ( ( ( VARL_GenUInt8_1034 != 0 ) && ( VARL_GenUInt8_1037 == VAR_GlobUInt8_37 ) ) || ( ( VARL_GenUInt8_1038 != 0 ) && ( VARL_GenUInt8_1041 == VAR_GlobUInt8_37 ) ) ) || ( ( VARL_GenUInt8_1042 != 0 ) && ( VARL_GenUInt8_1045 == VAR_GlobUInt8_37 ) ) ) {
+                            set VAR_GlobInt16_33 = 1
+                        }
+                        set VAR_GlobInt16_35 = 0
+                        if ( VARL_GenBool_8464 ) {
+                            set VARL_GenUInt8_1064 = 31
+                            set VAR_GlobInt16_35 |= 1
+                            set VARL_GenUInt8_1079 = 38
+                        }
+                        if ( VARL_GenBool_8483 ) {
+                            set VARL_GenUInt8_1065 = 44
+                            set VAR_GlobInt16_35 |= 2
+                            set VARL_GenUInt8_1080 = 13
+                        }
+                        if ( VAR_GlobInt16_35 != 0 ) {
+                            set VAR_GlobInt16_33 |= 2
+                        }
+                        if ( VAR_GlobInt16_33 ) {
+                            EnableDialogChoices( VAR_GlobInt16_33 | 4, 0 )
+                            WindowAsync( 2, 8, 8 ) // "Token “What do you want to do?  Kupo?” Give Token a letter Read mail Cancel"
+                            dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                Wait( 1 )
+                            }
+                            CloseWindow( 2 )
+                            [us,uk,gr,fr,it,es] if ( ( GetDialogChoice == 2 ) && IsButton(655360L) ) // Confirm|Moogle
+                            [jp] if ( ( GetDialogChoice == 2 ) && IsButton(589824L) ) { // Cancel|Moogle
+                                RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                            }
+                            switch 3 ( GetDialogChoice ) from 0 {
+                            case +0:
+                                RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                                set VAR_GlobUInt8_42 = 1
+                                set Mognet_LetterDeliveredCount++
+                                break
+                            case +1:
+                                RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                                if ( VAR_GlobInt16_35 ) {
+                                    EnableDialogChoices( VAR_GlobInt16_35 | 32768L, 0 )
+                                    WindowAsync( 2, 8, 44 ) // "Token “Which letter do you want to read?” To Conde Petie That Special Something Letter 02 Letter 03 Letter 04 Letter 05 Letter 06 Letter 07 Letter 08 Letter 09 Letter 10 Letter 11 Letter 12 Letter 13 Letter 14 Cancel"
+                                    dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                        Wait( 1 )
+                                    }
+                                    CloseWindow( 2 )
+                                    [us,uk,gr,fr,it,es] if ( ( GetDialogChoice == 15 ) && IsButton(655360L) ) // Confirm|Moogle
+                                    [jp] if ( ( GetDialogChoice == 15 ) && IsButton(589824L) ) { // Cancel|Moogle
+                                        RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                                    }
+                                    set VAR_GlobUInt8_42 = 2
+                                    switch 10 ( GetDialogChoice ) from 0 {
+                                    case +0:
+                                        set VAR_GlobUInt8_31 = VARL_GenUInt8_1064
+                                        SetTextVariable( 1, VARL_GenUInt8_1079 )
+                                        break
+                                    case +1:
+                                        set VAR_GlobUInt8_31 = VARL_GenUInt8_1065
+                                        SetTextVariable( 1, VARL_GenUInt8_1080 )
+                                        break
+                                    case +2:
+                                        set VAR_GlobUInt8_31 = VARL_GenUInt8_1066
+                                        SetTextVariable( 1, VARL_GenUInt8_1081 )
+                                        break
+                                    case +3:
+                                        set VAR_GlobUInt8_31 = VARL_GenUInt8_1067
+                                        SetTextVariable( 1, VARL_GenUInt8_1082 )
+                                        break
+                                    case +4:
+                                        set VAR_GlobUInt8_31 = VARL_GenUInt8_1068
+                                        SetTextVariable( 1, VARL_GenUInt8_1083 )
+                                        break
+                                    case +5:
+                                        set VAR_GlobUInt8_31 = VARL_GenUInt8_1069
+                                        SetTextVariable( 1, VARL_GenUInt8_1084 )
+                                        break
+                                    case +6:
+                                        set VAR_GlobUInt8_31 = VARL_GenUInt8_1070
+                                        SetTextVariable( 1, VARL_GenUInt8_1085 )
+                                        break
+                                    case +7:
+                                        set VAR_GlobUInt8_31 = VARL_GenUInt8_1071
+                                        SetTextVariable( 1, VARL_GenUInt8_1086 )
+                                        break
+                                    case +8:
+                                        set VAR_GlobUInt8_31 = VARL_GenUInt8_1072
+                                        SetTextVariable( 1, VARL_GenUInt8_1087 )
+                                        break
+                                    case +9:
+                                        set VAR_GlobUInt8_31 = VARL_GenUInt8_1073
+                                        SetTextVariable( 1, VARL_GenUInt8_1088 )
+                                        break
+                                    default:
+                                        [us,uk,gr,fr,it,es] if ( IsButton(65536L) ) // Cancel
+                                        [jp] if ( IsButton(131072L) ) { // Confirm
+                                            set VAR_GlobUInt8_42 = 3
+                                        }
+                                    }
+                                    CloseWindow( 5 )
+                                    if ( GetDialogChoice < 15 ) {
+                                        CalculateScreenPosition( 250 ) // Player Character
+                                        FadeFilter( 2, 24, VAR_GlobUInt8_17, 220, 220, 250 )
+                                        Wait( 16 )
+                                        switchex 2 ( VAR_GlobUInt8_31 ) {
+                                        case 31:
+                                            WindowAsync( 3, 16, 46 ) // "[IMG][IMG][IMG]From Token to Token   I’m becoming familiar with the geography of the Outer Continent.  My next destination is Conde Petie.  They exchange a special greeting with each other before entering the village... What was it?  I think it was “Rally-ho!” "
+                                            break
+                                        case 44:
+                                            WindowAsync( 3, 16, 49 ) // "[IMG][IMG][IMG]From Token to Token   We haven’t been receiving mail, because the machine in Mognet Central broke down.  I wonder how we can fix it?  Kupo?  Do you think there’s a special item that will fix the machine? "
+                                            break
+                                        }
+                                        RaiseWindows(  )
+                                        WaitWindow( 3 )
+                                        if ( VAR_GlobUInt8_17 == 255 ) {
+                                            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                                        }
+                                        CalculateScreenPosition( 250 ) // Player Character
+                                        FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+                                        Wait( 16 )
+                                    }
+                                }
+                                break
+                            case +2:
+                                set VAR_GlobUInt8_42 = 3
+                                break
+                            }
+                        }
+                        dowhile ( VAR_GlobUInt8_26 > 0 ) {
+                            if ( VAR_GlobUInt8_42 == 1 ) {
+                                set VAR_GlobUInt8_26 = 0
+                                set VAR_GlobUInt8_25 = 0
+                                if ( ( VARL_GenUInt8_1034 != 0 ) && ( VARL_GenUInt8_1037 == VAR_GlobUInt8_37 ) ) {
+                                    set VAR_GlobUInt8_25 = 1
+                                    set VAR_GlobUInt8_26++
+                                }
+                                if ( ( VARL_GenUInt8_1038 != 0 ) && ( VARL_GenUInt8_1041 == VAR_GlobUInt8_37 ) ) {
+                                    set VAR_GlobUInt8_25 = 2
+                                    set VAR_GlobUInt8_26++
+                                }
+                                if ( ( VARL_GenUInt8_1042 != 0 ) && ( VARL_GenUInt8_1045 == VAR_GlobUInt8_37 ) ) {
+                                    set VAR_GlobUInt8_25 = 3
+                                    set VAR_GlobUInt8_26++
+                                }
+                                set VAR_GlobUInt8_29 = 0
+                                set VAR_GlobUInt8_30 = 0
+                                set VAR_GlobUInt8_31 = 0
+                                switch 3 ( VAR_GlobUInt8_25 ) from 1 {
+                                case +0:
+                                    set VAR_GlobUInt8_24--
+                                    set VAR_GlobUInt8_29 = VARL_GenUInt8_1036
+                                    set VAR_GlobUInt8_30 = VARL_GenUInt8_1037
+                                    set VAR_GlobUInt8_31 = VARL_GenUInt8_1035
+                                    set VARL_GenUInt8_1034 = VARL_GenUInt8_1038
+                                    set VARL_GenUInt8_1036 = VARL_GenUInt8_1040
+                                    set VARL_GenUInt8_1037 = VARL_GenUInt8_1041
+                                    set VARL_GenUInt8_1035 = VARL_GenUInt8_1039
+                                    set VARL_GenUInt8_1038 = VARL_GenUInt8_1042
+                                    set VARL_GenUInt8_1040 = VARL_GenUInt8_1044
+                                    set VARL_GenUInt8_1041 = VARL_GenUInt8_1045
+                                    set VARL_GenUInt8_1039 = VARL_GenUInt8_1043
+                                    set VARL_GenUInt8_1042 = 0
+                                    set VARL_GenUInt8_1044 = 0
+                                    set VARL_GenUInt8_1045 = 0
+                                    set VARL_GenUInt8_1043 = 0
+                                    break
+                                case +1:
+                                    set VAR_GlobUInt8_24--
+                                    set VAR_GlobUInt8_29 = VARL_GenUInt8_1040
+                                    set VAR_GlobUInt8_30 = VARL_GenUInt8_1041
+                                    set VAR_GlobUInt8_31 = VARL_GenUInt8_1039
+                                    set VARL_GenUInt8_1038 = VARL_GenUInt8_1042
+                                    set VARL_GenUInt8_1040 = VARL_GenUInt8_1044
+                                    set VARL_GenUInt8_1041 = VARL_GenUInt8_1045
+                                    set VARL_GenUInt8_1039 = VARL_GenUInt8_1043
+                                    set VARL_GenUInt8_1042 = 0
+                                    set VARL_GenUInt8_1044 = 0
+                                    set VARL_GenUInt8_1045 = 0
+                                    set VARL_GenUInt8_1043 = 0
+                                    break
+                                case +2:
+                                    set VAR_GlobUInt8_24--
+                                    set VAR_GlobUInt8_29 = VARL_GenUInt8_1044
+                                    set VAR_GlobUInt8_30 = VARL_GenUInt8_1045
+                                    set VAR_GlobUInt8_31 = VARL_GenUInt8_1043
+                                    set VARL_GenUInt8_1042 = 0
+                                    set VARL_GenUInt8_1044 = 0
+                                    set VARL_GenUInt8_1045 = 0
+                                    set VARL_GenUInt8_1043 = 0
+                                    break
+                                }
+                            }
+                            set VAR_GlobUInt8_28 = 0
+                            if ( General_ScenarioCounter < 6212 ) {
+                                if ( VARL_GenBool_8394 == 0 ) {
+                                    set VAR_GlobUInt8_27 = 27
+                                    set VAR_GlobUInt8_28 = 21
+                                }
+                            } else {
+                                if ( ( ( VARL_GenBool_8464 == 0 ) && ( General_ScenarioCounter >= 6212 ) ) && ( General_ScenarioCounter < 6300 ) ) {
+                                    if ( ( VAR_GlobUInt8_26 == 0 ) && ( VARL_GenBool_8464 == 0 ) ) {
+                                        set VAR_GlobUInt8_26++
+                                        set VAR_GlobUInt8_29 = 38
+                                        set VAR_GlobUInt8_31 = 31
+                                        if ( 1 ) {
+                                            set VARL_GenUInt8_1033++
+                                        }
+                                    }
+                                } else {
+                                    if ( ( VARL_GenBool_8483 == 1 ) && ( General_ScenarioCounter >= 11100 ) ) {
+                                        if ( VARL_GenBool_8418 == 0 ) {
+                                            set VAR_GlobUInt8_27 = 34
+                                            set VAR_GlobUInt8_28 = 45
+                                        }
+                                    }
+                                }
+                            }
+                            if ( VAR_GlobUInt8_26 != 0 ) {
+                                SetTextVariable( 1, VAR_GlobUInt8_29 )
+                                switchex 2 ( VAR_GlobUInt8_31 ) {
+                                case 31:
+                                    WindowSync( 0, 128, 45 ) // "Token “It’s a letter from Stiltzkin!  Let’s read it together!  Kupo!”"
+                                    break
+                                case 44:
+                                    WindowSync( 0, 128, 48 ) // "Token “Thanks for delivering mail from   Token!  Kupo!”"
+                                    break
+                                }
+                                if ( VARL_GlobBool_325 == 0 ) {
+                                    CloseWindow( 5 )
+                                    CalculateScreenPosition( 250 ) // Player Character
+                                    FadeFilter( 2, 24, VAR_GlobUInt8_17, 220, 220, 250 )
+                                    Wait( 16 )
+                                    switchex 2 ( VAR_GlobUInt8_31 ) {
+                                    case 31:
+                                        WindowAsync( 3, 16, 46 ) // "[IMG][IMG][IMG]From Token to Token   I’m becoming familiar with the geography of the Outer Continent.  My next destination is Conde Petie.  They exchange a special greeting with each other before entering the village... What was it?  I think it was “Rally-ho!” "
+                                        break
+                                    case 44:
+                                        WindowAsync( 3, 16, 49 ) // "[IMG][IMG][IMG]From Token to Token   We haven’t been receiving mail, because the machine in Mognet Central broke down.  I wonder how we can fix it?  Kupo?  Do you think there’s a special item that will fix the machine? "
+                                        break
+                                    }
+                                    RaiseWindows(  )
+                                    WaitWindow( 3 )
+                                    if ( VAR_GlobUInt8_17 == 255 ) {
+                                        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                                    }
+                                    CalculateScreenPosition( 250 ) // Player Character
+                                    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+                                    Wait( 16 )
+                                    switch 64 ( VAR_GlobUInt8_31 ) from 0 {
+                                    case +0:
+                                        set VARL_GenBool_8447 = 1
+                                        break
+                                    case +1:
+                                        set VARL_GenBool_8446 = 1
+                                        break
+                                    case +2:
+                                        set VARL_GenBool_8445 = 1
+                                        break
+                                    case +3:
+                                        set VARL_GenBool_8444 = 1
+                                        break
+                                    case +4:
+                                        set VARL_GenBool_8443 = 1
+                                        break
+                                    case +5:
+                                        set VARL_GenBool_8442 = 1
+                                        break
+                                    case +6:
+                                        set VARL_GenBool_8441 = 1
+                                        break
+                                    case +7:
+                                        set VARL_GenBool_8440 = 1
+                                        break
+                                    case +8:
+                                        set VARL_GenBool_8455 = 1
+                                        break
+                                    case +9:
+                                        set VARL_GenBool_8454 = 1
+                                        break
+                                    case +10:
+                                        set VARL_GenBool_8453 = 1
+                                        break
+                                    case +11:
+                                        set VARL_GenBool_8452 = 1
+                                        break
+                                    case +12:
+                                        set VARL_GenBool_8451 = 1
+                                        break
+                                    case +13:
+                                        set VARL_GenBool_8450 = 1
+                                        break
+                                    case +14:
+                                        set VARL_GenBool_8449 = 1
+                                        break
+                                    case +15:
+                                        set VARL_GenBool_8448 = 1
+                                        break
+                                    case +16:
+                                        set VARL_GenBool_8463 = 1
+                                        break
+                                    case +17:
+                                        set VARL_GenBool_8462 = 1
+                                        break
+                                    case +18:
+                                        set VARL_GenBool_8461 = 1
+                                        break
+                                    case +19:
+                                        set VARL_GenBool_8460 = 1
+                                        break
+                                    case +20:
+                                        set VARL_GenBool_8459 = 1
+                                        break
+                                    case +21:
+                                        set VARL_GenBool_8458 = 1
+                                        break
+                                    case +22:
+                                        set VARL_GenBool_8457 = 1
+                                        break
+                                    case +23:
+                                        set VARL_GenBool_8456 = 1
+                                        break
+                                    case +24:
+                                        set VARL_GenBool_8471 = 1
+                                        break
+                                    case +25:
+                                        set VARL_GenBool_8470 = 1
+                                        break
+                                    case +26:
+                                        set VARL_GenBool_8469 = 1
+                                        break
+                                    case +27:
+                                        set VARL_GenBool_8468 = 1
+                                        break
+                                    case +28:
+                                        set VARL_GenBool_8467 = 1
+                                        break
+                                    case +29:
+                                        set VARL_GenBool_8466 = 1
+                                        break
+                                    case +30:
+                                        set VARL_GenBool_8465 = 1
+                                        break
+                                    case +31:
+                                        set VARL_GenBool_8464 = 1
+                                        break
+                                    case +32:
+                                        set VARL_GenBool_8479 = 1
+                                        break
+                                    case +33:
+                                        set VARL_GenBool_8478 = 1
+                                        break
+                                    case +34:
+                                        set VARL_GenBool_8477 = 1
+                                        break
+                                    case +35:
+                                        set VARL_GenBool_8476 = 1
+                                        break
+                                    case +36:
+                                        set VARL_GenBool_8475 = 1
+                                        break
+                                    case +37:
+                                        set VARL_GenBool_8474 = 1
+                                        break
+                                    case +38:
+                                        set VARL_GenBool_8473 = 1
+                                        break
+                                    case +39:
+                                        set VARL_GenBool_8472 = 1
+                                        break
+                                    case +40:
+                                        set VARL_GenBool_8487 = 1
+                                        break
+                                    case +41:
+                                        set VARL_GenBool_8486 = 1
+                                        break
+                                    case +42:
+                                        set VARL_GenBool_8485 = 1
+                                        break
+                                    case +43:
+                                        set VARL_GenBool_8484 = 1
+                                        break
+                                    case +44:
+                                        set VARL_GenBool_8483 = 1
+                                        break
+                                    case +45:
+                                        set VARL_GenBool_8482 = 1
+                                        break
+                                    case +46:
+                                        set VARL_GenBool_8481 = 1
+                                        break
+                                    case +47:
+                                        set VARL_GenBool_8480 = 1
+                                        break
+                                    case +48:
+                                        set Mognet_SuperslickKnown = 1
+                                        break
+                                    case +49:
+                                        set VARL_GenBool_8494 = 1
+                                        break
+                                    case +50:
+                                        set VARL_GenBool_8493 = 1
+                                        break
+                                    case +51:
+                                        set VARL_GenBool_8492 = 1
+                                        break
+                                    case +52:
+                                        set VARL_GenBool_8491 = 1
+                                        break
+                                    case +53:
+                                        set VARL_GenBool_8490 = 1
+                                        break
+                                    case +54:
+                                        set VARL_GenBool_8489 = 1
+                                        break
+                                    case +55:
+                                        set VARL_GenBool_8488 = 1
+                                        break
+                                    case +56:
+                                        set VARL_GenBool_8503 = 1
+                                        break
+                                    case +57:
+                                        set VARL_GenBool_8502 = 1
+                                        break
+                                    case +58:
+                                        set VARL_GenBool_8501 = 1
+                                        break
+                                    case +59:
+                                        set VARL_GenBool_8500 = 1
+                                        break
+                                    case +60:
+                                        set VARL_GenBool_8499 = 1
+                                        break
+                                    case +61:
+                                        set VARL_GenBool_8498 = 1
+                                        break
+                                    case +62:
+                                        set VARL_GenBool_8497 = 1
+                                        break
+                                    case +63:
+                                        set VARL_GenBool_8496 = 1
+                                        break
+                                    }
+                                    switchex 2 ( VAR_GlobUInt8_31 ) {
+                                    case 31:
+                                        WindowSync( 0, 128, 47 ) // "Token “It’s actually ‘Rally-Kupo!’  Kupo!  Stiltzkin is so funny!”"
+                                        break
+                                    case 44:
+                                        WindowSync( 0, 128, 50 ) // "Token “A special item?  Maybe it’s...”"
+                                        break
+                                    }
+                                    if ( ( ( VAR_GlobUInt8_42 == 1 ) && ( !GetItemCount(294) ) ) && ( General_ScenarioCounter > 3740 ) ) {
+                                        WindowSync( 1, 128, 27 ) // "Token “I’ll give you this in exchange  for delivery!”"
+                                        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                                        AddItem( 294, 1 )
+                                        SetTextVariable( 0, 294 )
+                                        if ( 1 ) {
+                                            WindowSync( 7, 0, 56 ) // "  Received Item!  "
+                                        } else {
+                                            WindowSync( 7, 0, 57 ) // "  Received Item Card!  "
+                                        }
+                                        SetTextVariable( 0, VAR_GlobUInt8_37 )
+                                    }
+                                    set VARL_GlobBool_321 = 1
+                                }
+                                set VAR_GlobUInt8_26--
+                            }
+                        }
+                        if ( ( ( VAR_GlobUInt8_26 == 0 ) && ( VAR_GlobUInt8_24 == 3 ) ) && ( VAR_GlobUInt8_28 != 0 ) ) {
+                            SetTextVariable( 2, VARL_GenUInt8_1036 )
+                            SetTextVariable( 3, VARL_GenUInt8_1037 )
+                            SetTextVariable( 4, VARL_GenUInt8_1040 )
+                            SetTextVariable( 5, VARL_GenUInt8_1041 )
+                            SetTextVariable( 6, VARL_GenUInt8_1044 )
+                            SetTextVariable( 7, VARL_GenUInt8_1045 )
+                            WindowSync( 1, 128, 30 ) // "Token “I want you to deliver my letter, but  you can’t hold any more, kupo.”"
+                            WindowSync( 5, 8, 31 ) // "Throw away a letter? Throw away a letter from Token to Token Throw away a letter from Token to Token Throw away a letter from Token to Token Don’t throw away"
+                            if ( GetDialogChoice < 3 ) {
+                                switch 3 ( GetDialogChoice ) from 0 {
+                                case +0:
+                                    set VAR_GlobUInt8_24--
+                                    set VARL_GenUInt8_1034 = VARL_GenUInt8_1038
+                                    set VARL_GenUInt8_1036 = VARL_GenUInt8_1040
+                                    set VARL_GenUInt8_1037 = VARL_GenUInt8_1041
+                                    set VARL_GenUInt8_1035 = VARL_GenUInt8_1039
+                                    set VARL_GenUInt8_1038 = VARL_GenUInt8_1042
+                                    set VARL_GenUInt8_1040 = VARL_GenUInt8_1044
+                                    set VARL_GenUInt8_1041 = VARL_GenUInt8_1045
+                                    set VARL_GenUInt8_1039 = VARL_GenUInt8_1043
+                                    set VARL_GenUInt8_1042 = 0
+                                    set VARL_GenUInt8_1044 = 0
+                                    set VARL_GenUInt8_1045 = 0
+                                    set VARL_GenUInt8_1043 = 0
+                                    break
+                                case +1:
+                                    set VAR_GlobUInt8_24--
+                                    set VARL_GenUInt8_1038 = VARL_GenUInt8_1042
+                                    set VARL_GenUInt8_1040 = VARL_GenUInt8_1044
+                                    set VARL_GenUInt8_1041 = VARL_GenUInt8_1045
+                                    set VARL_GenUInt8_1039 = VARL_GenUInt8_1043
+                                    set VARL_GenUInt8_1042 = 0
+                                    set VARL_GenUInt8_1044 = 0
+                                    set VARL_GenUInt8_1045 = 0
+                                    set VARL_GenUInt8_1043 = 0
+                                    break
+                                case +2:
+                                    set VAR_GlobUInt8_24--
+                                    set VARL_GenUInt8_1042 = 0
+                                    set VARL_GenUInt8_1044 = 0
+                                    set VARL_GenUInt8_1045 = 0
+                                    set VARL_GenUInt8_1043 = 0
+                                    break
+                                }
+                                set VARL_GlobBool_326 = 1
+                                Wait( 5 )
+                            } else {
+                                WindowSync( 1, 128, 32 ) // "Token “That’s too bad, kupo...”"
+                            }
+                        }
+                        Wait( 1 )
+                    }
+                    if ( ( ( VAR_GlobUInt8_26 == 0 ) && ( VAR_GlobUInt8_24 < 3 ) ) && ( VAR_GlobUInt8_28 != 0 ) ) {
+                        SetTextVariable( 1, VAR_GlobUInt8_27 )
+                        switch 1 ( VAR_GlobUInt8_28 ) from 45 {
+                        case +0:
+                            WindowSync( 0, 128, 51 ) // "Token “I think I’m close to solving  the mystery of Mognet!”"
+                            WindowSync( 0, 128, 29 ) // "Token “I want you to deliver a letter to Token!” Okay No way"
+                            break
+                        default:
+                            WindowSync( 0, 128, 28 ) // "Token “I have a favor to ask, kupo!”"
+                            WindowSync( 0, 128, 29 ) // "Token “I want you to deliver a letter to Token!” Okay No way"
+                            break
+                        }
+                        switch 2 ( GetDialogChoice ) from 0 {
+                        case +0:
+                            set VAR_GlobUInt8_24 = 0
+                            if ( VARL_GenUInt8_1034 != 0 ) {
+                                set VAR_GlobUInt8_24++
+                            }
+                            if ( VARL_GenUInt8_1038 != 0 ) {
+                                set VAR_GlobUInt8_24++
+                            }
+                            if ( VARL_GenUInt8_1042 != 0 ) {
+                                set VAR_GlobUInt8_24++
+                            }
+                            switch 64 ( VAR_GlobUInt8_28 ) from 0 {
+                            case +0:
+                                set VARL_GenBool_8383 = 1
+                                break
+                            case +1:
+                                set VARL_GenBool_8382 = 1
+                                break
+                            case +2:
+                                set VARL_GenBool_8381 = 1
+                                break
+                            case +3:
+                                set VARL_GenBool_8380 = 1
+                                break
+                            case +4:
+                                set VARL_GenBool_8379 = 1
+                                break
+                            case +5:
+                                set VARL_GenBool_8378 = 1
+                                break
+                            case +6:
+                                set VARL_GenBool_8377 = 1
+                                break
+                            case +7:
+                                set VARL_GenBool_8376 = 1
+                                break
+                            case +8:
+                                set VARL_GenBool_8391 = 1
+                                break
+                            case +9:
+                                set VARL_GenBool_8390 = 1
+                                break
+                            case +10:
+                                set VARL_GenBool_8389 = 1
+                                break
+                            case +11:
+                                set VARL_GenBool_8388 = 1
+                                break
+                            case +12:
+                                set VARL_GenBool_8387 = 1
+                                break
+                            case +13:
+                                set VARL_GenBool_8386 = 1
+                                break
+                            case +14:
+                                set VARL_GenBool_8385 = 1
+                                break
+                            case +15:
+                                set VARL_GenBool_8384 = 1
+                                break
+                            case +16:
+                                set VARL_GenBool_8399 = 1
+                                break
+                            case +17:
+                                set VARL_GenBool_8398 = 1
+                                break
+                            case +18:
+                                set VARL_GenBool_8397 = 1
+                                break
+                            case +19:
+                                set VARL_GenBool_8396 = 1
+                                break
+                            case +20:
+                                set VARL_GenBool_8395 = 1
+                                break
+                            case +21:
+                                set VARL_GenBool_8394 = 1
+                                break
+                            case +22:
+                                set VARL_GenBool_8393 = 1
+                                break
+                            case +23:
+                                set VARL_GenBool_8392 = 1
+                                break
+                            case +24:
+                                set VARL_GenBool_8407 = 1
+                                break
+                            case +25:
+                                set VARL_GenBool_8406 = 1
+                                break
+                            case +26:
+                                set VARL_GenBool_8405 = 1
+                                break
+                            case +27:
+                                set VARL_GenBool_8404 = 1
+                                break
+                            case +28:
+                                set VARL_GenBool_8403 = 1
+                                break
+                            case +29:
+                                set VARL_GenBool_8402 = 1
+                                break
+                            case +30:
+                                set VARL_GenBool_8401 = 1
+                                break
+                            case +31:
+                                set VARL_GenBool_8400 = 1
+                                break
+                            case +32:
+                                set VARL_GenBool_8415 = 1
+                                break
+                            case +33:
+                                set VARL_GenBool_8414 = 1
+                                break
+                            case +34:
+                                set VARL_GenBool_8413 = 1
+                                break
+                            case +35:
+                                set VARL_GenBool_8412 = 1
+                                break
+                            case +36:
+                                set VARL_GenBool_8411 = 1
+                                break
+                            case +37:
+                                set VARL_GenBool_8410 = 1
+                                break
+                            case +38:
+                                set VARL_GenBool_8409 = 1
+                                break
+                            case +39:
+                                set VARL_GenBool_8408 = 1
+                                break
+                            case +40:
+                                set VARL_GenBool_8423 = 1
+                                break
+                            case +41:
+                                set VARL_GenBool_8422 = 1
+                                break
+                            case +42:
+                                set VARL_GenBool_8421 = 1
+                                break
+                            case +43:
+                                set VARL_GenBool_8420 = 1
+                                break
+                            case +44:
+                                set VARL_GenBool_8419 = 1
+                                break
+                            case +45:
+                                set VARL_GenBool_8418 = 1
+                                break
+                            case +46:
+                                set VARL_GenBool_8417 = 1
+                                break
+                            case +47:
+                                set VARL_GenBool_8416 = 1
+                                break
+                            case +48:
+                                set VARL_GenBool_8431 = 1
+                                break
+                            case +49:
+                                set VARL_GenBool_8430 = 1
+                                break
+                            case +50:
+                                set VARL_GenBool_8429 = 1
+                                break
+                            case +51:
+                                set VARL_GenBool_8428 = 1
+                                break
+                            case +52:
+                                set VARL_GenBool_8427 = 1
+                                break
+                            case +53:
+                                set VARL_GenBool_8426 = 1
+                                break
+                            case +54:
+                                set VARL_GenBool_8425 = 1
+                                break
+                            case +55:
+                                set VARL_GenBool_8424 = 1
+                                break
+                            case +56:
+                                set VARL_GenBool_8439 = 1
+                                break
+                            case +57:
+                                set VARL_GenBool_8438 = 1
+                                break
+                            case +58:
+                                set VARL_GenBool_8437 = 1
+                                break
+                            case +59:
+                                set VARL_GenBool_8436 = 1
+                                break
+                            case +60:
+                                set VARL_GenBool_8435 = 1
+                                break
+                            case +61:
+                                set VARL_GenBool_8434 = 1
+                                break
+                            case +62:
+                                set VARL_GenBool_8433 = 1
+                                break
+                            case +63:
+                                set VARL_GenBool_8432 = 1
+                                break
+                            }
+                            switch 3 ( VAR_GlobUInt8_24 ) from 0 {
+                            case +0:
+                                set VARL_GenUInt8_1034 = 1
+                                set VARL_GenUInt8_1036 = VAR_GlobUInt8_37
+                                set VARL_GenUInt8_1037 = VAR_GlobUInt8_27
+                                set VARL_GenUInt8_1035 = VAR_GlobUInt8_28
+                                break
+                            case +1:
+                                set VARL_GenUInt8_1038 = 1
+                                set VARL_GenUInt8_1040 = VAR_GlobUInt8_37
+                                set VARL_GenUInt8_1041 = VAR_GlobUInt8_27
+                                set VARL_GenUInt8_1039 = VAR_GlobUInt8_28
+                                break
+                            case +2:
+                                set VARL_GenUInt8_1042 = 1
+                                set VARL_GenUInt8_1044 = VAR_GlobUInt8_37
+                                set VARL_GenUInt8_1045 = VAR_GlobUInt8_27
+                                set VARL_GenUInt8_1043 = VAR_GlobUInt8_28
+                                break
+                            }
+                            set VAR_GlobUInt8_24 = 0
+                            if ( VARL_GenUInt8_1034 != 0 ) {
+                                set VAR_GlobUInt8_24++
+                            }
+                            if ( VARL_GenUInt8_1038 != 0 ) {
+                                set VAR_GlobUInt8_24++
+                            }
+                            if ( VARL_GenUInt8_1042 != 0 ) {
+                                set VAR_GlobUInt8_24++
+                            }
+                            SetTextVariable( 2, VARL_GenUInt8_1036 )
+                            SetTextVariable( 3, VARL_GenUInt8_1037 )
+                            SetTextVariable( 4, VARL_GenUInt8_1040 )
+                            SetTextVariable( 5, VARL_GenUInt8_1041 )
+                            SetTextVariable( 6, VARL_GenUInt8_1044 )
+                            SetTextVariable( 7, VARL_GenUInt8_1045 )
+                            switch 14 ( VAR_GlobUInt8_24 + ( VARL_GlobBool_323 * 10 ) ) from 0 {
+                            case +0:
+                                WindowAsync( 5, 8, 11 ) // "You have no mail"
+                                break
+                            case +1:
+                                WindowAsync( 5, 8, 12 ) // "You have a letter from Token to Token"
+                                break
+                            case +2:
+                                WindowAsync( 5, 8, 13 ) // "You have a letter from Token to Token You have a letter from Token to Token"
+                                break
+                            case +3:
+                                WindowAsync( 5, 8, 14 ) // "You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token"
+                                break
+                            case +10:
+                                WindowAsync( 5, 8, 15 ) // "You have no mail"
+                                break
+                            case +11:
+                                WindowAsync( 5, 8, 16 ) // "You have a letter from Token to Token"
+                                break
+                            case +12:
+                                WindowAsync( 5, 8, 17 ) // "You have a letter from Token to Token You have a letter from Token to Token"
+                                break
+                            case +13:
+                                WindowAsync( 5, 8, 18 ) // "You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token"
+                                break
+                            }
+                            WindowSync( 1, 128, 26 ) // "Token “Thanks, kupo!”"
+                            break
+                        case +1:
+                            WindowSync( 1, 128, 33 ) // "Token “I’m so sad, kupo...”"
+                            break
+                        }
+                    }
+                    if ( ( ( VAR_GlobUInt8_26 == 0 ) && ( VAR_GlobUInt8_28 == 0 ) ) && ( VARL_GlobBool_321 == 0 ) ) {
+                        if ( VARL_GlobBool_335 == 0 ) {
+                            if ( VAR_GlobUInt8_37 == 36 ) {
+                                WindowAsync( 1, 128, 24 ) // "Token “Oh, I love Mognet!  Kupo!”"
+                                dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                    Wait( 1 )
+                                }
+                                CloseWindow( 1 )
+                            } else {
+                                if ( VAR_GlobUInt8_37 == 22 ) {
+                                    WindowAsync( 1, 128, 25 ) // "Token “What’s Mognet?”"
+                                    dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                        Wait( 1 )
+                                    }
+                                    CloseWindow( 1 )
+                                } else {
+                                    if ( General_ScenarioCounter <= 7300 ) {
+                                        WindowAsync( 1, 128, 19 ) // "Token “I want mail!  Kupo!”"
+                                        dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                            Wait( 1 )
+                                        }
+                                        CloseWindow( 1 )
+                                    } else {
+                                        if ( VARL_GenBool_4046 == 0 ) {
+                                            WindowAsync( 1, 128, 20 ) // "Token “I haven’t received any mail lately, kupo.”"
+                                            dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                                Wait( 1 )
+                                            }
+                                            CloseWindow( 1 )
+                                        } else {
+                                            if ( GetRandom < 128 ) {
+                                                WindowAsync( 1, 128, 21 ) // "Token “Artemicion is delivering  mail again, kupo.”"
+                                                dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                                    Wait( 1 )
+                                                }
+                                                CloseWindow( 1 )
+                                            } else {
+                                                WindowAsync( 1, 128, 22 ) // "Token “Thanks for helping out with  the mail, kupo!”"
+                                                dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                                    Wait( 1 )
+                                                }
+                                                CloseWindow( 1 )
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        } else {
+                            WindowAsync( 1, 128, 23 ) // "Token “Oh, no...”"
+                            dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                Wait( 1 )
+                            }
+                            CloseWindow( 1 )
+                        }
+                    }
+                    CloseWindow( 5 )
+                    WaitAnimation(  )
+                    break
+                case +3:
+                    RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                    set VAR_LocUInt8_9 = GetDialogChoice
+                    Wait( 3 )
+                    Menu( 2, VAR_LocInt8_1 )
+                    Wait( 3 )
+                    Wait( 10 )
+                    break
+                case +4:
+                    RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                    set VAR_LocUInt8_9 = GetDialogChoice
+                    if ( 1 ) {
+                        Party( 4, 1 )
+                        UpdatePartyUID(  )
+                    } else {
+                        Party( 0, 1 )
+                        UpdatePartyUID(  )
+                    }
+                    if ( IsInParty(5) ) {
+                        set Setting_OptionalQuina = 1
+                    }
+                    Wait( 10 )
+                    break
+                case +5:
+                    break
+                default:
+                    set VAR_LocUInt8_9 |= 128
+                    break
+                }
+                Wait( 1 )
+            }
+            SetTextVariable( 0, VAR_GlobUInt8_37 )
+            Wait( 3 )
+            set VAR_GlobBool_158 = 1
+            if ( VAR_GlobBool_159 == 1 ) {
+                if ( VAR_GlobBool_156 == 0 ) {
+                    EnableMove(  )
+                    SetTriangleFlagMask( 255 )
+                    if ( VAR_GlobBool_144 == 0 ) {
+                        EnableMenu(  )
+                    }
+                }
+            }
+        }
+    }
+    return
+
+
+#HW newentry 6
+#HW newfunction 0
+Function Moogle_Book_Init
+    SetModel( 133, 93 ) // Moogle Book
+    CreateObject( 3201, -1270 )
+    TurnInstant( 128 )
+    SetStandAnimation( 1872 ) // Dummy B
+    MoveInstantXZY( 3201, 0, -1270 )
+    SetObjectFlags( 14 )
+    DisableShadow(  )
+    SetObjectLogicalSize( 1, 1, 1 )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 1
+Function Moogle_Book_Loop
+    DisableShadow(  )
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 31
+Function Moogle_Book_31
+    RunSoundCode3( 53248, 2979, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    MoveInstantXZY( GetEntryPosX(5), GetEntryPosZ(5), GetEntryPosY(5) )
+    TurnInstant( GetEntryAngle(5) )
+    RunAnimation( 4641 ) // Save_Open
+    Wait( 12 )
+    SetObjectFlags( 7 )
+    SetObjectSize( 255, 16, 16, 16 ) // This
+    Wait( 1 )
+    SetObjectSize( 255, 32, 32, 32 ) // This
+    Wait( 1 )
+    SetObjectSize( 255, 48, 48, 48 ) // This
+    Wait( 1 )
+    SetObjectSize( 255, 64, 64, 64 ) // This
+    return
+
+
+#HW newfunction 32
+Function Moogle_Book_32
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newentry 7
+#HW newfunction 0
+Function Moogle_QuillA_Init
+    SetModel( 134, 93 ) // Moogle QuillA
+    CreateObject( 3201, -1270 )
+    TurnInstant( 128 )
+    SetStandAnimation( 1874 ) // Dummy B
+    MoveInstantXZY( 3201, 0, -1270 )
+    SetObjectFlags( 14 )
+    DisableShadow(  )
+    SetObjectLogicalSize( 1, 1, 1 )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 1
+Function Moogle_QuillA_Loop
+    DisableShadow(  )
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 31
+Function Moogle_QuillA_31
+    MoveInstantXZY( GetEntryPosX(5), GetEntryPosZ(5), GetEntryPosY(5) )
+    TurnInstant( GetEntryAngle(5) )
+    RunAnimation( 4652 ) // Save_Open
+    Wait( 12 )
+    SetObjectFlags( 7 )
+    SetObjectSize( 255, 16, 16, 16 ) // This
+    Wait( 1 )
+    SetObjectSize( 255, 32, 32, 32 ) // This
+    Wait( 1 )
+    SetObjectSize( 255, 48, 48, 48 ) // This
+    Wait( 1 )
+    SetObjectSize( 255, 64, 64, 64 ) // This
+    return
+
+
+#HW newfunction 32
+Function Moogle_QuillA_32
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newentry 8
+#HW newfunction 0
+Function Moogle_LetterA_Init
+    SetModel( 258, 93 ) // Moogle LetterA
+    CreateObject( 3201, -1270 )
+    TurnInstant( 128 )
+    SetStandAnimation( 2479 ) // Dummy B
+    MoveInstantXZY( 3201, 0, -1270 )
+    SetObjectFlags( 14 )
+    DisableShadow(  )
+    SetObjectLogicalSize( 1, 1, 1 )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 1
+Function Moogle_LetterA_Loop
+    DisableShadow(  )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 9
+#HW newfunction 0
+Function Tent_Init
+    SetModel( 225, 93 ) // Tent
+    CreateObject( 3017, -644 )
+    TurnInstant( 192 )
+    SetStandAnimation( 7667 ) // Camp_Sleep
+    MoveInstantXZY( 3017, -14, -644 )
+    TurnInstant( 192 )
+    SetObjectFlags( 14 )
+    DisableShadow(  )
+    SetObjectLogicalSize( 1, 1, 1 )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 1
+Function Tent_Loop
+    DisableShadow(  )
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 33
+Function Tent_33
+    SetObjectFlags( 39 )
+    return
+
+
+#HW newfunction 34
+Function Tent_34
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newentry 10
+#HW newfunction 0
+Function Region10_Init
+    SetRegion( ( 4789, -790 ), ( 4750, -1052 ), ( 3530, -1192 ), ( 3629, -692 ) )
+    return
+
+
+#HW newfunction 1
+Function Region10_Loop
+    if ( ( ( GetEntryPosX(250) > 3000 ) || ( General_FieldEntrance == 8 ) ) && IsMovementEnabled ) {
+        SetTriangleFlagMask( 255 )
+    } else {
+        SetTriangleFlagMask( 127 )
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 2
+Function Region10_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    if ( ( General_ScenarioCounter < 9430 ) && ( General_ScenarioCounter >= 9400 ) ) {
+        Bubble( 1 )
+    } else {
+        if ( General_ScenarioCounter == 9430 ) {
+            CalculateExitPosition(  )
+            set VAR_GlobInt16_6 = ( ( GetEntryAngle(250) - AngleOfVector(( GetFieldExitX - GetEntryPosX(250) ), ( GetFieldExitY - GetEntryPosY(250) )) ) & 255 )
+            if ( ( VAR_GlobInt16_6 < 48 ) || ( VAR_GlobInt16_6 > 208 ) ) {
+                if ( VAR_GlobBool_165 ) {
+                    set Field_MusicVolume = 0
+                    RunSoundCode2( 34305, 0, 64, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+                    set VAR_GlobBool_167 = 0
+                    if ( 1 ) {
+                        set VAR_GlobBool_167 = 1
+                    }
+                }
+                if ( VAR_GlobBool_164 ) {
+                    RunSoundCode2( 38401, 65535, 64, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+                }
+                set VAR_GlobBool_158 = 0
+                if ( VAR_GlobBool_159 == 1 ) {
+                    DisableMove(  )
+                    if ( VAR_GlobBool_144 == 0 ) {
+                        DisableMenu(  )
+                    } else {
+                        Wait( 1 )
+                    }
+                }
+                SetTriangleFlagMask( 127 )
+                PreloadField( 5, 1459 ) // Mage Village/Water Mil
+                set VAR_GlobInt16_21 = 1459
+                RunScriptSync( 2, 250, 26 ) // Player Character
+                Wait( 4 )
+                RunScript( 2, 250, 27 ) // Player Character
+                Wait( 1 )
+                RunSoundCode3( 53248, 633, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                set VAR_GlobBool_162 = 1
+                set VAR_GlobBool_163 = 1
+                set Field_MusicVolume = 0
+                RunSoundCode2( 34305, 0, 48, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+                set VAR_GlobBool_167 = 0
+                if ( 1 ) {
+                    set VAR_GlobBool_167 = 1
+                }
+                RunSoundCode3( 54017, 1343, 0, 48, 0 ) // Sound Adjust Volume ; [Unknown Audio]
+                RunTileAnimationEx( 3, 0, 3 )
+                SetTileAnimationSpeed( 3, 112 )
+                Wait( 5 )
+                if ( VAR_GlobUInt8_17 == 255 ) {
+                    set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                }
+                CalculateScreenPosition( 250 ) // Player Character
+                FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+                Wait( 25 )
+                if ( VAR_GlobBool_167 == 1 ) {
+                    RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                    set VAR_GlobBool_167 = 0
+                }
+                if ( VAR_GlobBool_162 == 0 ) {
+                    if ( Field_AmbientSoundState1 < 9 ) {
+                        set Field_AmbientSoundState1 = 3
+                    }
+                    RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+                }
+                if ( VAR_GlobBool_163 == 0 ) {
+                }
+                set General_FieldEntrance = 65535
+                Field( 1459 ) // Mage Village/Water Mil
+            }
+            set VAR_GlobBool_162 = 0
+            set VAR_GlobBool_163 = 0
+            set VAR_GlobBool_165 = 0
+            set VAR_GlobBool_164 = 0
+        } else {
+            CalculateExitPosition(  )
+            set VAR_GlobInt16_6 = ( ( GetEntryAngle(250) - AngleOfVector(( GetFieldExitX - GetEntryPosX(250) ), ( GetFieldExitY - GetEntryPosY(250) )) ) & 255 )
+            if ( ( VAR_GlobInt16_6 < 48 ) || ( VAR_GlobInt16_6 > 208 ) ) {
+                if ( VAR_GlobBool_165 ) {
+                    set Field_MusicVolume = 0
+                    RunSoundCode2( 34305, 0, 64, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+                    set VAR_GlobBool_167 = 0
+                    if ( 1 ) {
+                        set VAR_GlobBool_167 = 1
+                    }
+                }
+                if ( VAR_GlobBool_164 ) {
+                    RunSoundCode2( 38401, 65535, 64, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+                }
+                set VAR_GlobBool_158 = 0
+                if ( VAR_GlobBool_159 == 1 ) {
+                    DisableMove(  )
+                    if ( VAR_GlobBool_144 == 0 ) {
+                        DisableMenu(  )
+                    } else {
+                        Wait( 1 )
+                    }
+                }
+                SetTriangleFlagMask( 127 )
+                PreloadField( 5, 1459 ) // Mage Village/Water Mil
+                set VAR_GlobInt16_21 = 1459
+                RunScriptSync( 2, 250, 26 ) // Player Character
+                Wait( 4 )
+                RunScript( 2, 250, 27 ) // Player Character
+                Wait( 1 )
+                RunSoundCode3( 53248, 633, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                set VAR_GlobBool_162 = 1
+                set VAR_GlobBool_163 = 1
+                RunSoundCode3( 54017, 1343, 0, 48, 0 ) // Sound Adjust Volume ; [Unknown Audio]
+                RunTileAnimationEx( 3, 0, 3 )
+                SetTileAnimationSpeed( 3, 112 )
+                Wait( 5 )
+                if ( VAR_GlobUInt8_17 == 255 ) {
+                    set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                }
+                CalculateScreenPosition( 250 ) // Player Character
+                FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+                Wait( 25 )
+                if ( VAR_GlobBool_167 == 1 ) {
+                    RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                    set VAR_GlobBool_167 = 0
+                }
+                if ( VAR_GlobBool_162 == 0 ) {
+                    if ( Field_AmbientSoundState1 < 9 ) {
+                        set Field_AmbientSoundState1 = 3
+                    }
+                    RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+                }
+                if ( VAR_GlobBool_163 == 0 ) {
+                }
+                set General_FieldEntrance = 7
+                Field( 1459 ) // Mage Village/Water Mil
+            }
+            set VAR_GlobBool_162 = 0
+            set VAR_GlobBool_163 = 0
+            set VAR_GlobBool_165 = 0
+            set VAR_GlobBool_164 = 0
+        }
+    }
+    return
+
+
+#HW newfunction 3
+Function Region10_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    if ( ( General_ScenarioCounter < 9430 ) && ( General_ScenarioCounter >= 9400 ) ) {
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        RunScriptSync( 2, 12, 25 ) // Zidane
+        WindowSync( 0, 0, 91 ) // "It’s locked."
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    return
+
+
+#HW newentry 11
+#HW newfunction 0
+Function Region11_Init
+    if ( ( General_FieldEntrance == 5 ) || ( General_FieldEntrance == 2 ) ) {
+        SetRegion( ( 2049, -1842 ), ( 1988, -1641 ), ( 2460, -1251 ), ( 2616, -1441 ) )
+    } else {
+        SetRegion( ( 2162, -1774 ), ( 2008, -1627 ), ( 2587, -958 ), ( 2827, -1048 ), ( 2842, -1337 ) )
+    }
+    return
+
+
+#HW newfunction 2
+Function Region11_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    if ( ( General_FieldEntrance == 5 ) || ( General_FieldEntrance == 2 ) ) {
+        RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+        CalculateExitPosition(  )
+        ExitField(  )
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        PreloadField( 5, 1450 ) // Mage Village/Entrance
+        set VAR_GlobInt16_21 = 1450
+        if ( VAR_GlobUInt8_17 == 255 ) {
+            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+        }
+        CalculateScreenPosition( 250 ) // Player Character
+        FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+        Wait( 25 )
+        if ( VAR_GlobBool_167 == 1 ) {
+            RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+            set VAR_GlobBool_167 = 0
+        }
+        if ( VAR_GlobBool_162 == 0 ) {
+            if ( Field_AmbientSoundState1 < 9 ) {
+                set Field_AmbientSoundState1 = 3
+            }
+            RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+        }
+        if ( VAR_GlobBool_163 == 0 ) {
+        }
+        set General_FieldEntrance = 7
+        Field( 1450 ) // Mage Village/Entrance
+    } else {
+        CalculateExitPosition(  )
+        set VAR_GlobInt16_6 = ( ( GetEntryAngle(250) - AngleOfVector(( GetFieldExitX - GetEntryPosX(250) ), ( GetFieldExitY - GetEntryPosY(250) )) ) & 255 )
+        if ( ( VAR_GlobInt16_6 < 48 ) || ( VAR_GlobInt16_6 > 208 ) ) {
+            if ( VAR_GlobBool_165 ) {
+                set Field_MusicVolume = 0
+                RunSoundCode2( 34305, 0, 64, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+                set VAR_GlobBool_167 = 0
+                if ( 1 ) {
+                    set VAR_GlobBool_167 = 1
+                }
+            }
+            if ( VAR_GlobBool_164 ) {
+                RunSoundCode2( 38401, 65535, 64, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            }
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1450 ) // Mage Village/Entrance
+            set VAR_GlobInt16_21 = 1450
+            RunScriptSync( 2, 250, 26 ) // Player Character
+            Wait( 4 )
+            RunScript( 2, 250, 27 ) // Player Character
+            Wait( 1 )
+            RunSoundCode3( 53248, 1348, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+            RunTileAnimationEx( 4, 4, 0 )
+            SetTileAnimationSpeed( 4, -112 )
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            Wait( 5 )
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 7
+            Field( 1450 ) // Mage Village/Entrance
+        }
+        set VAR_GlobBool_162 = 0
+        set VAR_GlobBool_163 = 0
+        set VAR_GlobBool_165 = 0
+        set VAR_GlobBool_164 = 0
+    }
+    return
+
+
+#HW newentry PC0
+#HW newfunction 0
+Function Zidane_Init
+    switchex 4 ( General_FieldEntrance ) {
+    case 2:
+        set VAR_GlobInt16_0 = VAR_GenInt16_243
+        set VAR_GlobInt16_2 = VAR_GenInt16_245
+        set VAR_GlobInt16_4 = VAR_GenInt16_247
+        set VAR_GlobInt16_6 = VAR_GenUInt8_249
+        SetTriangleFlagMask( 127 )
+        break
+    case 10000:
+        set VAR_GlobInt16_0 = 3300
+        set VAR_GlobInt16_4 = 64560
+        set VAR_GlobInt16_6 = 13
+        set VAR_GlobInt16_2 = 65522
+        break
+    case 5:
+        set VAR_GlobInt16_0 = 2416
+        set VAR_GlobInt16_4 = 64094
+        set VAR_GlobInt16_6 = 176
+        SetTriangleFlagMask( 127 )
+        break
+    case 8:
+        set VAR_GlobInt16_0 = 3462
+        set VAR_GlobInt16_4 = 64610
+        set VAR_GlobInt16_6 = 54
+        break
+    default:
+        set VAR_GlobInt16_0 = 3462
+        set VAR_GlobInt16_4 = 64610
+        set VAR_GlobInt16_6 = 54
+        SetTriangleFlagMask( 127 )
+        break
+    }
+    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetInactiveAnimation( 912 ) // Break1
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 907 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 922 ) // Add Sound
+    RunModelCode( 17, 571, 4, 907 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 907 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 13, 922 ) // Add Sound
+    RunModelCode( 17, 571, 13, 907 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 907 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 922 ) // Add Sound
+    RunModelCode( 17, 419, 0, 907 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 907 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 8, 922 ) // Add Sound
+    RunModelCode( 17, 419, 8, 907 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch
+    DefinePlayerCharacter(  )
+    if ( ( General_FieldEntrance != 5 ) && ( General_FieldEntrance != 65535 ) ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 12
+Function Zidane_12
+    SetWalkAnimation( 2155 ) // Open_Door2
+    SetWalkSpeed( 30 )
+    InitWalk(  )
+    MakeAnimationLoop( 11 )
+    Walk( 2695, -1210 )
+    SetWalkAnimation( 571 ) // Walk
+    InitWalk(  )
+    Walk( 2695, -1210 )
+    return
+
+
+#HW newfunction 24
+Function Zidane_24
+    EnableHeadFocus( 2 )
+    return
+
+
+#HW newfunction 25
+Function Zidane_25
+    TimedTurn( 191, 32 )
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 26
+Function Zidane_26
+    TurnInstant( Angle(GetFieldExitX, GetFieldExitY) )
+    RunAnimation( 2157 ) // Open_Door1
+    return
+
+
+#HW newfunction 27
+Function Zidane_27
+    SetWalkAnimation( 2155 ) // Open_Door2
+    SetWalkSpeed( 15 )
+    InitWalk(  )
+    MakeAnimationLoop( 3 )
+    Walk( GetFieldExitX, GetFieldExitY )
+    SetWalkSpeed( 30 )
+    InitWalk(  )
+    MakeAnimationLoop( 8 )
+    Walk( GetFieldExitX, GetFieldExitY )
+    SetWalkAnimation( 571 ) // Walk
+    InitWalk(  )
+    Walk( GetFieldExitX, GetFieldExitY )
+    return
+
+
+#HW newfunction 28
+Function Zidane_28
+    TurnTowardObject( 5, 16 ) // Moogle_Male
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 29
+Function Zidane_29
+    TurnTowardObject( 5, 16 ) // Moogle_Male
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 30
+Function Zidane_30
+    TurnTowardObject( 5, 16 ) // Moogle_Male
+    WaitTurn(  )
+    set VARL_GlobBool_322 = 0
+    return
+
+
+#HW newentry PC1
+#HW newfunction 0
+Function Vivi_Init
+    if ( General_FieldEntrance == 65535 ) {
+        set VAR_GlobInt16_0 = 3311
+        set VAR_GlobInt16_4 = 64848
+        set VAR_GlobInt16_6 = 30
+        set VAR_GlobInt16_2 = 65522
+    } else {
+        set VAR_GlobInt16_0 = 3639
+        set VAR_GlobInt16_4 = 64625
+        set VAR_GlobInt16_6 = 185
+        set VAR_GlobInt16_2 = 65522
+    }
+    SetModel( 8, 61 ) // Vivi
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 907 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 922 ) // Add Sound
+    RunModelCode( 17, 571, 4, 907 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 907 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 14, 922 ) // Add Sound
+    RunModelCode( 17, 571, 14, 907 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 14, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 907 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 922 ) // Add Sound
+    RunModelCode( 17, 419, 0, 907 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 907 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 9, 922 ) // Add Sound
+    RunModelCode( 17, 419, 9, 907 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 9, 1 ) // Sound Random Pitch
+    return
+
+
+#HW newfunction 19
+Function Vivi_19
+    SetWalkSpeed( 60 )
+    InitWalk(  )
+    MakeAnimationLoop( 100 )
+    Walk( 4328, -732 )
+    return
+
+
+#HW newfunction 20
+Function Vivi_20
+    SetWalkSpeed( 15 )
+    InitWalk(  )
+    Walk( 2996, -1016 )
+    return
+
+
+#HW newfunction 21
+Function Vivi_21
+    InitWalk(  )
+    Walk( 3100, -1414 )
+    Wait( 20 )
+    RunAnimation( 912 ) // Break1
+    WaitAnimation(  )
+    return
+
+
+#HW newfunction 22
+Function Vivi_22
+    SetStandAnimation( 7011 ) // Think_1_2
+    RunAnimation( 7017 ) // Think_1_1
+    WaitAnimation(  )
+    return
+
+
+#HW newfunction 23
+Function Vivi_23
+    SetStandAnimation( 148 ) // Idle
+    RunAnimation( 7005 ) // Think_1_3
+    WaitAnimation(  )
+    return
+
+
+#HW newfunction 17
+Function Vivi_17
+    SetStandAnimation( 3977 ) // Utu_2
+    RunAnimation( 3974 ) // Utu_1
+    WaitAnimation(  )
+    return
+
+
+#HW newfunction 18
+Function Vivi_18
+    SetStandAnimation( 148 ) // Idle
+    RunAnimation( 3981 ) // Utu_3
+    WaitAnimation(  )
+    return
+
+
+#HW newentry PC5
+#HW newfunction 0
+Function Quina_Init
+    set VAR_GlobInt16_0 = 2416
+    set VAR_GlobInt16_4 = 64094
+    set VAR_GlobInt16_6 = 176
+    SetModel( 273, 92 ) // Quina
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 3228 ) // Idle
+    SetWalkAnimation( 3237 ) // Walk
+    SetRunAnimation( 3230 ) // Run
+    SetLeftAnimation( 3235 ) // Turn_L
+    SetRightAnimation( 3227 ) // Turn_R
+    SetObjectLogicalSize( 40, 48, 60 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 45 )
+    SetTriangleFlagMask( 127 )
+    DefinePlayerCharacter(  )
+    return
+
+
+#HW newfunction 12
+Function Quina_12
+    SetWalkSpeed( 30 )
+    InitWalk(  )
+    MakeAnimationLoop( 11 )
+    Walk( 2695, -1210 )
+    InitWalk(  )
+    Walk( 2695, -1210 )
+    return
+
+
+#HW newfunction 13
+Function Quina_13
+    SetWalkTurnSpeed( 128 )
+    InitWalk(  )
+    Walk( 3024, -794 )
+    return
+
+
+#HW newfunction 14
+Function Quina_14
+    SetWalkSpeed( 60 )
+    InitWalk(  )
+    Walk( 3425, -973 )
+    return
+
+
+#HW newfunction 15
+Function Quina_15
+    SetWalkSpeed( 60 )
+    InitWalk(  )
+    Walk( 3024, -794 )
+    return
+
+
+#HW newfunction 16
+Function Quina_16
+    SetWalkSpeed( 75 )
+    InitWalk(  )
+    Walk( 3425, -973 )
+    RunSoundCode3( 53248, 633, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    RunTileAnimationEx( 3, 0, 3 )
+    SetTileAnimationSpeed( 3, 112 )
+    InitWalk(  )
+    MakeAnimationLoop( 45 )
+    Walk( 4744, -638 )
+    return

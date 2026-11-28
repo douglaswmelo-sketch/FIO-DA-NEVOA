@@ -1,0 +1,76 @@
+# This file contains a set of learnable Glin's abilities (O Fio da Nevoa, vaga Blank1).
+# You can set any number of different items.
+# Use 0 for a void ability, AA:X for active abilities and SA:X for passive abilities.
+# -----------------------------------
+# Id;AP
+# Ability;Int32
+# -----------------------------------
+AA:1;20;# Cure
+AA:2;40;# Cura
+AA:3;80;# Curaga
+AA:4;25;# Regen
+AA:5;35;# Life
+AA:6;90;# Full-Life
+AA:8;15;# Panacea
+AA:9;25;# Stona
+AA:10;80;# Esuna
+AA:11;20;# Shell
+AA:12;20;# Protect
+AA:13;30;# Haste
+AA:14;25;# Silence
+AA:16;25;# Reflect
+AA:20;25;# Float
+AA:21;35;# Dispel
+AA:22;25;# Might
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+0;0;# Void
+SA:0;70;# Auto-Reflect
+SA:1;20;# Auto-Float
+SA:2;55;# Auto-Haste
+SA:3;30;# Auto-Regen
+SA:4;70;# Auto-Life
+SA:8;30;# MP+20%
+SA:24;20;# Healer
+SA:27;15;# Chemist
+SA:30;30;# Reflect-Null
+SA:33;80;# Concentrate
+SA:34;120;# Half MP
+SA:35;25;# High Tide
+SA:40;15;# Body Temp
+SA:43;30;# Level Up
+SA:44;55;# Ability Up
+SA:48;25;# Insomniac
+SA:49;15;# Antibody
+SA:53;25;# Jelly
+SA:56;10;# Auto-Potion
+SA:57;35;# Locomotion
+SA:58;15;# Clear Headed

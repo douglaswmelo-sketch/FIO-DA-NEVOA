@@ -1,0 +1,3597 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 2456 // Alexandria/Steeple
+#HW newentry 0
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 65535
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 65535
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    SetControlDirection( 0, -4 )
+    InitCode( 1, 0 ) // Code1
+    SetDialogProgression( 0 )
+    set VARL_GenBool_3966 ^= 1
+    set VAR_GlobUInt8_24 = 0
+    InitObject( 15, 0 ) // Zidane
+    InitRegion( 13, 0 ) // Region13
+    InitRegion( 14, 0 ) // Region14
+    if ( ( General_ScenarioCounter >= 10300 ) && IsInParty(1) ) {
+        InitObject( 4, 0 ) // Alexandrian_GirlB
+        InitObject( 3, 0 ) // Alexandrian_GirlB
+        InitObject( 5, 0 ) // Alexandrian_GirlB
+        InitObject( 6, 0 ) // Jump_Rope
+        InitObject( 16, 0 ) // Vivi
+        set VAR_GlobUInt8_65 = 0
+        InitObject( 2, 0 ) // Moogle_Female
+    } else {
+        if ( ( General_ScenarioCounter >= 10300 ) && IsInParty(6) ) {
+            InitObject( 4, 0 ) // Alexandrian_GirlB
+            InitObject( 3, 0 ) // Alexandrian_GirlB
+            InitObject( 5, 0 ) // Alexandrian_GirlB
+            InitObject( 6, 0 ) // Jump_Rope
+            InitObject( 21, 0 ) // Eiko
+            set VAR_GlobUInt8_65 = 1
+            InitObject( 2, 0 ) // Moogle_Female
+        }
+    }
+    set VAR_GlobBool_157 = 1
+    InitObject( 7, 0 ) // Moogle_Male
+    InitObject( 8, 0 ) // Moogle_Book
+    InitObject( 9, 0 ) // Moogle_QuillA
+    InitObject( 10, 0 ) // Moogle_LetterA
+    InitObject( 11, 0 ) // Tent
+    if ( General_ScenarioCounter >= 11100 ) {
+        InitObject( 12, 0 ) // Stiltzkin
+    }
+    RunSoundCode( 0, 70 ) // Play Music ; Unrequited Love
+    while ( SyncSounds != 0 ) {
+        Wait( 1 )
+    }
+    set Field_MusicVolume = 125
+    RunSoundCode1( 16897, 70, Field_MusicVolume ) // Music Volume ; Unrequited Love
+    set VAR_GlobBool_167 = 0
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 68 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 68 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    return
+
+
+#HW newfunction 10
+Function Main_Reinit
+    set VAR_GlobBool_159 = 0
+    RunScriptAsync( 0, 250, 11 ) // Player Character
+    if ( VAR_GlobBool_155 == 1 ) {
+        ATE( 1 )
+    }
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 68 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 68 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    return
+
+
+#HW newentry 1
+#HW newfunction 0
+Function Code1_Init
+    return
+
+
+#HW newfunction 1
+Function Code1_Loop
+    set VAR_GlobBool_230 = 0
+    switch 2 ( VAR_GlobUInt8_24 ) from 1 {
+    case +0:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 2
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +1:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 3
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newentry 2
+#HW newfunction 0
+Function Moogle_Female_Init
+    set VAR_GlobInt16_0 = 64282
+    set VAR_GlobInt16_4 = 883
+    set VAR_GlobInt16_6 = 244
+    set VAR_GlobInt16_2 = 0
+    SetModel( 129, 50 ) // Moogle Female
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2904 ) // Idle
+    SetWalkAnimation( 2927 ) // Walk
+    SetRunAnimation( 2907 ) // Run
+    SetLeftAnimation( 2923 ) // Turn_L
+    SetRightAnimation( 2911 ) // Turn_R
+    SetObjectLogicalSize( 14, 14, 22 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 4, 1 )
+    return
+
+
+#HW newfunction 1
+Function Moogle_Female_Loop
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function Moogle_Female_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    if ( ( ( Minigame_RopeBestScore < 20 ) || ( Minigame_RopeSecondScore == 0 ) ) || ( Minigame_RopeThirdScore == 0 ) ) {
+        [us,uk] WindowSync( 1, 128, 268 ) // "Chesnut “Play more and raise your rank!”"
+        [jp,gr,fr,it,es] WindowSync( 1, 128, 275 ) // "クルミ 「ナワトビ、がんばるクポ!"
+    } else {
+        [us,uk] WindowSync( 1, 128, 267 ) // "Chesnut “Do you wanna see the jump rope ranking?” Yes No"
+        [jp,gr,fr,it,es] WindowSync( 1, 128, 274 ) // "クルミ 「ナワトビ•ランキングを見るクポ!?   見る   見ない"
+        if ( GetDialogChoice == 0 ) {
+            SetTextVariable( 1, Minigame_RopeBestScore )
+            SetTextVariable( 2, Minigame_RopeSecondScore )
+            SetTextVariable( 3, Minigame_RopeThirdScore )
+            [us,uk] WindowSync( 1, 0, 269 ) // " Jump-rope Champions  First: 0 jumps Second: 0 jumps Third: 0 jumps "
+            [jp,gr,fr,it,es] WindowSync( 1, 0, 276 ) // "  = ナワトビ•ランキング =      1位 : 回     2位 : 回     3位 : 回  "
+        } else {
+            [us,uk] WindowSync( 1, 128, 268 ) // "Chesnut “Play more and raise your rank!”"
+            [jp,gr,fr,it,es] WindowSync( 1, 128, 275 ) // "クルミ 「ナワトビ、がんばるクポ!"
+        }
+    }
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newentry 3
+#HW newfunction 0
+Function Alexandrian_GirlB_Init
+    set VAR_GlobInt16_0 = 64936
+    set VAR_GlobInt16_4 = 64836
+    set VAR_GlobInt16_6 = 192
+    set VAR_GlobInt16_2 = 0
+    SetModel( 5492, 62 ) // Alexandrian GirlB
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 687 ) // Idle
+    SetWalkAnimation( 5299 ) // Walk
+    SetRunAnimation( 5295 ) // Run
+    SetLeftAnimation( 5297 ) // Turn_L
+    SetRightAnimation( 5298 ) // Turn_R
+    SetObjectLogicalSize( 14, 14, 22 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 64, 1 )
+    SetObjectSize( 255, 68, 68, 68 ) // This
+    MoveInstantXZY( VAR_GlobInt16_0, VAR_GlobInt16_2, VAR_GlobInt16_4 )
+    SetObjectFlags( 7 )
+    return
+
+
+#HW newfunction 1
+Function Alexandrian_GirlB_Loop
+    while ( 1 ) {
+        RunAnimation( 973 ) // Rope_L_1
+        SetAnimationInOut( VAR_GlobInt16_53 / 8, VAR_GlobInt16_53 / 8 )
+        Wait( 1 )
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newentry 4
+#HW newfunction 0
+Function Alexandrian_GirlB_Init
+    set VAR_GlobInt16_0 = 560
+    set VAR_GlobInt16_4 = 64836
+    set VAR_GlobInt16_6 = 64
+    set VAR_GlobInt16_2 = 0
+    SetModel( 5492, 62 ) // Alexandrian GirlB
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 687 ) // Idle
+    SetWalkAnimation( 5299 ) // Walk
+    SetRunAnimation( 5295 ) // Run
+    SetLeftAnimation( 5297 ) // Turn_L
+    SetRightAnimation( 5298 ) // Turn_R
+    SetObjectLogicalSize( 14, 14, 22 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 64, 1 )
+    SetObjectSize( 255, 68, 68, 68 ) // This
+    MoveInstantXZY( VAR_GlobInt16_0, VAR_GlobInt16_2, VAR_GlobInt16_4 )
+    SetObjectFlags( 7 )
+    return
+
+
+#HW newfunction 1
+Function Alexandrian_GirlB_Loop
+    while ( 1 ) {
+        RunAnimation( 975 ) // Rope_R_1
+        SetAnimationInOut( VAR_GlobInt16_53 / 8, VAR_GlobInt16_53 / 8 )
+        Wait( 1 )
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newentry 5
+#HW locals
+allocate 1
+#HW endlocals
+
+#HW newfunction 0
+Function Alexandrian_GirlB_Init
+    set VAR_GlobInt16_0 = 65516
+    set VAR_GlobInt16_4 = 64836
+    set VAR_GlobInt16_6 = 0
+    set VAR_GlobInt16_2 = 0
+    SetModel( 5492, 62 ) // Alexandrian GirlB
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 687 ) // Idle
+    SetWalkAnimation( 5299 ) // Walk
+    SetRunAnimation( 5295 ) // Run
+    SetLeftAnimation( 5297 ) // Turn_L
+    SetRightAnimation( 5298 ) // Turn_R
+    SetObjectLogicalSize( 14, 14, 22 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 64, 1 )
+    SetObjectSize( 255, 68, 68, 68 ) // This
+    MoveInstantXZY( VAR_GlobInt16_0, VAR_GlobInt16_2, VAR_GlobInt16_4 )
+    EnablePathTriangle( 0, 0 )
+    EnablePathTriangle( 7, 0 )
+    EnablePathTriangle( 9, 0 )
+    EnablePathTriangle( 16, 0 )
+    EnablePathTriangle( 49, 0 )
+    EnablePathTriangle( 54, 0 )
+    EnablePathTriangle( 55, 0 )
+    EnablePathTriangle( 56, 0 )
+    EnablePathTriangle( 59, 0 )
+    EnablePathTriangle( 60, 0 )
+    SetObjectLogicalSize( 1, 10, 80 )
+    SetObjectFlags( 7 )
+    return
+
+
+#HW newfunction 1
+Function Alexandrian_GirlB_Loop
+    while ( 1 ) {
+        RunAnimation( 965 ) // Rope_Jump
+        SetAnimationInOut( VAR_GlobInt16_53 / 8, VAR_GlobInt16_53 / 8 )
+        Wait( 1 )
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function Alexandrian_GirlB_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    set VAR_GlobUInt8_57 = 0
+    set VAR_GlobUInt8_58 = 0
+    set VAR_GlobInt24_59 = 0
+    set VAR_GlobUInt8_62 = 8
+    set VAR_GlobUInt8_63 = 10
+    set VAR_GlobUInt8_64 = 0
+    EnablePathTriangle( 0, 1 )
+    EnablePathTriangle( 7, 1 )
+    EnablePathTriangle( 9, 1 )
+    EnablePathTriangle( 16, 1 )
+    EnablePathTriangle( 49, 1 )
+    EnablePathTriangle( 54, 1 )
+    EnablePathTriangle( 55, 1 )
+    EnablePathTriangle( 56, 1 )
+    EnablePathTriangle( 59, 1 )
+    EnablePathTriangle( 60, 1 )
+    set VAR_GlobUInt8_57 = 1
+    CalculateScreenOrigin(  )
+    MoveCamera( GetScreenCalculatedX, GetScreenCalculatedY, 1, 8 )
+    SetObjectFlags( 7 )
+    if ( VAR_GlobUInt8_65 ) {
+        [us,uk] WindowAsync( 3, 128, 251 ) // "Sure, Eiko can play!"
+        [jp,gr,fr,it,es] WindowAsync( 3, 128, 258 ) // "ちゃんならイイよ!"
+    } else {
+        [us,uk] WindowAsync( 3, 128, 250 ) // "Sure, Vivi can play!"
+        [jp,gr,fr,it,es] WindowAsync( 3, 128, 257 ) // "君ならイイよ!"
+    }
+    while ( GetEntryAnimFrame(255) != 0 ) {
+        Wait( 1 )
+    }
+    SetStandAnimation( 687 ) // Idle
+    SetWalkSpeed( 45 )
+    set VAR_LocUInt8_0 = 0
+    TimedTurn( Angle(65082, 65141), 32 )
+    WaitTurn(  )
+    InitWalk(  )
+    Walk( -454, -395 )
+    TimedTurn( 240, 32 )
+    WaitTurn(  )
+    WaitWindow( 3 )
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 12, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 13 )
+    Wait( 2 )
+    set VAR_GlobUInt8_62 = 8
+    set VAR_GlobUInt8_63 = 10
+    RunScript( 4, 15, 15 ) // Zidane
+    if ( VAR_GlobUInt8_65 ) {
+        RunScript( 4, 21, 15 ) // Eiko
+    } else {
+        RunScript( 4, 16, 15 ) // Vivi
+    }
+    while ( ( VAR_GlobInt24_59 < 11 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        [us,uk] WindowAsync( 4, 128, 254 ) // "It’s gonna get faster after 20!"
+        [jp,gr,fr,it,es] WindowAsync( 4, 128, 261 ) // "20回を超えたら速くなるよ!"
+    }
+    while ( ( VAR_GlobInt24_59 < 20 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        if ( ( 1 || ( GetCardAmount < 100 ) ) && ( VARL_GenBool_3791 == 0 ) ) {
+            RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+            if ( 0 ) {
+                SetTextVariable( 3, 1010 )
+                [us,uk] WindowAsync( 6, 0, 265 ) // " Received Item Card! "
+                [jp,gr,fr,it,es] WindowAsync( 6, 0, 272 ) // " のカードを獲得! "
+                AddItem( 1010, 1 )
+            } else {
+                set VAR_GlobInt16_14 = 10
+                SetTextVariable( 3, VAR_GlobInt16_14 )
+                [us,uk] WindowAsync( 6, 0, 266 ) // " Received 0 Gil! "
+                [jp,gr,fr,it,es] WindowAsync( 6, 0, 273 ) // " ギルを獲得! "
+                AddGil( VAR_GlobInt16_14 )
+            }
+            set VARL_GenBool_3791 = 1
+        }
+        [us,uk] WindowAsync( 4, 128, 255 ) // "Getting faster!"
+        [jp,gr,fr,it,es] WindowAsync( 4, 128, 262 ) // "速くなるよ!"
+        set VAR_GlobUInt8_62 += 2
+        set VAR_GlobUInt8_63--
+        RunAnimation( 688 ) // Jump
+    }
+    while ( ( VAR_GlobInt24_59 < 22 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        CloseWindow( 4 )
+    }
+    while ( ( VAR_GlobInt24_59 < 40 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        [us,uk] WindowAsync( 4, 128, 256 ) // "It’s gonna get even faster after 50!"
+        [jp,gr,fr,it,es] WindowAsync( 4, 128, 263 ) // "50回を超えると、もっと速くなるよ!"
+    }
+    while ( ( VAR_GlobInt24_59 < 50 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        if ( ( 0 || ( GetCardAmount < 100 ) ) && ( VARL_GenBool_3790 == 0 ) ) {
+            RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+            if ( 1 ) {
+                SetTextVariable( 3, 535 )
+                [us,uk] WindowAsync( 6, 0, 265 ) // " Received Item Card! "
+                [jp,gr,fr,it,es] WindowAsync( 6, 0, 272 ) // " のカードを獲得! "
+                AddItem( 535, 1 )
+            } else {
+                set VAR_GlobInt16_14 = 65071
+                SetTextVariable( 3, VAR_GlobInt16_14 )
+                [us,uk] WindowAsync( 6, 0, 266 ) // " Received 0 Gil! "
+                [jp,gr,fr,it,es] WindowAsync( 6, 0, 273 ) // " ギルを獲得! "
+                AddGil( VAR_GlobInt16_14 )
+            }
+            set VARL_GenBool_3790 = 1
+        }
+        [us,uk] WindowAsync( 4, 128, 257 ) // "You can do it!"
+        [jp,gr,fr,it,es] WindowAsync( 4, 128, 264 ) // "がんばれーっ!"
+        set VAR_GlobUInt8_62 += 2
+        set VAR_GlobUInt8_63--
+        RunAnimation( 688 ) // Jump
+    }
+    while ( ( VAR_GlobInt24_59 < 53 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        CloseWindow( 4 )
+    }
+    while ( ( VAR_GlobInt24_59 < 90 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        [us,uk] WindowAsync( 4, 128, 258 ) // "Almost 100!"
+        [jp,gr,fr,it,es] WindowAsync( 4, 128, 265 ) // "もうすぐ100回よ!"
+    }
+    while ( ( VAR_GlobInt24_59 < 100 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        if ( ( 0 || ( GetCardAmount < 100 ) ) && ( VARL_GenBool_3789 == 0 ) ) {
+            RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+            if ( 1 ) {
+                SetTextVariable( 3, 590 )
+                [us,uk] WindowAsync( 6, 0, 265 ) // " Received Item Card! "
+                [jp,gr,fr,it,es] WindowAsync( 6, 0, 272 ) // " のカードを獲得! "
+                AddItem( 590, 1 )
+            } else {
+                set VAR_GlobInt16_14 = 65126
+                SetTextVariable( 3, VAR_GlobInt16_14 )
+                [us,uk] WindowAsync( 6, 0, 266 ) // " Received 0 Gil! "
+                [jp,gr,fr,it,es] WindowAsync( 6, 0, 273 ) // " ギルを獲得! "
+                AddGil( VAR_GlobInt16_14 )
+            }
+            set VARL_GenBool_3789 = 1
+        }
+        [us,uk] WindowAsync( 4, 128, 259 ) // "Yeah!  You jumped 100 times!"
+        [jp,gr,fr,it,es] WindowAsync( 4, 128, 266 ) // "やったあ、100回達成!!"
+        set VAR_GlobUInt8_62 += 1
+        set VAR_GlobUInt8_63--
+        RunAnimation( 688 ) // Jump
+    }
+    while ( ( VAR_GlobInt24_59 < 110 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        CloseWindow( 4 )
+    }
+    while ( ( VAR_GlobInt24_59 < 180 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        [us,uk] WindowAsync( 4, 128, 260 ) // "Gonna get tricky after 200!"
+        [jp,gr,fr,it,es] WindowAsync( 4, 128, 267 ) // "200回を超えたらテクニカルジャンプ!"
+    }
+    while ( ( VAR_GlobInt24_59 < 200 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        if ( ( 0 || ( GetCardAmount < 100 ) ) && ( VARL_GenBool_3788 == 0 ) ) {
+            RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+            if ( 1 ) {
+                SetTextVariable( 3, 605 )
+                [us,uk] WindowAsync( 6, 0, 265 ) // " Received Item Card! "
+                [jp,gr,fr,it,es] WindowAsync( 6, 0, 272 ) // " のカードを獲得! "
+                AddItem( 605, 1 )
+            } else {
+                set VAR_GlobInt16_14 = 65141
+                SetTextVariable( 3, VAR_GlobInt16_14 )
+                [us,uk] WindowAsync( 6, 0, 266 ) // " Received 0 Gil! "
+                [jp,gr,fr,it,es] WindowAsync( 6, 0, 273 ) // " ギルを獲得! "
+                AddGil( VAR_GlobInt16_14 )
+            }
+            set VARL_GenBool_3788 = 1
+        }
+        [us,uk] WindowAsync( 4, 128, 261 ) // "Go!  Go!"
+        [jp,gr,fr,it,es] WindowAsync( 4, 128, 268 ) // "ごーごー、テクニカルジャーンプ!!!"
+        RunAnimation( 688 ) // Jump
+        set VAR_GlobUInt8_64 = 1
+    }
+    while ( ( VAR_GlobInt24_59 < 220 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        CloseWindow( 4 )
+    }
+    while ( ( VAR_GlobInt24_59 < 280 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        [us,uk] WindowAsync( 4, 128, 262 ) // "High-speed jumps after 300!"
+        [jp,gr,fr,it,es] WindowAsync( 4, 128, 269 ) // "300回を超えたらハイスピードジャンプだよっ!"
+    }
+    while ( ( VAR_GlobInt24_59 < 300 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        if ( ( 0 || ( GetCardAmount < 100 ) ) && ( VARL_GenBool_3787 == 0 ) ) {
+            RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+            if ( 1 ) {
+                SetTextVariable( 3, 588 )
+                [us,uk] WindowAsync( 6, 0, 265 ) // " Received Item Card! "
+                [jp,gr,fr,it,es] WindowAsync( 6, 0, 272 ) // " のカードを獲得! "
+                AddItem( 588, 1 )
+            } else {
+                set VAR_GlobInt16_14 = 65124
+                SetTextVariable( 3, VAR_GlobInt16_14 )
+                [us,uk] WindowAsync( 6, 0, 266 ) // " Received 0 Gil! "
+                [jp,gr,fr,it,es] WindowAsync( 6, 0, 273 ) // " ギルを獲得! "
+                AddGil( VAR_GlobInt16_14 )
+            }
+            set VARL_GenBool_3787 = 1
+        }
+        [us,uk] WindowAsync( 4, 128, 263 ) // "Jump!  Jump!"
+        [jp,gr,fr,it,es] WindowAsync( 4, 128, 270 ) // "ハイスピードジャーーーンプ!!!"
+        set VAR_GlobUInt8_62 = 14
+        set VAR_GlobUInt8_63 = 6
+        RunAnimation( 688 ) // Jump
+        set VAR_GlobUInt8_64 = 0
+    }
+    while ( ( VAR_GlobInt24_59 < 320 ) && ( VAR_GlobUInt8_57 < 5 ) ) {
+        Wait( 1 )
+    }
+    if ( VAR_GlobUInt8_57 < 5 ) {
+        CloseWindow( 4 )
+    }
+    while ( VAR_GlobUInt8_57 < 6 ) {
+        Wait( 1 )
+    }
+    CloseWindow( 4 )
+    SetWalkSpeed( 45 )
+    TimedTurn( Angle(65516, 64836), 32 )
+    WaitTurn(  )
+    InitWalk(  )
+    Walk( -20, -700 )
+    TimedTurn( 0, 32 )
+    WaitTurn(  )
+    if ( VAR_GlobUInt8_65 ) {
+        RunScriptSync( 4, 21, 18 ) // Eiko
+    } else {
+        RunScriptSync( 4, 16, 18 ) // Vivi
+    }
+    [us,uk] WindowSync( 3, 128, 264 ) // "Come play with us again!"
+    [jp,gr,fr,it,es] WindowSync( 3, 128, 271 ) // "また遊ぼうねっ!"
+    if ( ( VAR_GlobInt24_59 >= 1000 ) && ( GetItemCount(282) == 0 ) ) {
+        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+        AddItem( 282, 1 )
+        SetTextVariable( 0, 282 )
+        if ( 1 ) {
+            WindowSync( 7, 0, 69 ) // "  Received Item!  "
+        } else {
+            WindowSync( 7, 0, 70 ) // "  Received Item Card!  "
+        }
+    }
+    CloseWindow( 0 )
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 12, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 13 )
+    Wait( 2 )
+    RunScript( 4, 15, 16 ) // Zidane
+    if ( VAR_GlobUInt8_65 ) {
+        RunScriptSync( 4, 21, 16 ) // Eiko
+    } else {
+        RunScriptSync( 4, 16, 16 ) // Vivi
+    }
+    return
+
+
+#HW newentry 6
+#HW newfunction 0
+Function Jump_Rope_Init
+    set VAR_GlobInt16_0 = 65516
+    set VAR_GlobInt16_4 = 64836
+    set VAR_GlobInt16_6 = 0
+    set VAR_GlobInt16_2 = 0
+    SetModel( 224, 93 ) // Jump Rope
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 964 ) // Dummy Idle
+    DisableShadow(  )
+    SetStandAnimation( 964 ) // Dummy Idle
+    SetAnimationStandSpeed( 16, 16, 16, 16 )
+    MoveInstantXZY( VAR_GlobInt16_0, VAR_GlobInt16_2, VAR_GlobInt16_4 )
+    set VAR_GlobUInt8_62 = 8
+    set VAR_GlobUInt8_63 = 10
+    SetObjectFlags( 7 )
+    return
+
+
+#HW newfunction 1
+Function Jump_Rope_Loop
+    RunAnimation( 961 ) // Round
+    while ( 1 ) {
+        set VAR_GlobInt16_53 = 0
+        while ( VAR_GlobInt16_53 < 160 ) {
+            [us,uk,gr,fr,it,es] if ( ( ( VAR_GlobUInt8_57 == 4 ) && ( VAR_GlobUInt8_58 == 1 ) ) && IsButton(655360L) ) // Confirm|Moogle
+            [jp] if ( ( ( VAR_GlobUInt8_57 == 4 ) && ( VAR_GlobUInt8_58 == 1 ) ) && IsButton(589824L) ) { // Cancel|Moogle
+                set VAR_GlobUInt8_58 = 0
+            }
+            if ( ( ( VAR_GlobUInt8_57 == 4 ) && ( VAR_GlobInt16_53 < 80 ) ) && ( VAR_GlobUInt8_58 == 0 ) ) {
+                if ( VAR_GlobInt16_53 < 72 ) {
+                    Bubble( 1 )
+                }
+                [us,uk,gr,fr,it,es] if ( IsButton(655360L) ) // Confirm|Moogle
+                [jp] if ( IsButton(589824L) ) { // Cancel|Moogle
+                    set VAR_GlobUInt8_58 = 1
+                }
+            }
+            RunAnimation( 961 ) // Round
+            SetAnimationInOut( VAR_GlobInt16_53 / 8, VAR_GlobInt16_53 / 8 )
+            if ( ( VAR_GlobInt16_55 < 136 ) && ( VAR_GlobInt16_53 >= 136 ) ) {
+                switch 6 ( VAR_GlobUInt8_57 ) from 1 {
+                case +0:
+                    set VAR_GlobInt16_53 -= VAR_GlobUInt8_62
+                    break
+                case +1:
+                    set VAR_GlobInt16_53 -= VAR_GlobUInt8_62
+                    break
+                case +4:
+                    set VAR_GlobInt16_53 -= VAR_GlobUInt8_62
+                    break
+                case +5:
+                    set VAR_GlobInt16_53 -= VAR_GlobUInt8_62
+                    break
+                }
+            }
+            Wait( 1 )
+            set VAR_GlobInt16_55 = VAR_GlobInt16_53
+            set VAR_GlobInt16_53 += VAR_GlobUInt8_62
+        }
+        if ( VAR_GlobUInt8_64 == 1 ) {
+            if ( ( VAR_GlobInt24_59 & 1 ) == 0 ) {
+                set VAR_GlobUInt8_62 += 4
+                set VAR_GlobUInt8_63 += 1
+            }
+            if ( ( VAR_GlobInt24_59 & 1 ) != 0 ) {
+                set VAR_GlobUInt8_62 -= 4
+                set VAR_GlobUInt8_63 -= 1
+            }
+        }
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newentry 7
+#HW locals
+allocate 13
+#HW endlocals
+
+#HW newfunction 0
+Function Moogle_Male_Init
+    SetModel( 220, 50 ) // Moogle Male
+    CreateObject( -1365, 359 )
+    TurnInstant( 207 )
+    SetStandAnimation( 2904 ) // Idle
+    SetWalkAnimation( 2927 ) // Walk
+    SetRunAnimation( 2907 ) // Run
+    SetLeftAnimation( 2923 ) // Turn_L
+    SetRightAnimation( 2911 ) // Turn_R
+    SetObjectLogicalSize( 14, 14, 22 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 4, 1 )
+    set VAR_LocUInt8_11 = 1
+    MoveInstantXZY( GetEntryPosX(255), 0, GetEntryPosY(255) )
+    SetPathing( 1 )
+    SetObjectFlags( 14 )
+    EnableHeadFocus( 0 )
+    SetJumpAnimation( 6503, 26, 30 ) // Save_Jump
+    set VAR_GlobUInt8_44 = 200
+    set VAR_GlobUInt8_43 = 1
+    set VAR_LocInt8_1 = 0
+    if ( VAR_LocInt8_1 == 0 ) {
+        set VAR_LocInt8_1 = 65535
+    }
+    return
+
+
+#HW newfunction 1
+Function Moogle_Male_Loop
+    switchex 20 ( VAR_GlobUInt8_38 ) {
+    case 2:
+        SetObjectFlags( 14 )
+        EnableHeadFocus( 0 )
+        break
+    case 1:
+        SetObjectFlags( 5 )
+        EnableHeadFocus( 3 )
+        break
+    case 3:
+        set VAR_LocUInt8_0 = 1
+        break
+    case 4:
+        set VAR_LocUInt8_0 = 0
+        break
+    case 101:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 102:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 103:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 104:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 105:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 106:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 107:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 108:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 109:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 110:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 111:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 112:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 113:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 114:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 115:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    case 116:
+        SetTextVariable( 0, VAR_GlobUInt8_43 )
+        break
+    }
+    set VARL_GlobBool_375 = 0
+    set VAR_GlobUInt8_38 = 0
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function Moogle_Male_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    SetTextVariable( 0, VAR_GlobUInt8_43 )
+    if ( VAR_LocUInt8_0 == 1 ) {
+        FollowFocus( 0 )
+        set VAR_GlobUInt8_45 = 65535
+        switch 9 ( VAR_GlobUInt8_44 ) from 201 {
+        case +0:
+            break
+        case +1:
+            break
+        case +2:
+            break
+        case +3:
+            break
+        case +4:
+            break
+        case +5:
+            break
+        case +6:
+            break
+        case +7:
+            break
+        case +8:
+            break
+        }
+        if ( VAR_GlobUInt8_44 == 200 ) {
+            RunScriptAsync( 4, 250, 12 ) // Player Character
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            WaitTurn(  )
+            set VAR_GlobUInt8_16 = GetEntryAngle(255)
+            TurnTowardObject( 250, 32 ) // Player Character
+            WaitTurn(  )
+            set VAR_LocUInt8_9 &= 127
+            set VAR_LocUInt8_10 = ( 71 | ( VARL_GlobBool_372 << 4 ) )
+            if ( VAR_LocInt8_1 >= 0 ) {
+                set VAR_LocUInt8_10 |= 8
+            }
+            while ( VAR_LocUInt8_9 < 128 ) {
+                RunSoundCode3( 53248, 1362, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                EnableDialogChoices( VAR_LocUInt8_10, VAR_LocUInt8_9 )
+                WindowAsync( 2, 8, 3 ) // "Token “Can I help you, kupo?” Save Tent Mognet Mogshop Switch party members Debug Cancel"
+                dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                    Wait( 1 )
+                }
+                CloseWindow( 2 )
+                [us,uk,gr,fr,it,es] if ( ( GetDialogChoice == 6 ) && IsButton(655360L) ) // Confirm|Moogle
+                [jp] if ( ( GetDialogChoice == 6 ) && IsButton(589824L) ) { // Cancel|Moogle
+                    RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                }
+                switch 6 ( GetDialogChoice ) from 0 {
+                case +0:
+                    RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                    set VAR_LocUInt8_9 = GetDialogChoice
+                    WindowAsync( 2, 8, 4 ) // "Token “Save, kupo?” Save Don’t save"
+                    dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                        Wait( 1 )
+                    }
+                    CloseWindow( 2 )
+                    [us,uk,gr,fr,it,es] if ( ( GetDialogChoice == 1 ) && IsButton(655360L) ) // Confirm|Moogle
+                    [jp] if ( ( GetDialogChoice == 1 ) && IsButton(589824L) ) { // Cancel|Moogle
+                        RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                    }
+                    if ( GetDialogChoice == 0 ) {
+                        SetTurnSpeed( 32 )
+                        set VAR_LocInt16_2 = GetEntryPosX(255)
+                        set VAR_LocInt16_4 = GetEntryPosZ(255)
+                        set VAR_LocInt16_6 = GetEntryPosY(255)
+                        EnableHeadFocus( 0 )
+                        RunAnimation( 6503 ) // Save_Jump
+                        RunSoundCode3( 53248, 1362, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                        Wait( 24 )
+                        RunSoundCode3( 53248, 2631, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                        DisableShadow(  )
+                        set VAR_LocUInt8_8 = 0
+                        while ( VAR_LocUInt8_8 <= 14 ) {
+                            MoveInstantXZY( VAR_LocInt16_2 + ( ( VAR_LocUInt8_8 * ( 65035 - VAR_LocInt16_2 ) ) / 14 ), VAR_LocInt16_4 + ( ( VAR_LocUInt8_8 * ( 0 - VAR_LocInt16_4 ) ) / 14 ), VAR_LocInt16_6 + ( ( VAR_LocUInt8_8 * ( 64551 - VAR_LocInt16_6 ) ) / 14 ) )
+                            Wait( 1 )
+                            set VAR_LocUInt8_8++
+                        }
+                        RunScriptAsync( 4, 250, 13 ) // Player Character
+                        SetPathing( 1 )
+                        Wait( 1 )
+                        EnableShadow(  )
+                        WaitAnimation(  )
+                        TurnInstant( GetEntryAngle(255) + 128 )
+                        TurnTowardObject( 250, 32 ) // Player Character
+                        WaitTurn(  )
+                        WindowAsync( 1, 128, 7 ) // "Let’s save, kupo!"
+                        Wait( 12 )
+                        RunSoundCode3( 53248, 1362, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                        RunScriptAsync( 4, 8, 19 ) // Moogle_Book
+                        RunScriptAsync( 4, 9, 19 ) // Moogle_QuillA
+                        RunAnimation( 4645 ) // Save_Open
+                        Wait( 68 )
+                        set General_LoadedGame = 1
+                        Wait( 3 )
+                        Menu( 4, 0 )
+                        Wait( 3 )
+                        set General_LoadedGame = 0
+                        RunScriptAsync( 4, 8, 20 ) // Moogle_Book
+                        RunScriptAsync( 4, 9, 20 ) // Moogle_QuillA
+                        RunAnimation( 6503 ) // Save_Jump
+                        RunSoundCode3( 53248, 1362, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                        Wait( 24 )
+                        RunSoundCode3( 53248, 682, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                        DisableShadow(  )
+                        set VAR_LocUInt8_8 = 0
+                        while ( VAR_LocUInt8_8 <= 14 ) {
+                            MoveInstantXZY( 65035 + ( ( VAR_LocUInt8_8 * 64672 ) / 14 ), 0 + ( ( VAR_LocUInt8_8 * 0 ) / 14 ), 64551 + ( ( VAR_LocUInt8_8 * 1344 ) / 14 ) )
+                            Wait( 1 )
+                            set VAR_LocUInt8_8++
+                        }
+                        set VARL_GlobBool_370 = 1
+                        RunScriptAsync( 4, 250, 14 ) // Player Character
+                        SetPathing( 1 )
+                        Wait( 1 )
+                        EnableShadow(  )
+                        WaitAnimation(  )
+                        EnableHeadFocus( 3 )
+                        TurnInstant( GetEntryAngle(255) + 128 )
+                        TurnTowardObject( 250, 32 ) // Player Character
+                        WaitTurn(  )
+                        while ( VARL_GlobBool_370 ) {
+                            Wait( 1 )
+                        }
+                    }
+                    break
+                case +1:
+                    RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                    set VAR_LocUInt8_9 = GetDialogChoice
+                    if ( GetItemCount(253) == 0 ) {
+                        RunAnimation( 4973 ) // Jita_Vata
+                        WindowAsync( 1, 128, 6 ) // "Token “You don’t have any tents, kupo!”"
+                        dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                            Wait( 1 )
+                        }
+                        CloseWindow( 1 )
+                        WaitAnimation(  )
+                    } else {
+                        SetTextVariable( 7, GetItemCount(253) )
+                        WindowAsync( 1, 8, 5 ) // "Token “Rest inside a tent, kupo?” (Tent(s) Remaining=0) Rest Don’t rest"
+                        dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                            Wait( 1 )
+                        }
+                        CloseWindow( 1 )
+                        [us,uk,gr,fr,it,es] if ( ( GetDialogChoice == 1 ) && IsButton(655360L) ) // Confirm|Moogle
+                        [jp] if ( ( GetDialogChoice == 1 ) && IsButton(589824L) ) { // Cancel|Moogle
+                            RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                        }
+                        if ( GetDialogChoice == 0 ) {
+                            RunSoundCode3( 53248, 1363, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                            RunSoundCode2( 34305, 0, 64, 0 ) // All Musics Volume Intpl ; Battle
+                            if ( VAR_GlobUInt8_17 == 255 ) {
+                                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                            }
+                            CalculateScreenPosition( 250 ) // Player Character
+                            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+                            Wait( 16 )
+                            RunSoundCode3( 53248, 1230, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                            Wait( 8 )
+                            set General_TentRest = 1
+                            HideAllObjects(  )
+                            RunScriptAsync( 4, 11, 21 ) // Tent
+                            if ( GetHP(0) != 0 ) {
+                                SetHP( 0, GetHP(0) + ( ( GetMaxHP(0) + 1 ) / 2 ) )
+                                SetMP( 0, GetMP(0) + ( ( GetMaxMP(0) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(1) != 0 ) {
+                                SetHP( 1, GetHP(1) + ( ( GetMaxHP(1) + 1 ) / 2 ) )
+                                SetMP( 1, GetMP(1) + ( ( GetMaxMP(1) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(2) != 0 ) {
+                                SetHP( 2, GetHP(2) + ( ( GetMaxHP(2) + 1 ) / 2 ) )
+                                SetMP( 2, GetMP(2) + ( ( GetMaxMP(2) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(3) != 0 ) {
+                                SetHP( 3, GetHP(3) + ( ( GetMaxHP(3) + 1 ) / 2 ) )
+                                SetMP( 3, GetMP(3) + ( ( GetMaxMP(3) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(4) != 0 ) {
+                                SetHP( 4, GetHP(4) + ( ( GetMaxHP(4) + 1 ) / 2 ) )
+                                SetMP( 4, GetMP(4) + ( ( GetMaxMP(4) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(5) != 0 ) {
+                                SetHP( 5, GetHP(5) + ( ( GetMaxHP(5) + 1 ) / 2 ) )
+                                SetMP( 5, GetMP(5) + ( ( GetMaxMP(5) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(6) != 0 ) {
+                                SetHP( 6, GetHP(6) + ( ( GetMaxHP(6) + 1 ) / 2 ) )
+                                SetMP( 6, GetMP(6) + ( ( GetMaxMP(6) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(7) != 0 ) {
+                                SetHP( 7, GetHP(7) + ( ( GetMaxHP(7) + 1 ) / 2 ) )
+                                SetMP( 7, GetMP(7) + ( ( GetMaxMP(7) + 1 ) / 2 ) )
+                            }
+                            if ( GetHP(8) != 0 ) {
+                                SetHP( 8, GetHP(8) + ( ( GetMaxHP(8) + 1 ) / 2 ) )
+                                SetMP( 8, GetMP(8) + ( ( GetMaxMP(8) + 1 ) / 2 ) )
+                            }
+                            FadeFilter( 3, 32, VAR_GlobUInt8_17, 128, 96, 0 )
+                            Wait( 136 )
+                            RunSoundCode2( 34305, 0, 96, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+                            FadeFilter( 2, 32, VAR_GlobUInt8_17, 255, 255, 255 )
+                            Wait( 32 )
+                            SetObjectFlags( 5 )
+                            RunScriptAsync( 4, 11, 22 ) // Tent
+                            set General_TentRest = 0
+                            ShowAllObjects(  )
+                            if ( VAR_GlobUInt8_17 == 255 ) {
+                                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                            }
+                            CalculateScreenPosition( 250 ) // Player Character
+                            FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+                            Wait( 20 )
+                            RemoveItem( 253, 1 )
+                        }
+                    }
+                    break
+                case +2:
+                    RunAnimation( 4973 ) // Jita_Vata
+                    RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                    set VAR_LocUInt8_9 = GetDialogChoice
+                    if ( ( VARL_GenUInt8_1024 < 1 ) && ( ( ( VARL_GenUInt8_1034 != 0 ) || ( VARL_GenUInt8_1038 != 0 ) ) || ( VARL_GenUInt8_1042 != 0 ) ) ) {
+                        WindowSync( 0, 0, 10 ) // "Old letter data. Erasing..."
+                        set VARL_GenUInt8_1034 = 0
+                        set VARL_GenUInt8_1035 = 0
+                        set VARL_GenUInt8_1036 = 0
+                        set VARL_GenUInt8_1037 = 0
+                        set VARL_GenUInt8_1038 = 0
+                        set VARL_GenUInt8_1039 = 0
+                        set VARL_GenUInt8_1040 = 0
+                        set VARL_GenUInt8_1041 = 0
+                        set VARL_GenUInt8_1042 = 0
+                        set VARL_GenUInt8_1043 = 0
+                        set VARL_GenUInt8_1044 = 0
+                        set VARL_GenUInt8_1045 = 0
+                    }
+                    set VARL_GenUInt8_1024 = 1
+                    set VARL_GlobBool_369 = 0
+                    if ( ( VARL_GenBool_8511 == 0 ) && ( General_ScenarioCounter < 5990 ) ) {
+                        WindowSync( 1, 128, 34 ) // "Token “Kupo!  I’ll tell you about Mognet!”"
+                        if ( VAR_LocUInt8_11 ) {
+                            WindowSync( 1, 128, 35 ) // "Token “Mognet is a mail delivery  system between moogles!”"
+                        } else {
+                            WindowSync( 1, 128, 36 ) // "Token “Mognet is a mail delivery  system between moogles!”"
+                        }
+                        WindowSync( 1, 128, 37 ) // "Token “We can send and receive letters  to and from moogles in other  locations!  Kupo!”"
+                        WindowSync( 1, 128, 38 ) // "Token “But delivery has been  very sporadic lately!”"
+                        set VARL_GenBool_8511 = 1
+                    } else {
+                        if ( ( VARL_GenBool_8510 == 0 ) && ( VAR_GlobUInt8_43 == 36 ) ) {
+                            set VARL_GenBool_8510 = 1
+                            set VARL_GlobBool_369 = 1
+                            WindowSync( 1, 128, 42 ) // "Token “What’s Mognet?  I’ve never  even heard of it, kupo.”"
+                        }
+                    }
+                    set VARL_GlobBool_374 = 0
+                    set VAR_GlobUInt8_48 = 0
+                    set VAR_GlobUInt8_30 = 0
+                    dowhile ( VARL_GlobBool_374 == 1 ) {
+                        if ( VARL_GenUInt8_1034 != 0 ) {
+                            set VAR_GlobUInt8_30++
+                        }
+                        if ( VARL_GenUInt8_1038 != 0 ) {
+                            set VAR_GlobUInt8_30++
+                        }
+                        if ( VARL_GenUInt8_1042 != 0 ) {
+                            set VAR_GlobUInt8_30++
+                        }
+                        SetTextVariable( 2, VARL_GenUInt8_1036 )
+                        SetTextVariable( 3, VARL_GenUInt8_1037 )
+                        SetTextVariable( 4, VARL_GenUInt8_1040 )
+                        SetTextVariable( 5, VARL_GenUInt8_1041 )
+                        SetTextVariable( 6, VARL_GenUInt8_1044 )
+                        SetTextVariable( 7, VARL_GenUInt8_1045 )
+                        switch 14 ( VAR_GlobUInt8_30 + ( VARL_GlobBool_371 * 10 ) ) from 0 {
+                        case +0:
+                            WindowAsync( 5, 8, 11 ) // "You have no mail"
+                            break
+                        case +1:
+                            WindowAsync( 5, 8, 12 ) // "You have a letter from Token to Token"
+                            break
+                        case +2:
+                            WindowAsync( 5, 8, 13 ) // "You have a letter from Token to Token You have a letter from Token to Token"
+                            break
+                        case +3:
+                            WindowAsync( 5, 8, 14 ) // "You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token"
+                            break
+                        case +10:
+                            WindowAsync( 5, 8, 15 ) // "You have no mail"
+                            break
+                        case +11:
+                            WindowAsync( 5, 8, 16 ) // "You have a letter from Token to Token"
+                            break
+                        case +12:
+                            WindowAsync( 5, 8, 17 ) // "You have a letter from Token to Token You have a letter from Token to Token"
+                            break
+                        case +13:
+                            WindowAsync( 5, 8, 18 ) // "You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token"
+                            break
+                        }
+                        set VAR_GlobInt16_39 = 0
+                        if ( ( ( ( VARL_GenUInt8_1034 != 0 ) && ( VARL_GenUInt8_1037 == VAR_GlobUInt8_43 ) ) || ( ( VARL_GenUInt8_1038 != 0 ) && ( VARL_GenUInt8_1041 == VAR_GlobUInt8_43 ) ) ) || ( ( VARL_GenUInt8_1042 != 0 ) && ( VARL_GenUInt8_1045 == VAR_GlobUInt8_43 ) ) ) {
+                            set VAR_GlobInt16_39 = 1
+                        }
+                        set VAR_GlobInt16_41 = 0
+                        if ( VARL_GenBool_8460 ) {
+                            set VARL_GenUInt8_1064 = 19
+                            set VAR_GlobInt16_41 |= 1
+                            set VARL_GenUInt8_1079 = 23
+                        }
+                        if ( VARL_GenBool_8457 ) {
+                            set VARL_GenUInt8_1065 = 22
+                            set VAR_GlobInt16_41 |= 2
+                            set VARL_GenUInt8_1080 = 35
+                        }
+                        if ( VARL_GenBool_8478 ) {
+                            set VARL_GenUInt8_1066 = 33
+                            set VAR_GlobInt16_41 |= 4
+                            set VARL_GenUInt8_1081 = 38
+                        }
+                        if ( Mognet_SuperslickKnown ) {
+                            set VARL_GenUInt8_1067 = 48
+                            set VAR_GlobInt16_41 |= 8
+                            set VARL_GenUInt8_1082 = 37
+                        }
+                        if ( VAR_GlobInt16_41 != 0 ) {
+                            set VAR_GlobInt16_39 |= 2
+                        }
+                        if ( VAR_GlobInt16_39 ) {
+                            EnableDialogChoices( VAR_GlobInt16_39 | 4, 0 )
+                            WindowAsync( 2, 8, 8 ) // "Token “What do you want to do?  Kupo?” Give Token a letter Read mail Cancel"
+                            dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                Wait( 1 )
+                            }
+                            CloseWindow( 2 )
+                            [us,uk,gr,fr,it,es] if ( ( GetDialogChoice == 2 ) && IsButton(655360L) ) // Confirm|Moogle
+                            [jp] if ( ( GetDialogChoice == 2 ) && IsButton(589824L) ) { // Cancel|Moogle
+                                RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                            }
+                            switch 3 ( GetDialogChoice ) from 0 {
+                            case +0:
+                                RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                                set VAR_GlobUInt8_48 = 1
+                                set Mognet_LetterDeliveredCount++
+                                break
+                            case +1:
+                                RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                                if ( VAR_GlobInt16_41 ) {
+                                    EnableDialogChoices( VAR_GlobInt16_41 | 32768L, 0 )
+                                    WindowAsync( 2, 8, 44 ) // "Token “Which letter do you want to read?” The Most Important Thing in Life Vanity My Vagabond Life Superslick Letter 04 Letter 05 Letter 06 Letter 07 Letter 08 Letter 09 Letter 10 Letter 11 Letter 12 Letter 13 Letter 14 Cancel"
+                                    dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                        Wait( 1 )
+                                    }
+                                    CloseWindow( 2 )
+                                    [us,uk,gr,fr,it,es] if ( ( GetDialogChoice == 15 ) && IsButton(655360L) ) // Confirm|Moogle
+                                    [jp] if ( ( GetDialogChoice == 15 ) && IsButton(589824L) ) { // Cancel|Moogle
+                                        RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                                    }
+                                    set VAR_GlobUInt8_48 = 2
+                                    switch 10 ( GetDialogChoice ) from 0 {
+                                    case +0:
+                                        set VAR_GlobUInt8_37 = VARL_GenUInt8_1064
+                                        SetTextVariable( 1, VARL_GenUInt8_1079 )
+                                        break
+                                    case +1:
+                                        set VAR_GlobUInt8_37 = VARL_GenUInt8_1065
+                                        SetTextVariable( 1, VARL_GenUInt8_1080 )
+                                        break
+                                    case +2:
+                                        set VAR_GlobUInt8_37 = VARL_GenUInt8_1066
+                                        SetTextVariable( 1, VARL_GenUInt8_1081 )
+                                        break
+                                    case +3:
+                                        set VAR_GlobUInt8_37 = VARL_GenUInt8_1067
+                                        SetTextVariable( 1, VARL_GenUInt8_1082 )
+                                        break
+                                    case +4:
+                                        set VAR_GlobUInt8_37 = VARL_GenUInt8_1068
+                                        SetTextVariable( 1, VARL_GenUInt8_1083 )
+                                        break
+                                    case +5:
+                                        set VAR_GlobUInt8_37 = VARL_GenUInt8_1069
+                                        SetTextVariable( 1, VARL_GenUInt8_1084 )
+                                        break
+                                    case +6:
+                                        set VAR_GlobUInt8_37 = VARL_GenUInt8_1070
+                                        SetTextVariable( 1, VARL_GenUInt8_1085 )
+                                        break
+                                    case +7:
+                                        set VAR_GlobUInt8_37 = VARL_GenUInt8_1071
+                                        SetTextVariable( 1, VARL_GenUInt8_1086 )
+                                        break
+                                    case +8:
+                                        set VAR_GlobUInt8_37 = VARL_GenUInt8_1072
+                                        SetTextVariable( 1, VARL_GenUInt8_1087 )
+                                        break
+                                    case +9:
+                                        set VAR_GlobUInt8_37 = VARL_GenUInt8_1073
+                                        SetTextVariable( 1, VARL_GenUInt8_1088 )
+                                        break
+                                    default:
+                                        [us,uk,gr,fr,it,es] if ( IsButton(65536L) ) // Cancel
+                                        [jp] if ( IsButton(131072L) ) { // Confirm
+                                            set VAR_GlobUInt8_48 = 3
+                                        }
+                                    }
+                                    CloseWindow( 5 )
+                                    if ( GetDialogChoice < 15 ) {
+                                        CalculateScreenPosition( 250 ) // Player Character
+                                        FadeFilter( 2, 24, VAR_GlobUInt8_17, 220, 220, 250 )
+                                        Wait( 16 )
+                                        switchex 4 ( VAR_GlobUInt8_37 ) {
+                                        case 19:
+                                            WindowAsync( 3, 16, 46 ) // "[IMG][IMG][IMG]From Token to Token   Fossil Roo is very comfortable! I like it here.  Kupo!  We play hide-and-seek every day! The most important things in life are to work hard and play hard!  Kupo! "
+                                            break
+                                        case 22:
+                                            [us,uk,jp,gr,fr,es] WindowAsync( 3, 16, 49 ) // "[IMG][IMG][IMG]From Token to Token   Even moogles want to look beautiful!  I use my special item very carefully.  You don’t come across it very often.  It’s very special to me.  Kupo! "
+                                            [it] WindowAsync( 3, 16, 63 ) // "Mittente:   Destinatario:     Caro , noi moguri dobbiamo prenderci cura del nostro corpo, lo sai? Perciò anch’io uso quella cosa preziosa, kupò! Tuttavia bisogna usarla con parsimonia, perché non è mica facile trovarla, kupò!          ♥   "
+                                            break
+                                        case 33:
+                                            [us,uk,jp,gr,fr,es] WindowAsync( 3, 16, 52 ) // "[IMG][IMG][IMG]From Token to Token   Alexandria is a great place to be. It’s comfortable and fun.  But... The travel bug stung me once again.  So, I’m going on another trip. "
+                                            [it] WindowAsync( 3, 16, 49 ) // "Mittente:   Destinatario:     Caro , Alexandria è una città molto carina, ma per me è fin troppo tranquilla, kupò! Il mio spirito d’avventura non riesce a placarsi, perciò ho deciso di ripartire! Spero di rivederti presto.           "
+                                            break
+                                        case 48:
+                                            [us,uk,jp,gr,fr,es] WindowAsync( 3, 16, 63 ) // "[IMG][IMG][IMG]A letter from Token to Token   I now know what’s needed to run the machine   in Mognet Central!  It’s ‘Superslick’!  I heard a rumor about it! The rumor said that someone in Alexandria has it!  That’s what I heard!  Kupo! Find it and send it to Central right away! "
+                                            [it] WindowAsync( 3, 16, 59 ) // "Mittente:   Destinatario:     Caro , ho capito cos’è che serve per far funzionare bene il meccanismo della centrale Mogu-net, kupò! È l’“Olio profumato” di cui ho sentito tanto parlare, kupò! Ce l’ha qualcuno di Alexandria! Lo troverò e lo porterò alla centrale Mogu-net! ─ "
+                                            break
+                                        }
+                                        RaiseWindows(  )
+                                        WaitWindow( 3 )
+                                        if ( VAR_GlobUInt8_17 == 255 ) {
+                                            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                                        }
+                                        CalculateScreenPosition( 250 ) // Player Character
+                                        FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+                                        Wait( 16 )
+                                    }
+                                }
+                                break
+                            case +2:
+                                set VAR_GlobUInt8_48 = 3
+                                break
+                            }
+                        }
+                        dowhile ( VAR_GlobUInt8_32 > 0 ) {
+                            if ( VAR_GlobUInt8_48 == 1 ) {
+                                set VAR_GlobUInt8_32 = 0
+                                set VAR_GlobUInt8_31 = 0
+                                if ( ( VARL_GenUInt8_1034 != 0 ) && ( VARL_GenUInt8_1037 == VAR_GlobUInt8_43 ) ) {
+                                    set VAR_GlobUInt8_31 = 1
+                                    set VAR_GlobUInt8_32++
+                                }
+                                if ( ( VARL_GenUInt8_1038 != 0 ) && ( VARL_GenUInt8_1041 == VAR_GlobUInt8_43 ) ) {
+                                    set VAR_GlobUInt8_31 = 2
+                                    set VAR_GlobUInt8_32++
+                                }
+                                if ( ( VARL_GenUInt8_1042 != 0 ) && ( VARL_GenUInt8_1045 == VAR_GlobUInt8_43 ) ) {
+                                    set VAR_GlobUInt8_31 = 3
+                                    set VAR_GlobUInt8_32++
+                                }
+                                set VAR_GlobUInt8_35 = 0
+                                set VAR_GlobUInt8_36 = 0
+                                set VAR_GlobUInt8_37 = 0
+                                switch 3 ( VAR_GlobUInt8_31 ) from 1 {
+                                case +0:
+                                    set VAR_GlobUInt8_30--
+                                    set VAR_GlobUInt8_35 = VARL_GenUInt8_1036
+                                    set VAR_GlobUInt8_36 = VARL_GenUInt8_1037
+                                    set VAR_GlobUInt8_37 = VARL_GenUInt8_1035
+                                    set VARL_GenUInt8_1034 = VARL_GenUInt8_1038
+                                    set VARL_GenUInt8_1036 = VARL_GenUInt8_1040
+                                    set VARL_GenUInt8_1037 = VARL_GenUInt8_1041
+                                    set VARL_GenUInt8_1035 = VARL_GenUInt8_1039
+                                    set VARL_GenUInt8_1038 = VARL_GenUInt8_1042
+                                    set VARL_GenUInt8_1040 = VARL_GenUInt8_1044
+                                    set VARL_GenUInt8_1041 = VARL_GenUInt8_1045
+                                    set VARL_GenUInt8_1039 = VARL_GenUInt8_1043
+                                    set VARL_GenUInt8_1042 = 0
+                                    set VARL_GenUInt8_1044 = 0
+                                    set VARL_GenUInt8_1045 = 0
+                                    set VARL_GenUInt8_1043 = 0
+                                    break
+                                case +1:
+                                    set VAR_GlobUInt8_30--
+                                    set VAR_GlobUInt8_35 = VARL_GenUInt8_1040
+                                    set VAR_GlobUInt8_36 = VARL_GenUInt8_1041
+                                    set VAR_GlobUInt8_37 = VARL_GenUInt8_1039
+                                    set VARL_GenUInt8_1038 = VARL_GenUInt8_1042
+                                    set VARL_GenUInt8_1040 = VARL_GenUInt8_1044
+                                    set VARL_GenUInt8_1041 = VARL_GenUInt8_1045
+                                    set VARL_GenUInt8_1039 = VARL_GenUInt8_1043
+                                    set VARL_GenUInt8_1042 = 0
+                                    set VARL_GenUInt8_1044 = 0
+                                    set VARL_GenUInt8_1045 = 0
+                                    set VARL_GenUInt8_1043 = 0
+                                    break
+                                case +2:
+                                    set VAR_GlobUInt8_30--
+                                    set VAR_GlobUInt8_35 = VARL_GenUInt8_1044
+                                    set VAR_GlobUInt8_36 = VARL_GenUInt8_1045
+                                    set VAR_GlobUInt8_37 = VARL_GenUInt8_1043
+                                    set VARL_GenUInt8_1042 = 0
+                                    set VARL_GenUInt8_1044 = 0
+                                    set VARL_GenUInt8_1045 = 0
+                                    set VARL_GenUInt8_1043 = 0
+                                    break
+                                }
+                            }
+                            set VAR_GlobUInt8_34 = 0
+                            if ( General_ScenarioCounter < 1900 ) {
+                                if ( VARL_GenBool_8379 == 0 ) {
+                                    set VAR_GlobUInt8_33 = 4
+                                    set VAR_GlobUInt8_34 = 4
+                                }
+                            } else {
+                                if ( ( ( VARL_GenBool_8457 == 0 ) && ( General_ScenarioCounter < 8800 ) ) && ( VARL_GenUInt8_508 >= 2 ) ) {
+                                    if ( ( VAR_GlobUInt8_32 == 0 ) && ( VARL_GenBool_8457 == 0 ) ) {
+                                        set VAR_GlobUInt8_32++
+                                        set VAR_GlobUInt8_35 = 35
+                                        set VAR_GlobUInt8_37 = 22
+                                        if ( 0 ) {
+                                            set VARL_GenUInt8_1033++
+                                        }
+                                    }
+                                } else {
+                                    if ( ( ( VARL_GenBool_8478 == 0 ) && ( General_ScenarioCounter >= 7100 ) ) && ( General_ScenarioCounter < 8800 ) ) {
+                                        if ( ( VAR_GlobUInt8_32 == 0 ) && ( VARL_GenBool_8478 == 0 ) ) {
+                                            set VAR_GlobUInt8_32++
+                                            set VAR_GlobUInt8_35 = 38
+                                            set VAR_GlobUInt8_37 = 33
+                                            if ( 1 ) {
+                                                set VARL_GenUInt8_1033++
+                                            }
+                                        }
+                                    } else {
+                                        if ( General_ScenarioCounter >= 11100 ) {
+                                            if ( VARL_GenBool_8420 == 0 ) {
+                                                set VAR_GlobUInt8_33 = 13
+                                                set VAR_GlobUInt8_34 = 43
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                            if ( VAR_GlobUInt8_32 != 0 ) {
+                                SetTextVariable( 1, VAR_GlobUInt8_35 )
+                                switchex 4 ( VAR_GlobUInt8_37 ) {
+                                case 19:
+                                    WindowSync( 3, 128, 45 ) // "Token “My big brother sent me a letter!  Kupo!  Where has he been!?  I’ve been worried!”"
+                                    break
+                                case 22:
+                                    [us,uk,jp,gr,fr,es] WindowSync( 3, 128, 48 ) // "Token “Artemicion just delivered a letter  to me from far away!  Let’s read it.”"
+                                    [it] WindowSync( 3, 128, 62 ) // " ─Artemisio mi ha consegnato una lettera che viene da molto lontano. Leggiamola insieme kupò!"
+                                    break
+                                case 33:
+                                    [us,uk,jp,gr,fr,es] WindowSync( 3, 128, 51 ) // "Token “Stiltzkin went on a journey again!  He left a letter!  Kupo!”"
+                                    [it] WindowSync( 3, 128, 48 ) // " ─Stilzkin è partito di nuovo. Mi ha lasciato una lettera, kupò!"
+                                    break
+                                case 48:
+                                    [us,uk,jp,gr,fr,es] WindowSync( 3, 128, 62 ) // "Token “A letter from Token?”"
+                                    [it] WindowSync( 3, 128, 58 ) // " ─Una lettera da , kupò?"
+                                    break
+                                }
+                                if ( VARL_GlobBool_373 == 0 ) {
+                                    CloseWindow( 5 )
+                                    CalculateScreenPosition( 250 ) // Player Character
+                                    FadeFilter( 2, 24, VAR_GlobUInt8_17, 220, 220, 250 )
+                                    Wait( 16 )
+                                    switchex 4 ( VAR_GlobUInt8_37 ) {
+                                    case 19:
+                                        WindowAsync( 3, 16, 46 ) // "[IMG][IMG][IMG]From Token to Token   Fossil Roo is very comfortable! I like it here.  Kupo!  We play hide-and-seek every day! The most important things in life are to work hard and play hard!  Kupo! "
+                                        break
+                                    case 22:
+                                        [us,uk,jp,gr,fr,es] WindowAsync( 3, 16, 49 ) // "[IMG][IMG][IMG]From Token to Token   Even moogles want to look beautiful!  I use my special item very carefully.  You don’t come across it very often.  It’s very special to me.  Kupo! "
+                                        [it] WindowAsync( 3, 16, 63 ) // "Mittente:   Destinatario:     Caro , noi moguri dobbiamo prenderci cura del nostro corpo, lo sai? Perciò anch’io uso quella cosa preziosa, kupò! Tuttavia bisogna usarla con parsimonia, perché non è mica facile trovarla, kupò!          ♥   "
+                                        break
+                                    case 33:
+                                        [us,uk,jp,gr,fr,es] WindowAsync( 3, 16, 52 ) // "[IMG][IMG][IMG]From Token to Token   Alexandria is a great place to be. It’s comfortable and fun.  But... The travel bug stung me once again.  So, I’m going on another trip. "
+                                        [it] WindowAsync( 3, 16, 49 ) // "Mittente:   Destinatario:     Caro , Alexandria è una città molto carina, ma per me è fin troppo tranquilla, kupò! Il mio spirito d’avventura non riesce a placarsi, perciò ho deciso di ripartire! Spero di rivederti presto.           "
+                                        break
+                                    case 48:
+                                        [us,uk,jp,gr,fr,es] WindowAsync( 3, 16, 63 ) // "[IMG][IMG][IMG]A letter from Token to Token   I now know what’s needed to run the machine   in Mognet Central!  It’s ‘Superslick’!  I heard a rumor about it! The rumor said that someone in Alexandria has it!  That’s what I heard!  Kupo! Find it and send it to Central right away! "
+                                        [it] WindowAsync( 3, 16, 59 ) // "Mittente:   Destinatario:     Caro , ho capito cos’è che serve per far funzionare bene il meccanismo della centrale Mogu-net, kupò! È l’“Olio profumato” di cui ho sentito tanto parlare, kupò! Ce l’ha qualcuno di Alexandria! Lo troverò e lo porterò alla centrale Mogu-net! ─ "
+                                        break
+                                    }
+                                    RaiseWindows(  )
+                                    WaitWindow( 3 )
+                                    if ( VAR_GlobUInt8_17 == 255 ) {
+                                        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                                    }
+                                    CalculateScreenPosition( 250 ) // Player Character
+                                    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+                                    Wait( 16 )
+                                    switch 64 ( VAR_GlobUInt8_37 ) from 0 {
+                                    case +0:
+                                        set VARL_GenBool_8447 = 1
+                                        break
+                                    case +1:
+                                        set VARL_GenBool_8446 = 1
+                                        break
+                                    case +2:
+                                        set VARL_GenBool_8445 = 1
+                                        break
+                                    case +3:
+                                        set VARL_GenBool_8444 = 1
+                                        break
+                                    case +4:
+                                        set VARL_GenBool_8443 = 1
+                                        break
+                                    case +5:
+                                        set VARL_GenBool_8442 = 1
+                                        break
+                                    case +6:
+                                        set VARL_GenBool_8441 = 1
+                                        break
+                                    case +7:
+                                        set VARL_GenBool_8440 = 1
+                                        break
+                                    case +8:
+                                        set VARL_GenBool_8455 = 1
+                                        break
+                                    case +9:
+                                        set VARL_GenBool_8454 = 1
+                                        break
+                                    case +10:
+                                        set VARL_GenBool_8453 = 1
+                                        break
+                                    case +11:
+                                        set VARL_GenBool_8452 = 1
+                                        break
+                                    case +12:
+                                        set VARL_GenBool_8451 = 1
+                                        break
+                                    case +13:
+                                        set VARL_GenBool_8450 = 1
+                                        break
+                                    case +14:
+                                        set VARL_GenBool_8449 = 1
+                                        break
+                                    case +15:
+                                        set VARL_GenBool_8448 = 1
+                                        break
+                                    case +16:
+                                        set VARL_GenBool_8463 = 1
+                                        break
+                                    case +17:
+                                        set VARL_GenBool_8462 = 1
+                                        break
+                                    case +18:
+                                        set VARL_GenBool_8461 = 1
+                                        break
+                                    case +19:
+                                        set VARL_GenBool_8460 = 1
+                                        break
+                                    case +20:
+                                        set VARL_GenBool_8459 = 1
+                                        break
+                                    case +21:
+                                        set VARL_GenBool_8458 = 1
+                                        break
+                                    case +22:
+                                        set VARL_GenBool_8457 = 1
+                                        break
+                                    case +23:
+                                        set VARL_GenBool_8456 = 1
+                                        break
+                                    case +24:
+                                        set VARL_GenBool_8471 = 1
+                                        break
+                                    case +25:
+                                        set VARL_GenBool_8470 = 1
+                                        break
+                                    case +26:
+                                        set VARL_GenBool_8469 = 1
+                                        break
+                                    case +27:
+                                        set VARL_GenBool_8468 = 1
+                                        break
+                                    case +28:
+                                        set VARL_GenBool_8467 = 1
+                                        break
+                                    case +29:
+                                        set VARL_GenBool_8466 = 1
+                                        break
+                                    case +30:
+                                        set VARL_GenBool_8465 = 1
+                                        break
+                                    case +31:
+                                        set VARL_GenBool_8464 = 1
+                                        break
+                                    case +32:
+                                        set VARL_GenBool_8479 = 1
+                                        break
+                                    case +33:
+                                        set VARL_GenBool_8478 = 1
+                                        break
+                                    case +34:
+                                        set VARL_GenBool_8477 = 1
+                                        break
+                                    case +35:
+                                        set VARL_GenBool_8476 = 1
+                                        break
+                                    case +36:
+                                        set VARL_GenBool_8475 = 1
+                                        break
+                                    case +37:
+                                        set VARL_GenBool_8474 = 1
+                                        break
+                                    case +38:
+                                        set VARL_GenBool_8473 = 1
+                                        break
+                                    case +39:
+                                        set VARL_GenBool_8472 = 1
+                                        break
+                                    case +40:
+                                        set VARL_GenBool_8487 = 1
+                                        break
+                                    case +41:
+                                        set VARL_GenBool_8486 = 1
+                                        break
+                                    case +42:
+                                        set VARL_GenBool_8485 = 1
+                                        break
+                                    case +43:
+                                        set VARL_GenBool_8484 = 1
+                                        break
+                                    case +44:
+                                        set VARL_GenBool_8483 = 1
+                                        break
+                                    case +45:
+                                        set VARL_GenBool_8482 = 1
+                                        break
+                                    case +46:
+                                        set VARL_GenBool_8481 = 1
+                                        break
+                                    case +47:
+                                        set VARL_GenBool_8480 = 1
+                                        break
+                                    case +48:
+                                        set Mognet_SuperslickKnown = 1
+                                        break
+                                    case +49:
+                                        set VARL_GenBool_8494 = 1
+                                        break
+                                    case +50:
+                                        set VARL_GenBool_8493 = 1
+                                        break
+                                    case +51:
+                                        set VARL_GenBool_8492 = 1
+                                        break
+                                    case +52:
+                                        set VARL_GenBool_8491 = 1
+                                        break
+                                    case +53:
+                                        set VARL_GenBool_8490 = 1
+                                        break
+                                    case +54:
+                                        set VARL_GenBool_8489 = 1
+                                        break
+                                    case +55:
+                                        set VARL_GenBool_8488 = 1
+                                        break
+                                    case +56:
+                                        set VARL_GenBool_8503 = 1
+                                        break
+                                    case +57:
+                                        set VARL_GenBool_8502 = 1
+                                        break
+                                    case +58:
+                                        set VARL_GenBool_8501 = 1
+                                        break
+                                    case +59:
+                                        set VARL_GenBool_8500 = 1
+                                        break
+                                    case +60:
+                                        set VARL_GenBool_8499 = 1
+                                        break
+                                    case +61:
+                                        set VARL_GenBool_8498 = 1
+                                        break
+                                    case +62:
+                                        set VARL_GenBool_8497 = 1
+                                        break
+                                    case +63:
+                                        set VARL_GenBool_8496 = 1
+                                        break
+                                    }
+                                    switchex 4 ( VAR_GlobUInt8_37 ) {
+                                    case 19:
+                                        WindowSync( 3, 128, 47 ) // "Token “I’m glad my big brother  is doing well, kupo!”"
+                                        break
+                                    case 22:
+                                        [us,uk,jp,gr,fr,es] WindowSync( 3, 128, 50 ) // "Token “Oh, it’s a letter from Mogrika,  the most beautiful moogle in the world!  What a pleasant surprise!  Kupo!”"
+                                        [it] WindowSync( 3, 128, 64 ) // " ─È una lettera di Moliscia, la moguri più bella del mondo! Come sono felice, kupò kupò ♪"
+                                        break
+                                    case 33:
+                                        [us,uk,jp,gr,fr,es] WindowSync( 3, 128, 53 ) // "Token “I hope he sends me another letter!  Kupo!”"
+                                        [it] WindowSync( 3, 128, 50 ) // " ─Chissà se mi riscriverà, kupò!"
+                                        break
+                                    case 48:
+                                        [us,uk,jp,gr,fr,es] WindowSync( 3, 128, 64 ) // "Token “Ah, ‘Superslick’!  Kupo!  But I don’t know who has any...”"
+                                        [it] WindowSync( 3, 128, 60 ) // " ─Ah, l’“Olio profumato”! Ma chi ce l’avrà, kupò?!"
+                                        break
+                                    }
+                                    if ( ( ( VAR_GlobUInt8_48 == 1 ) && ( !GetItemCount(294) ) ) && ( General_ScenarioCounter > 3740 ) ) {
+                                        WindowSync( 1, 128, 27 ) // "Token “I’ll give you this in exchange  for delivery!”"
+                                        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                                        AddItem( 294, 1 )
+                                        SetTextVariable( 0, 294 )
+                                        if ( 1 ) {
+                                            WindowSync( 7, 0, 69 ) // "  Received Item!  "
+                                        } else {
+                                            WindowSync( 7, 0, 70 ) // "  Received Item Card!  "
+                                        }
+                                        SetTextVariable( 0, VAR_GlobUInt8_43 )
+                                    }
+                                    set VARL_GlobBool_369 = 1
+                                }
+                                set VAR_GlobUInt8_32--
+                            }
+                        }
+                        if ( ( ( VAR_GlobUInt8_32 == 0 ) && ( VAR_GlobUInt8_30 == 3 ) ) && ( VAR_GlobUInt8_34 != 0 ) ) {
+                            SetTextVariable( 2, VARL_GenUInt8_1036 )
+                            SetTextVariable( 3, VARL_GenUInt8_1037 )
+                            SetTextVariable( 4, VARL_GenUInt8_1040 )
+                            SetTextVariable( 5, VARL_GenUInt8_1041 )
+                            SetTextVariable( 6, VARL_GenUInt8_1044 )
+                            SetTextVariable( 7, VARL_GenUInt8_1045 )
+                            WindowSync( 1, 128, 30 ) // "Token “I want you to deliver my letter, but  you can’t hold any more, kupo.”"
+                            WindowSync( 5, 8, 31 ) // "Throw away a letter? Throw away a letter from Token to Token Throw away a letter from Token to Token Throw away a letter from Token to Token Don’t throw away"
+                            if ( GetDialogChoice < 3 ) {
+                                switch 3 ( GetDialogChoice ) from 0 {
+                                case +0:
+                                    set VAR_GlobUInt8_30--
+                                    set VARL_GenUInt8_1034 = VARL_GenUInt8_1038
+                                    set VARL_GenUInt8_1036 = VARL_GenUInt8_1040
+                                    set VARL_GenUInt8_1037 = VARL_GenUInt8_1041
+                                    set VARL_GenUInt8_1035 = VARL_GenUInt8_1039
+                                    set VARL_GenUInt8_1038 = VARL_GenUInt8_1042
+                                    set VARL_GenUInt8_1040 = VARL_GenUInt8_1044
+                                    set VARL_GenUInt8_1041 = VARL_GenUInt8_1045
+                                    set VARL_GenUInt8_1039 = VARL_GenUInt8_1043
+                                    set VARL_GenUInt8_1042 = 0
+                                    set VARL_GenUInt8_1044 = 0
+                                    set VARL_GenUInt8_1045 = 0
+                                    set VARL_GenUInt8_1043 = 0
+                                    break
+                                case +1:
+                                    set VAR_GlobUInt8_30--
+                                    set VARL_GenUInt8_1038 = VARL_GenUInt8_1042
+                                    set VARL_GenUInt8_1040 = VARL_GenUInt8_1044
+                                    set VARL_GenUInt8_1041 = VARL_GenUInt8_1045
+                                    set VARL_GenUInt8_1039 = VARL_GenUInt8_1043
+                                    set VARL_GenUInt8_1042 = 0
+                                    set VARL_GenUInt8_1044 = 0
+                                    set VARL_GenUInt8_1045 = 0
+                                    set VARL_GenUInt8_1043 = 0
+                                    break
+                                case +2:
+                                    set VAR_GlobUInt8_30--
+                                    set VARL_GenUInt8_1042 = 0
+                                    set VARL_GenUInt8_1044 = 0
+                                    set VARL_GenUInt8_1045 = 0
+                                    set VARL_GenUInt8_1043 = 0
+                                    break
+                                }
+                                set VARL_GlobBool_374 = 1
+                                Wait( 5 )
+                            } else {
+                                WindowSync( 1, 128, 32 ) // "Token “That’s too bad, kupo...”"
+                            }
+                        }
+                        Wait( 1 )
+                    }
+                    if ( ( ( VAR_GlobUInt8_32 == 0 ) && ( VAR_GlobUInt8_30 < 3 ) ) && ( VAR_GlobUInt8_34 != 0 ) ) {
+                        SetTextVariable( 1, VAR_GlobUInt8_33 )
+                        switch 1 ( VAR_GlobUInt8_34 ) from 43 {
+                        case +0:
+                            WindowSync( 0, 128, 61 ) // "Token “I think we’re getting close to  solving the mystery of Mognet!  Kupo!”"
+                            WindowSync( 0, 128, 29 ) // "Token “I want you to deliver a letter to Token!” Okay No way"
+                            break
+                        default:
+                            WindowSync( 0, 128, 28 ) // "Token “I have a favor to ask, kupo!”"
+                            WindowSync( 0, 128, 29 ) // "Token “I want you to deliver a letter to Token!” Okay No way"
+                            break
+                        }
+                        switch 2 ( GetDialogChoice ) from 0 {
+                        case +0:
+                            set VAR_GlobUInt8_30 = 0
+                            if ( VARL_GenUInt8_1034 != 0 ) {
+                                set VAR_GlobUInt8_30++
+                            }
+                            if ( VARL_GenUInt8_1038 != 0 ) {
+                                set VAR_GlobUInt8_30++
+                            }
+                            if ( VARL_GenUInt8_1042 != 0 ) {
+                                set VAR_GlobUInt8_30++
+                            }
+                            switch 64 ( VAR_GlobUInt8_34 ) from 0 {
+                            case +0:
+                                set VARL_GenBool_8383 = 1
+                                break
+                            case +1:
+                                set VARL_GenBool_8382 = 1
+                                break
+                            case +2:
+                                set VARL_GenBool_8381 = 1
+                                break
+                            case +3:
+                                set VARL_GenBool_8380 = 1
+                                break
+                            case +4:
+                                set VARL_GenBool_8379 = 1
+                                break
+                            case +5:
+                                set VARL_GenBool_8378 = 1
+                                break
+                            case +6:
+                                set VARL_GenBool_8377 = 1
+                                break
+                            case +7:
+                                set VARL_GenBool_8376 = 1
+                                break
+                            case +8:
+                                set VARL_GenBool_8391 = 1
+                                break
+                            case +9:
+                                set VARL_GenBool_8390 = 1
+                                break
+                            case +10:
+                                set VARL_GenBool_8389 = 1
+                                break
+                            case +11:
+                                set VARL_GenBool_8388 = 1
+                                break
+                            case +12:
+                                set VARL_GenBool_8387 = 1
+                                break
+                            case +13:
+                                set VARL_GenBool_8386 = 1
+                                break
+                            case +14:
+                                set VARL_GenBool_8385 = 1
+                                break
+                            case +15:
+                                set VARL_GenBool_8384 = 1
+                                break
+                            case +16:
+                                set VARL_GenBool_8399 = 1
+                                break
+                            case +17:
+                                set VARL_GenBool_8398 = 1
+                                break
+                            case +18:
+                                set VARL_GenBool_8397 = 1
+                                break
+                            case +19:
+                                set VARL_GenBool_8396 = 1
+                                break
+                            case +20:
+                                set VARL_GenBool_8395 = 1
+                                break
+                            case +21:
+                                set VARL_GenBool_8394 = 1
+                                break
+                            case +22:
+                                set VARL_GenBool_8393 = 1
+                                break
+                            case +23:
+                                set VARL_GenBool_8392 = 1
+                                break
+                            case +24:
+                                set VARL_GenBool_8407 = 1
+                                break
+                            case +25:
+                                set VARL_GenBool_8406 = 1
+                                break
+                            case +26:
+                                set VARL_GenBool_8405 = 1
+                                break
+                            case +27:
+                                set VARL_GenBool_8404 = 1
+                                break
+                            case +28:
+                                set VARL_GenBool_8403 = 1
+                                break
+                            case +29:
+                                set VARL_GenBool_8402 = 1
+                                break
+                            case +30:
+                                set VARL_GenBool_8401 = 1
+                                break
+                            case +31:
+                                set VARL_GenBool_8400 = 1
+                                break
+                            case +32:
+                                set VARL_GenBool_8415 = 1
+                                break
+                            case +33:
+                                set VARL_GenBool_8414 = 1
+                                break
+                            case +34:
+                                set VARL_GenBool_8413 = 1
+                                break
+                            case +35:
+                                set VARL_GenBool_8412 = 1
+                                break
+                            case +36:
+                                set VARL_GenBool_8411 = 1
+                                break
+                            case +37:
+                                set VARL_GenBool_8410 = 1
+                                break
+                            case +38:
+                                set VARL_GenBool_8409 = 1
+                                break
+                            case +39:
+                                set VARL_GenBool_8408 = 1
+                                break
+                            case +40:
+                                set VARL_GenBool_8423 = 1
+                                break
+                            case +41:
+                                set VARL_GenBool_8422 = 1
+                                break
+                            case +42:
+                                set VARL_GenBool_8421 = 1
+                                break
+                            case +43:
+                                set VARL_GenBool_8420 = 1
+                                break
+                            case +44:
+                                set VARL_GenBool_8419 = 1
+                                break
+                            case +45:
+                                set VARL_GenBool_8418 = 1
+                                break
+                            case +46:
+                                set VARL_GenBool_8417 = 1
+                                break
+                            case +47:
+                                set VARL_GenBool_8416 = 1
+                                break
+                            case +48:
+                                set VARL_GenBool_8431 = 1
+                                break
+                            case +49:
+                                set VARL_GenBool_8430 = 1
+                                break
+                            case +50:
+                                set VARL_GenBool_8429 = 1
+                                break
+                            case +51:
+                                set VARL_GenBool_8428 = 1
+                                break
+                            case +52:
+                                set VARL_GenBool_8427 = 1
+                                break
+                            case +53:
+                                set VARL_GenBool_8426 = 1
+                                break
+                            case +54:
+                                set VARL_GenBool_8425 = 1
+                                break
+                            case +55:
+                                set VARL_GenBool_8424 = 1
+                                break
+                            case +56:
+                                set VARL_GenBool_8439 = 1
+                                break
+                            case +57:
+                                set VARL_GenBool_8438 = 1
+                                break
+                            case +58:
+                                set VARL_GenBool_8437 = 1
+                                break
+                            case +59:
+                                set VARL_GenBool_8436 = 1
+                                break
+                            case +60:
+                                set VARL_GenBool_8435 = 1
+                                break
+                            case +61:
+                                set VARL_GenBool_8434 = 1
+                                break
+                            case +62:
+                                set VARL_GenBool_8433 = 1
+                                break
+                            case +63:
+                                set VARL_GenBool_8432 = 1
+                                break
+                            }
+                            switch 3 ( VAR_GlobUInt8_30 ) from 0 {
+                            case +0:
+                                set VARL_GenUInt8_1034 = 1
+                                set VARL_GenUInt8_1036 = VAR_GlobUInt8_43
+                                set VARL_GenUInt8_1037 = VAR_GlobUInt8_33
+                                set VARL_GenUInt8_1035 = VAR_GlobUInt8_34
+                                break
+                            case +1:
+                                set VARL_GenUInt8_1038 = 1
+                                set VARL_GenUInt8_1040 = VAR_GlobUInt8_43
+                                set VARL_GenUInt8_1041 = VAR_GlobUInt8_33
+                                set VARL_GenUInt8_1039 = VAR_GlobUInt8_34
+                                break
+                            case +2:
+                                set VARL_GenUInt8_1042 = 1
+                                set VARL_GenUInt8_1044 = VAR_GlobUInt8_43
+                                set VARL_GenUInt8_1045 = VAR_GlobUInt8_33
+                                set VARL_GenUInt8_1043 = VAR_GlobUInt8_34
+                                break
+                            }
+                            set VAR_GlobUInt8_30 = 0
+                            if ( VARL_GenUInt8_1034 != 0 ) {
+                                set VAR_GlobUInt8_30++
+                            }
+                            if ( VARL_GenUInt8_1038 != 0 ) {
+                                set VAR_GlobUInt8_30++
+                            }
+                            if ( VARL_GenUInt8_1042 != 0 ) {
+                                set VAR_GlobUInt8_30++
+                            }
+                            SetTextVariable( 2, VARL_GenUInt8_1036 )
+                            SetTextVariable( 3, VARL_GenUInt8_1037 )
+                            SetTextVariable( 4, VARL_GenUInt8_1040 )
+                            SetTextVariable( 5, VARL_GenUInt8_1041 )
+                            SetTextVariable( 6, VARL_GenUInt8_1044 )
+                            SetTextVariable( 7, VARL_GenUInt8_1045 )
+                            switch 14 ( VAR_GlobUInt8_30 + ( VARL_GlobBool_371 * 10 ) ) from 0 {
+                            case +0:
+                                WindowAsync( 5, 8, 11 ) // "You have no mail"
+                                break
+                            case +1:
+                                WindowAsync( 5, 8, 12 ) // "You have a letter from Token to Token"
+                                break
+                            case +2:
+                                WindowAsync( 5, 8, 13 ) // "You have a letter from Token to Token You have a letter from Token to Token"
+                                break
+                            case +3:
+                                WindowAsync( 5, 8, 14 ) // "You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token"
+                                break
+                            case +10:
+                                WindowAsync( 5, 8, 15 ) // "You have no mail"
+                                break
+                            case +11:
+                                WindowAsync( 5, 8, 16 ) // "You have a letter from Token to Token"
+                                break
+                            case +12:
+                                WindowAsync( 5, 8, 17 ) // "You have a letter from Token to Token You have a letter from Token to Token"
+                                break
+                            case +13:
+                                WindowAsync( 5, 8, 18 ) // "You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token"
+                                break
+                            }
+                            WindowSync( 1, 128, 26 ) // "Token “Thanks, kupo!”"
+                            break
+                        case +1:
+                            WindowSync( 1, 128, 33 ) // "Token “I’m so sad, kupo...”"
+                            break
+                        }
+                    }
+                    if ( ( ( VAR_GlobUInt8_32 == 0 ) && ( VAR_GlobUInt8_34 == 0 ) ) && ( VARL_GlobBool_369 == 0 ) ) {
+                        if ( VARL_GlobBool_383 == 0 ) {
+                            if ( VAR_GlobUInt8_43 == 36 ) {
+                                WindowAsync( 1, 128, 24 ) // "Token “Oh, I love Mognet!  Kupo!”"
+                                dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                    Wait( 1 )
+                                }
+                                CloseWindow( 1 )
+                            } else {
+                                if ( VAR_GlobUInt8_43 == 22 ) {
+                                    WindowAsync( 1, 128, 25 ) // "Token “What’s Mognet?”"
+                                    dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                        Wait( 1 )
+                                    }
+                                    CloseWindow( 1 )
+                                } else {
+                                    if ( General_ScenarioCounter <= 7300 ) {
+                                        WindowAsync( 1, 128, 19 ) // "Token “I want mail!  Kupo!”"
+                                        dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                            Wait( 1 )
+                                        }
+                                        CloseWindow( 1 )
+                                    } else {
+                                        if ( VARL_GenBool_4046 == 0 ) {
+                                            WindowAsync( 1, 128, 20 ) // "Token “I haven’t received any mail lately, kupo.”"
+                                            dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                                Wait( 1 )
+                                            }
+                                            CloseWindow( 1 )
+                                        } else {
+                                            if ( GetRandom < 128 ) {
+                                                WindowAsync( 1, 128, 21 ) // "Token “Artemicion is delivering  mail again, kupo.”"
+                                                dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                                    Wait( 1 )
+                                                }
+                                                CloseWindow( 1 )
+                                            } else {
+                                                WindowAsync( 1, 128, 22 ) // "Token “Thanks for helping out with  the mail, kupo!”"
+                                                dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                                    Wait( 1 )
+                                                }
+                                                CloseWindow( 1 )
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        } else {
+                            WindowAsync( 1, 128, 23 ) // "Token “Oh, no...”"
+                            dowhile ( !IsButton(720896L) ) { // Cancel|Confirm|Moogle
+                                Wait( 1 )
+                            }
+                            CloseWindow( 1 )
+                        }
+                    }
+                    CloseWindow( 5 )
+                    WaitAnimation(  )
+                    break
+                case +3:
+                    RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                    set VAR_LocUInt8_9 = GetDialogChoice
+                    Wait( 3 )
+                    Menu( 2, VAR_LocInt8_1 )
+                    Wait( 3 )
+                    Wait( 10 )
+                    break
+                case +4:
+                    RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle
+                    set VAR_LocUInt8_9 = GetDialogChoice
+                    if ( 1 ) {
+                        Party( 4, 1 )
+                        UpdatePartyUID(  )
+                    } else {
+                        Party( 0, 1 )
+                        UpdatePartyUID(  )
+                    }
+                    if ( IsInParty(5) ) {
+                        set Setting_OptionalQuina = 1
+                    }
+                    Wait( 10 )
+                    break
+                case +5:
+                    break
+                default:
+                    set VAR_LocUInt8_9 |= 128
+                    break
+                }
+                Wait( 1 )
+            }
+            SetTextVariable( 0, VAR_GlobUInt8_43 )
+            Wait( 3 )
+            set VAR_GlobBool_158 = 1
+            if ( VAR_GlobBool_159 == 1 ) {
+                if ( VAR_GlobBool_156 == 0 ) {
+                    EnableMove(  )
+                    SetTriangleFlagMask( 255 )
+                    if ( VAR_GlobBool_144 == 0 ) {
+                        EnableMenu(  )
+                    }
+                }
+            }
+        }
+    }
+    return
+
+
+#HW newentry 8
+#HW newfunction 0
+Function Moogle_Book_Init
+    SetModel( 133, 93 ) // Moogle Book
+    CreateObject( -1365, 359 )
+    TurnInstant( 207 )
+    SetStandAnimation( 1872 ) // Dummy B
+    MoveInstantXZY( -1365, 0, 359 )
+    SetObjectFlags( 14 )
+    DisableShadow(  )
+    SetObjectLogicalSize( 1, 1, 1 )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 1
+Function Moogle_Book_Loop
+    DisableShadow(  )
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 19
+Function Moogle_Book_19
+    RunSoundCode3( 53248, 2979, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    MoveInstantXZY( GetEntryPosX(7), GetEntryPosZ(7), GetEntryPosY(7) )
+    TurnInstant( GetEntryAngle(7) )
+    RunAnimation( 4641 ) // Save_Open
+    Wait( 12 )
+    SetObjectFlags( 7 )
+    SetObjectSize( 255, 16, 16, 16 ) // This
+    Wait( 1 )
+    SetObjectSize( 255, 32, 32, 32 ) // This
+    Wait( 1 )
+    SetObjectSize( 255, 48, 48, 48 ) // This
+    Wait( 1 )
+    SetObjectSize( 255, 64, 64, 64 ) // This
+    return
+
+
+#HW newfunction 20
+Function Moogle_Book_20
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newentry 9
+#HW newfunction 0
+Function Moogle_QuillA_Init
+    SetModel( 134, 93 ) // Moogle QuillA
+    CreateObject( -1365, 359 )
+    TurnInstant( 207 )
+    SetStandAnimation( 1874 ) // Dummy B
+    MoveInstantXZY( -1365, 0, 359 )
+    SetObjectFlags( 14 )
+    DisableShadow(  )
+    SetObjectLogicalSize( 1, 1, 1 )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 1
+Function Moogle_QuillA_Loop
+    DisableShadow(  )
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 19
+Function Moogle_QuillA_19
+    MoveInstantXZY( GetEntryPosX(7), GetEntryPosZ(7), GetEntryPosY(7) )
+    TurnInstant( GetEntryAngle(7) )
+    RunAnimation( 4652 ) // Save_Open
+    Wait( 12 )
+    SetObjectFlags( 7 )
+    SetObjectSize( 255, 16, 16, 16 ) // This
+    Wait( 1 )
+    SetObjectSize( 255, 32, 32, 32 ) // This
+    Wait( 1 )
+    SetObjectSize( 255, 48, 48, 48 ) // This
+    Wait( 1 )
+    SetObjectSize( 255, 64, 64, 64 ) // This
+    return
+
+
+#HW newfunction 20
+Function Moogle_QuillA_20
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newentry 10
+#HW newfunction 0
+Function Moogle_LetterA_Init
+    SetModel( 258, 93 ) // Moogle LetterA
+    CreateObject( -1365, 359 )
+    TurnInstant( 207 )
+    SetStandAnimation( 2479 ) // Dummy B
+    MoveInstantXZY( -1365, 0, 359 )
+    SetObjectFlags( 14 )
+    DisableShadow(  )
+    SetObjectLogicalSize( 1, 1, 1 )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 1
+Function Moogle_LetterA_Loop
+    DisableShadow(  )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 11
+#HW newfunction 0
+Function Tent_Init
+    SetModel( 225, 93 ) // Tent
+    CreateObject( 56, -1037 )
+    TurnInstant( 252 )
+    SetStandAnimation( 7667 ) // Camp_Sleep
+    MoveInstantXZY( 56, 0, -1037 )
+    TurnInstant( 252 )
+    SetObjectFlags( 14 )
+    DisableShadow(  )
+    SetObjectLogicalSize( 1, 1, 1 )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 1
+Function Tent_Loop
+    DisableShadow(  )
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 21
+Function Tent_21
+    SetObjectFlags( 39 )
+    return
+
+
+#HW newfunction 22
+Function Tent_22
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newentry 12
+#HW locals
+allocate 5
+#HW endlocals
+
+#HW newfunction 0
+Function Stiltzkin_Init
+    SetModel( 212, 50 ) // Stiltzkin
+    CreateObject( -944, 1199 )
+    TurnInstant( 12 )
+    SetStandAnimation( 1152 ) // Idle
+    SetWalkAnimation( 1161 ) // Walk
+    SetRunAnimation( 1155 ) // Run
+    SetLeftAnimation( 1159 ) // Turn_L
+    SetRightAnimation( 1157 ) // Turn_R
+    SetObjectLogicalSize( 14, 14, 22 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 4, 1 )
+    set VAR_LocUInt8_4 = 12
+    return
+
+
+#HW newfunction 1
+Function Stiltzkin_Loop
+    if ( IsMovementEnabled == 1 ) {
+        set VAR_LocInt16_2 = DistanceWithEntry(ObjectUID_250)
+        if ( ( ( ( VAR_LocInt16_2 > 1000 ) && ( VAR_LocUInt8_4 > 64 ) ) && ( VAR_LocUInt8_4 < 192 ) ) && ( GetRandom < 8 ) ) {
+            TimedTurn( VAR_LocUInt8_4, 16 )
+            WaitTurn(  )
+        }
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 3
+Function Stiltzkin_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    if ( VAR_LocUInt8_1 == 0 ) {
+        set VAR_LocUInt8_1 = 1
+        [us,uk] WindowSync( 1, 128, 276 ) // "Stiltzkin “I tried to figure out what Artemicion  was doing, but I didn’t understand  how he felt.”"
+        [jp,gr,fr,it,es] WindowSync( 1, 128, 255 ) // "スティルツキン 「ちょっとアルテミシオンのことを調べて みたんだけどよ、う〜ん、なんだかなぁ、 俺にはわかんなかったぜ、奴の気持ちは"
+        Wait( 7 )
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        return
+    } else {
+        if ( ( VARL_GenBool_7727 == 0 ) && ( Stiltzkin_ItemBought >= 8 ) ) {
+            [us,uk] WindowSync( 1, 128, 275 ) // "Stiltzkin “Oh, I wanted to do something for you,  ’cause you always buy stuff from me.”"
+            [jp,gr,fr,it,es] WindowSync( 1, 128, 256 ) // "スティルツキン 「そうそう、これまで色んな物を買ってくれたから、 ちょっとはお返ししようと思ってな……"
+            Wait( 7 )
+            if ( 0 ) {
+                RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                set Treasure_Gil = 64757
+                if ( ( Treasure_Gil + GetGil ) > 9999999L ) {
+                    set Treasure_Gil = ( 9999999L - GetGil )
+                }
+                AddGil( Treasure_Gil )
+                SetTextVariable( 0, Treasure_Gil )
+                WindowSync( 7, 0, 71 ) // "  Received 0 Gil!  "
+                set VARL_GenBool_7727 = 1
+            } else {
+                if ( ( ( GetItemCount(221) < 99 ) && 1 ) || ( 0 && ( GetCardAmount < 100 ) ) ) {
+                    if ( VARL_GenBool_7727 == 0 ) {
+                        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                        set VARL_GenBool_7727 = 1
+                        SetTextVariable( 0, 221 )
+                        if ( 1 ) {
+                            AddItem( 221, 1 )
+                            WindowSync( 7, 0, 69 ) // "  Received Item!  "
+                        } else {
+                            if ( 1 ) {
+                                AddItem( 221, 1 )
+                                WindowSync( 7, 0, 70 ) // "  Received Item Card!  "
+                            } else {
+                                AddGil( 16776437 )
+                                set Treasure_Item = 64757
+                                SetTextVariable( 0, Treasure_Item )
+                                WindowSync( 7, 0, 71 ) // "  Received 0 Gil!  "
+                            }
+                        }
+                    }
+                } else {
+                    SetTextVariable( 0, 221 )
+                    if ( 1 ) {
+                        WindowSync( 7, 0, 73 ) // "  Cannot carry another Item.  "
+                    } else {
+                        WindowSync( 7, 0, 74 ) // "  Cannot hold more Cards.  "
+                    }
+                }
+            }
+            Wait( 7 )
+            set VAR_GlobBool_158 = 1
+            if ( VAR_GlobBool_159 == 1 ) {
+                if ( VAR_GlobBool_156 == 0 ) {
+                    EnableMove(  )
+                    SetTriangleFlagMask( 255 )
+                    if ( VAR_GlobBool_144 == 0 ) {
+                        EnableMenu(  )
+                    }
+                }
+            }
+            return
+        }
+    }
+    [us,uk,gr,fr,it,es] if ( VARL_GenBool_7712 == 0 ) {
+        SetTextVariable( 1, 229 )
+        SetTextVariable( 2, 230 )
+        SetTextVariable( 3, 239 )
+        SetTextVariable( 0, 5555 )
+        if ( ( ( GetItemCount(229) < 99 ) && ( GetItemCount(230) < 99 ) ) && ( GetItemCount(239) < 99 ) ) {
+            [us,uk] WindowSync( 1, 128, 246 ) // "Stiltzkin “You wanna buy a set of Item,  Item, and Item for  0 Gil?” Yes No"
+            [gr,fr,it,es] WindowSync( 1, 128, 251 ) // "Stilzkin: Willst du nicht das 3-Teile-Set, bestehend aus ,  und  für  Gil? Kaufen. Nicht kaufen."
+            if ( GetDialogChoice == 0 ) {
+                if ( GetGil >= 5555 ) {
+                    Wait( 7 )
+                    if ( 0 ) {
+                        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                        set Treasure_Gil = 64765
+                        if ( ( Treasure_Gil + GetGil ) > 9999999L ) {
+                            set Treasure_Gil = ( 9999999L - GetGil )
+                        }
+                        AddGil( Treasure_Gil )
+                        SetTextVariable( 0, Treasure_Gil )
+                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 71 ) // "  Received 0 Gil!  "
+                        set VARL_GenBool_7715 = 1
+                    } else {
+                        if ( ( ( GetItemCount(229) < 99 ) && 1 ) || ( 0 && ( GetCardAmount < 100 ) ) ) {
+                            if ( VARL_GenBool_7715 == 0 ) {
+                                RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                                set VARL_GenBool_7715 = 1
+                                SetTextVariable( 0, 229 )
+                                if ( 1 ) {
+                                    AddItem( 229, 1 )
+                                    [us,uk,gr,fr,it,es] WindowSync( 7, 0, 69 ) // "  Received Item!  "
+                                } else {
+                                    if ( 1 ) {
+                                        AddItem( 229, 1 )
+                                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 70 ) // "  Received Item Card!  "
+                                    } else {
+                                        AddGil( 16776445 )
+                                        set Treasure_Item = 64765
+                                        SetTextVariable( 0, Treasure_Item )
+                                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 71 ) // "  Received 0 Gil!  "
+                                    }
+                                }
+                            }
+                        } else {
+                            SetTextVariable( 0, 229 )
+                            if ( 1 ) {
+                                [us,uk,gr,fr,it,es] WindowSync( 7, 0, 73 ) // "  Cannot carry another Item.  "
+                            } else {
+                                [us,uk,gr,fr,it,es] WindowSync( 7, 0, 74 ) // "  Cannot hold more Cards.  "
+                            }
+                        }
+                    }
+                    if ( 0 ) {
+                        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                        set Treasure_Gil = 64766
+                        if ( ( Treasure_Gil + GetGil ) > 9999999L ) {
+                            set Treasure_Gil = ( 9999999L - GetGil )
+                        }
+                        AddGil( Treasure_Gil )
+                        SetTextVariable( 0, Treasure_Gil )
+                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 71 ) // "  Received 0 Gil!  "
+                        set VARL_GenBool_7714 = 1
+                    } else {
+                        if ( ( ( GetItemCount(230) < 99 ) && 1 ) || ( 0 && ( GetCardAmount < 100 ) ) ) {
+                            if ( VARL_GenBool_7714 == 0 ) {
+                                RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                                set VARL_GenBool_7714 = 1
+                                SetTextVariable( 0, 230 )
+                                if ( 1 ) {
+                                    AddItem( 230, 1 )
+                                    [us,uk,gr,fr,it,es] WindowSync( 7, 0, 69 ) // "  Received Item!  "
+                                } else {
+                                    if ( 1 ) {
+                                        AddItem( 230, 1 )
+                                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 70 ) // "  Received Item Card!  "
+                                    } else {
+                                        AddGil( 16776446 )
+                                        set Treasure_Item = 64766
+                                        SetTextVariable( 0, Treasure_Item )
+                                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 71 ) // "  Received 0 Gil!  "
+                                    }
+                                }
+                            }
+                        } else {
+                            SetTextVariable( 0, 230 )
+                            if ( 1 ) {
+                                [us,uk,gr,fr,it,es] WindowSync( 7, 0, 73 ) // "  Cannot carry another Item.  "
+                            } else {
+                                [us,uk,gr,fr,it,es] WindowSync( 7, 0, 74 ) // "  Cannot hold more Cards.  "
+                            }
+                        }
+                    }
+                    if ( 0 ) {
+                        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                        set Treasure_Gil = 64775
+                        if ( ( Treasure_Gil + GetGil ) > 9999999L ) {
+                            set Treasure_Gil = ( 9999999L - GetGil )
+                        }
+                        AddGil( Treasure_Gil )
+                        SetTextVariable( 0, Treasure_Gil )
+                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 71 ) // "  Received 0 Gil!  "
+                        set VARL_GenBool_7713 = 1
+                    } else {
+                        if ( ( ( GetItemCount(239) < 99 ) && 1 ) || ( 0 && ( GetCardAmount < 100 ) ) ) {
+                            if ( VARL_GenBool_7713 == 0 ) {
+                                RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                                set VARL_GenBool_7713 = 1
+                                SetTextVariable( 0, 239 )
+                                if ( 1 ) {
+                                    AddItem( 239, 1 )
+                                    [us,uk,gr,fr,it,es] WindowSync( 7, 0, 69 ) // "  Received Item!  "
+                                } else {
+                                    if ( 1 ) {
+                                        AddItem( 239, 1 )
+                                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 70 ) // "  Received Item Card!  "
+                                    } else {
+                                        AddGil( 16776455 )
+                                        set Treasure_Item = 64775
+                                        SetTextVariable( 0, Treasure_Item )
+                                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 71 ) // "  Received 0 Gil!  "
+                                    }
+                                }
+                            }
+                        } else {
+                            SetTextVariable( 0, 239 )
+                            if ( 1 ) {
+                                [us,uk,gr,fr,it,es] WindowSync( 7, 0, 73 ) // "  Cannot carry another Item.  "
+                            } else {
+                                [us,uk,gr,fr,it,es] WindowSync( 7, 0, 74 ) // "  Cannot hold more Cards.  "
+                            }
+                        }
+                    }
+                    Wait( 7 )
+                    RemoveGil( 5555 )
+                    set VARL_GenBool_7712 = 1
+                    set VAR_LocUInt8_0 = 1
+                    [us,uk] WindowSync( 1, 128, 249 ) // "Stiltzkin “Thanks, buddy.  I’ll sell you  stuff again when I get more.”"
+                    [gr,fr,it,es] WindowSync( 1, 128, 254 ) // "Stilzkin: Besten Dank auch, mit dem Geld kann ich wieder für eine Weile auf Reisen gehen."
+                    set Stiltzkin_ItemBought++
+                } else {
+                    [us,uk] WindowSync( 1, 128, 248 ) // "Stiltzkin “That’s not enough.”"
+                    [gr,fr,it,es] WindowSync( 1, 128, 253 ) // "Stilzkin: Hoppla, hast du nicht ein bißchen zu wenig Gil dabei?"
+                }
+            }
+        } else {
+            [us,uk] WindowSync( 1, 128, 247 ) // "Stiltzkin “I thought I’d sell you a set of  Item, Item, and Item,  but you already have everything.”"
+            [gr,fr,it,es] WindowSync( 1, 128, 252 ) // "Stilzkin: Eigentlich wollte ich dir ja das 3-Teile-Set, bestehend aus ,  und  verkaufen, aber da du es ja schon hast, brauchst du es wohl nicht?"
+        }
+    } else {
+        [us,uk] WindowSync( 1, 128, 245 ) // "Stiltzkin “Traveling the world has taught  me how little I know!”"
+        [gr,fr,it,es] WindowSync( 1, 128, 250 ) // "Stilzkin: Wenn man die Welt so bereist hat wie ich, dann begreift man schnell eines: Man ist nur ein Sandkorn in der Wüste!"
+    }
+    [us,uk,gr,fr,it,es] Wait( 7 )
+    [us,uk,gr,fr,it,es] set VAR_GlobBool_158 = 1
+    [us,uk,gr,fr,it,es] if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    [us,uk,gr,fr,it,es] return
+    [jp] if ( VARL_GenBool_7712 == 0 ) {
+        SetTextVariable( 1, 229 )
+        SetTextVariable( 2, 230 )
+        SetTextVariable( 3, 239 )
+        SetTextVariable( 0, 5555 )
+        if ( ( ( GetItemCount(229) < 99 ) && ( GetItemCount(230) < 99 ) ) && ( GetItemCount(239) < 99 ) ) {
+            [jp] WindowSync( 1, 128, 251 ) // "スティルツキン 「、、の 3点セットをギルで買わないか?   買う   買わない"
+            if ( GetDialogChoice == 0 ) {
+                if ( GetGil >= 5555 ) {
+                    Wait( 7 )
+                    if ( 0 ) {
+                        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                        set Treasure_Gil = 64765
+                        if ( ( Treasure_Gil + GetGil ) > 9999999L ) {
+                            set Treasure_Gil = ( 9999999L - GetGil )
+                        }
+                        AddGil( Treasure_Gil )
+                        SetTextVariable( 0, Treasure_Gil )
+                        [jp] WindowSync( 7, 0, 71 ) // "   ギルを手にいれた   "
+                        set VARL_GenBool_7715 = 1
+                    } else {
+                        if ( ( ( GetItemCount(229) < 99 ) && 1 ) || ( 0 && ( GetCardAmount < 100 ) ) ) {
+                            if ( VARL_GenBool_7715 == 0 ) {
+                                RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                                set VARL_GenBool_7715 = 1
+                                SetTextVariable( 0, 229 )
+                                if ( 1 ) {
+                                    AddItem( 229, 1 )
+                                    [jp] WindowSync( 7, 0, 69 ) // "   を手にいれた   "
+                                } else {
+                                    if ( 1 ) {
+                                        AddItem( 229, 1 )
+                                        [jp] WindowSync( 7, 0, 70 ) // "   のカードを手にいれた   "
+                                    } else {
+                                        AddGil( 16776445 )
+                                        set Treasure_Item = 64765
+                                        SetTextVariable( 0, Treasure_Item )
+                                        [jp] WindowSync( 7, 0, 71 ) // "   ギルを手にいれた   "
+                                    }
+                                }
+                            }
+                        } else {
+                            SetTextVariable( 0, 229 )
+                            if ( 1 ) {
+                                [jp] WindowSync( 7, 0, 73 ) // "   をこれ以上もてない   "
+                            } else {
+                                [jp] WindowSync( 7, 0, 74 ) // "   カードをこれ以上もてない   "
+                            }
+                        }
+                    }
+                    if ( 0 ) {
+                        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                        set Treasure_Gil = 64766
+                        if ( ( Treasure_Gil + GetGil ) > 9999999L ) {
+                            set Treasure_Gil = ( 9999999L - GetGil )
+                        }
+                        AddGil( Treasure_Gil )
+                        SetTextVariable( 0, Treasure_Gil )
+                        [jp] WindowSync( 7, 0, 71 ) // "   ギルを手にいれた   "
+                        set VARL_GenBool_7714 = 1
+                    } else {
+                        if ( ( ( GetItemCount(230) < 99 ) && 1 ) || ( 0 && ( GetCardAmount < 100 ) ) ) {
+                            if ( VARL_GenBool_7714 == 0 ) {
+                                RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                                set VARL_GenBool_7714 = 1
+                                SetTextVariable( 0, 230 )
+                                if ( 1 ) {
+                                    AddItem( 230, 1 )
+                                    [jp] WindowSync( 7, 0, 69 ) // "   を手にいれた   "
+                                } else {
+                                    if ( 1 ) {
+                                        AddItem( 230, 1 )
+                                        [jp] WindowSync( 7, 0, 70 ) // "   のカードを手にいれた   "
+                                    } else {
+                                        AddGil( 16776446 )
+                                        set Treasure_Item = 64766
+                                        SetTextVariable( 0, Treasure_Item )
+                                        [jp] WindowSync( 7, 0, 71 ) // "   ギルを手にいれた   "
+                                    }
+                                }
+                            }
+                        } else {
+                            SetTextVariable( 0, 230 )
+                            if ( 1 ) {
+                                [jp] WindowSync( 7, 0, 73 ) // "   をこれ以上もてない   "
+                            } else {
+                                [jp] WindowSync( 7, 0, 74 ) // "   カードをこれ以上もてない   "
+                            }
+                        }
+                    }
+                    if ( 0 ) {
+                        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                        set Treasure_Gil = 64775
+                        if ( ( Treasure_Gil + GetGil ) > 9999999L ) {
+                            set Treasure_Gil = ( 9999999L - GetGil )
+                        }
+                        AddGil( Treasure_Gil )
+                        SetTextVariable( 0, Treasure_Gil )
+                        [jp] WindowSync( 7, 0, 71 ) // "   ギルを手にいれた   "
+                        set VARL_GenBool_7713 = 1
+                    } else {
+                        if ( ( ( GetItemCount(239) < 99 ) && 1 ) || ( 0 && ( GetCardAmount < 100 ) ) ) {
+                            if ( VARL_GenBool_7713 == 0 ) {
+                                RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                                set VARL_GenBool_7713 = 1
+                                SetTextVariable( 0, 239 )
+                                if ( 1 ) {
+                                    AddItem( 239, 1 )
+                                    [jp] WindowSync( 7, 0, 69 ) // "   を手にいれた   "
+                                } else {
+                                    if ( 1 ) {
+                                        AddItem( 239, 1 )
+                                        [jp] WindowSync( 7, 0, 70 ) // "   のカードを手にいれた   "
+                                    } else {
+                                        AddGil( 16776455 )
+                                        set Treasure_Item = 64775
+                                        SetTextVariable( 0, Treasure_Item )
+                                        [jp] WindowSync( 7, 0, 71 ) // "   ギルを手にいれた   "
+                                    }
+                                }
+                            }
+                        } else {
+                            SetTextVariable( 0, 239 )
+                            if ( 1 ) {
+                                [jp] WindowSync( 7, 0, 73 ) // "   をこれ以上もてない   "
+                            } else {
+                                [jp] WindowSync( 7, 0, 74 ) // "   カードをこれ以上もてない   "
+                            }
+                        }
+                    }
+                    Wait( 7 )
+                    RemoveGil( 5555 )
+                    set VARL_GenBool_7712 = 1
+                    set VAR_LocUInt8_0 = 1
+                    [jp] WindowSync( 1, 128, 254 ) // "スティルツキン 「ありがとよ、また品物が安く 手に入ったら、分けてやるぜ"
+                } else {
+                    [jp] WindowSync( 1, 128, 253 ) // "スティルツキン 「おっと、ギルが足りないんじゃないのか?"
+                }
+            }
+        } else {
+            [jp] WindowSync( 1, 128, 252 ) // "スティルツキン 「、、の 3点セットを売ってやろうと思ったんだけど、 すでに持ってるようだから、要らないよな?"
+        }
+    } else {
+        [jp] WindowSync( 1, 128, 250 ) // "スティルツキン 「まあ、なんだな、世界を色々まわっては見たけど、 分かったことは、俺は何も知らなかったってことぐれえだな!"
+    }
+    [jp] Wait( 7 )
+    [jp] set VAR_GlobBool_158 = 1
+    [jp] if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    [jp] return
+
+
+#HW newentry 13
+#HW newfunction 0
+Function Region13_Init
+    SetRegion( ( -124, -3597 ), ( 984, -3546 ), ( 745, -2881 ), ( 633, -2741 ), ( -34, -2783 ) )
+    return
+
+
+#HW newfunction 2
+Function Region13_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 2454 ) // Alexandria/Steeple
+    set VAR_GlobInt16_21 = 2454
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+    }
+    set General_FieldEntrance = 212
+    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+        set Field_AmbientSoundState1 = 3
+    }
+    if ( Field_AmbientSoundState2 < 9 ) {
+        set Field_AmbientSoundState2 = 3
+    }
+    Field( 2454 ) // Alexandria/Steeple
+    return
+
+
+#HW newentry 14
+#HW newfunction 0
+Function Region14_Init
+    SetRegion( ( 150, 144 ), ( -150, 144 ), ( -150, -40 ), ( 150, -40 ) )
+    return
+
+
+#HW newfunction 2
+Function Region14_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    Bubble( 1 )
+    return
+
+
+#HW newfunction 3
+Function Region14_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    RunScriptSync( 2, 250, 17 ) // Player Character
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    return
+
+
+#HW newentry PC0
+#HW newfunction 0
+Function Zidane_Init
+    switchex 2 ( General_FieldEntrance ) {
+    case 10000:
+        set VAR_GlobInt16_0 = 257
+        set VAR_GlobInt16_4 = 63036
+        set VAR_GlobInt16_6 = 124
+        set VAR_GlobInt16_2 = 0
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        break
+    case 211:
+        set VAR_GlobInt16_0 = 257
+        set VAR_GlobInt16_4 = 63036
+        set VAR_GlobInt16_6 = 124
+        set VAR_GlobInt16_2 = 0
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        break
+    default:
+        set VAR_GlobInt16_0 = 257
+        set VAR_GlobInt16_4 = 63036
+        set VAR_GlobInt16_6 = 124
+        set VAR_GlobInt16_2 = 0
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        break
+    }
+    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetInactiveAnimation( 148 ) // Idle
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 912 ) // Add Sound
+    RunModelCode( 17, 571, 4, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 13, 912 ) // Add Sound
+    RunModelCode( 17, 571, 13, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 912 ) // Add Sound
+    RunModelCode( 17, 419, 0, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 8, 912 ) // Add Sound
+    RunModelCode( 17, 419, 8, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch
+    DefinePlayerCharacter(  )
+    while ( VARL_GlobBool_375 == 1 ) {
+        Wait( 1 )
+    }
+    if ( 1 ) {
+        set VARL_GlobBool_375 = 1
+        set VAR_GlobUInt8_38 = 1
+    } else {
+        set VAR_GlobUInt8_44 = 1
+    }
+    while ( VARL_GlobBool_375 == 1 ) {
+        Wait( 1 )
+    }
+    while ( VARL_GlobBool_375 == 1 ) {
+        Wait( 1 )
+    }
+    if ( 1 ) {
+        set VARL_GlobBool_375 = 1
+        set VAR_GlobUInt8_38 = 3
+    } else {
+        set VAR_GlobUInt8_44 = 3
+    }
+    while ( VARL_GlobBool_375 == 1 ) {
+        Wait( 1 )
+    }
+    return
+
+
+#HW newfunction 11
+Function Zidane_11
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 912 ) // Add Sound
+    RunModelCode( 17, 571, 4, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 13, 912 ) // Add Sound
+    RunModelCode( 17, 571, 13, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 912 ) // Add Sound
+    RunModelCode( 17, 419, 0, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 8, 912 ) // Add Sound
+    RunModelCode( 17, 419, 8, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch
+    return
+
+
+#HW newfunction 12
+Function Zidane_12
+    TurnTowardObject( 7, 16 ) // Moogle_Male
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 13
+Function Zidane_13
+    TurnTowardObject( 7, 16 ) // Moogle_Male
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 14
+Function Zidane_14
+    TurnTowardObject( 7, 16 ) // Moogle_Male
+    WaitTurn(  )
+    set VARL_GlobBool_370 = 0
+    return
+
+
+#HW newfunction 1
+Function Zidane_Loop
+    set VAR_GlobUInt8_24
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 15
+Function Zidane_15
+    EnableHeadFocus( 0 )
+    if ( General_ScenarioCounter >= 12000 ) { // O Fio da Nevoa: o proprio Vivi pula, esconde o jogador
+        SetObjectFlags( 14 )
+    }
+    CreateObject( 399, -1115 )
+    TurnInstant( 88 )
+    RunAnimation( 148 ) // Idle
+    SetStandAnimation( 7502 ) // Sit_Ground_1_2
+    return
+
+
+#HW newfunction 16
+Function Zidane_16
+    DefinePlayerCharacter(  )
+    if ( General_ScenarioCounter >= 12000 ) { // O Fio da Nevoa: volta a mostrar o jogador
+        SetObjectFlags( 7 )
+    }
+    EnableHeadFocus( 3 )
+    CreateObject( 125, -1207 )
+    TurnInstant( 116 )
+    ReleaseCamera( 1, 8 )
+    Wait( 1 )
+    set VAR_GlobUInt8_57 = 0
+    set VAR_GlobUInt8_58 = 0
+    set VAR_GlobInt24_59 = 0
+    set VAR_GlobUInt8_62 = 8
+    set VAR_GlobUInt8_63 = 10
+    set VAR_GlobUInt8_64 = 0
+    SetStandAnimation( 148 ) // Idle
+    Wait( 2 )
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 12, VAR_GlobUInt8_17, 0, 0, 0 )
+    Wait( 12 )
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 17
+Function Zidane_17
+    if ( GetEntryPosZ(255) > 64886 ) {
+        TimedTurn( 131, 32 )
+        WaitTurn(  )
+    } else {
+        TimedTurn( 131, 32 )
+        WaitTurn(  )
+    }
+    if ( GetEntryPosZ(255) > 64886 ) {
+        RunSoundCode3( 53248, 1991, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        SetJumpAnimation( 10281, 2, 6 ) // Ladder_1_1
+        RunJumpAnimation(  )
+        WaitAnimation(  )
+        AddCharacterAttribute( 4 )
+        SetupJump( 7, -101, 152, 4 )
+        Jump(  )
+        RunLandAnimation(  )
+        DisableShadow(  )
+        WaitAnimation(  )
+        TurnInstant( 129 )
+        DisableShadow(  )
+        SetPathing( 0 )
+        SetAnimationFlags( 1, 0 )
+        SetAnimationInOut( 0, 0 )
+    } else {
+        RunSoundCode3( 53248, 1991, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        SetJumpAnimation( 10437, 3, 9 ) // Ladder_2_1
+        RunJumpAnimation(  )
+        WaitAnimation(  )
+        AddCharacterAttribute( 4 )
+        SetupJump( 20, -1200, 106, 6 )
+        Jump(  )
+        RunLandAnimation(  )
+        DisableShadow(  )
+        WaitAnimation(  )
+        TurnInstant( 136 )
+        DisableShadow(  )
+        SetPathing( 0 )
+        SetAnimationFlags( 1, 0 )
+        SetAnimationInOut( 0, 0 )
+    }
+    while ( GetEntryPosZ(255) <= 65435 ) {
+        if ( IsButtonDown(16) && ( GetEntryPosZ(255) >= 64336 ) ) { // Up
+            SetAnimationInOut( ( GetEntryAnimFrame(255) + 1 ) % 12, ( GetEntryAnimFrame(255) + 1 ) % 12 )
+            set VAR_GlobInt16_2 = ( GetEntryPosZ(255) - 20 )
+            if ( ( ( GetEntryAnimFrame(255) == 3 ) || ( GetEntryAnimFrame(255) == 9 ) ) && ( VAR_GlobInt16_2 > 64336 ) ) {
+                RunSoundCode3( 53248, 1351, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+            }
+        } else {
+            if ( IsButtonDown(96) ) { // Right|Down
+                SetAnimationInOut( ( GetEntryAnimFrame(255) + 11 ) % 12, ( GetEntryAnimFrame(255) + 11 ) % 12 )
+                set VAR_GlobInt16_2 = ( GetEntryPosZ(255) + 20 )
+                if ( ( ( GetEntryAnimFrame(255) == 3 ) || ( GetEntryAnimFrame(255) == 9 ) ) && ( VAR_GlobInt16_2 < 65435 ) ) {
+                    RunSoundCode3( 53248, 1351, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                }
+            } else {
+                if ( IsButtonDown(128) && ( GetEntryPosZ(255) >= 64336 ) ) { // Left
+                    SetAnimationInOut( ( GetEntryAnimFrame(255) + 1 ) % 12, ( GetEntryAnimFrame(255) + 1 ) % 12 )
+                    set VAR_GlobInt16_2 = ( GetEntryPosZ(255) - 20 )
+                    if ( ( ( GetEntryAnimFrame(255) == 3 ) || ( GetEntryAnimFrame(255) == 9 ) ) && ( VAR_GlobInt16_2 > 64336 ) ) {
+                        RunSoundCode3( 53248, 1351, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                    }
+                } else {
+                    set VAR_GlobInt16_2 = GetEntryPosZ(255)
+                }
+            }
+        }
+        MoveInstantXZY( 7 + ( ( 13 * ( VAR_GlobInt16_2 - 65435 ) ) / 64437 ), VAR_GlobInt16_2, 152 + ( ( 65490 * ( VAR_GlobInt16_2 - 65435 ) ) / 64437 ) )
+        if ( ( GetEntryPosZ(255) <= 65435 ) && ( GetEntryPosZ(255) >= 64336 ) ) {
+            RunAnimation( 10277 ) // Ladder_1_2
+            WaitAnimation(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    if ( GetEntryPosZ(255) > 64251 ) {
+        RunSoundCode3( 53248, 1991, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        SetJumpAnimation( 10435, 2, 8 ) // Ladder_2_3
+        RunJumpAnimation(  )
+        WaitAnimation(  )
+        SetupJump( 15, 0, -335, 6 )
+        Jump(  )
+        RunLandAnimation(  )
+        WaitAnimation(  )
+        SetPathing( 1 )
+        RunSoundCode3( 53248, 2342, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        RemoveCharacterAttribute( 4 )
+        EnableShadow(  )
+        SetAnimationFlags( 0, 0 )
+        SetAnimationInOut( 0, 255 )
+    } else {
+        RunSoundCode3( 53248, 1991, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        SetJumpAnimation( 10279, 2, 10 ) // Ladder_1_3
+        RunJumpAnimation(  )
+        WaitAnimation(  )
+        SetupJump( -69, -2691, -1085, 8 )
+        Jump(  )
+        RunLandAnimation(  )
+        WaitAnimation(  )
+        SetPathing( 1 )
+        RunSoundCode3( 53248, 2342, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        RemoveCharacterAttribute( 4 )
+        EnableShadow(  )
+        SetAnimationFlags( 0, 0 )
+        SetAnimationInOut( 0, 255 )
+    }
+    return
+
+
+#HW newentry PC1
+#HW newfunction 0
+Function Vivi_Init
+    set VAR_GlobInt16_0 = 301
+    set VAR_GlobInt16_4 = 64381
+    set VAR_GlobInt16_6 = 102
+    set VAR_GlobInt16_2 = 0
+    SetModel( 8, 61 ) // Vivi
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetInactiveAnimation( 912 ) // Break1
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    SetObjectFlags( 14 )
+    EnableHeadFocus( 0 )
+    SetJumpAnimation( 11670, 6, 19 ) // Jump_1
+    return
+
+
+#HW newfunction 11
+Function Vivi_11
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 912 ) // Add Sound
+    RunModelCode( 17, 571, 4, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 14, 912 ) // Add Sound
+    RunModelCode( 17, 571, 14, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 14, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 912 ) // Add Sound
+    RunModelCode( 17, 419, 0, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 9, 912 ) // Add Sound
+    RunModelCode( 17, 419, 9, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 9, 1 ) // Sound Random Pitch
+    return
+
+
+#HW newfunction 12
+Function Vivi_12
+    TurnTowardObject( 7, 16 ) // Moogle_Male
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 13
+Function Vivi_13
+    TurnTowardObject( 7, 16 ) // Moogle_Male
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 14
+Function Vivi_14
+    TurnTowardObject( 7, 16 ) // Moogle_Male
+    WaitTurn(  )
+    set VARL_GlobBool_370 = 0
+    return
+
+
+#HW newfunction 1
+Function Vivi_Loop
+    set VAR_GlobUInt8_24
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 15
+Function Vivi_15
+    CreateObject( -169, -1005 )
+    TurnInstant( 130 )
+    DefinePlayerCharacter(  )
+    SetObjectFlags( 7 )
+    Wait( 2 )
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 12, VAR_GlobUInt8_17, 0, 0, 0 )
+    SetWalkSpeed( 15 )
+    TimedTurn( Angle(65516, 64836), 32 )
+    WaitTurn(  )
+    InitWalk(  )
+    Walk( -20, -700 )
+    CreateObject( -20, -700 )
+    TimedTurn( 0, 32 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_57 = 2
+    [us,uk] WindowAsync( 0, 0, 252 ) // "  0 times "
+    [jp,gr,fr,it,es] WindowAsync( 0, 0, 259 ) // " 0回 "
+    [us,uk,gr,fr,it,es] while ( !IsButton(655360L) ) // Confirm|Moogle
+    [jp] while ( !IsButton(589824L) ) { // Cancel|Moogle
+        Bubble( 1 )
+        Wait( 1 )
+    }
+    set VAR_GlobUInt8_57 = 3
+    set VAR_GlobUInt8_58 = 1
+    while ( !( ( VAR_GlobInt16_55 < 88 ) && ( VAR_GlobInt16_53 >= 88 ) ) ) {
+        Wait( 1 )
+    }
+    while ( VAR_GlobUInt8_58 == 1 ) {
+        set VAR_GlobUInt8_58 = 0
+        set VAR_GlobUInt8_57 = 4
+        set VAR_GlobInt24_59++
+        SetTextVariable( 2, VAR_GlobInt24_59 )
+        [us,uk] WindowAsync( 0, 0, 253 ) // "  0 times  "
+        [jp,gr,fr,it,es] WindowAsync( 0, 0, 260 ) // " 回 "
+        SetupJump( -20, 0, -700, VAR_GlobUInt8_63 )
+        Jump(  )
+        StopAnimation(  )
+        RunSoundCode3( 53248, 912, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        while ( !( ( VAR_GlobInt16_55 < 88 ) && ( VAR_GlobInt16_53 >= 88 ) ) ) {
+            Wait( 1 )
+        }
+    }
+    set VAR_GlobUInt8_57 = 5
+    RunAnimation( 7098 ) // Koke_2_1
+    WaitAnimation(  )
+    SetStandAnimation( 7102 ) // Koke_2_2
+    Wait( 5 )
+    RunAnimation( 7106 ) // Koke_2_3
+    WaitAnimation(  )
+    SetStandAnimation( 148 ) // Idle
+    CloseWindow( 4 )
+    if ( ( VAR_GlobInt24_59 >= 100 ) && ( VAR_GlobInt24_59 < 200 ) ) {
+        RunAnimation( 3067 ) // Gakkari_2_1
+        WaitAnimation(  )
+        RunAnimation( 3079 ) // Gakkari_2_4
+        WaitAnimation(  )
+        RunAnimation( 3075 ) // Gakkari_2_3
+        WaitAnimation(  )
+    }
+    if ( ( VAR_GlobInt24_59 >= 200 ) && ( VAR_GlobInt24_59 < 300 ) ) {
+        RunAnimation( 908 ) // Angry
+        WaitAnimation(  )
+    }
+    if ( VAR_GlobInt24_59 >= 300 ) {
+        RunAnimation( 911 ) // Glad
+        WaitAnimation(  )
+        RunAnimation( 911 ) // Glad
+        WaitAnimation(  )
+        RunAnimation( 911 ) // Glad
+        WaitAnimation(  )
+    }
+    InitWalk(  )
+    Walk( -163, -1092 )
+    set VAR_GlobUInt8_57 = 6
+    TimedTurn( Angle(65516, 64836), 16 )
+    return
+
+
+#HW newfunction 18
+Function Vivi_18
+    if ( VAR_GlobInt24_59 > Minigame_RopeBestScore ) {
+        set Minigame_RopeThirdScore = Minigame_RopeSecondScore
+        set Minigame_RopeSecondScore = Minigame_RopeBestScore
+        set Minigame_RopeBestScore = VAR_GlobInt24_59
+    } else {
+        if ( VAR_GlobInt24_59 > Minigame_RopeSecondScore ) {
+            set Minigame_RopeThirdScore = Minigame_RopeSecondScore
+            set Minigame_RopeSecondScore = VAR_GlobInt24_59
+        } else {
+            if ( VAR_GlobInt24_59 > Minigame_RopeThirdScore ) {
+                set Minigame_RopeThirdScore = VAR_GlobInt24_59
+            }
+        }
+    }
+    WaitTurn(  )
+    EnablePathTriangle( 0, 0 )
+    EnablePathTriangle( 7, 0 )
+    EnablePathTriangle( 9, 0 )
+    EnablePathTriangle( 16, 0 )
+    EnablePathTriangle( 49, 0 )
+    EnablePathTriangle( 54, 0 )
+    EnablePathTriangle( 55, 0 )
+    EnablePathTriangle( 56, 0 )
+    EnablePathTriangle( 59, 0 )
+    EnablePathTriangle( 60, 0 )
+    SetPathing( 1 )
+    return
+
+
+#HW newfunction 16
+Function Vivi_16
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newentry PC6
+#HW newfunction 0
+Function Eiko_Init
+    set VAR_GlobInt16_0 = 301
+    set VAR_GlobInt16_4 = 64381
+    set VAR_GlobInt16_6 = 102
+    set VAR_GlobInt16_2 = 0
+    SetModel( 443, 63 ) // Eiko
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 7503 ) // Idle
+    SetWalkAnimation( 7518 ) // Walk
+    SetRunAnimation( 7506 ) // Run
+    SetLeftAnimation( 7516 ) // Turn_L
+    SetRightAnimation( 7514 ) // Turn_R
+    SetObjectLogicalSize( 20, 24, 38 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 5 )
+    SetWalkAnimation( 7518 ) // Walk
+    SetRunAnimation( 7506 ) // Run
+    SetObjectFlags( 14 )
+    EnableHeadFocus( 0 )
+    SetJumpAnimation( 3061, 5, 18 ) // Jump_3
+    return
+
+
+#HW newfunction 11
+Function Eiko_11
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 7518, 1, 912 ) // Add Sound
+    RunModelCode( 17, 7518, 1, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 7518, 1, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 7518, 13, 912 ) // Add Sound
+    RunModelCode( 17, 7518, 13, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 7518, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 7506, 0, 912 ) // Add Sound
+    RunModelCode( 17, 7506, 0, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 7506, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 912 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 7506, 9, 912 ) // Add Sound
+    RunModelCode( 17, 7506, 9, 912 ) // Add Secondary Sound
+    RunModelCode( 18, 7506, 9, 1 ) // Sound Random Pitch
+    return
+
+
+#HW newfunction 12
+Function Eiko_12
+    TurnTowardObject( 7, 16 ) // Moogle_Male
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 13
+Function Eiko_13
+    TurnTowardObject( 7, 16 ) // Moogle_Male
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 14
+Function Eiko_14
+    TurnTowardObject( 7, 16 ) // Moogle_Male
+    WaitTurn(  )
+    set VARL_GlobBool_370 = 0
+    return
+
+
+#HW newfunction 1
+Function Eiko_Loop
+    set VAR_GlobUInt8_24
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 15
+Function Eiko_15
+    CreateObject( -169, -1005 )
+    TurnInstant( 130 )
+    DefinePlayerCharacter(  )
+    SetObjectFlags( 7 )
+    Wait( 2 )
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 12, VAR_GlobUInt8_17, 0, 0, 0 )
+    SetWalkSpeed( 15 )
+    TimedTurn( Angle(65516, 64836), 32 )
+    WaitTurn(  )
+    InitWalk(  )
+    Walk( -20, -700 )
+    CreateObject( -20, -700 )
+    TimedTurn( 0, 32 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_57 = 2
+    [us,uk] WindowAsync( 0, 0, 252 ) // "  0 times "
+    [jp,gr,fr,it,es] WindowAsync( 0, 0, 259 ) // " 0回 "
+    [us,uk,gr,fr,it,es] while ( !IsButton(655360L) ) // Confirm|Moogle
+    [jp] while ( !IsButton(589824L) ) { // Cancel|Moogle
+        Bubble( 1 )
+        Wait( 1 )
+    }
+    set VAR_GlobUInt8_57 = 3
+    set VAR_GlobUInt8_58 = 1
+    while ( !( ( VAR_GlobInt16_55 < 88 ) && ( VAR_GlobInt16_53 >= 88 ) ) ) {
+        Wait( 1 )
+    }
+    while ( VAR_GlobUInt8_58 == 1 ) {
+        set VAR_GlobUInt8_58 = 0
+        set VAR_GlobUInt8_57 = 4
+        set VAR_GlobInt24_59++
+        SetTextVariable( 2, VAR_GlobInt24_59 )
+        [us,uk] WindowAsync( 0, 0, 253 ) // "  0 times  "
+        [jp,gr,fr,it,es] WindowAsync( 0, 0, 260 ) // " 回 "
+        SetupJump( -20, 0, -700, VAR_GlobUInt8_63 )
+        Jump(  )
+        StopAnimation(  )
+        RunSoundCode3( 53248, 912, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        while ( !( ( VAR_GlobInt16_55 < 88 ) && ( VAR_GlobInt16_53 >= 88 ) ) ) {
+            Wait( 1 )
+        }
+    }
+    set VAR_GlobUInt8_57 = 5
+    RunAnimation( 7606 ) // Collision_1
+    WaitAnimation(  )
+    SetStandAnimation( 7610 ) // Collision_2
+    Wait( 5 )
+    RunAnimation( 7614 ) // Collision_3
+    WaitAnimation(  )
+    SetStandAnimation( 7503 ) // Idle
+    CloseWindow( 4 )
+    if ( ( VAR_GlobInt24_59 >= 100 ) && ( VAR_GlobInt24_59 < 200 ) ) {
+        RunAnimation( 3792 ) // Look_Up_1
+        WaitAnimation(  )
+        RunAnimation( 3802 ) // Look_Up_2
+        WaitAnimation(  )
+        RunAnimation( 3805 ) // Look_Up_3
+        WaitAnimation(  )
+    }
+    if ( ( VAR_GlobInt24_59 >= 200 ) && ( VAR_GlobInt24_59 < 300 ) ) {
+        RunAnimation( 14507 ) // Talk_2_1
+        WaitAnimation(  )
+        RunAnimation( 14495 ) // Talk_2_2
+        WaitAnimation(  )
+        RunAnimation( 14501 ) // Talk_2_3
+        WaitAnimation(  )
+    }
+    if ( VAR_GlobInt24_59 >= 300 ) {
+        RunAnimation( 7574 ) // Guts
+        WaitAnimation(  )
+        RunAnimation( 7574 ) // Guts
+        WaitAnimation(  )
+        RunAnimation( 7574 ) // Guts
+        WaitAnimation(  )
+    }
+    InitWalk(  )
+    Walk( -163, -1092 )
+    set VAR_GlobUInt8_57 = 6
+    TimedTurn( Angle(65516, 64836), 16 )
+    return
+
+
+#HW newfunction 18
+Function Eiko_18
+    if ( VAR_GlobInt24_59 > Minigame_RopeBestScore ) {
+        set Minigame_RopeThirdScore = Minigame_RopeSecondScore
+        set Minigame_RopeSecondScore = Minigame_RopeBestScore
+        set Minigame_RopeBestScore = VAR_GlobInt24_59
+    } else {
+        if ( VAR_GlobInt24_59 > Minigame_RopeSecondScore ) {
+            set Minigame_RopeThirdScore = Minigame_RopeSecondScore
+            set Minigame_RopeSecondScore = VAR_GlobInt24_59
+        } else {
+            if ( VAR_GlobInt24_59 > Minigame_RopeThirdScore ) {
+                set Minigame_RopeThirdScore = VAR_GlobInt24_59
+            }
+        }
+    }
+    WaitTurn(  )
+    EnablePathTriangle( 0, 0 )
+    EnablePathTriangle( 7, 0 )
+    EnablePathTriangle( 9, 0 )
+    EnablePathTriangle( 16, 0 )
+    EnablePathTriangle( 49, 0 )
+    EnablePathTriangle( 54, 0 )
+    EnablePathTriangle( 55, 0 )
+    EnablePathTriangle( 56, 0 )
+    EnablePathTriangle( 59, 0 )
+    EnablePathTriangle( 60, 0 )
+    SetPathing( 1 )
+    return
+
+
+#HW newfunction 16
+Function Eiko_16
+    SetObjectFlags( 14 )
+    return

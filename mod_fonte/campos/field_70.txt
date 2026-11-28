@@ -1,0 +1,210 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 70 // Opening-For FMV
+#HW newentry 0
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 643
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 65535
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    SetControlDirection( 0, 0 )
+    InitObject( 2, 0 ) // Zidane
+    RunSoundCode( 0, 136 ) // Play Music ; [Unknown Audio]
+    while ( SyncSounds != 0 ) {
+        Wait( 1 )
+    }
+    set Field_MusicVolume = 125
+    RunSoundCode1( 16897, 136, Field_MusicVolume ) // Music Volume ; [Unknown Audio]
+    set VAR_GlobBool_167 = 0
+    switch 2 ( General_FieldEntrance ) from 0 {
+    case +0:
+        // O FIO DA NEVOA: pula a abertura original e leva o Vivi sozinho para a vila
+        set Setting_PartyReserve = 2
+        SetPartyReserve( Setting_PartyReserve )
+        RemoveParty( 0 )
+        RemoveParty( 2 )
+        RemoveParty( 3 )
+        RemoveParty( 4 )
+        RemoveParty( 5 )
+        RemoveParty( 6 )
+        RemoveParty( 7 )
+        RemoveParty( 8 )
+        RemoveParty( 9 )
+        RemoveParty( 10 )
+        RemoveParty( 11 )
+        if ( IsInParty(1) == 0 ) {
+            set VAR_GlobBool_147 = AddParty(1)
+        }
+        set General_ScenarioCounter = 12000 // historia depois do fim do jogo
+        // Vivi pos-jogo: nivel, equipamento, magias e itens
+        SetCharacterLevel( 1, 12 )
+        AddItem( 71, 1 ) // Flame Staff
+        AddItem( 117, 1 ) // Magus Hat
+        AddItem( 149, 1 ) // Leather Shirt
+        SetCharacterEquipment( 1, 0, 71 )
+        SetCharacterEquipment( 1, 1, 117 )
+        SetCharacterEquipment( 1, 3, 149 )
+        LearnAbility( 1, 25 ) // Fire
+        LearnAbility( 1, 29 ) // Blizzard
+        LearnAbility( 1, 33 ) // Thunder
+        LearnAbility( 1, 28 ) // Sleep
+        AddItem( 236, 8 ) // Potion
+        AddItem( 238, 2 ) // Ether
+        AddItem( 240, 2 ) // Phoenix Down
+        set VAR_GlobBool_162 = 1
+        set VAR_GlobBool_163 = 1
+        DisableMove(  )
+        DisableMenu(  )
+        Wait( 2 )
+        set General_FieldEntrance = 0
+        if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+            set Field_AmbientSoundState1 = 3
+        }
+        if ( Field_AmbientSoundState2 < 9 ) {
+            set Field_AmbientSoundState2 = 3
+        }
+        Field( 1462 ) // Mage Village/Event
+        break
+    case +1:
+        set VAR_GlobBool_146 = 0
+        if ( ( SyncCinematic & 128 ) == 0 ) {
+            RunSoundCode1( 25098, 65535, 127 ) // Stream FMV Volume ; [Unknown Audio]
+            Cinematic( 0, 28, 1, 1 )
+            if ( ( SyncCinematic & 127 ) != 17 ) {
+                while ( SyncCinematic ) {
+                    Wait( 1 )
+                }
+                set VAR_GlobBool_146 = 1
+            }
+        }
+        Wait( 2 )
+        if ( ( ( ( SyncCinematic & 127 ) != 17 ) && ( ( SyncCinematic & 128 ) == 0 ) ) && ( VAR_GlobBool_146 == 1 ) ) {
+            Cinematic( 2, 0, 0, 0 )
+        }
+        if ( ( ( ( SyncCinematic & 127 ) != 17 ) && ( ( SyncCinematic & 128 ) == 0 ) ) && ( VAR_GlobBool_146 == 1 ) ) {
+            while ( ( SyncCinematic & 127 ) != 1 ) {
+                Wait( 1 )
+            }
+            Wait( 1 )
+        }
+        Wait( 2 )
+        if ( Field_AmbientSoundState1 < 9 ) {
+            set Field_AmbientSoundState1 = 2
+        }
+        RunSoundCode3( 53376, 643, 0, -128, 0 ) // Play Sound Res ; [Unknown Audio]
+        RunSoundCode3( 54145, 643, 0, -128, 0 ) // Sound Res Volume Intpl ; [Unknown Audio]
+        Wait( 2 )
+        if ( VAR_GlobBool_167 == 1 ) {
+            RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+            set VAR_GlobBool_167 = 0
+        }
+        if ( VAR_GlobBool_162 == 0 ) {
+            if ( Field_AmbientSoundState1 < 9 ) {
+                set Field_AmbientSoundState1 = 3
+            }
+            RunSoundCode1( 20864, 643, 0 ) // Stop Sound Res ; [Unknown Audio]
+        }
+        if ( VAR_GlobBool_163 == 0 ) {
+        }
+        set General_FieldEntrance = 0
+        ChangeDisc( 17184 )
+        break
+    }
+    return
+
+
+#HW newentry 1
+#HW newfunction 0
+Function Entry1_Init
+    return
+
+
+#HW newfunction 1
+Function Entry1_Loop
+    TerminateEntry( 255 ) // This
+    Wait( 1 )
+    loop
+
+
+#HW newentry PC0
+#HW newfunction 0
+Function Zidane_Init
+    set VAR_GlobInt16_0 = 0
+    set VAR_GlobInt16_4 = 0
+    set VAR_GlobInt16_6 = 0
+    set VAR_GlobInt16_2 = 0
+    SetModel( 98, 93 ) // Zidane
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 200 ) // Idle
+    SetWalkAnimation( 25 ) // Walk
+    SetRunAnimation( 38 ) // Run
+    SetLeftAnimation( 40 ) // Turn_L
+    SetRightAnimation( 41 ) // Turn_R
+    SetInactiveAnimation( 54 ) // Break1_Strch
+    SetObjectLogicalSize( 20, 24, 40 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 97, 61 )
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 25, 4, 925 ) // Add Sound
+    RunModelCode( 17, 25, 4, 925 ) // Add Secondary Sound
+    RunModelCode( 18, 25, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 25, 13, 925 ) // Add Sound
+    RunModelCode( 17, 25, 13, 925 ) // Add Secondary Sound
+    RunModelCode( 18, 25, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 38, 0, 925 ) // Add Sound
+    RunModelCode( 17, 38, 0, 925 ) // Add Secondary Sound
+    RunModelCode( 18, 38, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 38, 8, 925 ) // Add Sound
+    RunModelCode( 17, 38, 8, 925 ) // Add Secondary Sound
+    RunModelCode( 18, 38, 8, 1 ) // Sound Random Pitch
+    EnableHeadFocus( 0 )
+    SetObjectFlags( 14 )
+    DisableShadow(  )
+    MoveInstantXZY( VAR_GlobInt16_0, VAR_GlobInt16_2, VAR_GlobInt16_4 )
+    DefinePlayerCharacter(  )
+    return
+
+
+#HW newfunction 1
+Function Zidane_Loop
+    TerminateEntry( 255 ) // This
+    Wait( 1 )
+    loop

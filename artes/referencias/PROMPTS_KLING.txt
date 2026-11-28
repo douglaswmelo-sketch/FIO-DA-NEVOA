@@ -1,0 +1,63 @@
+INTRO "O FIO DA NEVOA" NO KLING AI
+==================================
+
+CONFIGURACAO (na barra de baixo do Kling)
+- Video Generation  |  Kling 4.0  |  Omni reference
+- 720p  |  5s  |  16:9  |  1 video
+- Comece pela CENA 2 como teste (e a mais importante). Se ficar bom, siga as outras.
+- Se aceitar, gere 2 versoes da cena e escolha a melhor.
+
+COMO ANEXAR A REFERENCIA
+- Clique no "+" e suba a imagem indicada em cada cena (ref_vivi.png ou ref_glin.png).
+- No texto, onde estiver @ref, digite @ e escolha a imagem que subiu.
+- Cenas sem personagem principal nao precisam de imagem.
+
+ESTILO (ja esta incluido no fim de cada prompt, nao precisa colar separado)
+
+----------------------------------------------------------------
+CENA 1  (0 a 5s)  sem imagem
+Frase depois na montagem: "A Nevoa se foi. O mundo seguiu em frente."
+
+Dawn over a vast medieval fantasy world. A thick glowing magical mist slowly dissolves and drifts away, revealing green forests, winding rivers, small stone villages and, far on the horizon, a colossal withered grey tree. Slow aerial push-in through the last layers of mist, warm golden sunlight breaking through. Pre-rendered CGI, late 1990s fantasy cinematic style, painterly warm lighting, soft film grain, no text on screen.
+
+----------------------------------------------------------------
+CENA 2  (5 a 10s)  imagem: ref_vivi.png
+Frase: "Mas para os magos negros, o tempo ainda corre."
+
+The small mage from @ref, same outfit and colors exactly (blue coat with tall collar and red laces, big white cuffs, red gloves, green and cream striped pants, red shoes, tall straw-colored pointed hat with red band, pure black shadow face with two glowing yellow eyes), sits alone on a grassy hill at night beside a quiet village of round wooden huts in a forest. He hugs his knees and looks up at a sky full of stars. Fireflies float around, gentle wind moves the grass and the tip of his hat. Slow cinematic orbit around him. Pre-rendered CGI, late 1990s fantasy cinematic style, painterly warm lighting, soft film grain, no text on screen.
+
+----------------------------------------------------------------
+CENA 3  (10 a 14s)  imagem: ref_vivi.png
+(sem frase)
+
+Close-up of the small mage from @ref, same design exactly. He raises his red-gloved hand and it starts trembling; white frost crystals slowly spread across the glove. Camera moves up to his black shadow face under the straw pointed hat: his two glowing yellow eyes flicker, go dark for a moment, then light up again. Cold blue night light, tense quiet mood. Pre-rendered CGI, late 1990s fantasy cinematic style, soft film grain, no text on screen.
+
+----------------------------------------------------------------
+CENA 4  (14 a 18s)  sem imagem
+Frase: "Fragmentos de uma esperanca esquecida..."
+
+A pale young woman with long light-blond hair and a thin tail, wearing a simple dark outfit, holds a glowing blue crystal in both hands inside a dim ancient laboratory. Thin threads of blue light fly out of the crystal and travel across an old parchment map of continents spread on a stone table, lighting up points on the map. Slow push-in. Pre-rendered CGI, late 1990s fantasy cinematic style, painterly lighting, soft film grain, no text on screen.
+
+----------------------------------------------------------------
+CENA 5  (18 a 22s)  sem imagem
+Frase: "...e alguem ja esta atras deles."
+
+A middle-aged nobleman with a grey beard, in ceremonial red and gold armor and a long crimson cape, stands with his back to the camera in a grand stone throne room lit by tall windows. Behind him, emerging from the shadows, a tall knight in dark featureless armor with no visible face, small glowing blue crystals embedded in its shoulders. The nobleman slowly turns his head. Ominous slow dolly forward. Pre-rendered CGI, late 1990s fantasy cinematic style, dramatic lighting, soft film grain, no text on screen.
+
+----------------------------------------------------------------
+CENA 6  (22 a 27s)  imagem: ref_glin.png
+(sem frase)
+
+Inside a deep blue ice cavern, the small white mage from @ref, same design exactly (cream robe with red zigzag triangle trim, cream pointed hat with red band and a small white flower, brown gloves, brown boots, wooden spiral staff, black shadow face), is frozen inside a large clear block of ice. Cracks slowly run through the ice with small falling ice shards, and his two yellow eyes slowly light up inside the shadow of his hat. Slow push-in, cold blue light with a soft warm glow from the eyes. Pre-rendered CGI, late 1990s fantasy cinematic style, soft film grain, no text on screen.
+
+----------------------------------------------------------------
+CENA 7  (27 a 32s)  imagem: ref_vivi.png  (opcional: ref_glin.png tambem, como segunda referencia)
+Frase: "Desta vez, ele nao vai esperar ninguem."
+
+Sunset at a large wooden airship dock in a stone city. Seen from behind, small figures walk away from the camera toward the edge of the dock: the little mage from @ref in the blue coat and straw pointed hat, next to a little white mage in a cream robe and cream pointed hat, a small girl with a short horn on her forehead, and a large round creature with a long tongue. A wooden airship with big propellers lifts off in the background against an orange sky. Wind, warm light, hopeful mood. Slow crane up. Pre-rendered CGI, late 1990s fantasy cinematic style, soft film grain, no text on screen.
+
+----------------------------------------------------------------
+DICAS
+- Nao escreva nomes (Vivi, Final Fantasy etc.). A imagem ja faz o trabalho.
+- Se o Kling deformar o personagem, troque "Omni reference" por image-to-video com a imagem como primeiro quadro (start frame).
+- Salve os videos como cena1.mp4 ... cena7.mp4 na pasta intro e me avise. Eu monto o video final com as frases em portugues e ingles, musica e titulo.

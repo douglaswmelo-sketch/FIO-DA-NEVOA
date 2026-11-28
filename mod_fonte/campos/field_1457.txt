@@ -1,0 +1,456 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 1457 // Mage Village/Rooftop
+#HW newentry 0
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 65535
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 65535
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    SetControlDirection( 32, 38 )
+    InitObject( 4, 0 ) // Zidane
+    InitObject( 3, 0 ) // ChestA
+    InitRegion( 1, 0 ) // Region1
+    if ( ( ( General_ScenarioCounter < 9400 ) && ( General_ScenarioCounter >= 6212 ) ) && ( !VARL_GenBool_2818 ) ) {
+        InitRegion( 2, 0 ) // Region2
+    }
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    RunTileAnimation( 0, 0 )
+    SetTileAnimationFlags( 0, 16 )
+    SetTileAnimationSpeed( 0, 48 )
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    RunSoundCode3( 53248, 1343, 0, -128, 75 ) // Play Sound ; [Unknown Audio]
+    return
+
+
+#HW newfunction 11
+Function Main_11
+    set VAR_GlobUInt8_16 = 64
+    RunScript( 2, 4, 12 ) // Zidane
+    Wait( 5 )
+    WindowSyncEx( 4, 0, 128, 199 ) // Zidane ; "Zidane “Huh?  I hear someone talking...”"
+    Wait( 3 )
+    while ( GetEntryScriptLevel(4) <= 2 ) {
+        Wait( 1 )
+    }
+    if ( !VARL_GenBool_2821 ) {
+        WindowSyncEx( 4, 0, 128, 200 ) // Zidane ; "I heard Mr. 163 ask for ‘the usual’ the other day..."
+        Wait( 3 )
+        WindowSyncEx( 4, 0, 128, 201 ) // Zidane ; "What did he mean? What is ‘the usual’?"
+        Wait( 3 )
+        WindowSyncEx( 4, 0, 128, 202 ) // Zidane ; "I don’t know. It must be something very special."
+        Wait( 3 )
+        WindowSyncEx( 4, 0, 128, 203 ) // Zidane ; "I see... Running a shop is a tough job, isn’t it?"
+        set VARL_GenBool_2821 = 1
+    } else {
+        WindowSyncEx( 4, 0, 128, 204 ) // Zidane ; "Why does Mr. 192 call his synthesis shop ‘Black Cat’?  His cat isn’t black."
+        Wait( 3 )
+        WindowSyncEx( 4, 0, 128, 205 ) // Zidane ; "Mr. 32 wanted to call it the ‘Black Mage and Cat’s Synthesis Shop,’ but Mr. 192 thought the name was too long."
+        Wait( 3 )
+        WindowSyncEx( 4, 0, 128, 206 ) // Zidane ; "Oh, I get it now! ‘Black Cat Synthesis Shop’ is much easier to say and remember! Wow, Mr. 192 is really smart!"
+        Wait( 3 )
+        WindowSyncEx( 4, 0, 128, 245 ) // Zidane ; "......"
+        set VARL_GenBool_2818 = 1
+    }
+    RunScriptSync( 2, 4, 13 ) // Zidane
+    return
+
+
+#HW newentry 1
+#HW newfunction 0
+Function Region1_Init
+    SetRegion( ( -528, 855 ), ( -735, 802 ), ( -664, 287 ), ( -363, 348 ) )
+    return
+
+
+#HW newfunction 2
+Function Region1_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 1455 ) // Mage Village/Synthesis
+    set VAR_GlobInt16_21 = 1455
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+    }
+    set General_FieldEntrance = 13
+    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+        set Field_AmbientSoundState1 = 3
+    }
+    if ( Field_AmbientSoundState2 < 9 ) {
+        set Field_AmbientSoundState2 = 3
+    }
+    Field( 1455 ) // Mage Village/Synthesis
+    return
+
+
+#HW newentry 2
+#HW newfunction 0
+Function Region2_Init
+    SetRegion( ( -928, -889 ), ( -921, -692 ), ( -701, -677 ), ( -746, -961 ) )
+    return
+
+
+#HW newfunction 2
+Function Region2_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    Bubble( 1 )
+    return
+
+
+#HW newfunction 3
+Function Region2_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    RunScriptSync( 2, 0, 11 ) // Main
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TerminateEntry( 255 ) // This
+    return
+
+
+#HW newentry 3
+#HW locals
+allocate 1
+#HW endlocals
+
+#HW newfunction 0
+Function ChestA_Init
+    SetModel( 75, 0 ) // ChestA
+    CreateObject( 1522, 693 )
+    TurnInstant( 106 )
+    SetObjectLogicalSize( 1, 40, 45 )
+    SetStandAnimation( 7340 ) // Dummy Close
+    SetWalkAnimation( 7340 ) // Dummy Close
+    SetRunAnimation( 7340 ) // Dummy Close
+    SetObjectFlags( 5 )
+    SetHeadFocusMask( 2, 0 )
+    if ( VARL_GenBool_7415 ) {
+        SetStandAnimation( 7338 ) // Dummy Open
+    } else {
+        SetStandAnimation( 7339 ) // Dummy Close
+    }
+    if ( General_ScenarioCounter >= 12000 ) { // O Fio da Nevoa: bau do Ato 1 usa bit proprio
+        if ( VARL_GenBool_12849 ) {
+            SetStandAnimation( 7338 ) // Dummy Open
+        } else {
+            SetStandAnimation( 7339 ) // Dummy Close
+        }
+    }
+    SetObjectFlags( 49 )
+    EnableHeadFocus( 0 )
+    set VAR_LocUInt8_0 = 1
+    return
+
+
+#HW newfunction 2
+Function ChestA_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    if ( ( ( ( General_ScenarioCounter < 12000 ) && ( !VARL_GenBool_7415 ) ) || ( ( General_ScenarioCounter >= 12000 ) && ( !VARL_GenBool_12849 ) ) ) && VAR_LocUInt8_0 ) { // O Fio da Nevoa
+        Bubble( 1 )
+        [us,uk,gr,fr,it,es] if ( IsButton(655360L) ) // Confirm|Moogle
+        [jp] if ( IsButton(589824L) ) { // Cancel|Moogle
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            set VAR_GlobUInt8_16 = ( AngleWithEntry(ObjectUID_250) - 128 )
+            RunScriptSync( 2, 250, 12 ) // Player Character
+            SetAnimationFlags( 1, 0 )
+            RunSoundCode3( 53248, 637, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+            RunSoundCode3( 53248, 638, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+            RunAnimation( 7336 ) // To_Open
+            WaitAnimation(  )
+            if ( General_ScenarioCounter >= 12000 ) { // O Fio da Nevoa: conteudo do Ato 1
+                Wait( 2 )
+                RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound
+                WindowSync( 0, 16, 485 ) // Pao de Raiz
+                LearnAbility( 5, 95 ) // Quina aprende White Wind
+                WindowSync( 0, 16, 486 ) // Quina comeu e aprendeu White Wind
+                set VARL_GenBool_12849 = 1 // prato 2 da Quina
+            } else {
+            if ( 1 ) {
+                Wait( 2 )
+                RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                set Treasure_Gil = 843
+                if ( ( Treasure_Gil + GetGil ) > 9999999L ) {
+                    set Treasure_Gil = ( 9999999L - GetGil )
+                }
+                AddGil( Treasure_Gil )
+                SetTextVariable( 0, Treasure_Gil )
+                WindowSync( 7, 0, 58 ) // "  Received 0 Gil!  "
+                set VARL_GenBool_7415 = 1
+            } else {
+                if ( ( ( ( GetItemCount(843) + 1000 ) < 99 ) && 0 ) || ( 1 && ( GetCardAmount < 100 ) ) ) {
+                    Wait( 2 )
+                    if ( VARL_GenBool_7415 == 0 ) {
+                        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                        set VARL_GenBool_7415 = 1
+                        SetTextVariable( 0, 1843 )
+                        if ( 0 ) {
+                            AddItem( 1843, 1 )
+                            WindowSync( 7, 0, 56 ) // "  Received Item!  "
+                        } else {
+                            if ( 0 ) {
+                                AddItem( 1843, 1 )
+                                WindowSync( 7, 0, 57 ) // "  Received Item Card!  "
+                            } else {
+                                AddGil( 843 )
+                                set Treasure_Item = 843
+                                SetTextVariable( 0, Treasure_Item )
+                                WindowSync( 7, 0, 58 ) // "  Received 0 Gil!  "
+                            }
+                        }
+                    }
+                } else {
+                    SetTextVariable( 0, 1843 )
+                    if ( 0 ) {
+                        WindowSync( 7, 0, 60 ) // "  Cannot carry another Item.  "
+                    } else {
+                        WindowSync( 7, 0, 61 ) // "  Cannot hold more Cards.  "
+                    }
+                    SetAnimationInOut( GetAnimDuration(7336) - 1, 0 ) // To_Open
+                    SetAnimationFlags( 0, 0 )
+                    RunAnimation( 7336 ) // To_Open
+                    WaitAnimation(  )
+                    SetAnimationInOut( 0, 255 )
+                }
+            }
+            }
+            RunScriptSync( 2, 250, 13 ) // Player Character
+            set VAR_GlobBool_158 = 1
+            if ( VAR_GlobBool_159 == 1 ) {
+                if ( VAR_GlobBool_156 == 0 ) {
+                    EnableMove(  )
+                    SetTriangleFlagMask( 255 )
+                    if ( VAR_GlobBool_144 == 0 ) {
+                        EnableMenu(  )
+                    }
+                }
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 14
+Function ChestA_14
+    SetObjectFlags( 57 )
+    set VAR_LocUInt8_0 = 0
+    return
+
+
+#HW newfunction 15
+Function ChestA_15
+    SetObjectFlags( 14 )
+    set VAR_LocUInt8_0 = 0
+    return
+
+
+#HW newfunction 16
+Function ChestA_16
+    SetObjectFlags( 49 )
+    set VAR_LocUInt8_0 = 1
+    return
+
+
+#HW newfunction 17
+Function ChestA_17
+    return
+
+
+#HW newentry PC0
+#HW newfunction 0
+Function Zidane_Init
+    set VAR_GlobInt16_0 = 65077
+    set VAR_GlobInt16_4 = 118
+    set VAR_GlobInt16_6 = 246
+    set VAR_GlobInt16_2 = 64131
+    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetInactiveAnimation( 912 ) // Break1
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    RunSoundCode( 4616, 915 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 915 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 915 ) // Add Sound
+    RunModelCode( 17, 571, 4, 915 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 915 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 915 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 13, 915 ) // Add Sound
+    RunModelCode( 17, 571, 13, 915 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 915 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 915 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 915 ) // Add Sound
+    RunModelCode( 17, 419, 0, 915 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 915 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 915 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 8, 915 ) // Add Sound
+    RunModelCode( 17, 419, 8, 915 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch
+    MoveInstantXZY( GetEntryPosX(255), VAR_GlobInt16_2, GetEntryPosY(255) )
+    SetPathing( 1 )
+    DefinePlayerCharacter(  )
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 12
+Function Zidane_12
+    if ( 1 ) {
+        TimedTurn( VAR_GlobUInt8_16, 32 )
+        WaitTurn(  )
+        SetStandAnimation( 7024 ) // Hiza_2
+        RunAnimation( 7020 ) // Hiza_1
+        WaitAnimation(  )
+    }
+    return
+
+
+#HW newfunction 13
+Function Zidane_13
+    if ( 1 ) {
+        SetStandAnimation( 148 ) // Idle
+        RunAnimation( 7022 ) // Hiza_3
+        WaitAnimation(  )
+    }
+    return

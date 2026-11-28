@@ -1,0 +1,2976 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 1459 // Mage Village/Water Mil
+#HW newentry 0
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 1346
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 65535
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    SetControlDirection( 0, 0 )
+    InitCode( 1, 0 ) // Code1
+    if ( General_FieldEntrance != 1 ) {
+        InitObject( 9, 0 ) // Zidane
+        InitRegion( 5, 0 ) // Region5
+    }
+    if ( General_ScenarioCounter < 6210 ) {
+        InitObject( 14, 0 ) // Quina
+    }
+    InitObject( 3, 0 ) // Black_MageD
+    InitObject( 4, 0 ) // Black_MageA
+    if ( General_ScenarioCounter < 9430 ) {
+        InitObject( 6, 0 ) // Chocobo_Egg
+    } else {
+        InitObject( 7, 0 ) // Boco
+    }
+    if ( General_FieldEntrance == 65535 ) {
+        InitObject( 10, 0 ) // Vivi
+        MoveCamera( 160, 112, 1, 8 )
+    }
+    InitRegion( 8, 0 ) // Region8
+    set VAR_GenUInt16_236 &= 65503
+    if ( VAR_GenUInt16_236 ) {
+        if ( General_FieldEntrance == 1 ) {
+            ATE( 0 )
+            set VAR_GlobBool_155 = 0
+            set VAR_GenInt8_238 = 0
+            set VAR_GenInt16_241 = 0
+        } else {
+            set VAR_GenInt16_239 = 8
+            InitCode( 2, 0 ) // Code2
+            set VAR_GlobBool_153 = 1
+            if ( VAR_GenUInt16_234 & 8 ) {
+                ATE( 0 )
+                set VAR_GlobBool_155 = 0
+                set VAR_GenInt8_238 = 0
+                set VAR_GenInt16_241 = 0
+            } else {
+                if ( VAR_GlobBool_153 == 1 ) {
+                    if ( VAR_GenUInt16_236 != 0 ) {
+                        ATE( 1 )
+                        set VAR_GlobBool_155 = 1
+                        set VAR_GenInt8_238 = 1
+                        set VAR_GenInt16_241 = VAR_GenUInt16_236
+                        if ( VAR_GenUInt16_251 != ( VAR_GenUInt16_251 | VAR_GenUInt16_236 ) ) {
+                            set VAR_GlobBool_152 = 1
+                        }
+                        set VAR_GenUInt16_251 |= VAR_GenUInt16_236
+                    } else {
+                        ATE( 0 )
+                        set VAR_GlobBool_155 = 0
+                        set VAR_GenInt8_238 = 0
+                        set VAR_GenInt16_241 = 0
+                    }
+                }
+            }
+        }
+    }
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    SetTileAnimationFlags( 0, 16 )
+    SetTileAnimationSpeed( 0, 128 )
+    RunTileAnimation( 0, 1 )
+    SetTileAnimationFlags( 1, 16 )
+    SetTileAnimationSpeed( 1, 128 )
+    RunTileAnimation( 1, 1 )
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    RunSoundCode3( 53248, 1345, 0, -128, 75 ) // Play Sound ; [Unknown Audio]
+    if ( Field_AmbientSoundState1 < 9 ) {
+        set Field_AmbientSoundState1 = 2
+    }
+    RunSoundCode3( 53376, 1346, 0, -128, 75 ) // Play Sound Res ; [Unknown Audio]
+    RunSoundCode3( 54145, 1346, 0, -128, 75 ) // Sound Res Volume Intpl ; [Unknown Audio]
+    return
+
+
+#HW newfunction 10
+Function Main_Reinit
+    set VAR_GlobBool_159 = 0
+    RunScriptAsync( 0, 250, 11 ) // Player Character
+    if ( VAR_GlobBool_155 == 1 ) {
+        ATE( 1 )
+    }
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    SetTileAnimationFlags( 0, 16 )
+    SetTileAnimationSpeed( 0, 128 )
+    RunTileAnimation( 0, 1 )
+    SetTileAnimationFlags( 1, 16 )
+    SetTileAnimationSpeed( 1, 128 )
+    RunTileAnimation( 1, 1 )
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    RunSoundCode3( 53248, 1345, 0, -128, 75 ) // Play Sound ; [Unknown Audio]
+    return
+
+
+#HW newfunction 1
+Function Main_Loop
+    [us] if ( General_FieldEntrance == 1 ) {
+        RunScriptSync( 2, 14, 12 ) // Quina
+        Wait( 10 )
+        [us] WindowSyncEx( 14, 0, 128, 146 ) // Quina ; "Quina “A-ha!  I know you hide food!”"
+        RunScriptSync( 2, 4, 13 ) // Black_MageA
+        [us] WindowSyncEx( 4, 0, 128, 147 ) // Black_MageA ; "Black Mage No. 111 “Get out!”"
+        RunScript( 2, 6, 14 ) // Chocobo_Egg
+        RunAnimationEx( 3, 2680 ) // Black_MageD ; Hold_No
+        RunScriptAsync( 2, 3, 15 ) // Black_MageD
+        [us] WindowSyncEx( 3, 0, 128, 148 ) // Black_MageD ; "Black Mage No. 33 “This egg is ours!”"
+        RunAnimationEx( 14, 3232 ) // Quina ; Kun_Kun
+        [us] WindowSyncEx( 14, 0, 128, 149 ) // Quina ; "Quina “Is chocobo egg!  Chocobo egg super-delicious!  We share and eat it!”"
+        RunAnimationEx( 4, 1264 ) // Black_MageA ; No
+        [us] WindowSyncEx( 4, 0, 128, 150 ) // Black_MageA ; "Black Mage No. 111 “We’re not gonna eat it!”"
+        [us] WindowSyncEx( 3, 0, 128, 151 ) // Black_MageD ; "Black Mage No. 33 “A chocobo mother left it for us  before she stopped moving!”"
+        [us] WindowSyncEx( 4, 0, 128, 152 ) // Black_MageA ; "Black Mage No. 111 “That’s right!  We’re gonna raise it for her!”"
+        RunScript( 2, 14, 14 ) // Quina
+        Wait( 3 )
+        [us] WindowSyncEx( 14, 0, 128, 153 ) // Quina ; "Quina “You crazy.”"
+        while ( GetEntryScriptLevel(14) <= 2 ) {
+            Wait( 1 )
+        }
+        TimedTurnEx( 14, AngleOfVector(( GetEntryPosX(4) - GetEntryPosX(14) ), ( GetEntryPosY(4) - GetEntryPosY(14) )), 16 ) // Quina
+        [us] WindowSyncEx( 14, 0, 128, 154 ) // Quina ; "Quina “You never raise any  animal before.”"
+        RunScript( 2, 6, 14 ) // Chocobo_Egg
+        RunAnimationEx( 3, 2680 ) // Black_MageD ; Hold_No
+        [us] WindowSyncEx( 3, 0, 128, 155 ) // Black_MageD ; "Black Mage No. 33 “Shut up!  We can so do it!”"
+        RunAnimationEx( 14, 10399 ) // Quina ; Bero_1
+        [us] WindowAsyncEx( 14, 2, 128, 156 ) // Quina ; "Quina “I not believe you.  You eat egg behind my back!”"
+        Wait( 45 )
+        RunScriptAsync( 2, 4, 16 ) // Black_MageA
+        [us] WindowAsyncEx( 4, 0, 128, 157 ) // Black_MageA ; "No way!"
+        Wait( 3 )
+        [us] WindowAsyncEx( 3, 1, 128, 157 ) // Black_MageD ; "No way!"
+        Wait( 22 )
+        Wait( 20 )
+        set VAR_GenUInt16_234 |= ( 1 << ( VAR_GenInt16_239 - 5 ) )
+        switch 10 ( VAR_GenInt16_239 ) from 5 {
+        case +0:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1450 ) // Mage Village/Entrance
+            set VAR_GlobInt16_21 = 1450
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1450 ) // Mage Village/Entrance
+        case +1:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1451 ) // Mage Village/Pond
+            set VAR_GlobInt16_21 = 1451
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1451 ) // Mage Village/Pond
+        case +2:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1458 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1458
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1458 ) // Mage Village/Water Mil
+        case +3:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1459 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1459
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1459 ) // Mage Village/Water Mil
+        case +4:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1456 ) // Mage Village/Wpn. Shop
+            set VAR_GlobInt16_21 = 1456
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1456 ) // Mage Village/Wpn. Shop
+        case +6:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1455 ) // Mage Village/Synthesis
+            set VAR_GlobInt16_21 = 1455
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1455 ) // Mage Village/Synthesis
+        case +5:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1460 ) // Mage Village/Item Shop
+            set VAR_GlobInt16_21 = 1460
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1460 ) // Mage Village/Item Shop
+        case +7:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1454 ) // Mage Village/Inn
+            set VAR_GlobInt16_21 = 1454
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1454 ) // Mage Village/Inn
+        case +8:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1457 ) // Mage Village/Rooftop
+            set VAR_GlobInt16_21 = 1457
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1457 ) // Mage Village/Rooftop
+        case +9:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1452 ) // Mage Village/Cemetery
+            set VAR_GlobInt16_21 = 1452
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1452 ) // Mage Village/Cemetery
+        }
+    } else {
+        if ( General_FieldEntrance == 65535 ) {
+            RunSoundCode( 0, 76 ) // Play Music ; Fleeting Life
+            while ( SyncSounds != 0 ) {
+                Wait( 1 )
+            }
+            set Field_MusicVolume = 125
+            RunSoundCode1( 16897, 76, Field_MusicVolume ) // Music Volume ; Fleeting Life
+            set VAR_GlobBool_167 = 0
+            Wait( 15 )
+            MoveCamera( 160, 224, 112, 0 )
+            Wait( 100 )
+            [us] WindowSyncEx( 4, 0, 128, 411 ) // Black_MageA ; "Finally..."
+            Wait( 8 )
+            [us] WindowSyncEx( 3, 0, 128, 411 ) // Black_MageD ; "Finally..."
+            RunAnimationEx( 4, 1258 ) // Black_MageA ; Glad
+            [us] WindowSyncEx( 4, 0, 128, 412 ) // Black_MageA ; "Hurray!!!"
+            WaitAnimationEx( 4 ) // Black_MageA
+            RunAnimationEx( 3, 2701 ) // Black_MageD ; Glad
+            [us] WindowSyncEx( 3, 0, 128, 412 ) // Black_MageD ; "Hurray!!!"
+            WaitAnimationEx( 3 ) // Black_MageD
+            Wait( 5 )
+            RunAnimationEx( 4, 1270 ) // Black_MageA ; Yes
+            [us] WindowSyncEx( 4, 0, 128, 413 ) // Black_MageA ; "Black Mage No. 111 “I still can’t believe it...”"
+            Wait( 8 )
+            RunAnimationEx( 3, 2708 ) // Black_MageD ; Yes
+            [us] WindowSyncEx( 3, 0, 128, 414 ) // Black_MageD ; "Black Mage No. 33 “Yeah...”"
+            Wait( 10 )
+            RunAnimationEx( 10, 910 ) // Vivi ; No
+            [us] WindowSyncEx( 10, 0, 128, 415 ) // Vivi ; "Vivi “I don’t understand.  Why are you here?”"
+            Wait( 10 )
+            [us] WindowSyncEx( 3, 0, 128, 416 ) // Black_MageD ; "Black Mage No. 33 “We’re here to look  after the chocobo.”"
+            Wait( 8 )
+            [us] WindowSyncEx( 4, 0, 128, 417 ) // Black_MageA ; "Black Mage No. 111 “At first, we were gonna go with everyone,  but someone had to stay behind to look  after the chocobo egg, so we stayed.”"
+            Wait( 8 )
+            [us] WindowSyncEx( 3, 0, 128, 418 ) // Black_MageD ; "Black Mage No. 33 “We kept the egg nice and warm  by putting a lot of hay over it.”"
+            Wait( 8 )
+            [us] WindowSyncEx( 4, 0, 128, 419 ) // Black_MageA ; "Black Mage No. 111 “I can’t wait to  show him to everyone.”"
+            Wait( 8 )
+            [us] WindowSyncEx( 3, 0, 128, 420 ) // Black_MageD ; "Black Mage No. 33 “They’re gonna be so happy.”"
+            Wait( 8 )
+            [us] WindowSyncEx( 4, 0, 128, 421 ) // Black_MageA ; "Black Mage No. 111 “We have to come up with a name.”"
+            RunScriptAsync( 2, 3, 17 ) // Black_MageD
+            Wait( 8 )
+            [us] WindowSyncEx( 3, 0, 128, 422 ) // Black_MageD ; "Black Mage No. 33 “Hey... What’s happening to me?  I feel strange...”"
+            RunScriptAsync( 2, 4, 17 ) // Black_MageA
+            Wait( 8 )
+            [us] WindowSyncEx( 4, 0, 128, 423 ) // Black_MageA ; "Black Mage No. 111 “M-Me, too...”"
+            Wait( 8 )
+            [us] WindowSyncEx( 10, 0, 128, 245 ) // Vivi ; "......"
+            TimedTurnEx( 10, 24, 16 ) // Vivi
+            Wait( 30 )
+            MoveCamera( 160, 112, 112, 0 )
+            Wait( 10 )
+            RunScriptAsync( 2, 10, 18 ) // Vivi
+            Wait( 10 )
+            TimedTurnEx( 9, 250, 16 ) // Zidane
+            Wait( 20 )
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 64, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 65 )
+            Wait( 41 )
+            RunSoundCode3( 54017, 1345, 0, 48, 0 ) // Sound Adjust Volume ; [Unknown Audio]
+            Wait( 24 )
+            set VAR_GlobBool_162 = 1
+            set VAR_GlobBool_163 = 1
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 65535
+            Field( 1458 ) // Mage Village/Water Mil
+        }
+    }
+    [us] return
+    [uk,gr,fr,it,es] if ( General_FieldEntrance == 1 ) {
+        RunScriptSync( 2, 14, 12 ) // Quina
+        Wait( 10 )
+        [uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 146 ) // Quina ; " “A-ha!  I know you hide food!”"
+        RunScriptSync( 2, 4, 13 ) // Black_MageA
+        [uk,gr,fr,it,es] WindowSyncEx( 4, 0, 128, 147 ) // Black_MageA ; "Black Mage No. 111 “Get out!”"
+        RunScript( 2, 6, 14 ) // Chocobo_Egg
+        RunAnimationEx( 3, 2680 ) // Black_MageD ; Hold_No
+        RunScriptAsync( 2, 3, 15 ) // Black_MageD
+        [uk,gr,fr,it,es] WindowSyncEx( 3, 0, 128, 148 ) // Black_MageD ; "Black Mage No. 33 “This egg is ours!”"
+        RunAnimationEx( 14, 3232 ) // Quina ; Kun_Kun
+        [uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 149 ) // Quina ; " “Is chocobo egg!  Chocobo egg super-delicious!  We share and eat it!”"
+        RunAnimationEx( 4, 1264 ) // Black_MageA ; No
+        [uk,gr,fr,it,es] WindowSyncEx( 4, 0, 128, 150 ) // Black_MageA ; "Black Mage No. 111 “We’re not gonna eat it!”"
+        [uk,gr,fr,it,es] WindowSyncEx( 3, 0, 128, 151 ) // Black_MageD ; "Black Mage No. 33 “A chocobo mother left it for us  before she stopped moving!”"
+        [uk,gr,fr,it,es] WindowSyncEx( 4, 0, 128, 152 ) // Black_MageA ; "Black Mage No. 111 “That’s right!  We’re gonna raise it for her!”"
+        RunScript( 2, 14, 14 ) // Quina
+        Wait( 3 )
+        [uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 153 ) // Quina ; " “You crazy.”"
+        while ( GetEntryScriptLevel(14) <= 2 ) {
+            Wait( 1 )
+        }
+        TimedTurnEx( 14, AngleOfVector(( GetEntryPosX(4) - GetEntryPosX(14) ), ( GetEntryPosY(4) - GetEntryPosY(14) )), 16 ) // Quina
+        [uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 154 ) // Quina ; " “You never raise any  animal before.”"
+        RunScript( 2, 6, 14 ) // Chocobo_Egg
+        RunAnimationEx( 3, 2680 ) // Black_MageD ; Hold_No
+        [uk,gr,fr,it,es] WindowSyncEx( 3, 0, 128, 155 ) // Black_MageD ; "Black Mage No. 33 “Shut up!  We can so do it!”"
+        RunAnimationEx( 14, 10399 ) // Quina ; Bero_1
+        [uk,gr,fr,it,es] WindowAsyncEx( 14, 2, 128, 156 ) // Quina ; " “I not believe you.  You eat egg behind my back!”"
+        Wait( 45 )
+        RunScriptAsync( 2, 4, 16 ) // Black_MageA
+        [uk,gr,fr,it,es] WindowAsyncEx( 4, 0, 128, 157 ) // Black_MageA ; "No way!"
+        Wait( 3 )
+        [uk,gr,fr,it,es] WindowAsyncEx( 3, 1, 128, 157 ) // Black_MageD ; "No way!"
+        Wait( 22 )
+        set VAR_GenUInt16_234 |= ( 1 << ( VAR_GenInt16_239 - 5 ) )
+        switch 10 ( VAR_GenInt16_239 ) from 5 {
+        case +0:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1450 ) // Mage Village/Entrance
+            set VAR_GlobInt16_21 = 1450
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1450 ) // Mage Village/Entrance
+        case +1:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1451 ) // Mage Village/Pond
+            set VAR_GlobInt16_21 = 1451
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1451 ) // Mage Village/Pond
+        case +2:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1458 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1458
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1458 ) // Mage Village/Water Mil
+        case +3:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1459 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1459
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1459 ) // Mage Village/Water Mil
+        case +4:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1456 ) // Mage Village/Wpn. Shop
+            set VAR_GlobInt16_21 = 1456
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1456 ) // Mage Village/Wpn. Shop
+        case +6:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1455 ) // Mage Village/Synthesis
+            set VAR_GlobInt16_21 = 1455
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1455 ) // Mage Village/Synthesis
+        case +5:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1460 ) // Mage Village/Item Shop
+            set VAR_GlobInt16_21 = 1460
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1460 ) // Mage Village/Item Shop
+        case +7:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1454 ) // Mage Village/Inn
+            set VAR_GlobInt16_21 = 1454
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1454 ) // Mage Village/Inn
+        case +8:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1457 ) // Mage Village/Rooftop
+            set VAR_GlobInt16_21 = 1457
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1457 ) // Mage Village/Rooftop
+        case +9:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1452 ) // Mage Village/Cemetery
+            set VAR_GlobInt16_21 = 1452
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1452 ) // Mage Village/Cemetery
+        }
+    } else {
+        if ( General_FieldEntrance == 65535 ) {
+            RunSoundCode( 0, 76 ) // Play Music ; Fleeting Life
+            while ( SyncSounds != 0 ) {
+                Wait( 1 )
+            }
+            set Field_MusicVolume = 125
+            RunSoundCode1( 16897, 76, Field_MusicVolume ) // Music Volume ; Fleeting Life
+            set VAR_GlobBool_167 = 0
+            Wait( 15 )
+            MoveCamera( 160, 224, 112, 0 )
+            Wait( 100 )
+            [uk,gr,fr,it,es] WindowSyncEx( 4, 0, 128, 411 ) // Black_MageA ; "Finally..."
+            Wait( 8 )
+            [uk,gr,fr,it,es] WindowSyncEx( 3, 0, 128, 411 ) // Black_MageD ; "Finally..."
+            RunAnimationEx( 4, 1258 ) // Black_MageA ; Glad
+            [uk,gr,fr,it,es] WindowSyncEx( 4, 0, 128, 412 ) // Black_MageA ; "Hurray!!!"
+            WaitAnimationEx( 4 ) // Black_MageA
+            RunAnimationEx( 3, 2701 ) // Black_MageD ; Glad
+            [uk,gr,fr,it,es] WindowSyncEx( 3, 0, 128, 412 ) // Black_MageD ; "Hurray!!!"
+            WaitAnimationEx( 3 ) // Black_MageD
+            Wait( 5 )
+            RunAnimationEx( 4, 1270 ) // Black_MageA ; Yes
+            [uk,gr,fr,it,es] WindowSyncEx( 4, 0, 128, 413 ) // Black_MageA ; "Black Mage No. 111 “I still can’t believe it...”"
+            Wait( 8 )
+            RunAnimationEx( 3, 2708 ) // Black_MageD ; Yes
+            [uk,gr,fr,it,es] WindowSyncEx( 3, 0, 128, 414 ) // Black_MageD ; "Black Mage No. 33 “Yeah...”"
+            Wait( 10 )
+            RunAnimationEx( 10, 910 ) // Vivi ; No
+            [uk,gr,fr,it,es] WindowSyncEx( 10, 0, 128, 415 ) // Vivi ; " “I don’t understand.  Why are you here?”"
+            Wait( 10 )
+            [uk,gr,fr,it,es] WindowSyncEx( 3, 0, 128, 416 ) // Black_MageD ; "Black Mage No. 33 “We’re here to look  after the chocobo.”"
+            Wait( 8 )
+            [uk,gr,fr,it,es] WindowSyncEx( 4, 0, 128, 417 ) // Black_MageA ; "Black Mage No. 111 “At first, we were gonna go with everyone,  but someone had to stay behind to look  after the chocobo egg, so we stayed.”"
+            Wait( 8 )
+            [uk,gr,fr,it,es] WindowSyncEx( 3, 0, 128, 418 ) // Black_MageD ; "Black Mage No. 33 “We kept the egg nice and warm  by putting a lot of hay over it.”"
+            Wait( 8 )
+            [uk,gr,fr,it,es] WindowSyncEx( 4, 0, 128, 419 ) // Black_MageA ; "Black Mage No. 111 “I can’t wait to  show him to everyone.”"
+            Wait( 8 )
+            [uk,gr,fr,it,es] WindowSyncEx( 3, 0, 128, 420 ) // Black_MageD ; "Black Mage No. 33 “They’re gonna be so happy.”"
+            Wait( 8 )
+            [uk,gr,fr,it,es] WindowSyncEx( 4, 0, 128, 421 ) // Black_MageA ; "Black Mage No. 111 “We have to come up with a name.”"
+            RunScriptAsync( 2, 3, 17 ) // Black_MageD
+            Wait( 8 )
+            [uk,gr,fr,it,es] WindowSyncEx( 3, 0, 128, 422 ) // Black_MageD ; "Black Mage No. 33 “Hey... What’s happening to me?  I feel strange...”"
+            RunScriptAsync( 2, 4, 17 ) // Black_MageA
+            Wait( 8 )
+            [uk,gr,fr,it,es] WindowSyncEx( 4, 0, 128, 423 ) // Black_MageA ; "Black Mage No. 111 “M-Me, too...”"
+            Wait( 8 )
+            [uk,gr,fr,it,es] WindowSyncEx( 10, 0, 128, 245 ) // Vivi ; "......"
+            TimedTurnEx( 10, 24, 16 ) // Vivi
+            Wait( 30 )
+            MoveCamera( 160, 112, 112, 0 )
+            Wait( 10 )
+            RunScriptAsync( 2, 10, 18 ) // Vivi
+            Wait( 10 )
+            TimedTurnEx( 9, 250, 16 ) // Zidane
+            Wait( 20 )
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 64, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 65 )
+            Wait( 41 )
+            RunSoundCode3( 54017, 1345, 0, 48, 0 ) // Sound Adjust Volume ; [Unknown Audio]
+            Wait( 24 )
+            set VAR_GlobBool_162 = 1
+            set VAR_GlobBool_163 = 1
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 65535
+            Field( 1458 ) // Mage Village/Water Mil
+        }
+    }
+    [uk,gr,fr,it,es] return
+    [jp] if ( General_FieldEntrance == 1 ) {
+        RunScriptSync( 2, 14, 12 ) // Quina
+        Wait( 10 )
+        [jp] WindowSyncEx( 14, 0, 128, 146 ) // Quina ; " 「オホ!! やっぱりかくしてたアルね!!"
+        RunScriptSync( 2, 4, 13 ) // Black_MageA
+        [jp] WindowSyncEx( 4, 0, 128, 147 ) // Black_MageA ; "黒魔道士111号 「でていけ!"
+        RunScript( 2, 6, 14 ) // Chocobo_Egg
+        RunAnimationEx( 3, 2680 ) // Black_MageD ; Hold_No
+        RunScriptAsync( 2, 3, 15 ) // Black_MageD
+        [jp] WindowSyncEx( 3, 0, 128, 148 ) // Black_MageD ; "黒魔道士33号 「この卵は渡さないぞ!"
+        RunAnimationEx( 14, 3232 ) // Quina ; Kun_Kun
+        [jp] WindowSyncEx( 14, 0, 128, 149 ) // Quina ; " 「そんなにケチケチせずに みんなで分け合って食べるアルよ、 その究極美味、『チョコボの卵』を!!"
+        RunAnimationEx( 4, 1264 ) // Black_MageA ; No
+        [jp] WindowSyncEx( 4, 0, 128, 150 ) // Black_MageA ; "黒魔道士111号 「たべたりなんかするもんか!"
+        [jp] WindowSyncEx( 3, 0, 128, 151 ) // Black_MageD ; "黒魔道士33号 「これは動かなくなったお母さんチョコボが 残した、だいじなだいじなものなんだ!"
+        RunScript( 2, 14, 14 ) // Quina
+        Wait( 3 )
+        [jp] WindowSyncEx( 14, 0, 128, 153 ) // Quina ; " 「そんなの無理アルよ"
+        while ( GetEntryScriptLevel(14) <= 2 ) {
+            Wait( 1 )
+        }
+        TimedTurnEx( 14, AngleOfVector(( GetEntryPosX(4) - GetEntryPosX(14) ), ( GetEntryPosY(4) - GetEntryPosY(14) )), 16 ) // Quina
+        [jp] WindowSyncEx( 14, 0, 128, 154 ) // Quina ; " 「だいたいアナタたち、 生き物なんか育てたことないアルね"
+        RunScript( 2, 6, 14 ) // Chocobo_Egg
+        RunAnimationEx( 3, 2680 ) // Black_MageD ; Hold_No
+        [jp] WindowSyncEx( 3, 0, 128, 155 ) // Black_MageD ; "黒魔道士33号 「うるさいうるさい! ぼくらにだってそれぐらいできるよ!"
+        RunAnimationEx( 14, 10399 ) // Quina ; Bero_1
+        [jp] WindowAsyncEx( 14, 2, 128, 156 ) // Quina ; " 「そんなコト言って、 アナタたち、こっそり食べるつもりじゃ……"
+        Wait( 45 )
+        RunScriptAsync( 2, 4, 16 ) // Black_MageA
+        [jp] WindowAsyncEx( 4, 0, 128, 157 ) // Black_MageA ; "ちがう!!"
+        Wait( 3 )
+        [jp] WindowAsyncEx( 3, 1, 128, 157 ) // Black_MageD ; "ちがう!!"
+        Wait( 20 )
+        set VAR_GenUInt16_234 |= ( 1 << ( VAR_GenInt16_239 - 5 ) )
+        switch 10 ( VAR_GenInt16_239 ) from 5 {
+        case +0:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1450 ) // Mage Village/Entrance
+            set VAR_GlobInt16_21 = 1450
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1450 ) // Mage Village/Entrance
+        case +1:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1451 ) // Mage Village/Pond
+            set VAR_GlobInt16_21 = 1451
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1451 ) // Mage Village/Pond
+        case +2:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1458 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1458
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1458 ) // Mage Village/Water Mil
+        case +3:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1459 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1459
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1459 ) // Mage Village/Water Mil
+        case +4:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1456 ) // Mage Village/Wpn. Shop
+            set VAR_GlobInt16_21 = 1456
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1456 ) // Mage Village/Wpn. Shop
+        case +6:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1455 ) // Mage Village/Synthesis
+            set VAR_GlobInt16_21 = 1455
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1455 ) // Mage Village/Synthesis
+        case +5:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1460 ) // Mage Village/Item Shop
+            set VAR_GlobInt16_21 = 1460
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1460 ) // Mage Village/Item Shop
+        case +7:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1454 ) // Mage Village/Inn
+            set VAR_GlobInt16_21 = 1454
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1454 ) // Mage Village/Inn
+        case +8:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1457 ) // Mage Village/Rooftop
+            set VAR_GlobInt16_21 = 1457
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1457 ) // Mage Village/Rooftop
+        case +9:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            set VAR_GlobBool_158 = 0
+            if ( VAR_GlobBool_159 == 1 ) {
+                DisableMove(  )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    DisableMenu(  )
+                } else {
+                    Wait( 1 )
+                }
+            }
+            SetTriangleFlagMask( 127 )
+            PreloadField( 5, 1452 ) // Mage Village/Cemetery
+            set VAR_GlobInt16_21 = 1452
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 25 )
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 2
+            Field( 1452 ) // Mage Village/Cemetery
+        }
+    } else {
+        if ( General_FieldEntrance == 65535 ) {
+            RunSoundCode( 0, 76 ) // Play Music ; Fleeting Life
+            while ( SyncSounds != 0 ) {
+                Wait( 1 )
+            }
+            set Field_MusicVolume = 125
+            RunSoundCode1( 16897, 76, Field_MusicVolume ) // Music Volume ; Fleeting Life
+            set VAR_GlobBool_167 = 0
+            Wait( 15 )
+            MoveCamera( 160, 224, 112, 0 )
+            Wait( 100 )
+            [jp] WindowSyncEx( 4, 0, 128, 411 ) // Black_MageA ; "う、生まれた……"
+            Wait( 8 )
+            [jp] WindowSyncEx( 3, 0, 128, 411 ) // Black_MageD ; "う、生まれた……"
+            RunAnimationEx( 4, 1258 ) // Black_MageA ; Glad
+            [jp] WindowSyncEx( 4, 0, 128, 412 ) // Black_MageA ; "生まれたーーーーっ!!"
+            WaitAnimationEx( 4 ) // Black_MageA
+            RunAnimationEx( 3, 2701 ) // Black_MageD ; Glad
+            [jp] WindowSyncEx( 3, 0, 128, 412 ) // Black_MageD ; "生まれたーーーーっ!!"
+            WaitAnimationEx( 3 ) // Black_MageD
+            Wait( 5 )
+            RunAnimationEx( 4, 1270 ) // Black_MageA ; Yes
+            [jp] WindowSyncEx( 4, 0, 128, 413 ) // Black_MageA ; "黒魔道士111号 「本当に…… 本当に生まれたんだ……"
+            Wait( 8 )
+            RunAnimationEx( 3, 2708 ) // Black_MageD ; Yes
+            [jp] WindowSyncEx( 3, 0, 128, 414 ) // Black_MageD ; "黒魔道士33号 「ほんとに、生まれたんだね……"
+            Wait( 10 )
+            RunAnimationEx( 10, 910 ) // Vivi ; No
+            [jp] WindowSyncEx( 10, 0, 128, 415 ) // Vivi ; " 「どうして……ここに?"
+            Wait( 10 )
+            [jp] WindowSyncEx( 3, 0, 128, 416 ) // Black_MageD ; "黒魔道士33号 「ぼくたち……チョコボの卵の 世話があるから残ったんだ……"
+            Wait( 8 )
+            [jp] WindowSyncEx( 4, 0, 128, 417 ) // Black_MageA ; "黒魔道士111号 「ボクらもみんなといっしょに 行くって言ったんだけど、みんなは、 チョコボの卵を守って欲しいって……"
+            Wait( 8 )
+            [jp] WindowSyncEx( 3, 0, 128, 418 ) // Black_MageD ; "黒魔道士33号 「ぼ、ぼくらが守って あっためてあげたんだ……"
+            Wait( 8 )
+            [jp] WindowSyncEx( 4, 0, 128, 419 ) // Black_MageA ; "黒魔道士111号 「み、みんなにも 早く見せてあげなきゃ……"
+            Wait( 8 )
+            [jp] WindowSyncEx( 3, 0, 128, 420 ) // Black_MageD ; "黒魔道士33号 「みんな……喜ぶだろうなあ……"
+            Wait( 8 )
+            [jp] WindowSyncEx( 4, 0, 128, 421 ) // Black_MageA ; "黒魔道士111号 「名前も……考えなきゃね……"
+            RunScriptAsync( 2, 3, 17 ) // Black_MageD
+            Wait( 8 )
+            [jp] WindowSyncEx( 3, 0, 128, 422 ) // Black_MageD ; "黒魔道士33号 「あ、あれ……なんだか……変な感じ"
+            RunScriptAsync( 2, 4, 17 ) // Black_MageA
+            Wait( 8 )
+            [jp] WindowSyncEx( 4, 0, 128, 423 ) // Black_MageA ; "黒魔道士111号 「ボ、ボクも……"
+            Wait( 8 )
+            [jp] WindowSyncEx( 10, 0, 128, 245 ) // Vivi ; " …… "
+            TimedTurnEx( 10, 24, 16 ) // Vivi
+            Wait( 30 )
+            MoveCamera( 160, 112, 112, 0 )
+            Wait( 10 )
+            RunScriptAsync( 2, 10, 18 ) // Vivi
+            Wait( 10 )
+            TimedTurnEx( 9, 250, 16 ) // Zidane
+            Wait( 20 )
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 64, VAR_GlobUInt8_17, 255, 255, 255 )
+            Wait( 65 )
+            Wait( 41 )
+            RunSoundCode3( 54017, 1345, 0, 48, 0 ) // Sound Adjust Volume ; [Unknown Audio]
+            Wait( 24 )
+            set VAR_GlobBool_162 = 1
+            set VAR_GlobBool_163 = 1
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 65535
+            Field( 1458 ) // Mage Village/Water Mil
+        }
+    }
+    [jp] return
+
+
+#HW newentry 1
+#HW locals
+allocate 2
+#HW endlocals
+
+#HW newfunction 0
+Function Code1_Init
+    return
+
+
+#HW newfunction 1
+Function Code1_Loop
+    set VAR_LocUInt8_1 += 4
+    set VAR_LocUInt8_0 = ( ( Sin(VAR_LocUInt8_1) / 157 ) + 98 )
+    SetTileColor( 24, VAR_LocUInt8_0, VAR_LocUInt8_0, VAR_LocUInt8_0 )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 2
+#HW newfunction 0
+Function Code2_Init
+    return
+
+
+#HW newfunction 1
+Function Code2_Loop
+    if ( ( ( IsMovementEnabled == 1 ) && ( VAR_GenInt8_238 == 1 ) ) && ( VAR_GlobBool_152 == 1 ) ) {
+        set VAR_GlobBool_152 = 0
+        RunSoundCode3( 53248, 1350, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    }
+    [us,jp] if ( ( ( IsMovementEnabled == 1 ) && ( VAR_GenInt8_238 == 1 ) ) && IsButton(1) ) { // Select
+        set VAR_GlobBool_154 = 1
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        EnableDialogChoices( VAR_GenInt16_241 | 32768L, 0 )
+        [us,jp] WindowSync( 1, 64, 84 ) // "Select event Life On The Run Different Language Visitor, Not Invader Gourmand’s Nose Everyday Life Life Cycle Dummy Dummy Dummy Dummy Dummy Dummy Dummy Dummy Dummy Cancel"
+        switch 6 ( GetDialogChoice ) from 0 {
+        case +0:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1451 ) // Mage Village/Pond
+            set VAR_GlobInt16_21 = 1451
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [us,jp] WindowAsync( 0, 64, 85 ) // "Life On The Run"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1451 ) // Mage Village/Pond
+        case +1:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1452 ) // Mage Village/Cemetery
+            set VAR_GlobInt16_21 = 1452
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [us,jp] WindowAsync( 0, 64, 86 ) // "Different Language"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1452 ) // Mage Village/Cemetery
+        case +2:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1455 ) // Mage Village/Synthesis
+            set VAR_GlobInt16_21 = 1455
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [us,jp] WindowAsync( 0, 64, 87 ) // "Visitor, Not Invader"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1455 ) // Mage Village/Synthesis
+        case +3:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1458 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1458
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [us,jp] WindowAsync( 0, 64, 88 ) // "Gourmand’s Nose"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1458 ) // Mage Village/Water Mil
+        case +4:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1460 ) // Mage Village/Item Shop
+            set VAR_GlobInt16_21 = 1460
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [us,jp] WindowAsync( 0, 64, 89 ) // "Everyday Life"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1460 ) // Mage Village/Item Shop
+        case +5:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1459 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1459
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [us,jp] WindowAsync( 0, 64, 90 ) // "Life Cycle"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1459 ) // Mage Village/Water Mil
+        }
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        set VAR_GlobBool_154 = 0
+    }
+    [us,jp] Wait( 1 )
+    [us,jp] loop
+    [uk,gr,fr,it,es] if ( ( ( IsMovementEnabled == 1 ) && ( VAR_GenInt8_238 == 1 ) ) && IsButton(1) ) { // Select
+        set VAR_GlobBool_154 = 1
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        EnableDialogChoices( VAR_GenInt16_241 | 32768L, 0 )
+        [uk,gr,fr,it,es] WindowSync( 1, 64, 84 ) // "Select event Life On The Run Different Language Visitor, Not Invader Gourmand’s Nose Everyday Life Life Cycle Dummy Dummy Dummy Dummy Dummy Dummy Dummy Dummy Dummy Cancel"
+        switch 6 ( GetDialogChoice ) from 0 {
+        case +0:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1451 ) // Mage Village/Pond
+            set VAR_GlobInt16_21 = 1451
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [uk,gr,fr,it,es] WindowAsync( 0, 64, 85 ) // "Life On The Run"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1451 ) // Mage Village/Pond
+        case +1:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            PreloadField( 5, 1452 ) // Mage Village/Cemetery
+            set VAR_GlobInt16_21 = 1452
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [uk,gr,fr,it,es] WindowAsync( 0, 64, 86 ) // "Different Language"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1452 ) // Mage Village/Cemetery
+        case +2:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            if ( VAR_GenInt16_239 == 14 ) {
+                set Field_MusicVolume = 125
+            }
+            RunSoundCode2( 34305, 0, 240, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            PreloadField( 5, 1455 ) // Mage Village/Synthesis
+            set VAR_GlobInt16_21 = 1455
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [uk,gr,fr,it,es] WindowAsync( 0, 64, 87 ) // "Visitor, Not Invader"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1455 ) // Mage Village/Synthesis
+        case +3:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            if ( VAR_GenInt16_239 == 14 ) {
+                set Field_MusicVolume = 125
+            }
+            RunSoundCode2( 34305, 0, 240, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            PreloadField( 5, 1458 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1458
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [uk,gr,fr,it,es] WindowAsync( 0, 64, 88 ) // "Gourmand’s Nose"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1458 ) // Mage Village/Water Mil
+        case +4:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            if ( VAR_GenInt16_239 == 14 ) {
+                set Field_MusicVolume = 125
+            }
+            RunSoundCode2( 34305, 0, 240, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            PreloadField( 5, 1460 ) // Mage Village/Item Shop
+            set VAR_GlobInt16_21 = 1460
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [uk,gr,fr,it,es] WindowAsync( 0, 64, 89 ) // "Everyday Life"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1460 ) // Mage Village/Item Shop
+        case +5:
+            RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+            if ( VAR_GenInt16_239 == 14 ) {
+                set Field_MusicVolume = 125
+            }
+            RunSoundCode2( 34305, 0, 240, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 0 ) {
+                set VAR_GlobBool_167 = 1
+            }
+            PreloadField( 5, 1459 ) // Mage Village/Water Mil
+            set VAR_GlobInt16_21 = 1459
+            if ( VAR_GlobUInt8_17 == 255 ) {
+                set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+            }
+            CalculateScreenPosition( 250 ) // Player Character
+            FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+            [uk,gr,fr,it,es] WindowAsync( 0, 64, 90 ) // "Life Cycle"
+            RaiseWindows(  )
+            Wait( 20 )
+            WaitWindow( 0 )
+            Wait( 5 )
+            set VAR_GenInt16_243 = GetEntryPosX(250)
+            set VAR_GenInt16_245 = GetEntryPosZ(250)
+            set VAR_GenInt16_247 = GetEntryPosY(250)
+            set VAR_GenUInt8_249 = GetEntryAngle(250)
+            if ( VAR_GlobBool_167 == 1 ) {
+                RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+                set VAR_GlobBool_167 = 0
+            }
+            if ( VAR_GlobBool_162 == 0 ) {
+                if ( Field_AmbientSoundState1 < 9 ) {
+                    set Field_AmbientSoundState1 = 3
+                }
+                RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+            }
+            if ( VAR_GlobBool_163 == 0 ) {
+            }
+            set General_FieldEntrance = 1
+            Field( 1459 ) // Mage Village/Water Mil
+        }
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        set VAR_GlobBool_154 = 0
+    }
+    [uk,gr,fr,it,es] Wait( 1 )
+    [uk,gr,fr,it,es] loop
+
+
+#HW newentry 3
+#HW newfunction 0
+Function Black_MageD_Init
+    if ( General_ScenarioCounter < 6210 ) {
+        set VAR_GlobInt16_0 = 65523
+        set VAR_GlobInt16_4 = 1200
+        set VAR_GlobInt16_6 = 36
+    } else {
+        set VAR_GlobInt16_0 = 65330
+        set VAR_GlobInt16_4 = 65458
+        set VAR_GlobInt16_6 = 141
+        set VAR_GlobInt16_2 = 65493
+    }
+    SetModel( 5468, 87 ) // Black MageD
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2029 ) // Idle
+    SetWalkAnimation( 2038 ) // Walk
+    SetRunAnimation( 2032 ) // Run
+    SetLeftAnimation( 2036 ) // Turn_L
+    SetRightAnimation( 2034 ) // Turn_R
+    SetObjectLogicalSize( 26, 26, 37 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 0, 65 )
+    if ( General_ScenarioCounter < 6210 ) {
+        MoveInstantXZY( VAR_GlobInt16_0, -202, VAR_GlobInt16_4 )
+        SetStandAnimation( 2676 ) // Hold
+    } else {
+        EnableHeadFocus( 0 )
+    }
+    return
+
+
+#HW newfunction 3
+Function Black_MageD_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    if ( General_ScenarioCounter < 9400 ) {
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        WaitTurn(  )
+        set VAR_GlobUInt8_16 = GetEntryAngle(255)
+        TurnTowardObject( 250, 32 ) // Player Character
+        WaitTurn(  )
+        WindowSync( 0, 128, 161 ) // "Black Mage No. 33 “I wonder when it’ll hatch?  I keep it warm constantly.”"
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        TimedTurn( VAR_GlobUInt8_16, 16 )
+        WaitTurn(  )
+    } else {
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        WindowSync( 0, 128, 468 ) // "Black Mage No. 33 “He’s so cute.”"
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 8
+Function Black_MageD_CardBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    SetTextVariable( 0, 33 )
+    if ( General_ScenarioCounter < 9990 ) {
+        if ( GetCardAmount >= 5 ) {
+            WindowSync( 0, 128, 92 ) // "Black Mage No. 0 “Oh, you want to play a card game?” Yes No"
+            if ( !GetDialogChoice ) {
+                set VAR_GlobBool_160 = 1
+                RunSoundCode3( 53248, 3105, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                RunSoundCode2( 34305, 0, 48, 0 ) // All Musics Volume Intpl ; Battle
+                set VAR_GlobBool_167 = 0
+                if ( 1 ) {
+                    set VAR_GlobBool_167 = 1
+                }
+                if ( VAR_GlobUInt8_17 == 255 ) {
+                    set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                }
+                CalculateScreenPosition( 250 ) // Player Character
+                FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+                Wait( 25 )
+                TetraMaster( 57 ) // Deck 57 - Condee Petie...
+                set VAR_GlobBool_160 = 0
+                RunSoundCode2( 34305, 0, 32, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+                set VAR_GlobBool_167 = 0
+                if ( Field_MusicVolume == 0 ) {
+                    set VAR_GlobBool_167 = 1
+                }
+                if ( VAR_GlobUInt8_17 == 255 ) {
+                    set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                }
+                CalculateScreenPosition( 250 ) // Player Character
+                FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+            }
+        } else {
+            WindowSync( 0, 128, 93 ) // "Black Mage No. 0 “You need 5 cards to play.”"
+        }
+    } else {
+        WindowSync( 0, 128, 94 ) // "Black Mage No. 0 “...I don’t feel like  playing cards right now.”"
+    }
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 15
+Function Black_MageD_15
+    EnableHeadFocus( 0 )
+    RunScript( 2, 6, 14 ) // Chocobo_Egg
+    RunAnimation( 2680 ) // Hold_No
+    WaitAnimation(  )
+    EnableHeadFocus( 3 )
+    return
+
+
+#HW newfunction 21
+Function Black_MageD_21
+    EnableHeadFocus( 0 )
+    RunScript( 2, 6, 14 ) // Chocobo_Egg
+    RunAnimation( 2680 ) // Hold_No
+    WindowSync( 0, 128, 160 ) // "Black Mage No. 33 “We’re never gonna  give it to you!”"
+    WaitAnimation(  )
+    EnableHeadFocus( 3 )
+    return
+
+
+#HW newfunction 17
+Function Black_MageD_17
+    SetStandAnimation( 6851 ) // Naku_2
+    RunAnimation( 6847 ) // Naku_1
+    WaitAnimation(  )
+    return
+
+
+#HW newentry 4
+#HW newfunction 0
+Function Black_MageA_Init
+    set VAR_GlobInt16_0 = 258
+    set VAR_GlobInt16_4 = 49
+    if ( General_ScenarioCounter < 6210 ) {
+        set VAR_GlobInt16_6 = 20
+    } else {
+        set VAR_GlobInt16_6 = 82
+    }
+    SetModel( 53, 87 ) // Black MageA
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 1257 ) // Idle
+    SetWalkAnimation( 1255 ) // Walk
+    SetRunAnimation( 1243 ) // Run
+    SetLeftAnimation( 1248 ) // Turn_L
+    SetRightAnimation( 1244 ) // Turn_R
+    SetObjectLogicalSize( 26, 26, 37 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 0, 65 )
+    if ( General_ScenarioCounter >= 6210 ) {
+        EnableHeadFocus( 0 )
+    }
+    return
+
+
+#HW newfunction 3
+Function Black_MageA_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    if ( General_ScenarioCounter < 9400 ) {
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        WaitTurn(  )
+        set VAR_GlobUInt8_16 = GetEntryAngle(255)
+        TurnTowardObject( 250, 32 ) // Player Character
+        WaitTurn(  )
+        if ( General_ScenarioCounter < 6210 ) {
+            WindowSync( 0, 128, 158 ) // "Black Mage No. 111 “Is s/he with you?  Can you take him somewhere else?”"
+        } else {
+            WindowSync( 0, 128, 162 ) // "Black Mage No. 111 “I’m thinking of a name for it...”"
+        }
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+        TimedTurn( VAR_GlobUInt8_16, 16 )
+        WaitTurn(  )
+    } else {
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        WindowSync( 0, 128, 467 ) // "Black Mage No. 111 “Look at him...”"
+        // tarefa da vila: chocobo (quem pede)
+        if ( VARL_GenBool_12809 == 0 ) {
+            WindowSync( 0, 128, 251 ) // pedido
+            set VARL_GenBool_12809 = 1
+        } else {
+            if ( VARL_GenBool_12811 == 0 ) {
+                if ( VARL_GenBool_12810 == 1 ) {
+                    WindowSync( 0, 128, 253 ) // agradece
+                    set VARL_GenBool_12811 = 1
+                    RunSoundCode3( 53248, 108, 0, -128, 125 )
+                    SetTextVariable( 0, 240 )
+                    AddItem( 240, 2 )
+                    WindowSync( 7, 0, 56 ) // "  Received Item!  "
+                } else {
+                    WindowSync( 0, 128, 251 ) // lembra o pedido
+                }
+            }
+        }
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 8
+Function Black_MageA_CardBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    if ( General_ScenarioCounter < 6210 ) {
+        WindowSync( 0, 128, 158 ) // "Black Mage No. 111 “Is s/he with you?  Can you take him somewhere else?”"
+    } else {
+        SetTextVariable( 0, 111 )
+        if ( General_ScenarioCounter < 9990 ) {
+            if ( GetCardAmount >= 5 ) {
+                WindowSync( 0, 128, 95 ) // "Black Mage No. 0 “I know how to play cards.  Do you want to play?” Yes No"
+                if ( !GetDialogChoice ) {
+                    set VAR_GlobBool_160 = 1
+                    RunSoundCode3( 53248, 3105, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+                    RunSoundCode2( 34305, 0, 48, 0 ) // All Musics Volume Intpl ; Battle
+                    set VAR_GlobBool_167 = 0
+                    if ( 1 ) {
+                        set VAR_GlobBool_167 = 1
+                    }
+                    if ( VAR_GlobUInt8_17 == 255 ) {
+                        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                    }
+                    CalculateScreenPosition( 250 ) // Player Character
+                    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+                    Wait( 25 )
+                    TetraMaster( 58 ) // Deck 58 - Condee Petie...
+                    set VAR_GlobBool_160 = 0
+                    RunSoundCode2( 34305, 0, 32, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+                    set VAR_GlobBool_167 = 0
+                    if ( Field_MusicVolume == 0 ) {
+                        set VAR_GlobBool_167 = 1
+                    }
+                    if ( VAR_GlobUInt8_17 == 255 ) {
+                        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+                    }
+                    CalculateScreenPosition( 250 ) // Player Character
+                    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+                }
+            } else {
+                WindowSync( 0, 128, 96 ) // "Black Mage No. 0 “You need 5 cards to play.”"
+            }
+        } else {
+            WindowSync( 0, 128, 97 ) // "Black Mage No. 0 “I’m sorry, I don’t feel like  playing right now...”"
+        }
+    }
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 13
+Function Black_MageA_13
+    SetWalkSpeed( 45 )
+    InitWalk(  )
+    Walk( 172, 7 )
+    TurnTowardObject( 14, 32 ) // Quina
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 16
+Function Black_MageA_16
+    InitWalk(  )
+    Walk( 69, -14 )
+    return
+
+
+#HW newfunction 17
+Function Black_MageA_17
+    SetStandAnimation( 5197 ) // Naku_2
+    RunAnimation( 5195 ) // Naku_1
+    WaitAnimation(  )
+    return
+
+
+#HW newentry 5
+#HW newfunction 0
+Function Region5_Init
+    SetRegion( ( -880, -1367 ), ( -1078, -1200 ), ( -376, -409 ), ( -226, -586 ) )
+    return
+
+
+#HW newfunction 2
+Function Region5_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_162 = 1
+    set VAR_GlobBool_163 = 1
+    RunSoundCode3( 54017, 1345, 0, 48, 0 ) // Sound Adjust Volume ; [Unknown Audio]
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 1458 ) // Mage Village/Water Mil
+    set VAR_GlobInt16_21 = 1458
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+        if ( Field_AmbientSoundState1 < 9 ) {
+            set Field_AmbientSoundState1 = 3
+        }
+        RunSoundCode1( 20864, 1346, 0 ) // Stop Sound Res ; [Unknown Audio]
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+    }
+    set General_FieldEntrance = 8
+    Field( 1458 ) // Mage Village/Water Mil
+    return
+
+
+#HW newentry 6
+#HW newfunction 0
+Function Chocobo_Egg_Init
+    set VAR_GlobInt16_0 = 65523
+    set VAR_GlobInt16_4 = 1200
+    set VAR_GlobInt16_6 = 36
+    set VAR_GlobInt16_2 = 65334
+    SetModel( 536, 93 ) // Chocobo Egg
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 71 ) // Dummy B
+    MoveInstantXZY( VAR_GlobInt16_0, -202, VAR_GlobInt16_4 )
+    if ( General_ScenarioCounter < 6210 ) {
+        SetStandAnimation( 4008 ) // Hold
+    }
+    return
+
+
+#HW newfunction 14
+Function Chocobo_Egg_14
+    RunAnimation( 4012 ) // Hold_No
+    WaitAnimation(  )
+    return
+
+
+#HW newentry 7
+#HW newfunction 0
+Function Boco_Init
+    set VAR_GlobInt16_0 = 65523
+    set VAR_GlobInt16_4 = 1200
+    set VAR_GlobInt16_6 = 36
+    set VAR_GlobInt16_2 = 65346
+    SetModel( 260, 62 ) // Boco
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 458 ) // Idle
+    SetWalkAnimation( 2952 ) // Walk
+    SetRunAnimation( 2952 ) // Walk
+    SetLeftAnimation( 873 ) // Turn_L
+    SetRightAnimation( 871 ) // Turn_R
+    SetObjectLogicalSize( 20, 20, 30 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 4, 1 )
+    MoveInstantXZY( VAR_GlobInt16_0, -202, VAR_GlobInt16_4 )
+    EnableHeadFocus( 2 )
+    return
+
+
+#HW newfunction 1
+Function Boco_Loop
+    Wait( 60 + ( GetRandom & 63 ) )
+    RunAnimation( 3969 ) // Break
+    WaitAnimation(  )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 8
+#HW newfunction 0
+Function Region8_Init
+    SetRegion( ( 367, -273 ), ( 274, -156 ), ( 226, -320 ), ( 275, -430 ) )
+    return
+
+
+#HW newfunction 2
+Function Region8_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    if ( ( GetEntryAngle(250) > 160 ) && ( !VARL_GenBool_7409 ) ) {
+        Bubble( 1 )
+    }
+    return
+
+
+#HW newfunction 3
+Function Region8_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    if ( ( GetEntryAngle(250) > 160 ) && ( !VARL_GenBool_7409 ) ) {
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        set VAR_GlobUInt8_16 = 200
+        RunScriptSync( 2, 250, 19 ) // Player Character
+        if ( 0 ) {
+            RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+            set Treasure_Gil = 64787
+            if ( ( Treasure_Gil + GetGil ) > 9999999L ) {
+                set Treasure_Gil = ( 9999999L - GetGil )
+            }
+            AddGil( Treasure_Gil )
+            SetTextVariable( 0, Treasure_Gil )
+            WindowSync( 7, 0, 58 ) // "  Received 0 Gil!  "
+            set VARL_GenBool_7409 = 1
+        } else {
+            if ( ( ( GetItemCount(251) < 99 ) && 1 ) || ( 0 && ( GetCardAmount < 100 ) ) ) {
+                if ( VARL_GenBool_7409 == 0 ) {
+                    RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+                    set VARL_GenBool_7409 = 1
+                    SetTextVariable( 0, 251 )
+                    if ( 1 ) {
+                        AddItem( 251, 1 )
+                        WindowSync( 7, 0, 56 ) // "  Received Item!  "
+                    } else {
+                        if ( 1 ) {
+                            AddItem( 251, 1 )
+                            WindowSync( 7, 0, 57 ) // "  Received Item Card!  "
+                        } else {
+                            AddGil( 16776467 )
+                            set Treasure_Item = 64787
+                            SetTextVariable( 0, Treasure_Item )
+                            WindowSync( 7, 0, 58 ) // "  Received 0 Gil!  "
+                        }
+                    }
+                }
+            } else {
+                SetTextVariable( 0, 251 )
+                if ( 1 ) {
+                    WindowSync( 7, 0, 60 ) // "  Cannot carry another Item.  "
+                } else {
+                    WindowSync( 7, 0, 61 ) // "  Cannot hold more Cards.  "
+                }
+            }
+        }
+        RunScriptSync( 2, 250, 20 ) // Player Character
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    return
+
+
+#HW newentry PC0
+#HW newfunction 0
+Function Zidane_Init
+    switchex 3 ( General_FieldEntrance ) {
+    case 65535:
+        set VAR_GlobInt16_0 = 65098
+        set VAR_GlobInt16_4 = 64912
+        set VAR_GlobInt16_6 = 150
+        set VAR_GlobInt16_2 = 65493
+        break
+    case 2:
+        set VAR_GlobInt16_0 = VAR_GenInt16_243
+        set VAR_GlobInt16_2 = VAR_GenInt16_245
+        set VAR_GlobInt16_4 = VAR_GenInt16_247
+        set VAR_GlobInt16_6 = VAR_GenUInt8_249
+        break
+    case 7:
+        set VAR_GlobInt16_0 = 65262
+        set VAR_GlobInt16_4 = 65204
+        set VAR_GlobInt16_6 = 150
+        break
+    default:
+        set VAR_GlobInt16_0 = 65262
+        set VAR_GlobInt16_4 = 65204
+        set VAR_GlobInt16_6 = 150
+        break
+    }
+    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetInactiveAnimation( 912 ) // Break1
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 922 ) // Add Sound
+    RunModelCode( 17, 571, 4, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 13, 922 ) // Add Sound
+    RunModelCode( 17, 571, 13, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 922 ) // Add Sound
+    RunModelCode( 17, 419, 0, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 8, 922 ) // Add Sound
+    RunModelCode( 17, 419, 8, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch
+    DefinePlayerCharacter(  )
+    if ( General_FieldEntrance != 65535 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 11
+Function Zidane_11
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 922 ) // Add Sound
+    RunModelCode( 17, 571, 4, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 13, 922 ) // Add Sound
+    RunModelCode( 17, 571, 13, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 922 ) // Add Sound
+    RunModelCode( 17, 419, 0, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 8, 922 ) // Add Sound
+    RunModelCode( 17, 419, 8, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch
+    return
+
+
+#HW newfunction 19
+Function Zidane_19
+    if ( 1 ) {
+        TimedTurn( VAR_GlobUInt8_16, 32 )
+        WaitTurn(  )
+        SetStandAnimation( 7024 ) // Hiza_2
+        RunAnimation( 7020 ) // Hiza_1
+        WaitAnimation(  )
+    }
+    return
+
+
+#HW newfunction 20
+Function Zidane_20
+    if ( 1 ) {
+        SetStandAnimation( 148 ) // Idle
+        RunAnimation( 7022 ) // Hiza_3
+        WaitAnimation(  )
+    }
+    return
+
+#HW newfunction 40
+Function Zidane_40
+    // Tiro ao Alvo Flamejante: Vivi lanca Fogo
+    RunAnimation( 12598 ) // Magic_Fire_M_1
+    RunSoundCode3( 53248, 2490, 0, -73, 125 )
+    WaitAnimation(  )
+    RunAnimation( 12594 ) // Magic_Fire_M_3
+    RunSoundCode3( 53248, 2491, 0, -73, 125 )
+    WaitAnimation(  )
+    return
+
+
+#HW newentry PC1
+#HW newfunction 0
+Function Vivi_Init
+    set VAR_GlobInt16_0 = 65457
+    set VAR_GlobInt16_4 = 65192
+    set VAR_GlobInt16_6 = 136
+    set VAR_GlobInt16_2 = 65493
+    SetModel( 8, 61 ) // Vivi
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    EnableHeadFocus( 2 )
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 4, 922 ) // Add Sound
+    RunModelCode( 17, 571, 4, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 571, 14, 922 ) // Add Sound
+    RunModelCode( 17, 571, 14, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 571, 14, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 0, 922 ) // Add Sound
+    RunModelCode( 17, 419, 0, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 922 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 914 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 419, 9, 922 ) // Add Sound
+    RunModelCode( 17, 419, 9, 914 ) // Add Secondary Sound
+    RunModelCode( 18, 419, 9, 1 ) // Sound Random Pitch
+    return
+
+
+#HW newfunction 18
+Function Vivi_18
+    SetPathing( 0 )
+    InitWalk(  )
+    Walk( -590, -1538 )
+    return
+
+
+#HW newentry PC5
+#HW newfunction 0
+Function Quina_Init
+    set VAR_GlobInt16_0 = 20
+    set VAR_GlobInt16_4 = 65372
+    set VAR_GlobInt16_6 = 128
+    set VAR_GlobInt16_2 = 65493
+    SetModel( 273, 92 ) // Quina
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 3228 ) // Idle
+    SetWalkAnimation( 3237 ) // Walk
+    SetRunAnimation( 3230 ) // Run
+    SetLeftAnimation( 3235 ) // Turn_L
+    SetRightAnimation( 3227 ) // Turn_R
+    SetObjectLogicalSize( 40, 48, 60 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 45 )
+    if ( General_FieldEntrance == 1 ) {
+        DefinePlayerCharacter(  )
+        CreateObject( -770, -1034 )
+    } else {
+        MoveInstantXZY( -110, -33, 76 )
+    }
+    return
+
+
+#HW newfunction 3
+Function Quina_SpeakBTN
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    WaitTurn(  )
+    set VAR_GlobUInt8_16 = GetEntryAngle(255)
+    TurnTowardObject( 250, 32 ) // Player Character
+    WaitTurn(  )
+    WindowSync( 0, 128, 159 ) // "Quina “Zidane!  You want eat, too?  Chocobo egg very delicious.”"
+    RunScriptSync( 2, 3, 21 ) // Black_MageD
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    TimedTurn( VAR_GlobUInt8_16, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 12
+Function Quina_12
+    SetObjectLogicalSize( 1, 1, 1 )
+    SetWalkSpeed( 60 )
+    InitWalk(  )
+    Walk( -312, -495 )
+    InitWalk(  )
+    Walk( -173, -154 )
+    return
+
+
+#HW newfunction 14
+Function Quina_14
+    EnableHeadFocus( 0 )
+    RunAnimation( 10401 ) // No_1
+    WaitAnimation(  )
+    EnableHeadFocus( 3 )
+    return

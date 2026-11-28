@@ -1,0 +1,559 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 1453 // Mage Village/Cemetery
+#HW newentry 0
+#HW locals
+allocate 1
+#HW endlocals
+
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 65535
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 65535
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    SetControlDirection( -32, -64 )
+    InitCode( 1, 0 ) // Code1
+    InitCode( 2, 0 ) // Code2
+    InitCode( 3, 0 ) // Code3
+    InitCode( 4, 0 ) // Code4
+    InitCode( 5, 0 ) // Code5
+    InitObject( 10, 0 ) // Vivi
+    InitObject( 6, 0 ) // Mikoto
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    set Field_MusicVolume = 0
+    RunSoundCode2( 34305, 0, 128, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+    set VAR_GlobBool_167 = 0
+    if ( 1 ) {
+        set VAR_GlobBool_167 = 1
+    }
+    RunSoundCode3( 53248, 1347, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 55 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 1
+Function Main_Loop
+    // O FIO DA NEVOA - Ato 1, Cena 1b: o cemiterio
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 64, VAR_GlobUInt8_17, 0, 0, 0 )
+    RunScriptSync( 2, 10, 23 ) // Vivi caminha ate os tumulos
+    Wait( 20 )
+    WindowSyncEx( 10, 0, 128, 339 ) // Vivi ; "Oi, pessoal. Faz tempo que eu nao venho aqui."
+    Wait( 15 )
+    RunScriptAsync( 2, 10, 24 ) // Vivi abaixa a cabeca
+    WindowSyncEx( 10, 0, 128, 340 ) // Vivi ; "Hoje aconteceu de novo. Foi mais longo dessa vez."
+    Wait( 30 )
+    WindowSyncEx( 10, 0, 128, 341 ) // Vivi ; "Voces sentiram medo quando chegou a hora?"
+    Wait( 60 )
+    WindowSyncEx( 10, 0, 128, 342 ) // Vivi ; "...Eu acho que eu sinto."
+    Wait( 30 )
+    // ----- Ato 1, Cena 2: a Mikoto -----
+    RunScriptSync( 2, 10, 25 ) // Vivi trava de novo, por mais tempo
+    Wait( 90 )
+    RunScriptAsync( 2, 6, 23 ) // Mikoto aparece e se aproxima
+    Wait( 240 )
+    RunScriptSync( 2, 10, 26 ) // Vivi volta e se vira para a Mikoto
+    while ( GetEntryScriptLevel(6) <= 2 ) {
+        Wait( 1 )
+    }
+    WindowSyncEx( 6, 0, 128, 343 ) // Mikoto ; "Voce parou por onze segundos. Eu contei."
+    Wait( 10 )
+    WindowSyncEx( 10, 0, 128, 344 ) // Vivi ; "Mikoto... Por favor, nao conta pra ninguem."
+    Wait( 5 )
+    WindowSyncEx( 6, 0, 128, 345 ) // Mikoto ; "Nao pretendo. Mas nao por causa do seu pedido."
+    RunScriptAsync( 2, 6, 24 ) // Mikoto fala
+    WindowSyncEx( 6, 0, 128, 346 ) // Mikoto ; "Eu encontrei uma coisa nos registros de Bran Bal."
+    WindowSyncEx( 6, 0, 128, 347 ) // Mikoto ; "Os Genomas nao param..."
+    WindowSyncEx( 6, 0, 128, 348 ) // Mikoto ; "Ele chamava de Ancora..."
+    Wait( 10 )
+    WindowSyncEx( 10, 0, 128, 349 ) // Vivi ; "Entao... existe um jeito?"
+    Wait( 5 )
+    WindowSyncEx( 6, 0, 128, 350 ) // Mikoto ; "Existe mais uma coisa."
+    WindowSyncEx( 6, 0, 128, 351 ) // Mikoto ; "Os registros mostram que Kuja leu..."
+    Wait( 10 )
+    RunScriptAsync( 2, 10, 24 ) // Vivi abaixa a cabeca
+    WindowSyncEx( 10, 0, 128, 352 ) // Vivi ; "..."
+    Wait( 20 )
+    WindowSyncEx( 6, 0, 128, 353 ) // Mikoto ; "Ele sabia como fazer voces durarem. E escolheu nao fazer."
+    Wait( 40 )
+    set Field_MusicVolume = 0
+    RunSoundCode2( 34305, 0, 128, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+    set VAR_GlobBool_167 = 0
+    if ( 1 ) {
+        set VAR_GlobBool_167 = 1
+    }
+    RunSoundCode2( 38401, 65535, 128, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 64, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 65 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    set General_FieldEntrance = 500 // O Fio da Nevoa: Cena 3
+    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+        set Field_AmbientSoundState1 = 3
+    }
+    if ( Field_AmbientSoundState2 < 9 ) {
+        set Field_AmbientSoundState2 = 3
+    }
+    Field( 1450 ) // Mage Village/Entrance
+    return
+
+
+#HW newentry 1
+#HW newfunction 0
+Function Code1_Init
+    return
+
+
+#HW newfunction 1
+Function Code1_Loop
+    SetTileAnimationFrame( 0, 0 )
+    Wait( 2 )
+    SetTileAnimationFrame( 0, 1 )
+    Wait( 2 )
+    SetTileAnimationFrame( 0, 2 )
+    Wait( 3 )
+    SetTileAnimationFrame( 0, 3 )
+    Wait( 3 )
+    SetTileAnimationFrame( 0, 4 )
+    Wait( 5 )
+    SetTileAnimationFrame( 0, 3 )
+    Wait( 1 )
+    SetTileAnimationFrame( 0, 2 )
+    Wait( 1 )
+    SetTileAnimationFrame( 0, 1 )
+    Wait( 2 )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 2
+#HW newfunction 0
+Function Code2_Init
+    return
+
+
+#HW newfunction 1
+Function Code2_Loop
+    SetTileAnimationFrame( 1, 0 )
+    Wait( 2 )
+    SetTileAnimationFrame( 1, 1 )
+    Wait( 2 )
+    SetTileAnimationFrame( 1, 2 )
+    Wait( 3 )
+    SetTileAnimationFrame( 1, 3 )
+    Wait( 3 )
+    SetTileAnimationFrame( 1, 4 )
+    Wait( 4 )
+    SetTileAnimationFrame( 1, 5 )
+    Wait( 5 )
+    SetTileAnimationFrame( 1, 6 )
+    Wait( 6 )
+    SetTileAnimationFrame( 1, 5 )
+    Wait( 1 )
+    SetTileAnimationFrame( 1, 4 )
+    Wait( 1 )
+    SetTileAnimationFrame( 1, 3 )
+    Wait( 1 )
+    SetTileAnimationFrame( 1, 2 )
+    Wait( 2 )
+    SetTileAnimationFrame( 1, 1 )
+    Wait( 3 )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 3
+#HW newfunction 0
+Function Code3_Init
+    return
+
+
+#HW newfunction 1
+Function Code3_Loop
+    SetTileAnimationFrame( 4, 0 )
+    Wait( 3 )
+    SetTileAnimationFrame( 4, 1 )
+    Wait( 3 )
+    SetTileAnimationFrame( 4, 2 )
+    Wait( 4 )
+    SetTileAnimationFrame( 4, 3 )
+    Wait( 6 )
+    SetTileAnimationFrame( 4, 2 )
+    Wait( 2 )
+    SetTileAnimationFrame( 4, 1 )
+    Wait( 2 )
+    SetTileAnimationFrame( 4, 0 )
+    Wait( 3 )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 4
+#HW newfunction 0
+Function Code4_Init
+    return
+
+
+#HW newfunction 1
+Function Code4_Loop
+    SetTileAnimationFrame( 2, 0 )
+    Wait( 3 )
+    SetTileAnimationFrame( 2, 1 )
+    Wait( 3 )
+    SetTileAnimationFrame( 2, 2 )
+    Wait( 4 )
+    SetTileAnimationFrame( 2, 3 )
+    Wait( 6 )
+    SetTileAnimationFrame( 2, 4 )
+    Wait( 8 )
+    SetTileAnimationFrame( 2, 3 )
+    Wait( 2 )
+    SetTileAnimationFrame( 2, 2 )
+    Wait( 3 )
+    SetTileAnimationFrame( 2, 1 )
+    Wait( 4 )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 5
+#HW newfunction 0
+Function Code5_Init
+    return
+
+
+#HW newfunction 1
+Function Code5_Loop
+    SetTileAnimationFrame( 3, 0 )
+    Wait( 3 )
+    SetTileAnimationFrame( 3, 1 )
+    Wait( 4 )
+    SetTileAnimationFrame( 3, 2 )
+    Wait( 5 )
+    SetTileAnimationFrame( 3, 3 )
+    Wait( 7 )
+    SetTileAnimationFrame( 3, 2 )
+    Wait( 2 )
+    SetTileAnimationFrame( 3, 1 )
+    Wait( 3 )
+    SetTileAnimationFrame( 3, 0 )
+    Wait( 4 )
+    Wait( 1 )
+    loop
+
+
+#HW newentry 6
+#HW newfunction 0
+Function Mikoto_Init
+    set VAR_GlobInt16_0 = 510
+    set VAR_GlobInt16_4 = 1051
+    set VAR_GlobInt16_6 = 192
+    SetModel( 539, 87 ) // Mikoto
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 1717 ) // Idle
+    SetWalkAnimation( 1738 ) // Walk
+    SetRunAnimation( 1726 ) // Run
+    SetLeftAnimation( 1730 ) // Turn_L
+    SetRightAnimation( 1734 ) // Turn_R
+    SetObjectLogicalSize( 20, 20, 30 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 0, 65 )
+    SetWalkSpeed( 15 )
+    SetObjectFlags( 14 )
+    return
+
+
+#HW newfunction 1
+Function Mikoto_Loop
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 23
+Function Mikoto_23
+    SetObjectFlags( 7 )
+    InitWalk(  )
+    Walk( 113, 954 )
+    InitWalk(  )
+    Walk( -120, 960 )
+    TurnTowardObject( 10, 16 ) // Vivi
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 24
+Function Mikoto_24
+    RunAnimation( 5549 ) // Talk_2_1
+    WaitAnimation(  )
+    RunAnimation( 5553 ) // Talk_2_2
+    WaitAnimation(  )
+    RunAnimation( 5557 ) // Talk_2_3
+    WaitAnimation(  )
+    return
+
+
+#HW newentry 7
+#HW newfunction 0
+Function Entry7_Init
+    SetRegion( ( 544, 738 ), ( 544, 1488 ), ( 132, 1256 ), ( 162, 746 ) )
+    return
+
+
+#HW newfunction 2
+Function Entry7_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    CalculateExitPosition(  )
+    ExitField(  )
+    set VAR_GlobBool_158 = 0
+    if ( VAR_GlobBool_159 == 1 ) {
+        DisableMove(  )
+        if ( VAR_GlobBool_144 == 0 ) {
+            DisableMenu(  )
+        } else {
+            Wait( 1 )
+        }
+    }
+    SetTriangleFlagMask( 127 )
+    PreloadField( 5, 1451 ) // Mage Village/Pond
+    set VAR_GlobInt16_21 = 1451
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+    Wait( 25 )
+    if ( VAR_GlobBool_167 == 1 ) {
+        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+        set VAR_GlobBool_167 = 0
+    }
+    if ( VAR_GlobBool_162 == 0 ) {
+    }
+    if ( VAR_GlobBool_163 == 0 ) {
+    }
+    set General_FieldEntrance = 14
+    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+        set Field_AmbientSoundState1 = 3
+    }
+    if ( Field_AmbientSoundState2 < 9 ) {
+        set Field_AmbientSoundState2 = 3
+    }
+    Field( 1451 ) // Mage Village/Pond
+    return
+
+
+#HW newentry 8
+#HW newfunction 0
+Function Entry8_Init
+    Wait( 2 )
+    RaiseWindows(  )
+    TerminateEntry( 255 ) // This
+    return
+
+
+#HW newentry PC1
+#HW newfunction 0
+Function Vivi_Init
+    set VAR_GlobInt16_0 = 510
+    set VAR_GlobInt16_4 = 1051
+    set VAR_GlobInt16_6 = 64
+    SetModel( 8, 61 ) // Vivi
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    SetWalkSpeed( 30 )
+    DefinePlayerCharacter(  )
+    return
+
+
+#HW newfunction 23
+Function Vivi_23
+    SetWalkSpeed( 15 )
+    InitWalk(  )
+    Walk( 113, 954 )
+    InitWalk(  )
+    Walk( -371, 958 )
+    TimedTurn( 0, 16 )
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 24
+Function Vivi_24
+    RunAnimation( 3974 ) // Utu_1
+    WaitAnimation(  )
+    SetStandAnimation( 3977 ) // Utu_2
+    return
+
+
+#HW newfunction 25
+Function Vivi_25
+    SetStandAnimation( 148 ) // Idle
+    RunAnimation( 3981 ) // Utu_3
+    WaitAnimation(  )
+    Wait( 8 )
+    SetAnimationSpeed( 0 )
+    StopTextureAnimation( 255, 2 ) // This (para de piscar)
+    EnableTextureAnimation( 255, 0 ) // This (olhos fechados)
+    Wait( 9 )
+    return
+
+
+#HW newfunction 26
+Function Vivi_26
+    SetAnimationSpeed( 16 )
+    StopTextureAnimation( 255, 0 ) // This (abre os olhos)
+    EnableTextureAnimation( 255, 2 ) // This (volta a piscar)
+    RunAnimation( 910 ) // No
+    WaitAnimation(  )
+    SetStandAnimation( 148 ) // Idle
+    TurnTowardObject( 6, 16 ) // Mikoto
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 11
+Function Vivi_11
+    InitWalk(  )
+    Walk( 113, 954 )
+    return
+
+
+#HW newfunction 12
+Function Vivi_12
+    InitWalk(  )
+    Walk( -371, 958 )
+    TimedTurn( 0, 16 )
+    WaitTurn(  )
+    RunAnimation( 912 ) // Break1
+    WaitAnimation(  )
+    RunAnimation( 914 ) // Yes
+    WaitAnimation(  )
+    set VAR_GlobInt16_0 = 64871
+    set VAR_GlobInt16_4 = 888
+    set VAR_GlobInt16_6 = 64
+    InitWalk(  )
+    Walk( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TimedTurn( 96, 16 )
+    return
+
+
+#HW newfunction 14
+Function Vivi_14
+    RunAnimation( 906 ) // Talk
+    return
+
+
+#HW newfunction 16
+Function Vivi_16
+    WaitTurn(  )
+    RunAnimation( 910 ) // No
+    WaitAnimation(  )
+    TurnTowardObject( 6, 16 ) // Black_MageB
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 20
+Function Vivi_20
+    WaitTurn(  )
+    TurnTowardObject( 6, 16 ) // Black_MageB
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 13
+Function Vivi_13
+    RunAnimation( 914 ) // Yes
+    WaitAnimation(  )
+    TurnTowardObject( 6, 16 ) // Black_MageB
+    WaitTurn(  )
+    return
+
+
+#HW newfunction 19
+Function Vivi_19
+    SetStandAnimation( 3977 ) // Utu_2
+    RunAnimation( 3974 ) // Utu_1
+    WaitAnimation(  )
+    return

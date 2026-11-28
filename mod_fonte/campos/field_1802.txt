@@ -1,0 +1,1276 @@
+#HW filetype FIELDSCRIPT
+
+#HW fileid 1802 // A. Castle/Garnet’s Roo
+#HW newentry 0
+#HW newfunction 0
+Function Main_Init
+    set VAR_GlobBool_159 = 0
+    set VAR_GlobUInt8_17 = 255
+    set VAR_GenBool_191 = 0
+    if ( General_LoadedGame == 1 ) {
+        set General_FieldEntrance = 10000
+    }
+    set General_LoadedGame = 0
+    set Field_AmbientSoundID1 = 65535
+    if ( Field_AmbientSoundState1 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState1 == 2 ) && ( Field_AmbientSoundID1 < 0 ) ) {
+            set Field_AmbientSoundState1 = 9
+        } else {
+            if ( Field_AmbientSoundID1 < 0 ) {
+                set Field_AmbientSoundState1 = 0
+            } else {
+                set Field_AmbientSoundState1 = 1
+            }
+        }
+    }
+    set Field_AmbientSoundID2 = 65535
+    if ( Field_AmbientSoundState2 == 9 ) {
+    } else {
+        if ( ( Field_AmbientSoundState2 == 2 ) && ( Field_AmbientSoundID2 < 0 ) ) {
+            set Field_AmbientSoundState2 = 9
+        } else {
+            if ( Field_AmbientSoundID2 < 0 ) {
+                set Field_AmbientSoundState2 = 0
+            } else {
+                set Field_AmbientSoundState2 = 1
+            }
+        }
+    }
+    if ( General_FieldEntrance == 502 ) {
+        // O FIO DA NEVOA
+        DisableMove(  )
+        DisableMenu(  )
+        InitObject( 10, 0 ) // Vivi
+        InitObject( 11, 0 ) // Garnet
+        MoveCamera( 160, 112, 1, 8 )
+        RunSoundCode( 0, 29 ) // Play Music
+        while ( SyncSounds != 0 ) {
+            Wait( 1 )
+        }
+        set Field_MusicVolume = 125
+        RunSoundCode1( 16897, 29, Field_MusicVolume ) // Music Volume
+        set VAR_GlobBool_167 = 0
+        Wait( 2 )
+        if ( VAR_GlobUInt8_17 == 255 ) {
+            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+        }
+        CalculateScreenPosition( 250 ) // Player Character
+        FadeFilter( 7, 24, VAR_GlobUInt8_17, 0, 0, 0 )
+        return
+    }
+    SetControlDirection( -12, 0 )
+    InitCode( 1, 0 ) // Code1
+    SetDialogProgression( 0 )
+    if ( General_FieldEntrance != 440 ) {
+        if ( General_ScenarioCounter <= 7030 ) {
+            set General_FieldEntrance = 427
+        }
+        if ( General_ScenarioCounter >= 7040 ) {
+            set General_FieldEntrance = 428
+        }
+    }
+    switchex 3 ( General_FieldEntrance ) {
+    case 427:
+        set VAR_GlobUInt8_24 = 1
+        InitObject( 8, 0 ) // Dagger
+        InitObject( 9, 0 ) // Steiner
+        InitObject( 3, 0 ) // Doctor_Tot
+        InitObject( 14, 0 ) // Beatrix
+        MoveCamera( 283, 112, 1, 8 )
+        RunSoundCode( 1792, 29 ) // Load Music ; Garnet's Theme
+        while ( SyncSounds != 0 ) {
+            Wait( 1 )
+        }
+        RunSoundCode1( 16903, 29, 21 ) // Skip Music Phrase ; Garnet's Theme
+        RunSoundCode1( 16897, 29, 0 ) // Music Volume ; Garnet's Theme
+        set Field_MusicVolume = 125
+        RunSoundCode2( 34305, 0, 360, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+        set VAR_GlobBool_167 = 0
+        break
+    case 428:
+        set VAR_GlobUInt8_24 = 19
+        InitObject( 2, 0 ) // Dagger_Queen
+        InitObject( 14, 0 ) // Beatrix
+        MoveCamera( 160, 112, 1, 8 )
+        RunSoundCode( 1792, 29 ) // Load Music ; Garnet's Theme
+        while ( SyncSounds != 0 ) {
+            Wait( 1 )
+        }
+        RunSoundCode1( 16903, 29, 53 ) // Skip Music Phrase ; Garnet's Theme
+        RunSoundCode1( 16897, 29, 0 ) // Music Volume ; Garnet's Theme
+        set Field_MusicVolume = 125
+        RunSoundCode2( 34305, 0, 360, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+        set VAR_GlobBool_167 = 0
+        break
+    case 440:
+        set VAR_GlobUInt8_24 = 0
+        InitObject( 6, 0 ) // Zidane
+        InitRegion( 5, 0 ) // Region5
+        break
+    default:
+        InitObject( 8, 0 ) // Dagger
+        InitObject( 2, 0 ) // Dagger_Queen
+        break
+    }
+    if ( VAR_GlobBool_158 == 0 ) {
+        SetTriangleFlagMask( 127 )
+    } else {
+        SetTriangleFlagMask( 255 )
+    }
+    Wait( 2 )
+    Wait( 2 )
+    if ( Field_AmbientSoundState1 == 9 ) {
+        SetTextVariable( 2, 0 )
+        WindowAsync( 6, 0, 56 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState1 = 0
+    }
+    if ( Field_AmbientSoundState2 == 9 ) {
+        SetTextVariable( 2, 1 )
+        WindowAsync( 6, 0, 56 ) // "Error Env Play() Slot=0"
+        RaiseWindows(  )
+        WaitWindow( 6 )
+        set Field_AmbientSoundState2 = 0
+    }
+    set VAR_GlobBool_159 = 1
+    if ( VAR_GlobBool_158 == 1 ) {
+        set VAR_GlobBool_158 = 1
+        if ( VAR_GlobBool_159 == 1 ) {
+            if ( VAR_GlobBool_156 == 0 ) {
+                EnableMove(  )
+                SetTriangleFlagMask( 255 )
+                if ( VAR_GlobBool_144 == 0 ) {
+                    EnableMenu(  )
+                }
+            }
+        }
+    }
+    if ( VAR_GlobUInt8_17 == 255 ) {
+        set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+    }
+    CalculateScreenPosition( 250 ) // Player Character
+    FadeFilter( 7, 16, VAR_GlobUInt8_17, 0, 0, 0 )
+    return
+
+
+#HW newfunction 1
+Function Main_Loop
+    if ( General_FieldEntrance == 502 ) {
+        Wait( 30 )
+        RunScriptAsync( 2, 10, 20 ) // Vivi entra
+        Wait( 60 )
+        TimedTurnEx( 11, AngleOfVector(( GetEntryPosX(10) - GetEntryPosX(11) ), ( GetEntryPosY(10) - GetEntryPosY(11) )), 16 )
+        Wait( 10 )
+        WindowSyncEx( 11, 0, 128, 127 ) // Garnet: Vivi! Que bom ver voce.
+        TimedTurnEx( 10, AngleOfVector(( GetEntryPosX(11) - GetEntryPosX(10) ), ( GetEntryPosY(11) - GetEntryPosY(10) )), 16 )
+        Wait( 5 )
+        WindowSyncEx( 10, 0, 128, 128 ) // Vivi: Esta, sim. E voce...
+        Wait( 10 )
+        WindowSyncEx( 11, 0, 128, 129 ) // Garnet: Estou...
+        Wait( 10 )
+        TimedTurnEx( 11, 67, 16 )
+        Wait( 10 )
+        WindowSyncEx( 11, 0, 128, 130 ) // Garnet: Alexandria ainda tem muito...
+        WindowSyncEx( 11, 0, 128, 131 ) // Garnet: As vezes eu olho pela janela...
+        Wait( 15 )
+        WindowSyncEx( 10, 0, 128, 132 ) // Vivi: O Zidane vai voltar.
+        Wait( 15 )
+        TimedTurnEx( 11, AngleOfVector(( GetEntryPosX(10) - GetEntryPosX(11) ), ( GetEntryPosY(10) - GetEntryPosY(11) )), 16 )
+        Wait( 10 )
+        WindowSyncEx( 11, 0, 128, 133 ) // Garnet: Voce veio aqui por algum motivo?
+        Wait( 20 )
+        WindowSyncEx( 10, 0, 128, 134 ) // Vivi: ...Nao. So queria ver voce.
+        Wait( 40 )
+        if ( VAR_GlobUInt8_17 == 255 ) {
+            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+        }
+        CalculateScreenPosition( 250 ) // Player Character
+        FadeFilter( 6, 32, VAR_GlobUInt8_17, 255, 255, 255 )
+        Wait( 40 )
+        set VAR_GlobBool_167 = 1
+        RunSoundCode( 265, 65535 ) // Stop Current Music
+        set General_FieldEntrance = 503
+        if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+            set Field_AmbientSoundState1 = 3
+        }
+        if ( Field_AmbientSoundState2 < 9 ) {
+            set Field_AmbientSoundState2 = 3
+        }
+        Field( 1801 ) // A. Castle/Queen chamber
+    }
+    return
+
+
+#HW newentry 1
+#HW newfunction 0
+Function Code1_Init
+    return
+
+
+#HW newfunction 1
+Function Code1_Loop
+    set VAR_GlobBool_230 = 0
+    switch 24 ( VAR_GlobUInt8_24 ) from 1 {
+    case +0:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 2
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +1:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 3
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +2:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 4
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +3:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 5
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +4:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 6
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +5:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 7
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +6:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 8
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +7:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 9
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +8:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 10
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +9:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 11
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +10:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 12
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +11:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 13
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +12:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 14
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +13:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 15
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +14:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 16
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +15:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 17
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +16:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 18
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +17:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 25
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +18:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 20
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +19:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 21
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +20:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 22
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +21:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 23
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +22:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 24
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    case +23:
+        if ( VAR_GlobBool_231 == 1 ) {
+            set VAR_GlobUInt8_24 = 25
+            set VAR_GlobBool_231 = 0
+        }
+        break
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newentry 2
+#HW newfunction 0
+Function Dagger_Queen_Init
+    set VAR_GlobInt16_0 = 64908
+    set VAR_GlobInt16_4 = 192
+    set VAR_GlobInt16_6 = 67
+    set VAR_GlobInt16_2 = 0
+    SetModel( 419, 91 ) // Dagger Queen
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 3602 ) // Idle
+    SetWalkAnimation( 3606 ) // Walk
+    SetRunAnimation( 3606 ) // Walk
+    SetLeftAnimation( 3606 ) // Walk
+    SetRightAnimation( 3606 ) // Walk
+    SetObjectLogicalSize( 20, 26, 42 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 89, 4 )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 1
+Function Dagger_Queen_Loop
+    switch 5 ( VAR_GlobUInt8_24 ) from 20 {
+    case +0:
+        MoveCamera( 244, 112, 128, 0 )
+        Wait( 128 )
+        Wait( 10 )
+        WindowAsync( 0, 128, 190 ) // "Thank you..."
+        RunAnimation( 7224 ) // Thank_You_1
+        WaitAnimation(  )
+        RunAnimation( 7418 ) // Thank_You_3
+        WaitAnimation(  )
+        WaitWindow( 0 )
+        Wait( 10 )
+        WindowSync( 0, 128, 191 ) // "Dagger “By the way...”"
+        WindowSync( 0, 128, 192 ) // "Dagger “There is something I must  tell you, Beatrix.”"
+        set VAR_GlobBool_231 = 1
+        break
+    case +2:
+        WindowSync( 0, 128, 194 ) // "Dagger “I am not my mother’s... I mean,  Queen Brahne is not my real mother.”"
+        set VAR_GlobBool_231 = 1
+        break
+    case +4:
+        MoveCamera( 166, 112, 120, 8 )
+        SetWalkSpeed( 5 )
+        InitWalk(  )
+        Walk( -1253, 192 )
+        Wait( 30 )
+        WindowSync( 0, 128, 199 ) // "Beatrix..."
+        Wait( 10 )
+        WindowSync( 0, 128, 200 ) // "Thank you..."
+        set Field_MusicVolume = 0
+        RunSoundCode2( 34305, 0, 128, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+        set VAR_GlobBool_167 = 0
+        if ( 1 ) {
+            set VAR_GlobBool_167 = 1
+        }
+        RunSoundCode2( 38401, 65535, 128, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        PreloadField( 5, 1803 ) // A. Castle/Guardhouse
+        set VAR_GlobInt16_21 = 1803
+        if ( VAR_GlobUInt8_17 == 255 ) {
+            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+        }
+        CalculateScreenPosition( 250 ) // Player Character
+        FadeFilter( 6, 64, VAR_GlobUInt8_17, 255, 255, 255 )
+        Wait( 65 )
+        if ( VAR_GlobBool_167 == 1 ) {
+            RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+            set VAR_GlobBool_167 = 0
+        }
+        if ( VAR_GlobBool_162 == 0 ) {
+        }
+        if ( VAR_GlobBool_163 == 0 ) {
+        }
+        set General_FieldEntrance = 0
+        if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+            set Field_AmbientSoundState1 = 3
+        }
+        if ( Field_AmbientSoundState2 < 9 ) {
+            set Field_AmbientSoundState2 = 3
+        }
+        Field( 1803 ) // A. Castle/Guardhouse
+        set VAR_GlobBool_231 = 1
+        break
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newentry 3
+#HW newfunction 0
+Function Doctor_Tot_Init
+    set VAR_GlobInt16_0 = 62447
+    set VAR_GlobInt16_4 = 2222
+    set VAR_GlobInt16_6 = 167
+    set VAR_GlobInt16_2 = 0
+    SetModel( 171, 75 ) // Doctor Tot
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2266 ) // Idle
+    SetWalkAnimation( 2261 ) // Walk
+    SetRunAnimation( 2256 ) // Run
+    SetLeftAnimation( 2252 ) // Turn_L
+    SetRightAnimation( 2282 ) // Turn_R
+    SetObjectLogicalSize( 20, 20, 30 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 64, 1 )
+    SetObjectFlags( 7 )
+    return
+
+
+#HW newfunction 1
+Function Doctor_Tot_Loop
+    switch 9 ( VAR_GlobUInt8_24 ) from 5 {
+    case +0:
+        RunSoundCode3( 53248, 633, 0, 72, 125 ) // Play Sound ; [Unknown Audio]
+        RunTileAnimationEx( 0, 0, 4 )
+        SetTileAnimationSpeed( 0, 128 )
+        Wait( 10 )
+        MoveCamera( 205, 112, 30, 8 )
+        SetWalkSpeed( 12 )
+        InitWalk(  )
+        Walk( -2447, 2028 )
+        WindowAsync( 5, 128, 127 ) // "Tot “O-Oh.  What’s happening here?”"
+        RunAnimation( 2275 ) // Think
+        WaitAnimation(  )
+        RunAnimation( 2277 ) // Think_Idle
+        WaitAnimation(  )
+        WaitWindow( 5 )
+        set VAR_GlobBool_231 = 1
+        break
+    case +1:
+        set VAR_GlobUInt8_26 = 2
+        Wait( 1 )
+        WindowAsync( 5, 128, 128 ) // "Tot “Princess, it is time for  you to get changed.”"
+        TimedTurn( Angle(63378, 909), 16 )
+        WaitTurn(  )
+        InitWalk(  )
+        Walk( -2158, 909 )
+        TurnTowardObject( 8, 16 ) // Dagger
+        WaitTurn(  )
+        WaitWindow( 5 )
+        TurnTowardObject( 14, 16 ) // Beatrix
+        WaitTurn(  )
+        WindowSync( 5, 128, 129 ) // "Tot “General Beatrix,  will you help her?”"
+        set VAR_GlobUInt8_26--
+        while ( VAR_GlobUInt8_26 > 0 ) {
+            set VAR_GlobBool_230 = 1
+            Wait( 1 )
+        }
+        while ( VAR_GlobBool_230 == 1 ) {
+            Wait( 1 )
+        }
+        set VAR_GlobBool_231 = 1
+        break
+    case +3:
+        WindowAsync( 5, 128, 131 ) // "Tot “Oh, there is something I must  give you, Princess.”"
+        TimedTurn( Angle(64486, 570), 16 )
+        WaitTurn(  )
+        InitWalk(  )
+        Walk( -1050, 570 )
+        WaitWindow( 5 )
+        set VAR_GlobBool_231 = 1
+        break
+    case +4:
+        RunAnimation( 11872 ) // Potion_1
+        WaitAnimation(  )
+        RunAnimation( 11885 ) // Potion_3
+        WaitAnimation(  )
+        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+        AddItem( 233, 1 )
+        SetTextVariable( 0, 233 )
+        if ( 1 ) {
+            WindowSync( 7, 0, 57 ) // "  Received Item!  "
+        } else {
+            WindowSync( 7, 0, 58 ) // "  Received Item Card!  "
+        }
+        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+        AddItem( 234, 1 )
+        SetTextVariable( 0, 234 )
+        if ( 1 ) {
+            WindowSync( 7, 0, 57 ) // "  Received Item!  "
+        } else {
+            WindowSync( 7, 0, 58 ) // "  Received Item Card!  "
+        }
+        RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate
+        AddItem( 225, 1 )
+        SetTextVariable( 0, 225 )
+        if ( 1 ) {
+            WindowSync( 7, 0, 57 ) // "  Received Item!  "
+        } else {
+            WindowSync( 7, 0, 58 ) // "  Received Item Card!  "
+        }
+        WindowSync( 5, 128, 132 ) // "Tot “Those stones contain your power, which  Queen Brahne forcibly...”"
+        WindowSync( 5, 128, 133 ) // "Tot “Well, that is all in the past...”"
+        set VAR_GlobUInt8_26--
+        while ( VAR_GlobUInt8_26 > 0 ) {
+            set VAR_GlobBool_230 = 1
+            Wait( 1 )
+        }
+        while ( VAR_GlobBool_230 == 1 ) {
+            Wait( 1 )
+        }
+        set VAR_GlobBool_231 = 1
+        break
+    case +5:
+        set VAR_GlobUInt8_26 = 2
+        Wait( 1 )
+        TimedTurn( Angle(63375, 982), 16 )
+        WaitTurn(  )
+        InitWalk(  )
+        Walk( -2161, 982 )
+        InitWalk(  )
+        Walk( -2447, 2028 )
+        Wait( 10 )
+        TurnTowardObject( 9, 16 ) // Steiner
+        WaitTurn(  )
+        set VAR_GlobUInt8_26--
+        while ( VAR_GlobUInt8_26 > 0 ) {
+            set VAR_GlobBool_230 = 1
+            Wait( 1 )
+        }
+        while ( VAR_GlobBool_230 == 1 ) {
+            Wait( 1 )
+        }
+        set VAR_GlobBool_231 = 1
+        break
+    case +6:
+        set VAR_GlobUInt8_26 = 2
+        Wait( 1 )
+        WindowSync( 5, 128, 135 ) // "Tot “Master Steiner...?”"
+        RunAnimation( 2275 ) // Think
+        WaitAnimation(  )
+        SetStandAnimation( 2264 ) // Think_Loop
+        WindowAsync( 5, 128, 136 ) // "Tot “Master Steiner, do you  intend to stay here and watch?”"
+        WaitWindow( 5 )
+        RunAnimation( 2277 ) // Think_Idle
+        SetStandAnimation( 2266 ) // Idle
+        set VAR_GlobUInt8_26--
+        while ( VAR_GlobUInt8_26 > 0 ) {
+            set VAR_GlobBool_230 = 1
+            Wait( 1 )
+        }
+        while ( VAR_GlobBool_230 == 1 ) {
+            Wait( 1 )
+        }
+        set VAR_GlobBool_231 = 1
+        break
+    case +8:
+        set VAR_GlobUInt8_26 = 2
+        Wait( 1 )
+        TimedTurn( Angle(62447, 2222), 16 )
+        WaitTurn(  )
+        InitWalk(  )
+        Walk( -3089, 2222 )
+        set VAR_GlobUInt8_26--
+        while ( VAR_GlobUInt8_26 > 0 ) {
+            set VAR_GlobBool_230 = 1
+            Wait( 1 )
+        }
+        while ( VAR_GlobBool_230 == 1 ) {
+            Wait( 1 )
+        }
+        set VAR_GlobBool_231 = 1
+        break
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newentry 4
+#HW newfunction 0
+Function Entry4_Init
+    InitWalk(  )
+    Walk( -2559, 2141 )
+    RunSoundCode3( 53248, 633, 0, 72, 125 ) // Play Sound ; [Unknown Audio]
+    RunTileAnimationEx( 0, 0, 4 )
+    SetTileAnimationSpeed( 0, 128 )
+    TimedTurn( Angle(62022, 2220), 32 )
+    WaitTurn(  )
+    InitWalk(  )
+    Walk( -3514, 2220 )
+    RunSoundCode3( 53248, 1879, 0, 72, 125 ) // Play Sound ; [Unknown Audio]
+    RunTileAnimationEx( 0, 4, 0 )
+    SetTileAnimationSpeed( 0, -128 )
+    TerminateEntry( 255 ) // This
+    return
+
+
+#HW newentry 5
+#HW newfunction 0
+Function Region5_Init
+    SetRegion( ( -3083, 2274 ), ( -3083, 2064 ), ( -2399, 1800 ), ( -2399, 2300 ) )
+    return
+
+
+#HW newfunction 2
+Function Region5_Range
+    ifnot ( IsMovementEnabled ) {
+        return
+    }
+    CalculateExitPosition(  )
+    set VAR_GlobInt16_6 = ( ( GetEntryAngle(250) - AngleOfVector(( GetFieldExitX - GetEntryPosX(250) ), ( GetFieldExitY - GetEntryPosY(250) )) ) & 255 )
+    if ( ( VAR_GlobInt16_6 < 48 ) || ( VAR_GlobInt16_6 > 208 ) ) {
+        if ( VAR_GlobBool_165 ) {
+            set Field_MusicVolume = 0
+            RunSoundCode2( 34305, 0, 64, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+            set VAR_GlobBool_167 = 0
+            if ( 1 ) {
+                set VAR_GlobBool_167 = 1
+            }
+        }
+        if ( VAR_GlobBool_164 ) {
+            RunSoundCode2( 38401, 65535, 64, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+        }
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        PreloadField( 5, 1821 ) // A. Castle/Interior
+        set VAR_GlobInt16_21 = 1821
+        RunScriptSync( 2, 250, 11 ) // Player Character
+        Wait( 4 )
+        RunScript( 2, 250, 12 ) // Player Character
+        Wait( 1 )
+        RunSoundCode3( 53248, 633, 0, -128, 125 ) // Play Sound ; [Unknown Audio]
+        RunTileAnimationEx( 0, 0, 4 )
+        SetTileAnimationSpeed( 0, 128 )
+        Wait( 5 )
+        if ( VAR_GlobUInt8_17 == 255 ) {
+            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+        }
+        CalculateScreenPosition( 250 ) // Player Character
+        FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )
+        Wait( 25 )
+        if ( VAR_GlobBool_167 == 1 ) {
+            RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+            set VAR_GlobBool_167 = 0
+        }
+        if ( VAR_GlobBool_162 == 0 ) {
+        }
+        if ( VAR_GlobBool_163 == 0 ) {
+        }
+        set General_FieldEntrance = 426
+        if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+            set Field_AmbientSoundState1 = 3
+        }
+        if ( Field_AmbientSoundState2 < 9 ) {
+            set Field_AmbientSoundState2 = 3
+        }
+        Field( 1821 ) // A. Castle/Interior
+    }
+    set VAR_GlobBool_162 = 0
+    set VAR_GlobBool_163 = 0
+    set VAR_GlobBool_165 = 0
+    set VAR_GlobBool_164 = 0
+    return
+
+
+#HW newentry PC0
+#HW newfunction 0
+Function Zidane_Init
+    set VAR_GlobInt16_0 = 63203
+    set VAR_GlobInt16_4 = 1947
+    set VAR_GlobInt16_6 = 205
+    set VAR_GlobInt16_2 = 0
+    SetModel( 98, 93 ) // Zidane
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 200 ) // Idle
+    SetWalkAnimation( 25 ) // Walk
+    SetRunAnimation( 38 ) // Run
+    SetLeftAnimation( 40 ) // Turn_L
+    SetRightAnimation( 41 ) // Turn_R
+    SetObjectLogicalSize( 20, 24, 40 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 97, 61 )
+    DefinePlayerCharacter(  )
+    set VAR_GlobBool_158 = 1
+    if ( VAR_GlobBool_159 == 1 ) {
+        if ( VAR_GlobBool_156 == 0 ) {
+            EnableMove(  )
+            SetTriangleFlagMask( 255 )
+            if ( VAR_GlobBool_144 == 0 ) {
+                EnableMenu(  )
+            }
+        }
+    }
+    return
+
+
+#HW newfunction 1
+Function Zidane_Loop
+    set VAR_GlobUInt8_24
+    Wait( 1 )
+    loop
+
+
+#HW newfunction 11
+Function Zidane_11
+    TurnInstant( Angle(GetFieldExitX, GetFieldExitY) )
+    RunAnimation( 1071 ) // Open_Door1
+    return
+
+
+#HW newfunction 12
+Function Zidane_12
+    SetWalkAnimation( 1070 ) // Open_Door2
+    SetWalkSpeed( 15 )
+    InitWalk(  )
+    MakeAnimationLoop( 3 )
+    Walk( GetFieldExitX, GetFieldExitY )
+    SetWalkSpeed( 30 )
+    InitWalk(  )
+    MakeAnimationLoop( 8 )
+    Walk( GetFieldExitX, GetFieldExitY )
+    SetWalkAnimation( 25 ) // Walk
+    InitWalk(  )
+    Walk( GetFieldExitX, GetFieldExitY )
+    return
+
+
+#HW newentry PC2
+#HW newfunction 0
+Function Dagger_Init
+    set VAR_GlobInt16_0 = 64767
+    set VAR_GlobInt16_4 = 458
+    set VAR_GlobInt16_6 = 191
+    set VAR_GlobInt16_2 = 0
+    SetModel( 185, 91 ) // Dagger
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2089 ) // Idle
+    SetWalkAnimation( 2086 ) // Walk
+    SetRunAnimation( 2091 ) // Run
+    SetLeftAnimation( 2088 ) // Turn_L
+    SetRightAnimation( 2084 ) // Turn_R
+    SetObjectLogicalSize( 20, 26, 42 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 89, 4 )
+    DefinePlayerCharacter(  )
+    EnableHeadFocus( 0 )
+    return
+
+
+#HW newfunction 1
+Function Dagger_Loop
+    switchex 6 ( VAR_GlobUInt8_24 ) {
+    case 1:
+        SetStandAnimation( 3341 ) // Think_1_2
+        Wait( 30 )
+        RunAnimation( 978 ) // Think_1_3
+        WaitAnimation(  )
+        RunAnimation( 3343 ) // Think_2_1
+        WaitAnimation(  )
+        SetStandAnimation( 3339 ) // Think_2_2
+        WindowSync( 0, 128, 121 ) // "Steiner?"
+        set VAR_GlobBool_231 = 1
+        break
+    case 3:
+        RunAnimation( 960 ) // Think_2_3
+        SetStandAnimation( 2089 ) // Idle
+        WindowSync( 0, 128, 123 ) // "Um..."
+        WaitAnimation(  )
+        WindowAsync( 0, 128, 124 ) // "Dagger “I’d like to find Zidane and  talk to him...”"
+        TurnTowardObject( 9, 16 ) // Steiner
+        WaitTurn(  )
+        RunAnimation( 9804 ) // Talk_2_1
+        WaitAnimation(  )
+        RunAnimation( 9816 ) // Talk_2_3
+        WaitAnimation(  )
+        WaitWindow( 0 )
+        set VAR_GlobBool_231 = 1
+        break
+    case 14:
+        WindowAsync( 0, 128, 139 ) // "Beatrix..."
+        TurnTowardObject( 14, 16 ) // Beatrix
+        WaitTurn(  )
+        WaitWindow( 0 )
+        WindowAsync( 0, 128, 140 ) // "Dagger “I’d like to see Zidane...  Please?”"
+        RunAnimation( 9804 ) // Talk_2_1
+        WaitAnimation(  )
+        RunAnimation( 9816 ) // Talk_2_3
+        WaitAnimation(  )
+        WaitWindow( 0 )
+        set VAR_GlobBool_231 = 1
+        break
+    case 9:
+        set VAR_GlobUInt8_26 = 2
+        Wait( 1 )
+        Wait( 30 )
+        RunAnimation( 8292 ) // Receive_1_1
+        WaitAnimation(  )
+        RunAnimation( 8288 ) // Receive_1_3
+        WaitAnimation(  )
+        set VAR_GlobUInt8_26--
+        while ( VAR_GlobUInt8_26 > 0 ) {
+            set VAR_GlobBool_230 = 1
+            Wait( 1 )
+        }
+        while ( VAR_GlobBool_230 == 1 ) {
+            Wait( 1 )
+        }
+        set VAR_GlobBool_231 = 1
+        break
+    case 16:
+        WindowAsync( 0, 128, 142 ) // "Dagger “Even you agree with Steiner.”"
+        TimedTurn( 222, 32 )
+        WaitTurn(  )
+        RunAnimation( 4445 ) // Angry_2_1
+        WaitAnimation(  )
+        RunAnimation( 4453 ) // Angry_2_3
+        WaitAnimation(  )
+        WaitWindow( 0 )
+        set VAR_GlobBool_231 = 1
+        break
+    case 18:
+        Wait( 10 )
+        WindowAsync( 0, 128, 144 ) // "Dagger “I know... It’s okay.”"
+        RunAnimation( 528 ) // No
+        WaitAnimation(  )
+        WaitWindow( 0 )
+        Wait( 10 )
+        set Field_MusicVolume = 0
+        RunSoundCode2( 34305, 0, 128, Field_MusicVolume ) // All Musics Volume Intpl ; Battle
+        set VAR_GlobBool_167 = 0
+        if ( 1 ) {
+            set VAR_GlobBool_167 = 1
+        }
+        RunSoundCode2( 38401, 65535, 128, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]
+        set VAR_GlobBool_158 = 0
+        if ( VAR_GlobBool_159 == 1 ) {
+            DisableMove(  )
+            if ( VAR_GlobBool_144 == 0 ) {
+                DisableMenu(  )
+            } else {
+                Wait( 1 )
+            }
+        }
+        SetTriangleFlagMask( 127 )
+        PreloadField( 5, 1806 ) // A. Castle/Hallway
+        set VAR_GlobInt16_21 = 1806
+        if ( VAR_GlobUInt8_17 == 255 ) {
+            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))
+        }
+        CalculateScreenPosition( 250 ) // Player Character
+        FadeFilter( 6, 64, VAR_GlobUInt8_17, 255, 255, 255 )
+        Wait( 65 )
+        if ( VAR_GlobBool_167 == 1 ) {
+            RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]
+            set VAR_GlobBool_167 = 0
+        }
+        if ( VAR_GlobBool_162 == 0 ) {
+        }
+        if ( VAR_GlobBool_163 == 0 ) {
+        }
+        set General_FieldEntrance = 0
+        if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita "Error Env Play" no proximo mapa
+            set Field_AmbientSoundState1 = 3
+        }
+        if ( Field_AmbientSoundState2 < 9 ) {
+            set Field_AmbientSoundState2 = 3
+        }
+        Field( 1806 ) // A. Castle/Hallway
+        set VAR_GlobBool_231 = 1
+        break
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newentry PC3
+#HW newfunction 0
+Function Steiner_Init
+    set VAR_GlobInt16_0 = 63350
+    set VAR_GlobInt16_4 = 469
+    set VAR_GlobInt16_6 = 207
+    set VAR_GlobInt16_2 = 0
+    SetModel( 5489, 104 ) // Steiner
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2001 ) // Idle
+    SetWalkAnimation( 1996 ) // Walk
+    SetRunAnimation( 2005 ) // Run
+    SetLeftAnimation( 1986 ) // Turn_L
+    SetRightAnimation( 2010 ) // Turn_R
+    SetObjectLogicalSize( 30, 35, 50 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 97, 32 )
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 1996, 4, 925 ) // Add Sound
+    RunModelCode( 17, 1996, 4, 925 ) // Add Secondary Sound
+    RunModelCode( 18, 1996, 4, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 1996, 14, 925 ) // Add Sound
+    RunModelCode( 17, 1996, 14, 925 ) // Add Secondary Sound
+    RunModelCode( 18, 1996, 14, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 2005, 0, 925 ) // Add Sound
+    RunModelCode( 17, 2005, 0, 925 ) // Add Secondary Sound
+    RunModelCode( 18, 2005, 0, 1 ) // Sound Random Pitch
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunSoundCode( 4616, 925 ) // Sound Null ; [Unknown Audio]
+    RunModelCode( 16, 2005, 9, 925 ) // Add Sound
+    RunModelCode( 17, 2005, 9, 925 ) // Add Secondary Sound
+    RunModelCode( 18, 2005, 9, 1 ) // Sound Random Pitch
+    return
+
+
+#HW newfunction 1
+Function Steiner_Loop
+    switchex 5 ( VAR_GlobUInt8_24 ) {
+    case 2:
+        MoveCamera( 247, 112, 30, 8 )
+        EnableHeadFocus( 0 )
+        SetWalkSpeed( 22 )
+        InitWalk(  )
+        Walk( -1485, 426 )
+        RunAnimation( 1984 ) // Salute
+        Wait( 10 )
+        WindowSync( 4, 128, 122 ) // "Steiner “Yes, Princess!”"
+        WaitAnimation(  )
+        set VAR_GlobBool_231 = 1
+        break
+    case 4:
+        WindowAsync( 4, 128, 125 ) // "Steiner “Princess, you have more important  matters at hand!”"
+        RunAnimation( 6994 ) // Angry_1_1
+        WaitAnimation(  )
+        RunAnimation( 6986 ) // Angry_1_3
+        WaitAnimation(  )
+        WaitWindow( 4 )
+        WindowAsync( 4, 128, 126 ) // "Steiner “You live in a different  world now!”"
+        RunAnimation( 7352 ) // Talk_1_1
+        WaitAnimation(  )
+        RunAnimation( 7364 ) // Talk_1_3
+        WaitAnimation(  )
+        WaitWindow( 4 )
+        set VAR_GlobBool_231 = 1
+        break
+    case 11:
+        Wait( 20 )
+        TurnTowardObject( 3, 32 ) // Doctor_Tot
+        WaitTurn(  )
+        set VAR_GlobUInt8_26--
+        while ( VAR_GlobUInt8_26 > 0 ) {
+            set VAR_GlobBool_230 = 1
+            Wait( 1 )
+        }
+        while ( VAR_GlobBool_230 == 1 ) {
+            Wait( 1 )
+        }
+        set VAR_GlobBool_231 = 1
+        break
+    case 12:
+        WindowAsync( 4, 128, 137 ) // "Steiner “N-No, I am not...”"
+        TurnTowardObject( 8, 32 ) // Dagger
+        WaitTurn(  )
+        TurnTowardObject( 14, 32 ) // Beatrix
+        WaitTurn(  )
+        TurnTowardObject( 8, 32 ) // Dagger
+        WaitTurn(  )
+        TimedTurn( 254, 32 )
+        WaitTurn(  )
+        TurnTowardObject( 3, 32 ) // Doctor_Tot
+        WaitTurn(  )
+        WaitWindow( 4 )
+        TurnTowardObject( 8, 32 ) // Dagger
+        WaitTurn(  )
+        WindowAsync( 4, 128, 138 ) // "Steiner “E-Excuse me!”"
+        RunAnimation( 1984 ) // Salute
+        WaitAnimation(  )
+        WaitWindow( 4 )
+        set VAR_GlobBool_231 = 1
+        break
+    case 13:
+        SetWalkSpeed( 45 )
+        TimedTurn( Angle(63661, 664), 32 )
+        WaitTurn(  )
+        InitWalk(  )
+        Walk( -1875, 664 )
+        InitWalk(  )
+        Walk( -2493, 2007 )
+        TurnTowardObject( 8, 32 ) // Dagger
+        WaitTurn(  )
+        RunAnimation( 1984 ) // Salute
+        WaitAnimation(  )
+        TimedTurn( Angle(62447, 2222), 32 )
+        WaitTurn(  )
+        InitWalk(  )
+        Walk( -3089, 2222 )
+        RunSoundCode3( 53248, 1879, 0, 72, 125 ) // Play Sound ; [Unknown Audio]
+        RunTileAnimationEx( 0, 4, 0 )
+        SetTileAnimationSpeed( 0, -128 )
+        Wait( 5 )
+        MoveCamera( 268, 112, 60, 8 )
+        Wait( 60 )
+        set VAR_GlobUInt8_26--
+        while ( VAR_GlobUInt8_26 > 0 ) {
+            set VAR_GlobBool_230 = 1
+            Wait( 1 )
+        }
+        while ( VAR_GlobBool_230 == 1 ) {
+            Wait( 1 )
+        }
+        set VAR_GlobBool_231 = 1
+        break
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newentry PC11
+#HW newfunction 0
+Function Beatrix_Init
+    switch 2 ( General_FieldEntrance ) from 427 {
+    case +0:
+        set VAR_GlobInt16_0 = 62447
+        set VAR_GlobInt16_4 = 2222
+        set VAR_GlobInt16_6 = 167
+        set VAR_GlobInt16_2 = 0
+        break
+    case +1:
+        set VAR_GlobInt16_0 = 63875
+        set VAR_GlobInt16_4 = 310
+        set VAR_GlobInt16_6 = 192
+        set VAR_GlobInt16_2 = 0
+        break
+    }
+    SetModel( 204, 100 ) // Beatrix
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 2978 ) // Idle
+    SetWalkAnimation( 2975 ) // Walk
+    SetRunAnimation( 2981 ) // Run
+    SetLeftAnimation( 2980 ) // Turn_L
+    SetRightAnimation( 2974 ) // Turn_R
+    SetObjectLogicalSize( 20, 20, 30 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 104, 48 )
+    SetObjectFlags( 7 )
+    return
+
+
+#HW newfunction 1
+Function Beatrix_Loop
+    switchex 8 ( VAR_GlobUInt8_24 ) {
+    case 6:
+        EnableHeadFocus( 0 )
+        Wait( 5 )
+        SetWalkSpeed( 15 )
+        InitWalk(  )
+        Walk( -2447, 2028 )
+        TurnInstant( AngleWithEntry(ObjectUID_8) )
+        RunAnimation( 5368 ) // Salute
+        WaitAnimation(  )
+        set VAR_GlobUInt8_26--
+        while ( VAR_GlobUInt8_26 > 0 ) {
+            set VAR_GlobBool_230 = 1
+            Wait( 1 )
+        }
+        while ( VAR_GlobBool_230 == 1 ) {
+            Wait( 1 )
+        }
+        set VAR_GlobBool_231 = 1
+        break
+    case 7:
+        WindowAsync( 1, 128, 130 ) // "Yes, sir!"
+        RunAnimation( 5368 ) // Salute
+        WaitAnimation(  )
+        WaitWindow( 1 )
+        set VAR_GlobBool_231 = 1
+        break
+    case 10:
+        Wait( 10 )
+        SetWalkSpeed( 23 )
+        TimedTurn( Angle(64018, 1852), 32 )
+        WaitTurn(  )
+        InitWalk(  )
+        Walk( -1518, 1852 )
+        InitWalk(  )
+        Walk( -1243, 1000 )
+        TurnTowardObject( 8, 32 ) // Dagger
+        WaitTurn(  )
+        set VAR_GlobUInt8_26--
+        while ( VAR_GlobUInt8_26 > 0 ) {
+            set VAR_GlobBool_230 = 1
+            Wait( 1 )
+        }
+        while ( VAR_GlobBool_230 == 1 ) {
+            Wait( 1 )
+        }
+        set VAR_GlobBool_231 = 1
+        break
+    case 15:
+        WindowAsync( 1, 128, 141 ) // "Beatrix “Now may not be a good time.”"
+        RunAnimation( 12920 ) // Talk_2_1
+        WaitAnimation(  )
+        RunAnimation( 12912 ) // Talk_2_3
+        WaitAnimation(  )
+        WaitWindow( 1 )
+        set VAR_GlobBool_231 = 1
+        break
+    case 17:
+        WindowAsync( 1, 128, 143 ) // "Your Highness..."
+        RunAnimation( 12606 ) // Talk_1_1
+        WaitAnimation(  )
+        RunAnimation( 12602 ) // Talk_1_3
+        WaitAnimation(  )
+        WaitWindow( 1 )
+        set VAR_GlobBool_231 = 1
+        break
+    case 19:
+        Wait( 30 )
+        WindowAsync( 1, 128, 189 ) // "Beatrix “Princess, you look splendid.”"
+        RunAnimation( 12606 ) // Talk_1_1
+        WaitAnimation(  )
+        RunAnimation( 12604 ) // Talk_1_2
+        WaitAnimation(  )
+        RunAnimation( 12602 ) // Talk_1_3
+        WaitAnimation(  )
+        WaitWindow( 1 )
+        set VAR_GlobBool_231 = 1
+        break
+    case 21:
+        WindowAsync( 1, 128, 193 ) // "Yes, Princess?"
+        WaitWindow( 1 )
+        set VAR_GlobBool_231 = 1
+        break
+    case 23:
+        WindowSync( 1, 128, 195 ) // "Princess Garnet..."
+        WindowAsync( 1, 128, 196 ) // "Beatrix “Doctor Tot has already  informed us.”"
+        WaitWindow( 1 )
+        RunAnimation( 4414 ) // Hiza_1
+        WaitAnimation(  )
+        SetStandAnimation( 4417 ) // Hiza_2
+        WindowSync( 1, 128, 197 ) // "However..."
+        WindowSync( 1, 128, 198 ) // "Beatrix “My allegiance to you remains the  same, if not stronger.”"
+        set VAR_GlobBool_231 = 1
+        break
+    }
+    Wait( 1 )
+    loop
+
+
+#HW newentry 10
+#HW newfunction 0
+Function Vivi_Init
+    set VAR_GlobInt16_0 = 63203
+    set VAR_GlobInt16_4 = 1947
+    set VAR_GlobInt16_6 = 205
+    SetModel( 8, 61 ) // Vivi
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 148 ) // Idle
+    SetWalkAnimation( 571 ) // Walk
+    SetRunAnimation( 419 ) // Run
+    SetLeftAnimation( 917 ) // Turn_L
+    SetRightAnimation( 918 ) // Turn_R
+    SetObjectLogicalSize( 20, 30, 44 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 65, 57 )
+    SetWalkSpeed( 20 )
+    DefinePlayerCharacter(  )
+    return
+
+
+#HW newfunction 20
+Function Vivi_20
+    InitWalk(  )
+    Walk( -1300, 900 )
+    return
+
+#HW newentry 11
+#HW newfunction 0
+Function Garnet_Init
+    set VAR_GlobInt16_0 = 64908
+    set VAR_GlobInt16_4 = 192
+    set VAR_GlobInt16_6 = 67
+    SetModel( 419, 91 ) // Garnet
+    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )
+    TurnInstant( VAR_GlobInt16_6 )
+    SetStandAnimation( 3602 ) // Idle
+    SetWalkAnimation( 3606 ) // Walk
+    SetRunAnimation( 3606 ) // Run
+    SetLeftAnimation( 3606 ) // Turn_L
+    SetRightAnimation( 3606 ) // Turn_R
+    SetObjectLogicalSize( 20, 26, 42 )
+    SetAnimationStandSpeed( 14, 16, 18, 20 )
+    SetHeadFocusMask( 89, 4 )
+    SetWalkSpeed( 20 )
+    return
