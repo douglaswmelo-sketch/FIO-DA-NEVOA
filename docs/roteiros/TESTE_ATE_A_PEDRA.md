@@ -7,9 +7,10 @@ A missão se passa na Floresta restaurada do Ato 2. A versão de teste permite c
 1. Abra um save com Glin no grupo. Na saída da Caverna de Gelo, vá até o portal que antes mostrava o aviso de fim do ato. Confirme a interação e escolha **Ir para a floresta**.
 2. Na Floresta, siga até o rio e examine o ponto com **!**. Aceite resgatar as mudas e escolha ir com Glin até a pedra ou deixar que ele guie da margem. A primeira rota pede que Vivi aguarde Glin firmar a corda. A segunda pede que aguarde a contagem da água.
 3. Ao concluir, confira o Guizo de Barro nos acessórios de Glin e Eiko. Ele dá +1 Espírito. A tratadora retém a Corda de Dois Nós para a passarela.
-4. Examine o rio de novo para usar **Testar outra rota**. A repetição permite comparar ambas no mesmo save, com uma única recompensa. Volte à caverna pelo menu do rio ou pela trilha por onde entrou. Ao voltar à floresta, o rio oferece a conversa posterior com Ygg e a travessia da passarela.
+4. Examine o rio de novo para usar **Testar outra rota**. A repetição permite comparar ambas no mesmo save, com uma única recompensa. Volte à caverna pelo menu do rio ou pela trilha por onde entrou.
+5. Ao voltar à floresta, examine o rio e escolha **Cruzar pela passarela**. Vivi sobe pelo lado esquerdo, caminha sobre as tábuas até a margem direita e desce ao terreno firme. A travessia é guiada pelo evento. O controle volta depois do desembarque.
 
-O campo de teste usa a margem e a água animada da Floresta. A passarela tem arte própria e aparece na chegada de quem já concluiu o resgate. Os cestos são descritos na narração, e a travessia usa a encenação do campo.
+O campo de teste usa a margem e a água animada da Floresta. A passarela tem arte própria e aparece na chegada de quem já concluiu o resgate. Os cestos são descritos na narração.
 
 ## Gerar o pacote
 
@@ -33,3 +34,5 @@ Use a pasta `OFioDaNevoaAteAPedra` na instalação Steam com prioridade acima de
 A camada 27 é anexada à margem original com `USE_BASE_SCENE`. O campo 255 decide sua visibilidade antes do fade de entrada, consultando o estado de conclusão da missão. Uma visita em andamento mantém a decisão feita na chegada.
 
 O PNG transparente de 400 × 128 px foi gerado com ImageGen e preparado para ocupar 100 × 32 px na câmera do jogo. A direção da arte pediu uma passarela estreita de tábuas gastas, postes baixos, corda de cânhamo com nó duplo e iluminação fria, vista em três quartos de cima para combinar com o rio. [Arte da passarela](../../artes/ate_a_pedra/passarela.png)
+
+A travessia usa pontos 3D projetados sobre o tablado e duas caminhadas de acesso. O evento suspende a colisão com a malha durante o trecho elevado e a restabelece no ponto de desembarque do terreno original. O limite de cada caminhada permite concluir o evento mesmo se um passo for bloqueado.

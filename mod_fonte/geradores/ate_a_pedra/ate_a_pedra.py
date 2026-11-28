@@ -9,6 +9,7 @@ import campo_255
 import hook_caverna
 import passarela
 import rotas
+import travessia_passarela
 
 
 ROUTES = 270
@@ -187,8 +188,9 @@ def patch_forest(source: str) -> str:
         "        EnableMenu(  )\n        EnableMove(  )\n        return\n"
         "    }\n"
         "    if ( GetDialogChoice == 2 ) {\n"
-        "        RunScriptSync( 2, 8, 23 )\n"
+        f"        RunScriptSync( 2, 8, {travessia_passarela.IDA_TAG} )\n"
         f"        {window(297)}\n"
+        f"        RunScriptSync( 2, 8, {travessia_passarela.DESEMBARQUE_TAG} )\n"
         "        EnableMenu(  )\n        EnableMove(  )\n        return\n"
         "    }\n"
         "    if ( GetDialogChoice == 0 ) {\n"
@@ -238,7 +240,10 @@ def patch_forest(source: str) -> str:
 
 
         """
-    return replace_once(source, "#HW newentry PC1\n", dedent(moves) + "#HW newentry PC1\n")
+    return replace_once(
+        source, "#HW newentry PC1\n",
+        dedent(moves) + travessia_passarela.rotinas() + "#HW newentry PC1\n",
+    )
 
 
 def forest_text(base: str) -> str:
