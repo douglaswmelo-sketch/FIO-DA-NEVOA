@@ -1,20 +1,23 @@
-# O Fio da Névoa: "A Travessia" (Ato 1, parte 1.2 e 1.3)
+# A Travessia do Vivi
 
-Vivi sai da Vila dos Magos sozinho, só ele no grupo, sem nave. Anda a pé pelo mapa-múndi do Continente Exterior até
-Conde Petie e atravessa o mar escondido numa nave de carga dos anões que leva pedra para a reconstrução de Alexandria.
-O tema é a solidão: ninguém do lado para acordá-lo quando ele para.
+Vivi sai sozinho da Vila dos Magos Negros. Mikoto lhe entrega um cristal que reagiu a um carregamento do Pântano Qu recebido por Quina. A pista leva ao castelo de Alexandria. Mikoto marca a rota até Conde Petie, de onde partem as naves de carga.
 
-## As paradas (cenas fixas)
-1. **A trilha** (saída da vila, FEITO): ele dá os primeiros passos, as pernas param, depois tudo. Silêncio.
-   Quando volta, o sol mudou de lugar. "Ninguém viu. Ninguém esperou." / "Tudo bem... Eu continuo."
-2. **A estátua de Conde Petie** (A FAZER): ele trava na ponte da entrada. Volta a si à noite, cercado de anões:
-   "Rally-ho! Um mago de pedra!" Um anão pequeno conta que tentou "cumprimentar" a estátua a tarde toda.
-   Engraçado e triste. O Sacerdote fala da nave de carga que leva pedra para Alexandria.
-3. **O porão** (A FAZER, mapa da Nave de Carga, campo 504): escondido entre as caixas, ele para.
-   Acorda com a nave já pousada e os operários descarregando; uma caixa quase cai em cima dele.
-   Ele sai correndo pelo cais e chega a Alexandria (cena que já existe).
+## As três paradas
 
-## Técnico
-- Contador: 12010 = a caminho de Conde Petie. Ao chegar, hoje uma narração provisória leva direto a Alexandria (12005).
-- Todas as saídas para o mapa-múndi no Ato 1 usam o mapa 9000 (sem transporte), com o Vivi como modelo.
-- A fazer: Conde Petie com o Vivi como jogador (hoje o jogador lá ainda é o Zidane), cena 2, porão (cena 3).
+1. **A trilha.** Vivi trava ao sair da vila. Quando volta a se mover, percebe que ninguém passou. Segue sozinho a pé pelo mapa-múndi.
+2. **A ponte de Conde Petie.** Vivi trava apoiado no parapeito. Quando a noite chega, um jovem anão e o sacerdote se aproximam. Vivi ajuda com a roda de um carro de pedra e descobre que o Duque lacrou a lista de passageiros da cargueira. Ele segue o último carro para embarcar escondido.
+3. **O porão.** Vivi trava com a nave em movimento e volta a si quando os carregadores começam a descarregar. Um caixote escorrega. Ele se esquiva e foge para o cais em Alexandria. Dali, o jogador volta a controlar Vivi e pode seguir para a cozinha do castelo.
+
+O embarque e o porão são cenas fixas. O caixote fica fora de quadro e é sugerido pelo som, pela câmera e pela reação de Vivi.
+
+## Montagem
+
+| Trecho | Campo e condição | Textos |
+|---|---|---|
+| Pista de Mikoto | Conversa já existente na Vila dos Magos | Bloco 37, IDs 367 e 368 |
+| Trilha e mapa-múndi | Campo 1450, cenário 12010, mapa-múndi 9000 | Textos existentes |
+| Ponte | Campo 1500, cenário 12010 | Bloco 32, IDs 396 a 406 |
+| Porão | Campo 504, cenário 12010, entrada 510 | Bloco 63, IDs 327 a 331 |
+| Desembarque | Campo 2458, cenário 12005, entrada 233 | Acesso existente à cozinha do castelo |
+
+A sequência foi aceita pelo Hades Workshop e exportada para teste na versão Steam. O teste da cena no jogo ainda está pendente. Para gerar a Travessia a partir da base do Ato 1, veja [Como importar no Hades Workshop](../COMO_IMPORTAR_NO_HADES.md#gerar-a-travessia-do-vivi).
