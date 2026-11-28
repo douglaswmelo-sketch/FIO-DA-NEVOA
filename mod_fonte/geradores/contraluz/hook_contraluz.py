@@ -3,6 +3,7 @@
 import re
 from textwrap import indent
 
+from campo_405 import MARCADOR_PREVIA
 
 CAVE_FIELD = 311
 CAVE_RETURN = 682
@@ -33,7 +34,11 @@ def _run_to_dali(transfer: str, field: int, entrance: int) -> str:
     for before, after in (
         (f"PreloadField( 5, {FOREST_FIELD} ) // Ate a Pedra", f"PreloadField( 5, {field} ) // Dali"),
         (f"set VAR_GlobInt16_21 = {FOREST_FIELD}", f"set VAR_GlobInt16_21 = {field}"),
-        (_FOREST_EXIT, f"    set General_FieldEntrance = {entrance}\n    Field( {field} ) // Dali\n"),
+        (
+            _FOREST_EXIT,
+            f"    set {MARCADOR_PREVIA} = 1\n"
+            f"    set General_FieldEntrance = {entrance}\n    Field( {field} ) // Dali\n",
+        ),
     ):
         transfer = _replace_once(transfer, before, after)
     return transfer
@@ -106,13 +111,13 @@ def text_patch(*, prompt_id: int = PROMPT_ID) -> str:
         "Para onde vamos agora?\n"
         "[CHOO][MOVE=18,0]Ficar na caverna\n"
         "[MOVE=18,0]Ir para a floresta\n"
-        "[MOVE=18,0]Ir a Dali"
+        "[MOVE=18,0]Prévia de Dali"
     )
     english = (
         "Where should we go now?\n"
         "[CHOO][MOVE=18,0]Stay in the cavern\n"
         "[MOVE=18,0]Go to the forest\n"
-        "[MOVE=18,0]Go to Dali"
+        "[MOVE=18,0]Dali preview"
     )
     lines = ["#HW filetype TEXT", "", "#HW fileid 8 // Ice Cavern", f"#HW text {prompt_id}"]
     for language in LANGUAGES:

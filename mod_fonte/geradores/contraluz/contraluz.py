@@ -6,12 +6,16 @@ from pathlib import Path
 from textwrap import indent
 
 import campo_405
+import cais_2458
 import hook_contraluz
+import incursao_403
 
 
 DALI = 405
 TEXT_BLOCK = 50
-COND = "( General_ScenarioCounter >= 12060 ) && ( General_FieldEntrance == 683 )"
+COND = campo_405.CONDICAO_CONTRALUZ
+PREVIEW = campo_405.CONDICAO_PREVIA
+STORY = campo_405.CONDICAO_INCURSAO
 FOUND = "VARL_GenBool_13027"
 GLASS = "ConvertKeyItemId(1002)"
 JOURNAL = "ConvertKeyItemId(1003)"
@@ -23,10 +27,9 @@ LINES = {
         "Angled Glass\nExamine the record in the Dali room.",
     ),
     231: (
-        "[EIKO]\nO vidraceiro do cais me deu isto.\nDisse que foi só o que sobrou\nde uma janela de Alexandria.",
-        "[EIKO]\nThe dock glazier gave me this.\nIt's all that was left of a window\nin Alexandria.",
+        "[EIKO]\nVamos usar a lasca que o vidraceiro\ndo cais guardou pra gente.",
+        "[EIKO]\nLet's use the piece the glazier\nsaved for us at the dock.",
     ),
-    232: ("Recebeu o Vidro de Contraluz.", "Received the Angled Glass."),
     233: (
         "Glin\nRasparam duas linhas. Ainda dá\npra sentir a escrita com o dedo.",
         "Glin\nSomeone scraped out two lines.\nI can still feel the writing.",
@@ -83,8 +86,30 @@ LINES = {
         "[EIKO]\nGuarda o vidro. Pode ter mais\ngente escrevendo nas margens.",
         "[EIKO]\nKeep the glass. There might be\nother notes in the margins.",
     ),
+    246: (
+        "Nesta prévia, Eiko pode experimentar\ncom uma lasca emprestada. O vidro\ndo grupo está com o vidraceiro do cais.",
+        "In this preview, Eiko can use a\nborrowed shard. The group's glass\nis with the glazier at the dock.",
+    ),
+    247: (
+        "Para onde vai o reflexo?\n[CHOO][MOVE=18,0]Fechar o registro\n"
+        "[MOVE=18,0]Para o teto\n[MOVE=18,0]Rente ao papel",
+        "Where should the light go?\n[CHOO][MOVE=18,0]Close the record\n"
+        "[MOVE=18,0]Up at the ceiling\n[MOVE=18,0]Across the paper",
+    ),
+    248: (
+        "A prévia revelou o registro.\nDurante a incursão, a página\nvai para o Caderno.",
+        "The preview revealed the note.\nDuring the raid, the page goes\ninto the Notebook.",
+    ),
+    249: (
+        "O registro de Dali\n[CHOO][MOVE=18,0]Fechar o registro\n[MOVE=18,0]Reler a anotação",
+        "Dali record\n[CHOO][MOVE=18,0]Close the record\n[MOVE=18,0]Read the note again",
+    ),
+    250: (
+        "[EIKO]\nA rasura deixou sulcos no papel.\nCom o vidro do cais, talvez a luz\nde Carbuncle revele o que havia aqui.",
+        "[EIKO]\nThe erased words left grooves.\nWith the glass from the dock,\nCarbuncle might bring them out.",
+    ),
 }
-CHOICES = {235: 4, 244: 3}
+CHOICES = {235: 4, 244: 3, 247: 3, 249: 2}
 
 
 def read_section(file: Path, number: int) -> str:
@@ -132,7 +157,10 @@ def return_to_cave(source: str) -> str:
     for before, after in (
         ("PreloadField( 5, 403 ) // Dali/Production Area", "PreloadField( 5, 311 ) // Ice Cavern/Exit"),
         ("set VAR_GlobInt16_21 = 403", "set VAR_GlobInt16_21 = 311"),
-        ("set General_FieldEntrance = 40", "set General_FieldEntrance = 682"),
+        (
+            "set General_FieldEntrance = 40",
+            f"set {campo_405.MARCADOR_PREVIA} = 0\n    set General_FieldEntrance = 682",
+        ),
         ("Field( 403 ) // Dali/Production Area", "Field( 311 ) // Ice Cavern/Exit"),
     ):
         transfer = replace_once(transfer, before, after)
@@ -145,53 +173,71 @@ def patch_dali(stock: str) -> str:
     transfer = return_to_cave(stock)
     source = campo_405.patch_field_405(stock)
 
-    def guarded(anchor: str, body: str) -> None:
+    def guarded(anchor: str, body: str, condition: str = COND) -> None:
         nonlocal source
         source = replace_once(
             source, anchor,
-            anchor + f"    if ( {COND} ) {{\n" + indent(body, "        ") + "    }\n",
+            anchor + f"    if ( {condition} ) {{\n" + indent(body, "        ") + "    }\n",
+        )
+
+    def menu(preview: int, story: int) -> str:
+        return (
+            f"if ( {PREVIEW} ) {{\n" + indent(box(preview), "    ")
+            + "} else {\n" + indent(box(story), "    ") + "}\n"
         )
 
     guarded(
         "Function Main_Loop\n",
         "Wait( 12 )\nDisableMove(  )\nDisableMenu(  )\n"
-        + box(230)
-        + f"if ( GetItemCount({GLASS}) == 0 ) {{\n"
-        + indent(box(231) + f"AddItem( {GLASS}, 1 )\n" + box(232), "    ")
-        + "}\nEnableMenu(  )\nEnableMove(  )\nreturn\n",
+        + box(230) + "EnableMenu(  )\nEnableMove(  )\nreturn\n",
+        PREVIEW,
     )
+    guarded("Function Main_Loop\n", "return\n", STORY)
     guarded(
         "Function Region2_Range\n",
         "if ( !IsMovementEnabled ) {\n    return\n}\n" + transfer,
+        PREVIEW,
     )
 
-    success = (
-        "MoveCamera( 240, 152, 18, 8 )\nWait( 18 )\n"
-        + gleam((27, 49, 52))
-        + "".join(box(index) for index in range(238, 243))
-        + f"if ( GetItemCount({JOURNAL}) == 0 ) {{\n"
+    save_entry = (
+        f"if ( GetItemCount({JOURNAL}) == 0 ) {{\n"
         f"    AddItem( {JOURNAL}, 1 )\n"
         "}\n"
         f"set {FOUND} = 1\n"
         + box(243) + box(245)
+    )
+    success = (
+        "MoveCamera( 240, 152, 18, 8 )\nWait( 18 )\n"
+        + gleam((27, 49, 52))
+        + "".join(box(index) for index in range(238, 243))
+        + f"if ( ( {STORY} ) && ( GetItemCount({GLASS}) != 0 ) ) {{\n"
+        + indent(save_entry, "    ")
+        + "} else {\n" + indent(box(248), "    ") + "}\n"
         + "MoveCamera( 240, 160, 18, 8 )\nWait( 18 )\n"
     )
     attempt = (
-        box(233) + box(234) + box(235)
+        f"if ( GetItemCount({GLASS}) == 0 ) {{\n"
+        f"    if ( {STORY} ) {{\n"
+        + indent(box(250) + "EnableMenu(  )\nEnableMove(  )\nreturn\n", "        ")
+        + "    }\n" + indent(box(246), "    ")
+        + "} else {\n" + indent(box(231), "    ") + "}\n"
+        + box(233) + box(234) + menu(235, 247)
         + "while ( GetDialogChoice == 1 ) {\n"
         + indent(
             "MoveCamera( 240, 132, 18, 8 )\nWait( 18 )\n"
             + gleam((44, 45, 47))
             + "MoveCamera( 240, 160, 18, 8 )\nWait( 18 )\n"
-            + box(236) + box(237) + box(235), "    ",
+            + box(236) + box(237) + menu(235, 247), "    ",
         )
         + "}\n"
-        "if ( GetDialogChoice == 3 ) {\n" + indent(transfer, "    ") + "}\n"
+        f"if ( ( {PREVIEW} ) && ( GetDialogChoice == 3 ) ) {{\n"
+        + indent(transfer, "    ") + "}\n"
         "if ( GetDialogChoice == 2 ) {\n" + indent(success, "    ") + "}\n"
     )
     review = (
-        box(244)
-        + "if ( GetDialogChoice == 2 ) {\n" + indent(transfer, "    ") + "}\n"
+        menu(244, 249)
+        + f"if ( ( {PREVIEW} ) && ( GetDialogChoice == 2 ) ) {{\n"
+        + indent(transfer, "    ") + "}\n"
         "if ( GetDialogChoice == 1 ) {\n" + indent(box(239), "    ") + "}\n"
     )
     guarded(
@@ -226,16 +272,24 @@ def main() -> None:
     parser.add_argument("--caverna", type=Path, required=True)
     parser.add_argument("--dali-scripts", type=Path, required=True)
     parser.add_argument("--dali-textos", type=Path, required=True)
+    parser.add_argument("--producao", type=Path, required=True)
+    parser.add_argument("--cais-scripts", type=Path, required=True)
+    parser.add_argument("--cais-textos", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     cave = hook_contraluz.patch_field(read_section(args.caverna, 311), dali_field=DALI)
     room = patch_dali(read_section(args.dali_scripts, DALI))
+    production = incursao_403.patch_field_403(read_section(args.producao, 403))
+    dock = cais_2458.patch_field_2458(read_section(args.cais_scripts, 2458))
     dialogs = hook_contraluz.text_patch().rstrip() + "\n\n"
-    dialogs += dali_text(read_section(args.dali_textos, TEXT_BLOCK))
+    dialogs += dali_text(read_section(args.dali_textos, TEXT_BLOCK)).rstrip() + "\n\n"
+    dock_text = cais_2458.text_patch(read_section(args.cais_textos, 946))
+    dialogs += dock_text.removeprefix("#HW filetype TEXT\n").lstrip()
     args.out.mkdir(parents=True, exist_ok=True)
-    (args.out / "contraluz_campos.txt").write_text(
-        "#HW filetype FIELDSCRIPT\n\n" + cave.rstrip() + "\n\n" + room, encoding="utf-8"
-    )
+    for number, field in ((311, cave), (403, production), (405, room), (2458, dock)):
+        (args.out / f"contraluz_campo_{number}.txt").write_text(
+            "#HW filetype FIELDSCRIPT\n\n" + field.strip() + "\n", encoding="utf-8"
+        )
     (args.out / "contraluz_textos.txt").write_text(dialogs, encoding="utf-8")
 
 
