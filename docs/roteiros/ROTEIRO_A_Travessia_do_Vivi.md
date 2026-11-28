@@ -21,3 +21,16 @@ O embarque e o porão são cenas fixas. O caixote fica fora de quadro e é suger
 | Desembarque | Campo 2458, cenário 12005, entrada 233 | Acesso existente à cozinha do castelo |
 
 A sequência foi aceita pelo Hades Workshop e exportada para teste na versão Steam. O teste da cena no jogo ainda está pendente. Para gerar a Travessia a partir da base do Ato 1, veja [Como importar no Hades Workshop](../COMO_IMPORTAR_NO_HADES.md#gerar-a-travessia-do-vivi).
+
+## Balanceamento da rota solo
+
+Vivi começa no nível 12 com HP e MP cheios. A abertura completa o inventário até 8 Poções, 2 Hi-Potions e 2 Éteres. O estoque inicial do jogo fornece os demais itens de base. O baú da loja de síntese da vila rende 250 gil e o tesouro do cais, 400 gil durante a história do mod.
+
+No mapa-múndi 9000, a fase 12010 com Vivi sozinho e a pé usa dois encontros de formação fixa nas proximidades da rota direta. Os bits 12850 e 12851 evitam reapresentar a mesma luta após uma fuga. A frequência herdada e os encontros com ratos são suspensos nessa condição.
+
+| Encontro | Nível | HP | Fraqueza | EXP | Gil |
+|---|---:|---:|---|---:|---:|
+| Clipper (185, grupo 0) | 7 | 294 | Raio | 80 | 190 |
+| Lizard Man (201, grupo 0) | 10 | 589 | Gelo e Raio | 173 | 218 |
+
+As duas vitórias rendem 253 EXP, 408 gil e 2 AP antes de bônus. O Hades importou e reexportou os mapas e o mapa-múndi. O primeiro teste em jogo deve confirmar a posição dos dois encontros e como os recursos de Vivi variam até o cais.

@@ -39,7 +39,7 @@ Níveis: Vivi 12, Quina entra no 13, Eiko no 14, Glin no 15. Equilíbrio da cave
    no mapa-múndi** (nunca foi visto no jogo; pode aparecer com tamanho errado ou como Zidane).
 9. Proteção de som ambiente antes de todo `Field()` (erro "Error Env Play() Slot=0").
 
-**Travessia revisada:** o Hades importou os novos scripts e textos e gerou uma pasta Steam de teste. A validação em jogo está pendente. Testar com um save antes da saída da Vila dos Magos ou com um Novo Jogo. Verificar o modelo de Vivi no mapa-múndi, as duas cenas novas, o controle no cais e o acesso à cozinha. Para a Caverna de Gelo, usar um save de antes da entrada.
+**Travessia revisada:** o Hades importou os novos scripts e textos e gerou uma pasta Steam de teste. O balanceamento do Novo Jogo recupera HP e MP depois de ajustar Vivi para o nível 12 e completa o estoque inicial até 8 Poções, 2 Hi-Potions e 2 Éteres. No trajeto solo, os encontros herdados dão lugar a um Clipper e um Lizard Man, cada um em sua própria batalha. No mod, o baú da síntese rende 250 gil e o tesouro do cais rende 400 gil. A validação em jogo está pendente. Testar com um save antes da saída da Vila dos Magos ou com um Novo Jogo. Verificar o modelo de Vivi no mapa-múndi, as duas cenas novas, o controle no cais e o acesso à cozinha. Para a Caverna de Gelo, usar um save de antes da entrada.
 
 ## 3. Bugs conhecidos ainda abertos
 
@@ -76,7 +76,9 @@ Faixa reservada: `VARL_GenBool_12800` a `12863` (o jogo original usa no máximo 
 | 12812 a 12814 | Prêmios do minigame Luzes da Névoa |
 | 12816 a 12831 | Recorde do minigame (`VARL_GenUInt16_1602`) |
 | 12832 a 12847 | Livros/páginas do Kuja (12832 = página 1 "A Âncora", lida) |
-| 12848 a 12863 | Pratos da Quina (12848 = Sopa Gelada/Frost, 12849 = Pão de Raiz/White Wind) |
+| 12848 a 12849 | Pratos da Quina (12848 = Sopa Gelada/Frost, 12849 = Pão de Raiz/White Wind) |
+| 12850 a 12851 | Encontros da Travessia solo (Clipper e Lizard Man) iniciados no mapa-múndi |
+| 12852 a 12863 | Reservados para novos pratos da Quina |
 
 Bits do jogo original que o mod liga de propósito: 3458 a 3463 (eventos do Disco 1 na caverna já vistos).
 

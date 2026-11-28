@@ -56,3 +56,15 @@ python mod_fonte/geradores/travessia.py --scripts mod_fonte/ato1_scripts.txt --t
 O gerador escreve os dois arquivos novos em `travessia-gerada`. Para aplicar só os dois mapas e as falas da Travessia sobre o projeto atual, use também `--somente-travessia`. Nesse caso, importe `travessia_textos.txt` e `travessia_scripts.txt`, nessa ordem. Confira o log de cada importação. Para validar a exportação Steam, use uma pasta nova para evitar que o Hades substitua os arquivos já carregados pelo Memoria.
 
 Teste a rota com um save de antes de sair da Vila dos Magos. Passe pela trilha, veja Vivi no mapa-múndi, siga pela ponte e pelo porão até o cais. No cais, verifique se pode mover Vivi, abrir o menu e ir à cozinha.
+
+## Gerar o balanceamento da Travessia
+
+Na raiz do repositório, gere os arquivos de campo e mapa-múndi a partir do pacote de origem do Ato 1.
+
+```powershell
+python mod_fonte/geradores/balancear_travessia.py --scripts mod_fonte/ato1_scripts.txt --mundo mod_fonte/mapa_mundi/mundo_vivi.txt --saida balanceamento-travessia
+```
+
+Com os campos e o mapa-múndi carregados no Hades Workshop, importe `balanceamento_campos.txt` e `balanceamento_mundo.txt` como scripts. No modo de comandos, o Hades precisa carregar `ScriptAPI.txt` do seu diretório de trabalho para reconhecer os comandos estendidos do campo 70. Exporte os assets Steam para uma pasta separada e coloque-a acima da pasta da Travessia e do mod principal na lista do Memoria.
+
+Comece em **Novo Jogo** para verificar HP, MP e inventário iniciais. No caminho direto até Conde Petie, registre se os dois encontros aparecem uma vez por passagem e quanta cura ou magia Vivi usou. O cais continua sendo o final do teste.
