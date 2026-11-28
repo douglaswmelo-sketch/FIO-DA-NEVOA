@@ -9,7 +9,7 @@ A missão se passa na Floresta restaurada do Ato 2. A versão de teste permite c
 3. Ao concluir, confira o Guizo de Barro nos acessórios de Glin e Eiko. Ele dá +1 Espírito. A tratadora retém a Corda de Dois Nós para a passarela.
 4. Examine o rio de novo para usar **Testar outra rota**. A repetição permite comparar ambas no mesmo save, com uma única recompensa. Volte à caverna pelo menu do rio ou pela trilha por onde entrou. Ao voltar à floresta, o rio oferece a conversa posterior com Ygg e a travessia da passarela.
 
-O campo de teste usa a margem e a água animada da Floresta. Os passos dos personagens encenam as duas rotas. Cestos e passarela aparecem em narração e deslocamento no mapa.
+O campo de teste usa a margem e a água animada da Floresta. A passarela tem arte própria e aparece na chegada de quem já concluiu o resgate. Os cestos são descritos na narração, e a travessia usa a encenação do campo.
 
 ## Gerar o pacote
 
@@ -19,10 +19,17 @@ Use os exports do Ato 1 do projeto ou os arquivos individuais do campo 311 e do 
 python mod_fonte/geradores/ate_a_pedra/ate_a_pedra.py --ato1-scripts CAMPO_311.txt --ato1-textos BLOCO_8.txt --floresta-scripts CAMPO_255.txt --floresta-textos BLOCO_4.txt --out build/ate_a_pedra
 ```
 
-Importe `ate_a_pedra_textos.txt` e `ate_a_pedra_campos.txt` no Hades e exporte os dois campos e os dois blocos como pasta de mod Steam. Ao construir na linha de comando, deixe `ScriptAPI.txt` ao lado dos comandos para compilar os conversores de itens do Memoria. Para adicionar os dados de inventário ao mod exportado:
+Importe `ate_a_pedra_textos.txt` e `ate_a_pedra_campos.txt` no Hades e exporte os dois campos e os dois blocos como pasta de mod Steam. Ao construir na linha de comando, deixe `ScriptAPI.txt` ao lado dos comandos para compilar os conversores de itens do Memoria. Adicione os dados de inventário e a camada de arte ao mesmo pacote.
 
 ```powershell
 python mod_fonte/geradores/ate_a_pedra/itens_glin.py "PASTA DO MOD EXPORTADO"
+python mod_fonte/geradores/ate_a_pedra/passarela.py "PASTA DO MOD EXPORTADO"
 ```
 
 Use a pasta `OFioDaNevoaAteAPedra` na instalação Steam com prioridade acima de `OFioDaNevoa`. A missão usa o campo 255 e uma interação na saída do campo 311. Os textos novos são os IDs 260–297 do bloco 4 e 228 do bloco 8. Português no idioma US e inglês nos demais. A Corda é o item-chave 1000, o Guizo é o acessório 1001 e o progresso usa os bits 13024–13026.
+
+## Arte da passarela
+
+A camada 27 é anexada à margem original com `USE_BASE_SCENE`. O campo 255 decide sua visibilidade antes do fade de entrada, consultando o estado de conclusão da missão. Uma visita em andamento mantém a decisão feita na chegada.
+
+O PNG transparente de 400 × 128 px foi gerado com ImageGen e preparado para ocupar 100 × 32 px na câmera do jogo. A direção da arte pediu uma passarela estreita de tábuas gastas, postes baixos, corda de cânhamo com nó duplo e iluminação fria, vista em três quartos de cima para combinar com o rio. [Arte da passarela](../../artes/ate_a_pedra/passarela.png)

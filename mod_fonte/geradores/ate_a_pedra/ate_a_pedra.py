@@ -7,6 +7,7 @@ from textwrap import dedent, indent
 
 import campo_255
 import hook_caverna
+import passarela
 import rotas
 
 
@@ -129,6 +130,29 @@ def rescue_scene() -> str:
 
 def patch_forest(source: str) -> str:
     source = campo_255.patch_field_255(source)
+    source = replace_once(
+        source,
+        "#HW newentry 0\n",
+        "#HW newentry 0\n#HW locals\nallocate 1\n#HW endlocals\n",
+    )
+    # A visibilidade é decidida na chegada, antes do fade. A conclusão do
+    # resgate atualiza DONE sem alterar esta visita.
+    source = replace_once(
+        source,
+        "    set General_LoadedGame = 0\n",
+        "    set General_LoadedGame = 0\n"
+        "    set VAR_LocUInt8_0 = 0\n"
+        f"    if ( ( {COND} ) && ( {DONE} != 0 ) ) {{\n"
+        "        set VAR_LocUInt8_0 = 1\n"
+        "    }\n"
+        f"    ShowTile( {passarela.OVERLAY_ID}, VAR_LocUInt8_0 )\n",
+    )
+    source = replace_once(
+        source,
+        "Function Main_Reinit\n",
+        "Function Main_Reinit\n"
+        f"    ShowTile( {passarela.OVERLAY_ID}, VAR_LocUInt8_0 )\n",
+    )
     opening = f"""\
         Function Main_Loop
             if ( {COND} ) {{
