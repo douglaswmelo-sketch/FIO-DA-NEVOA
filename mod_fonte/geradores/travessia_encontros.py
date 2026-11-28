@@ -1,10 +1,10 @@
-"""Encontros exclusivos da travessia solo de Vivi pelo mapa-múndi 9000."""
+"""Encontros aleatórios da travessia solo de Vivi no mapa-múndi 9000."""
 
 import re
 from textwrap import indent
 
 
-_MARCADOR = "// O Fio da Nevoa: encontros da Travessia de Vivi"
+_MARCADOR = "// O Fio da Nevoa: encontros aleatorios da Travessia"
 _OUTROS_PERSONAGENS = (0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11)
 _SOLO = (
     "( General_ScenarioCounter == 12010 ) && ( World_CurrentTransport == 0 )"
@@ -48,26 +48,61 @@ def patch_world(script: str, primeiro: tuple[int, int], segundo: tuple[int, int]
     if total != 1:
         raise ValueError("A regra original de frequência de batalhas mudou no mapa 9000.")
 
+    locais = "#HW newentry PC0\n#HW locals\nallocate 9\n#HW endlocals\n\n#HW newfunction 0\nFunction World_Zidane_Init\n"
+    if script.count(locais) != 1:
+        raise ValueError("A estrutura de variáveis do jogador mudou no mapa 9000.")
+    script = script.replace(locais, locais.replace("allocate 9", "allocate 25"), 1)
+
+    # X/Y são os eixos horizontais no mapa-múndi. Os locais Int24 9/12 guardam
+    # posição, 15/18 delta por eixo e os Int16 21/23, distância andada e alvo.
+    reset = (
+        "set VAR_LocInt16_21 = 0\n"
+        "set VAR_LocInt16_23 = 4800 + ( GetRandom * 24 )\n"
+    )
+    inicio = "    TurnInstant( World_PlayerAngle )\n    return\n\n\n#HW newfunction 1\nFunction World_Zidane_Loop\n"
+    if script.count(inicio) != 1:
+        raise ValueError("A inicialização da posição do jogador mudou no mapa 9000.")
+    inicializar = (
+        "    TurnInstant( World_PlayerAngle )\n"
+        f"    if ( {_SOLO} ) {{\n"
+        "        set VAR_LocInt24_9 = GetEntryPosX(255)\n"
+        "        set VAR_LocInt24_12 = GetEntryPosY(255)\n"
+        + indent(reset, "        ")
+        + "    }\n    return\n\n\n#HW newfunction 1\nFunction World_Zidane_Loop\n"
+    )
+    script = script.replace(inicio, inicializar, 1)
+
     primeiro_op = _formacao(primeiro)
     segundo_op = _formacao(segundo)
-    # GetEntryPosY representa o outro eixo horizontal no mapa-múndi. A vila
-    # abre em X=245484, Y=-101084; Conde Petie fica por volta de X=232077, Y=-90139.
-    # Os bits ficam marcados ao iniciar o combate. Fugir não reapresenta o mesmo encontro.
+    # Um salto brusco não representa caminhada. Estar parado ou com o controle
+    # bloqueado também não aproxima o jogador do próximo combate.
     cena = f"""            if ( {_SOLO} ) {{
-                if ( IsMovementEnabled && ( GetEntryPosX(255) >= 226000L ) && ( GetEntryPosX(255) <= 242000L ) && ( GetEntryPosY(255) >= ( 0 - 132000L ) ) && ( GetEntryPosY(255) <= ( 0 - 61500L ) ) ) {{
-                    if ( !VARL_GenBool_12850 ) {{
-                        set VARL_GenBool_12850 = 1
-                        {primeiro_op}
-                    }} else {{
-                        if ( ( GetEntryPosX(255) <= 235000L ) && ( !VARL_GenBool_12851 ) ) {{
-                            set VARL_GenBool_12851 = 1
-                            {segundo_op}
+                set VAR_LocInt24_15 = GetEntryPosX(255) - VAR_LocInt24_9
+                set VAR_LocInt24_18 = GetEntryPosY(255) - VAR_LocInt24_12
+                set VAR_LocInt24_9 = GetEntryPosX(255)
+                set VAR_LocInt24_12 = GetEntryPosY(255)
+                if ( VAR_LocInt24_15 < 0 ) {{
+                    set VAR_LocInt24_15 = 0 - VAR_LocInt24_15
+                }}
+                if ( VAR_LocInt24_18 < 0 ) {{
+                    set VAR_LocInt24_18 = 0 - VAR_LocInt24_18
+                }}
+                set VAR_LocInt24_15 += VAR_LocInt24_18
+                if ( VAR_LocInt24_15 > 2048 ) {{
+{indent(reset, '                    ')}                }} else {{
+                    if ( IsMovementEnabled && ( VAR_LocInt24_15 > 0 ) ) {{
+                        set VAR_LocInt16_21 += VAR_LocInt24_15
+                        if ( VAR_LocInt16_21 >= VAR_LocInt16_23 ) {{
+{indent(reset, '                            ')}                            if ( GetRandom < 164 ) {{
+                                {primeiro_op}
+                            }} else {{
+                                {segundo_op}
+                            }}
                         }}
                     }}
                 }}
             }} else {{
 """
-    # Esta função preserva os encontros com ratos para os outros trechos do jogo.
     rato_regra = re.compile(
         r"(?m)(^Function World_Zidane_Loop\n(?:[^\n]*\n)*?)"
         r"(^            if \( IsMouseEncounterable \) \{\n(?:[^\n]*\n)*?^            \}\n)"

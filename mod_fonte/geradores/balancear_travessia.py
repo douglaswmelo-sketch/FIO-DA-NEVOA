@@ -10,7 +10,7 @@ from travessia_itens import apply_items_balance
 
 FIELDS = (70, 1455, 2458)
 CLIPPER = (185, 0)
-LIZARD_MAN = (201, 0)
+SKELETON = (201, 2)
 
 
 def main():
@@ -25,7 +25,7 @@ def main():
         fields = {field_id: scripts[field_id] for field_id in FIELDS}
         apply_items_balance(fields)
         world = read_sections(args.mundo, "WORLDSCRIPT")
-        revised_world = {9000: patch_world(world[9000], CLIPPER, LIZARD_MAN)}
+        revised_world = {9000: patch_world(world[9000], CLIPPER, SKELETON)}
         args.saida.mkdir(parents=True, exist_ok=False)
         (args.saida / "balanceamento_campos.txt").write_text(pack(fields, "FIELDSCRIPT"), encoding="utf-8", newline="\n")
         (args.saida / "balanceamento_mundo.txt").write_text(pack(revised_world, "WORLDSCRIPT"), encoding="utf-8", newline="\n")

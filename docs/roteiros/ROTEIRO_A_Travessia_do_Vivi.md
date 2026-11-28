@@ -26,11 +26,11 @@ A sequência foi aceita pelo Hades Workshop e exportada para teste na versão St
 
 Vivi começa no nível 12 com HP e MP cheios. A abertura completa o inventário até 8 Poções, 2 Hi-Potions e 2 Éteres. O estoque inicial do jogo fornece os demais itens de base. O baú da loja de síntese da vila rende 250 gil e o tesouro do cais, 400 gil durante a história do mod.
 
-No mapa-múndi 9000, a fase 12010 com Vivi sozinho e a pé usa dois encontros de formação fixa nas proximidades da rota direta. Os bits 12850 e 12851 evitam reapresentar a mesma luta após uma fuga. A frequência herdada e os encontros com ratos são suspensos nessa condição.
+No mapa-múndi 9000, a fase 12010 com Vivi sozinho e a pé tem uma seleção própria de encontros aleatórios. A distância até o próximo encontro varia a cada sorteio. Só o movimento do jogador conta, e saltos de posição reiniciam a medição. Um único monstro é sorteado por batalha. Fora dessa condição, o mapa segue as regras de encontros do jogo-base.
 
 | Encontro | Nível | HP | Fraqueza | EXP | Gil |
 |---|---:|---:|---|---:|---:|
 | Clipper (185, grupo 0) | 7 | 294 | Raio | 80 | 190 |
-| Lizard Man (201, grupo 0) | 10 | 589 | Gelo e Raio | 173 | 218 |
+| Skeleton (201, grupo 2) | 8 | 400 | Fogo e Sagrado | 104 | 209 |
 
-As duas vitórias rendem 253 EXP, 408 gil e 2 AP antes de bônus. O Hades importou e reexportou os mapas e o mapa-múndi. O primeiro teste em jogo deve confirmar a posição dos dois encontros e como os recursos de Vivi variam até o cais.
+O Hades importou e reexportou o mapa-múndi revisado. O teste em jogo deve verificar o ritmo dos encontros e com quanto HP, MP e itens Vivi chega ao cais.

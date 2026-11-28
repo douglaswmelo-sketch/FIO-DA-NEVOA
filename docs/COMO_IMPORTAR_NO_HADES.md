@@ -67,4 +67,4 @@ python mod_fonte/geradores/balancear_travessia.py --scripts mod_fonte/ato1_scrip
 
 Com os campos e o mapa-múndi carregados no Hades Workshop, importe `balanceamento_campos.txt` e `balanceamento_mundo.txt` como scripts. No modo de comandos, o Hades precisa carregar `ScriptAPI.txt` do seu diretório de trabalho para reconhecer os comandos estendidos do campo 70. Exporte os assets Steam para uma pasta separada e coloque-a acima da pasta da Travessia e do mod principal na lista do Memoria.
 
-Comece em **Novo Jogo** para verificar HP, MP e inventário iniciais. No caminho direto até Conde Petie, registre se os dois encontros aparecem uma vez por passagem e quanta cura ou magia Vivi usou. O cais continua sendo o final do teste.
+Comece em **Novo Jogo** para verificar HP, MP e inventário iniciais. No caminho direto até Conde Petie, registre quantos encontros aleatórios apareceram, os adversários sorteados e quanta cura ou magia Vivi usou. O cais continua sendo o final do teste.
