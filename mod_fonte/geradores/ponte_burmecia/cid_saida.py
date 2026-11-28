@@ -104,7 +104,7 @@ SetLeftAnimation( {d} )
 SetRightAnimation( {e} )
 SetObjectLogicalSize( {radius}, {height}, {search} )
 SetAnimationStandSpeed( 14, 16, 18, 20 )
-SetObjectFlags( {7 if player else 5 if name == 'Sailor_Init' else 14} )
+SetObjectFlags( {7 if player else 5 if name == 'Sailor_Init' else 9} )
 SetPathing( 1 )
 """
     if player:
