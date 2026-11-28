@@ -65,11 +65,17 @@ Regra de ouro: **toda mudança só vale com a história nova**, ou seja, protegi
 - Ele não é programador: explicar em linguagem simples, sem jargão.
 - Personagens não podem ser "descaracterizados" (estilo FFIX: aquarela pré-renderizada, personagens chibi).
 
+### Tom da história de Vivi
+
+- Os travamentos têm consequências concretas. Uma cena pode tomar tempo de Vivi, outra pode colocá-lo em perigo e outra pode fazê-lo depender de alguém.
+- O humor vem dos personagens, do cotidiano e das situações em que eles se metem. O grupo trata o medo de Vivi com cuidado.
+- Em diálogos e missões reflexivas, dê ao jogador algo para observar, decidir ou fazer. Vivi ensina Glin a observar e a escolher. Com o tempo, Glin toma suas próprias decisões e Vivi aceita aprender com ele.
+
 ## 5. Estado em uma frase
 
 O **Ato 1** está quase inteiro montado e importado (vila dos magos, Alexandria, Lindblum, Caverna de Gelo, Glin,
 fim do ato). Falta o Douglas testar a última rodada de correções e a **viagem solo do Vivi até Alexandria**
-(vila, parada, mapa-múndi a pé, Conde Petie, nave de carga), que está pela metade.
+(vila, mapa-múndi, Conde Petie, nave de carga e cais), já compilada para o teste em jogo.
 Detalhes em `docs/ESTADO_ATUAL_E_PENDENCIAS.md`.
 
 ## 6. Mapa do repositório

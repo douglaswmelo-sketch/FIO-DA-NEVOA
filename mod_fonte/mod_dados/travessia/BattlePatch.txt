@@ -1,0 +1,21 @@
+== Condition: ScenarioCounter = 12010 ==
+== Battle: 271 ==
+BattleBackground: BBG_B075
+Runaway: False
+NoGameOver: False
+AfterEvent: False
+SpecialStart: True
+BackAttack: False
+Preemptive: False
+= Enemy: 0 =
+Level: 8
+MaxHP: 240
+MaxMP: 24
+Speed: 17
+WinExp: 90
+WinGil: 90
+= Attack: 0 =
+Power: 15
+= Attack: 1 =
+Power: 13
+== Condition: None ==

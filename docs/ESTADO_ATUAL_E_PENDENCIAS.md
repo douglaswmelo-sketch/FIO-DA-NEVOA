@@ -10,7 +10,8 @@ Contador da história (`General_ScenarioCounter`, "SC"). O jogo original termina
 | 12000 | Vila dos Magos: aula das estrelas (1462), cemitério e Mikoto (1453), vila livre, presentes, recados, minigames | 1450 a 1462 |
 | 12000 → 12010 | Sair da vila ("Partir?"), **parada fixa 1** (o corpo trava na trilha), sai no mapa-múndi a pé | 1450 |
 | 12010 | Mapa-múndi 9000 (sem transporte), Vivi anda até Conde Petie | mapa-múndi 9000 |
-| 12010 → 12005 | Conde Petie: **PROVISÓRIO**, só narração ("escondeu na nave de carga", "Dias depois... Alexandria") | 1500 |
+| 12010 | Travessia revisada: parada na ponte de Conde Petie, conversa com os anões, combate contra dois guardas e embarque escondido | 1500 |
+| 12010 → 12005 | Travessia revisada: parada no porão, desembarque da carga, fuga e chegada ao cais de Alexandria | 504 → 2458 |
 | 12005 | Alexandria em reconstrução, livre; 36 falas novas de NPC; loja ajustada; saída para o mapa bloqueada | 2450 a 2458 |
 | 12005 | Ir ao castelo (beco 2453 ou doca 2458) leva à cozinha | 1810 (entrada 501) |
 | 12005 | Cozinha (Quina e a pedra brilhante), quarto da Garnet, conselho do Duque, quarto de hóspedes, porto (Quina entra) | 1810, 1802, 1801, 1809, 1819 (entradas 501 a 505) |
@@ -38,13 +39,13 @@ Níveis: Vivi 12, Quina entra no 13, Eiko no 14, Glin no 15. Equilíbrio da cave
    no mapa-múndi** (nunca foi visto no jogo; pode aparecer com tamanho errado ou como Zidane).
 9. Proteção de som ambiente antes de todo `Field()` (erro "Error Env Play() Slot=0").
 
-**Antes de testar:** fechar e abrir o jogo; carregar um save de antes da Caverna de Gelo (ou um Novo Jogo).
+**Travessia revisada:** o Hades importou os novos scripts e textos e gerou uma pasta Steam de teste. O balanceamento do Novo Jogo recupera HP e MP depois de ajustar Vivi para o nível 12 e completa o estoque inicial até 8 Poções, 2 Hi-Potions e 2 Éteres. No trajeto solo a pé, os encontros continuam aleatórios. A distância percorrida aciona um sorteio exclusivo da rota entre Clipper e Skeleton, sempre um adversário por batalha. Antes do embarque, há uma batalha fixa contra os dois guardas do Duque, ajustada para Vivi solo. No mod, o baú da síntese rende 250 gil e o tesouro do cais rende 400 gil. A validação em jogo está pendente. Testar com um save antes da saída da Vila dos Magos ou com um Novo Jogo. Verificar o modelo de Vivi no mapa-múndi, o retorno da batalha dos guardas para a cena de embarque, o controle no cais e o acesso à cozinha. Para a Caverna de Gelo, usar um save de antes da entrada.
 
 ## 3. Bugs conhecidos ainda abertos
 
 - Mapa-múndi: se o Vivi aparecer como Zidane, a troca de modelo em `mundo_vivi.txt` (mapas 9000/9002) não pegou.
   Plano B: `DictionaryPatch` trocando o modelo 310 (World Zidane), mas isso é global (atrapalha quando o Zidane voltar).
-- Mapas que não foram "vivificados" mostram o modelo original do jogador (Zidane/Garnet). Ex.: Dali, Conde Petie.
+- Mapas que não foram "vivificados" mostram o modelo original do jogador (Zidane/Garnet). Ex.: Dali.
   Por isso a saída da caverna no fim do Ato 1 está bloqueada.
 - `luzes.py` está desatualizado: o 1452 recebeu edições à mão depois (InitObject e ordem da narração).
   Não rodar o luzes.py de novo sem conferir.
@@ -54,15 +55,7 @@ Níveis: Vivi 12, Quina entra no 13, Eiko no 14, Glin no 15. Equilíbrio da cave
 ## 4. Fila de tarefas (em ordem)
 
 1. **Esperar o teste do Douglas** da rodada atual e corrigir o que aparecer.
-2. **A Travessia do Vivi** (`docs/roteiros/ROTEIRO_A_Travessia_do_Vivi.md`), decisões já tomadas pelo Douglas:
-   travessia escondido numa nave de carga dos anões (só cutscene, o jogador não pilota), e as paradas do Vivi
-   são **cenas fixas** (não aleatórias). Falta:
-   - Conde Petie com o Vivi como jogador (no 1500 o jogador ainda é o Zidane; copiar o método dos mapas da vila:
-     `SetModel(8, ...)` e animações do Vivi no lugar do Zidane quando SC está na fase da viagem).
-   - Parada 2: Vivi trava na ponte de Conde Petie, acorda à noite cercado de anões achando que é estátua ("Rally-ho!").
-   - Parada 3: porão da nave de carga (usar os mapas Cargo Ship 500 a 507, bloco de texto 63): ele trava escondido,
-     acorda com a nave pousada, operários descarregando, quase é esmagado, foge pelo cais.
-   - Trocar a narração provisória do 1500 pela sequência real e terminar em `Field(2450)` com SC = 12005 e entrada 201.
+2. **A Travessia do Vivi** foi aplicada ao gerador `mod_fonte/geradores/travessia.py`. Falta jogar a sequência completa e ajustar câmera, animações ou falas a partir do teste. Depois da Travessia, sincronizar os próximos trechos do Ato 1 com o roteiro revisado.
 3. Batalha própria do **Cavaleiro Sem Rosto** (hoje é a Valsa Negra 1).
 4. Glin completo: retrato do menu e textura de batalha (depende das artes).
 5. Conteúdo do Ato 1 que ainda cabe: mais comidas da Quina, livros do Kuja (nº 2 e nº 3 na vila/Alexandria),
@@ -83,7 +76,9 @@ Faixa reservada: `VARL_GenBool_12800` a `12863` (o jogo original usa no máximo 
 | 12812 a 12814 | Prêmios do minigame Luzes da Névoa |
 | 12816 a 12831 | Recorde do minigame (`VARL_GenUInt16_1602`) |
 | 12832 a 12847 | Livros/páginas do Kuja (12832 = página 1 "A Âncora", lida) |
-| 12848 a 12863 | Pratos da Quina (12848 = Sopa Gelada/Frost, 12849 = Pão de Raiz/White Wind) |
+| 12848 a 12849 | Pratos da Quina (12848 = Sopa Gelada/Frost, 12849 = Pão de Raiz/White Wind) |
+| 12850 a 12851 | Reservados por compatibilidade com o protótipo de combates fixos. A versão aleatória usa variáveis locais do mapa. |
+| 12852 a 12863 | Reservados para novos pratos da Quina |
 
 Bits do jogo original que o mod liga de propósito: 3458 a 3463 (eventos do Disco 1 na caverna já vistos).
 
@@ -95,9 +90,10 @@ Bits do jogo original que o mod liga de propósito: 3458 a 3463 (eventos do Disc
 | 88 | Castelo de Alexandria | 121 a 144, 189 a 200 |
 | 943 | Lindblum | 515 a 526 |
 | 8 | Caverna de Gelo | 110 a 177 (164 a 176 = livro do Kuja e conversa; 177 = aviso de fim do ato) |
-| 32 | Conde Petie | 9, 54, 55 (narração provisória da viagem) |
+| 32 | Conde Petie | 9, 54 e 55 (base provisória), 396 a 413 (ponte e guardas na revisão) |
+| 63 | Nave de carga | 327 a 331 (porão na revisão) |
 | 946 | Alexandria Disco 4 | 123 a 237 (falas de NPC) |
 
 IDs que ainda dá para reaproveitar: bloco 8, 178 a 182 (cena do nome da Garnet, Disco 1, que não toca no Ato 1);
-bloco 32, 0 a 2 e 49 a 53 (Stiltzkin, só se ele não aparecer); bloco 37, poucos (conferir antes).
+bloco 37, poucos (conferir antes). No bloco 32, os IDs 0 a 2 incluem tabelas e os IDs 49 a 53 são usados por Stiltzkin.
 Para achar IDs livres: listar os IDs do bloco que nenhum `Window...( x, y, ID )` dos mapas daquele bloco usa.
