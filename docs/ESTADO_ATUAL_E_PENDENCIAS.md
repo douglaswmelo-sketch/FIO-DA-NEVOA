@@ -48,7 +48,7 @@ Níveis: Vivi 12, Quina entra no 13, Eiko no 14, Glin no 15. Equilíbrio da cave
   Por isso a saída da caverna no fim do Ato 1 está bloqueada.
 - `luzes.py` está desatualizado: o 1452 recebeu edições à mão depois (InitObject e ordem da narração).
   Não rodar o luzes.py de novo sem conferir.
-- Glin em batalha usa o modelo do Vivi; no menu aparece o rosto do Blank (faltam artes, ver PEDIDOS_DE_ARTE.md).
+- A textura própria de batalha do Glin segue pendente. O retrato de menu está preparado para teste (ver PEDIDOS_DE_ARTE.md).
 - Falas da Ruby em Alexandria (bloco 946, IDs 241+) não foram reescritas: a numeração do bloco muda ali (IDs só do japonês).
 
 ## 4. Fila de tarefas (em ordem)
@@ -64,7 +64,7 @@ Níveis: Vivi 12, Quina entra no 13, Eiko no 14, Glin no 15. Equilíbrio da cave
      acorda com a nave pousada, operários descarregando, quase é esmagado, foge pelo cais.
    - Trocar a narração provisória do 1500 pela sequência real e terminar em `Field(2450)` com SC = 12005 e entrada 201.
 3. Batalha própria do **Cavaleiro Sem Rosto** (hoje é a Valsa Negra 1).
-4. Glin completo: retrato do menu e textura de batalha (depende das artes).
+4. Glin completo: validar o retrato no menu e preparar a textura de batalha.
 5. Conteúdo do Ato 1 que ainda cabe: mais comidas da Quina, livros do Kuja (nº 2 e nº 3 na vila/Alexandria),
    cadeia de cartas dos moogles (Mognet), lojas de itens/síntese de Alexandria.
 6. **Ato 2**: arco "A Floresta Que Dorme" (`docs/roteiros/ROTEIRO_A_Floresta_Que_Dorme.md`), quest do teatro com

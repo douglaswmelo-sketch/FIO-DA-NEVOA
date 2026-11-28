@@ -9,13 +9,16 @@ Entregar sempre em **PNG**, no tamanho pedido, com fundo transparente quando dit
 ## Prioridade 1 (destravam coisas já montadas)
 
 ### 1.1 Retrato do Glin para o menu
-- Onde entra: rosto do personagem no menu (hoje aparece o rosto do Blank, porque o Glin usa a vaga dele).
-- Base: `artes/glin/glin_retratos.png` (usar o retrato grande da esquerda) e `artes/glin/Glin_o_Mago_Branco.png`.
-- Pedido: rosto/busto do Glin no mesmo enquadramento e estilo dos retratos de menu do FFIX (o do Vivi como guia).
-  Gerar em alta (512x512) e uma versão reduzida no tamanho do retrato original do Blank (o Douglas confere o tamanho
-  exportando o retrato do Blank pelo Hades Workshop, em Unity Assets Viewer).
-- Paleta do Glin: creme, bege, vermelho, marrom, preto. Olhos dourados/amarelos brilhando sob o chapéu.
-  Casaco creme com triângulos vermelhos na barra e nas mangas, faixa vermelha no chapéu com flor, luvas e botas marrons.
+- A arte aprovada em [PNG transparente de 132 × 190 px](../artes/glin/glin_rosto_menu_132x190.png) foi preparada para teste no FFIX Steam.
+- Base: `artes/glin/glin_rosto_menu.png` e o retrato grande à esquerda da prancha `artes/glin/glin_retratos.png`.
+- No Memoria, o sprite `face_glin` entra no atlas de rostos como adição. O ID de batalha 119 usa o retrato novo na campanha do Fio e conserva os parâmetros de batalha do slot já usado por Glin. Os IDs 16 e 17 continuam ligados ao retrato original de Blank.
+- Para gerar o pacote, execute na raiz do repositório:
+
+  ```powershell
+  python mod_fonte/geradores/retrato_glin.py --jogo "CAMINHO DO FINAL FANTASY IX" --saida build
+  ```
+
+  Coloque a pasta `build/OFioDaNevoaRetratoGlin` na instalação Steam e ative-a acima de `OFioDaNevoa` e Moguri no Memoria. Abra um save com Glin no grupo e confira o retrato no menu.
 
 ### 1.2 Textura de batalha do Glin
 - Onde entra: o Glin em batalha usa o modelo do Vivi ("Battle Vivi", modelo 5415) recolorido.
