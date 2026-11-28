@@ -245,7 +245,7 @@ SHIP_LINES = {
 def _menu(content, language_index: int, width: int) -> str:
     title, *choices = (row[language_index] for row in content)
     option_lines = "\n".join("[MOVE=18,0]" + answer for answer in choices)
-    return f"[STRT={width},7][PCHC={len(choices)},0][IMME]{title}\n[CHOO]{option_lines}"
+    return f"[STRT={width},7][PCHC={len(choices)},{len(choices) - 1}][IMME]{title}\n[CHOO]{option_lines}"
 
 
 def text_edits() -> str:
