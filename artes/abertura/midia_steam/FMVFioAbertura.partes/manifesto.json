@@ -1,0 +1,51 @@
+{
+  "bytes": 19157587,
+  "sha256": "857a2d44ab38353e3204b1201a10f6ccbc6221c1919d80c60f24c3ea19feb1c0",
+  "partes": [
+    {
+      "arquivo": "001.bin",
+      "bytes": 2211840,
+      "sha256": "299ecdf679b2866bb9225e2acbb8e6a51c396294b965db911fa4740142ee31e1"
+    },
+    {
+      "arquivo": "002.bin",
+      "bytes": 2211840,
+      "sha256": "dc0eca8dca7730482e8f8d10d63deb1b9e2fa9d227c0bd00aca5355c9bb740d9"
+    },
+    {
+      "arquivo": "003.bin",
+      "bytes": 2211840,
+      "sha256": "eac667dcf220ebf7ba4b233a113ba68fa3c779aad406810ee8c123f9294b159b"
+    },
+    {
+      "arquivo": "004.bin",
+      "bytes": 2211840,
+      "sha256": "4dcae560c3c93ade4df87f60ae7a39cf718e28cfe6a4494e7296e3e006ed71cb"
+    },
+    {
+      "arquivo": "005.bin",
+      "bytes": 2211840,
+      "sha256": "d39351f895b0b94906e2857f86a00c283d510a386748c138b9108a8920e93dcf"
+    },
+    {
+      "arquivo": "006.bin",
+      "bytes": 2211840,
+      "sha256": "fd9544db55b0caf732b539c7603541cec582d6bb7b3e737503759ad2a5b2bc44"
+    },
+    {
+      "arquivo": "007.bin",
+      "bytes": 2211840,
+      "sha256": "166dc60b1fee2773eaabbb60af1884ead35597b014566319d63e6ce2ebfe784b"
+    },
+    {
+      "arquivo": "008.bin",
+      "bytes": 2211840,
+      "sha256": "0fb3035e2ed4968e0a9169cbe9045ad379daac3fd0a3c38089ce763594e7a879"
+    },
+    {
+      "arquivo": "009.bin",
+      "bytes": 1462867,
+      "sha256": "5002215cdfabb2f238695c6cd9e45beabb831728d3be2eefb6cee7aa3a9d1ce0"
+    }
+  ]
+}
