@@ -56,7 +56,8 @@ def _write_ship_text(package: Path, layers: tuple[Path, ...]) -> tuple[Path, ...
     return tuple(written)
 
 
-def compile_battle_names(package: Path, game: Path, module_name: str, glin_art_source: Path | None = None) -> Path:
+def compile_battle_names(package: Path, game: Path, module_name: str, glin_art_source: Path | None = None,
+                         glin_shape_source: Path | None = None) -> Path:
     managed = game / "x64/FF9_Data/Managed"
     compiler = Path(os.environ.get("WINDIR", r"C:\Windows")) / "Microsoft.NET/Framework64/v4.0.30319/csc.exe"
     target = package / "StreamingAssets/Scripts" / f"Memoria.Scripts.{module_name}.dll"
@@ -67,6 +68,11 @@ def compile_battle_names(package: Path, game: Path, module_name: str, glin_art_s
     if glin_art_source is not None:
         sources.append(str(glin_art_source.resolve(strict=True)))
         definitions.append("/define:ARTE_BATALHA_GLIN")
+    if glin_shape_source is not None:
+        if glin_art_source is None:
+            raise ValueError("A forma de Glin precisa do módulo de arte.")
+        sources.append(str(glin_shape_source.resolve(strict=True)))
+        definitions.append("/define:FORMA_GLIN")
     subprocess.run([
         str(compiler), "/nologo", "/noconfig", "/nostdlib", "/codepage:65001", "/target:library", "/optimize+",
         "/out:" + str(target), *("/reference:" + str(managed / name) for name in refs), *definitions, *sources,
@@ -75,12 +81,12 @@ def compile_battle_names(package: Path, game: Path, module_name: str, glin_art_s
 
 
 def write_battles_and_shop(package: Path, game: Path, module_name: str,
-                           glin_art_source: Path | None = None) -> tuple[Path, ...]:
+                           glin_art_source: Path | None = None, glin_shape_source: Path | None = None) -> tuple[Path, ...]:
     package, game = package.resolve(), game.resolve()
     if package.is_relative_to(game):
         raise ValueError("Monte o complemento fora da instalação de FFIX.")
     if Path(module_name).name != module_name or not module_name:
         raise ValueError("O nome do módulo deve corresponder à pasta da camada no Memoria.")
     layers = tuple(layer for layer in _active_mods(game) if layer.name != module_name)
-    return (compile_battle_names(package, game, module_name, glin_art_source),
+    return (compile_battle_names(package, game, module_name, glin_art_source, glin_shape_source),
             _write_ship_stock(package), *_write_ship_text(package, layers))
