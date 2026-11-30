@@ -2,11 +2,11 @@
 
 1. Termine o confronto em Cleyra e volte à nave pelo ponto de pouso. Fale com Cid e escolha **Descer na Floresta**.
 2. Junto ao rio, aceite **Até a Pedra**. Glin pode ir com Vivi pela corda ou dirigir o resgate das mudas da margem. Complete uma rota para liberar a passarela. Um save que já resgatou as mudas pela visita anterior pode seguir a partir daí.
-3. No rio, escolha **Seguir pelo bosque**. Vivi cruza a passarela de verdade e chega ao ninho. Suba a trilha e confirme no balão junto às raízes para enfrentar o Coração de Pedra. Ele aparece como **Stroper** na lista de alvos.
+3. No rio, escolha **Seguir pelo bosque**. Vivi cruza a passarela e chega ao ninho. Suba a trilha e confirme no balão junto às raízes para enfrentar o **Coração de Pedra**.
 4. A vitória abre a cena de Glin com Ygg. Confira o **Fragmento da Raiz** e a **Flauta das Raízes** nos itens-chave. Iifa responde ao fragmento que estava na Floresta.
 5. Volte até o balão perto de onde chegou ao ninho. Ao chegar à margem, Vivi atravessa a passarela de volta. A saída da trilha leva à nave de Cid. Reexaminar as raízes após o desfecho mostra uma fala curta de Ygg.
 
-A visita à margem pela Caverna de Gelo continua disponível para comparar as duas rotas de **Até a Pedra**.
+Compare as duas rotas de **Até a Pedra** a partir do pouso de Cid depois de Cleyra.
 
 ## Reprodução no Hades
 

@@ -1,7 +1,12 @@
-# O Fio da Névoa (FFIX, Parte II): passagem de bastão para o GPT
+# O Fio da Névoa (FFIX, Parte II)
 
-Este repositório é tudo que existe do projeto até 28/11/2026. Foi montado pelo Claude para que o
-ChatGPT (ou o Codex) continue o trabalho do ponto exato onde parou. Leia nesta ordem:
+O projeto tem três atos e um epílogo montados para teste no FFIX Steam com Memoria. A edição de teste segue do **Novo Jogo** na Vila dos Magos até o resgate em Dali, o julgamento e a cena final de Iifa.
+
+- [Edição de teste da Steam](docs/EDICAO_TESTE_STEAM.md)
+- [Roteiro vigente da primeira partida](docs/roteiros/TESTE_CAMPANHA_COMPLETA.md)
+- [Auditoria estrutural da campanha](docs/roteiros/AUDITORIA_CONTINUIDADE.md)
+
+A documentação da primeira passagem de bastão continua disponível para consultar os detalhes do Ato 1 e reconstruir os exports antigos:
 
 1. **Este arquivo** (visão geral, regras, como trabalhar com o Douglas).
 2. `docs/ESTADO_ATUAL_E_PENDENCIAS.md` (o que está pronto, o que falta testar, a fila de tarefas).
@@ -48,10 +53,8 @@ O Claude trabalhava assim, e o GPT deve seguir igual:
    Sempre por script Python (pasta `mod_fonte/geradores`), para dar para refazer.
 2. Juntar tudo em dois arquivos com `mod_fonte/geradores/bundle.py`: `ato1_scripts.txt` e `ato1_textos.txt`
    (o bundle original lia de `mod/field_N_mod.txt`; ajuste os caminhos para `mod_fonte/campos/field_N.txt`).
-3. O **Douglas** importa esses dois arquivos no Hades Workshop, salva o mod e testa no jogo
-   (passo a passo em `docs/COMO_IMPORTAR_NO_HADES.md`). O Claude fazia isso controlando o PC dele; o GPT não consegue,
-   então o Douglas faz. Peça para ele mandar o **log de erros** do HW e **prints** do jogo.
-4. Depois do teste, o Douglas manda prints e descreve os bugs. Corrigir e repetir.
+3. Os geradores de cada etapa chamam o Hades Workshop para importar e conferir os campos e textos. Use `docs/COMO_IMPORTAR_NO_HADES.md` quando precisar reconstruir os arquivos iniciais manualmente.
+4. A edição de teste conserva a ordem das camadas do Memoria. Depois da instalação, Douglas joga a rota e pode registrar o mapa, a última ação e o que aconteceu, com o log ou uma imagem quando ajudar.
 
 Regra de ouro: **toda mudança só vale com a história nova**, ou seja, protegida por
 `if ( General_ScenarioCounter >= 12000 )` (ou a fase certa). O jogo original tem que continuar funcionando.
@@ -65,27 +68,25 @@ Regra de ouro: **toda mudança só vale com a história nova**, ou seja, protegi
 - Ele não é programador: explicar em linguagem simples, sem jargão.
 - Personagens não podem ser "descaracterizados" (estilo FFIX: aquarela pré-renderizada, personagens chibi).
 
-## 5. Estado em uma frase
+## 5. Estado da campanha
 
-O **Ato 1** está quase inteiro montado e importado (vila dos magos, Alexandria, Lindblum, Caverna de Gelo, Glin,
-fim do ato). Falta o Douglas testar a última rodada de correções e a **viagem solo do Vivi até Alexandria**
-(vila, parada, mapa-múndi a pé, Conde Petie, nave de carga), que está pela metade.
-Detalhes em `docs/ESTADO_ATUAL_E_PENDENCIAS.md`.
+O Ato 1 começa com Vivi sozinho no nível 12 e segue pela Travessia a Alexandria e ao despertar de Glin. O Ato 2 segue pelos fragmentos, pelo resgate em Iifa e pelo ataque à Vila. O Ato 3 fecha a operação em Alexandria, a libertação dos alunos de Dali e a escolha de Vivi. A campanha aguarda uma partida contínua para validar estados de save, dificuldade e legibilidade.
 
 ## 6. Mapa do repositório
 
 ```
 README.md                         este arquivo
 docs/
-  ESTADO_ATUAL_E_PENDENCIAS.md    o que está pronto, testado, pendente; fila de tarefas
+  EDICAO_TESTE_STEAM.md          guia da versão instalada e do pacote
+  ESTADO_ATUAL_E_PENDENCIAS.md    registros históricos iniciais
   TECNICO_HADES_E_SCRIPTS.md      sintaxe dos scripts, variáveis, IDs, armadilhas
   COMO_IMPORTAR_NO_HADES.md       passo a passo do Douglas no HW
   PEDIDOS_DE_ARTE.md              artes que faltam (para o GPT gerar)
   PROGRESSO_historico.md          diário antigo do projeto (12/10 a 22/10)
   roteiros/                       história, plano de 20h, arcos, conteúdo novo, intro CGI
 mod_fonte/
-  ato1_scripts.txt / ato1_textos.txt   pacote ATUAL importado no HW (23/10/2026)
-  campos/field_N.txt              os 43 mapas do mod, um por arquivo (divididos do pacote)
+  ato1_scripts.txt / ato1_textos.txt   base do Ato 1 para o Hades
+  campos/field_N.txt              campos de base, um por arquivo
   textos/bloco_N.txt              os 6 blocos de texto do mod
   geradores/*.py                  scripts Python que geraram as mudanças (txtlib.py foi reconstruído)
   mod_dados/                      BattlePatch.txt, ShopItems.csv, DictionaryPatch.txt

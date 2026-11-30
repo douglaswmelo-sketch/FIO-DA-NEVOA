@@ -5,14 +5,14 @@ Na primeira chegada a Alexandria, Vivi pode conversar com o **vidraceiro no cais
 ## Teste na Steam
 
 1. Chegue ao cais de Alexandria no Ato 1. Vivi desembarca no patamar visível do cais, onde pode procurar o vidraceiro na lateral direita. Converse e confira o Vidro de Contraluz entre os itens-chave. Conversar de novo rende uma fala curta.
-2. Depois que Glin entrar no grupo, use **Prévia de Dali** na saída da Caverna de Gelo para experimentar o reflexo. **Para o teto** espalha a luz e permite tentar de novo. **Rente ao papel** revela a anotação. Eiko usa uma lasca emprestada na prévia caso o Vidro ainda esteja no cais.
-3. A prévia permite conhecer o registro. A entrada de história exige o vidro do vidraceiro e registra a página no Caderno quando o jogador resolve a rasura. A página encontrada na versão anterior continua disponível.
+2. No Ato 3, depois do ataque à Vila, peça a Cid para descer em Dali e siga do moinho até a oficina. Eiko e Carbuncle revelam a passagem às cápsulas pelo registro da fábrica.
+3. Com o Vidro do cais, examine a margem do registro. **Para o teto** espalha a luz e permite tentar de novo. **Rente ao papel** revela a anotação e registra a página no Caderno. Quem seguiu direto pelo cais pode continuar pelas cápsulas.
 
 ## Encaixe na incursão do Ato 3
 
-A incursão do Ato 3 ainda depende da montagem do capítulo principal. O encaixe usa a escada lateral da Área de Produção, no campo 403. Na incursão, a passagem abre o campo 405 pela entrada 39. A saída da sala volta à Área de Produção pela entrada 40.
+A incursão do Ato 3 começa no moinho depois do ataque à Vila. A escada lateral da Área de Produção, campo 403, abre o campo 405 pela entrada 39. A saída da sala volta à Área de Produção pela entrada 40.
 
-O roteiro da descida pelo moinho deve ligar `VARL_GenBool_13029` quando o grupo de Vivi, Eiko, Glin e Quina iniciar a incursão e limpá-lo quando o capítulo sair da fábrica. A entrada 683 da prévia usa o marcador separado `VARL_GenBool_13030`. Em ambos os modos, uma recarga recupera a origem da visita. A página extra usa o bit 13027. A entrega única do Vidro usa o bit 13028. O Vidro é o item-chave 1002, e o Caderno é o 1003.
+O modo de campanha usa `VARL_GenBool_13029`. A página extra usa o bit 13027. A entrega única do Vidro usa o bit 13028. O Vidro é o item-chave 1002, e o Caderno é o 1003. Os exports antigos preservam a entrada 683 para reconstrução do protótipo.
 
 ## Gerar o mod
 

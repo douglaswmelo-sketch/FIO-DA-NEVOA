@@ -1,16 +1,16 @@
 # Até a Pedra na Steam
 
-A missão se passa na Floresta restaurada do Ato 2. A versão de teste permite chegar à margem pelo final do Ato 1, quando Glin já está no grupo. A visita conserva o contador da história.
+A missão fica na Floresta Petrificada do Ato 2. O pouso de Cid depois de Cleyra dá acesso à margem. Para os marcos da campanha, use o [teste da Floresta](TESTE_FLORESTA_ATO2.md).
 
 ## Onde testar
 
-1. Abra um save com Glin no grupo. Na saída da Caverna de Gelo, vá até o portal que antes mostrava o aviso de fim do ato. Confirme a interação e escolha **Ir para a floresta**.
+1. Depois de Cleyra, fale com Cid e escolha **Descer na Floresta**.
 2. Na Floresta, siga até o rio e examine o ponto com **!**. Aceite resgatar as mudas e escolha ir com Glin até a pedra ou deixar que ele guie da margem. A primeira rota pede que Vivi aguarde Glin firmar a corda. A segunda pede que aguarde a contagem da água.
 3. Ao concluir, confira o Guizo de Barro nos acessórios de Glin e Eiko. Ele dá +1 Espírito. A tratadora retém a Corda de Dois Nós para a passarela.
-4. Examine o rio de novo para usar **Testar outra rota**. A repetição permite comparar ambas no mesmo save, com uma única recompensa. Volte à caverna pelo menu do rio ou pela trilha por onde entrou.
-5. Ao voltar à floresta, examine o rio e escolha **Cruzar pela passarela**. Vivi sobe pelo lado esquerdo, caminha sobre as tábuas até a margem direita e desce ao terreno firme. A travessia é guiada pelo evento. O controle volta depois do desembarque.
+4. Examine o rio para seguir pelo bosque. Para comparar as duas escolhas da missão, use uma gravação anterior ao resgate das mudas.
+5. Ao voltar à margem, atravesse a passarela. Vivi caminha sobre as tábuas até o terreno firme. A travessia é guiada pelo evento e devolve o controle depois do desembarque.
 
-O campo de teste usa a margem e a água animada da Floresta. A passarela tem arte própria e aparece na chegada de quem já concluiu o resgate. Os cestos são descritos na narração.
+O campo usa a margem e a água animada da Floresta. A passarela tem arte própria e aparece na chegada de quem já concluiu o resgate. Os cestos são descritos na narração.
 
 ## Gerar o pacote
 

@@ -2,7 +2,7 @@
 
 1. Após o colapso em Conde Petie, fale com Cid e escolha **Descer em Iifa**. No selo, fale com Eiko para ouvir a ressonância da Raiz.
 2. Atravesse a trilha e desça pela galeria que se abriu. Quina leva Vivi e controla o percurso. Na sala do resgate, vá até a plataforma no fim do caminho e fale com Zidane.
-3. Depois de encontrar Zidane, escolha **Enfrentar o Guardião**. É possível escolher **Preparar o grupo** e usar o menu antes da luta. O descanso do encontro repõe um mínimo de PV e PM uma vez. O alvo aparece como **Soulcage** na lista de batalha.
+3. Depois de encontrar Zidane, escolha **Enfrentar o Guardião**. É possível escolher **Preparar o grupo** e usar o menu antes da luta. O descanso do encontro repõe um mínimo de PV e PM uma vez. O alvo aparece como **Guardião de Iifa** na lista de batalha.
 4. Após a vitória, Zidane segura a mão de Vivi enquanto Eiko aproxima o **Fragmento da Chuva** e o **Fragmento da Raiz**. Vivi acorda, volta ao grupo e assume o controle. A estabilização dá tempo a Vivi e mantém as peças no inventário.
 5. Depois do pacto e da descoberta do padrão de Genoma, volte pelo mesmo caminho até a nave. Zidane está a salvo e fica fora do quarteto ativo enquanto recupera forças. Em revisitas, o Guardião fica vencido e a recuperação acontece uma vez.
 

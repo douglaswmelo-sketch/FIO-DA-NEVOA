@@ -1,13 +1,13 @@
 # Incursão de Dali
 
-## Teste pela Caverna de Gelo
+## Teste pela rota de campanha
 
-1. Com Glin já no grupo, examine a saída no fim da Caverna e escolha **Descer a Dali**. **Prévia de Dali** continua levando direto à cena antiga.
+1. Depois do ataque à Vila, volte ao balão e fale com Cid na ponte. Escolha **Descer em Dali**.
 2. No moinho, aproxime Vivi do alçapão e confirme para abrir. No porão, siga pelo corredor e pelas portas que descem. A sala com a conversa de Mikoto e Eiko antecede a oficina.
-3. Examine o registro na oficina e escolha como usar a luz. O teste usa o vidro do inventário ou permite usar a lasca emprestada. O resultado do ensaio fica na cena.
-4. Saia da oficina e faça o caminho inverso. No primeiro porão, aproxime-se da escada e confirme para subir. Pela porta do moinho, a visita de teste retorna à saída da Caverna.
+3. Examine o registro na oficina. Eiko e Carbuncle mostram a passagem para as cápsulas. Quem trouxe o Vidro de Contraluz do cais pode revelar uma anotação adicional com a luz rente ao papel.
+4. Para voltar à nave, refaça os corredores e suba pela escada do primeiro porão. A porta do moinho devolve à ponte de Cid.
 
-No percurso de história, a porta física do moinho na estrada de Dali abre esta rota após o marco da Caverna de Gelo. Com o **Vidro de Contraluz** do vidraceiro no cais de Alexandria, a solução correta pode registrar o relato no Caderno. O restante da campanha entre a Caverna e Dali ainda precisa ser implementado.
+O [roteiro da campanha](TESTE_CAMPANHA_COMPLETA.md) liga a oficina ao resgate dos alunos, à retomada de Alexandria e ao Coração da Âncora.
 
 ## Reprodução no Hades Workshop
 
