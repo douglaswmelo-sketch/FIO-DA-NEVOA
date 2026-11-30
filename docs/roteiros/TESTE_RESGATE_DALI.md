@@ -18,7 +18,7 @@
 | 405 · Oficina | Após a leitura de Eiko, a passagem de manutenção leva a 402/734. A porta física devolve a 403/40. |
 | 402 · Cápsulas | Primeiro aluno, com retorno a 405/735. |
 
-`13063` guarda a conclusão do ataque. `13064` marca a primeira partida normal para Dali. `13065` libera a passagem da oficina. `13066` marca o primeiro resgate. Os eventos de campanha usam o modo normal da incursão e deixam a visita de teste da Caverna com seu retorno original.
+`13063` guarda a conclusão do ataque. `13064` marca a primeira partida normal para Dali. `13065` libera a passagem da oficina. `13066` marca o primeiro resgate. A rota de campanha começa no moinho depois do ataque à Vila.
 
 ## Montagem
 

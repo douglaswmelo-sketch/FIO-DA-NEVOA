@@ -5,7 +5,7 @@
 1. Na saída da Caverna de Gelo, embarque com Cid e escolha **Descer em Burmecia**. Em um save que já está na cidade, comece no portão.
 2. Após a conversa no portão, aproxime-se da passagem norte e confirme. Siga Freya pela rua principal até o pátio.
 3. Aproxime-se do ferido, Narel, e confirme para ver Glin usar Cura. Depois, suba a escadaria leste indicada por Freya.
-4. Entre pela passagem que Freya indicou e fale com o engenheiro. O Escavador aparece como **Armstrong** na lista de alvos. A vitória dá acesso à memória do fragmento. Depois da cena, confira o **Fragmento da Chuva** nos itens-chave, junto do **Fragmento de Gelo**.
+4. Entre pela passagem que Freya indicou e fale com o engenheiro. Confira o nome **Escavador Corrompido** na lista de alvos. A vitória dá acesso à memória do fragmento. Depois da cena, confira o **Fragmento da Chuva** nos itens-chave, junto do **Fragmento de Gelo**.
 5. Volte pelo pátio e pela rua até o portão. A cena de Cura e a aquisição do fragmento ficam registradas para as revisitas. A saída sul volta para a nave de Cid.
 
 A Cura da cena faz parte do resgate. O feitiço do menu e de batalha continua usando os MP de Glin. Freya guia o grupo em campo e permanece na cidade após o resgate.

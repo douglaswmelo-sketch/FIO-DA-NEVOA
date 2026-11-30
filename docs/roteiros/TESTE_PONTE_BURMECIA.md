@@ -8,7 +8,7 @@ Na saída da Caverna de Gelo, com Glin no grupo, escolha **Embarcar com Cid**. N
 2. Glin pode usar **Cura** pelo comando de magia branca. A habilidade nativa é **Cure** quando exibida em inglês. Selecione um personagem ferido no menu e confirme o custo de 6 MP. Em um save anterior, entre na área da saída da Caverna com Glin no grupo para receber o conjunto novo.
 3. Na nave, confirme se a conversa ocorre uma vez por embarque e se o controle volta a Vivi. Fale novamente com Cid para seguir até Burmecia ou voltar à Caverna.
 4. No portão de Burmecia, confira a resposta à chuva, a chegada de Freya e o retorno à nave pela saída sul. A entrada para o bairro mostra que a passagem ainda está bloqueada.
-5. A saída da Caverna também oferece as visitas da Floresta, da prévia de Dali e da descida pelo moinho.
+5. A saída da Caverna oferece embarcar com Cid ou ficar na Caverna. A Floresta é acessada depois de Cleyra e o moinho de Dali fica no Ato 3.
 
 O fragmento de gelo é um item-chave. A conversa da Caverna diferencia a estabilização por proximidade, a tentativa individual com três peças e o padrão de um Genoma, e o tratamento coletivo com as cinco peças e a matriz de Dali.
 

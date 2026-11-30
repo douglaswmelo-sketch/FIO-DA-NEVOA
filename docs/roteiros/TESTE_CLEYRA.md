@@ -2,7 +2,7 @@
 
 1. Conclua o resgate em Burmecia e confira o **Fragmento da Chuva** nos itens-chave. Volte pelo pátio e pela rua. A saída sul do portão leva à nave.
 2. Fale com Cid e escolha **Descer em Cleyra**. Atravesse a entrada e a vila em direção ao mirante. Para voltar à nave, use o balão de ação no ponto de pouso.
-3. Aproxime-se do Cavaleiro no mirante e confirme para iniciar o confronto. O guerreiro aparece como **Iron Man** na lista de alvos.
+3. Aproxime-se do **Cavaleiro Sem Rosto** no mirante e confirme para iniciar o confronto. Confira o nome na lista de alvos.
 4. Depois da vitória, o elmo se parte. A Unidade Zero revela o vínculo com Varmont, ouve a proposta de Vivi e foge com o **Fragmento da Areia**. O desfecho fica registrado para as próximas cenas. Volte pela vila e pela entrada até Cid. Na revisita, o mirante fica vazio.
 
 ## Reprodução no Hades

@@ -1,6 +1,6 @@
 # O Fio da Névoa · revisão de produção
 
-A campanha jogável chega ao resgate em Iifa. A revisão cruza os eventos, as tabelas de combate e os textos instalados com o roteiro dos três atos e do epílogo. As lacunas de montagem e os testes em jogo aparecem na linha do trecho correspondente.
+Esta revisão registra a versão que chegava ao resgate em Iifa. A [edição de teste](../EDICAO_TESTE_STEAM.md) já monta os três atos e o epílogo. A [rota vigente](TESTE_CAMPANHA_COMPLETA.md) substitui as indicações de caminhos de teste descritas abaixo.
 
 ## Ato 1 · Da vila à Caverna de Gelo
 

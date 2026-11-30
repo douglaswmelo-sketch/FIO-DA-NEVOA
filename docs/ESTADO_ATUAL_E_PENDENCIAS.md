@@ -1,4 +1,6 @@
-# Estado atual e pendências (28/11/2026)
+# Registro de produção de 28/11/2026
+
+Esta página preserva a situação na primeira passagem de bastão. A versão atual da campanha e o caminho de teste estão no [guia da edição Steam](EDICAO_TESTE_STEAM.md).
 
 ## 1. A história do Ato 1, cena por cena, e onde está cada coisa
 

@@ -1,0 +1,41 @@
+# Primeira partida de O Fio da Névoa
+
+Selecione **English (US)** para o português do mod e comece um **Novo Jogo**. Siga a missão principal na primeira passada. Para verificar a autonomia da rota, deixe as compras opcionais e o Vidro de Contraluz para uma segunda passada. Anote o mapa, a última ação e o estado do grupo se algo impedir o avanço.
+
+## Ato 1 · Vila dos Magos ao embarque com Cid
+
+1. Conclua a aula e fale com Mikoto. Na Vila livre, confira Vivi sozinho no nível 12, a hospedaria, a síntese e o baú com 250 gil.
+2. Saia a pé. Confirme a entrada de Conde Petie, o encontro com os dois guardas na ponte, o embarque escondido e a saída pelo cais de Alexandria. Se quiser conferir o retorno da Travessia, entre novamente na Vila antes de ir a Conde Petie e saia pela mesma trilha. Os encontros aleatórios continuam no caminho.
+3. Vá à cozinha do castelo, converse com Garnet e siga para Lindblum com Quina. A conversa com Eiko abre a Caverna. Confira quem está no grupo e quem abre os baús.
+4. Na Caverna, conclua a batalha da cascata, ouça a escolha do nome de Glin e a lição de Vivi. Confira o Fragmento de Gelo, Cura e o conjunto de Glin. Na saída, escolha **Embarcar com Cid**.
+
+## Ato 2 · Burmecia, Cleyra, Floresta, Conde Petie e Iifa
+
+1. Em Burmecia, siga Freya, veja Glin curar Narel e vença o Escavador Corrompido. Confira a Chuva nos itens-chave e o estoque de meio de jogo na nave.
+2. Em Cleyra, converse com o guardião do local e avance ao mirante. Derrote o Cavaleiro Sem Rosto. A Areia segue com ele na fuga. Volte para Cid.
+3. Desça na Floresta, aceite **Até a Pedra** e escolha uma das duas rotas de Glin. Após salvar as mudas, atravesse a passarela e enfrente o Coração de Pedra. Converse com Ygg e confira a Raiz e a Flauta das Raízes. Volte pela passarela e confira o retorno do controle a Vivi.
+4. Em Conde Petie, encontre a fonte e o barril. Depois do colapso, Quina assume. Desça em Iifa, atravesse a galeria, encontre Zidane e vença o Guardião de Iifa. Vivi acorda e volta à formação com Quina, Eiko e Glin. A Chuva e a Raiz ainda constam no inventário.
+5. Vá a Alexandria pela nave. Como Garnet, fale com o conferente e Beatrix. Volte à Vila, fale com Mikoto e com o mensageiro de Freya. Após o ataque, confira a ausência de Gelo e Chuva e a permanência de Raiz e Flauta.
+
+## Ato 3 · Dali, Alexandria e a Âncora
+
+1. Peça a Cid para descer em Dali. Abra o alçapão do moinho. Na oficina, leia o registro com Eiko e Carbuncle e escolha **Descer às cápsulas**. O Vidro do cais permite registrar o Caderno adicional.
+2. Ao chegar às Cápsulas pela primeira vez, experimente **Continuar** pelo autosave antes de usar a válvula. Depois do carregamento, Vivi deve conduzir o grupo e encontrar Eiko no mesmo trecho. Escolha **Isolar a cápsula** e ouça o primeiro aluno.
+3. Confirme a entrada no núcleo. Em Alexandria, como Zidane, fale com Garnet na Torre Oeste e no salão. Após a audiência e o sino, prossiga como Vivi na porta do núcleo.
+4. Escolha falar com a Unidade Zero no núcleo. Use **Conversar** três vezes durante o duelo. Depois, verifique a volta do quarteto, o comando de Vivi e o controle de ar. Se quiser testar derrota ou recuo, faça esse teste antes de vencer o duelo e confira que é possível tentar de novo.
+5. No Coração da Âncora, fale com Mikoto, veja a memória de Kuja e vença Varmont. Encaixe Gelo, Chuva, Areia, Montanha e Raiz e acione a Luz das Estrelas. Confira os alunos livres e o estado da sala ao sair e voltar.
+
+## Julgamento e epílogo
+
+Aceite a Âncora com Eiko. Examine os comandos depois da decisão. Magia Negra deve sair de Vivi tanto em combate normal quanto em Transe. Cura deve permanecer com Glin. Prossiga à audiência, fale com Mikoto no jardim e volte à Vila. Converse com a Unidade Zero e com Lume. A cena final de Iifa termina na Vila e devolve o controle. Confira o comércio reaberto e as falas pós-aula.
+
+## Registro de balanceamento
+
+| Marco | O que registrar |
+| --- | --- |
+| Cais de Alexandria | Nível de Vivi, total de encontros, Poções usadas, gil e PM antes e depois dos guardas. |
+| Saída do Gelo | Tempo e tentativas da batalha, PV/PM do grupo, consumíveis e acesso a Cura. |
+| Final de Iifa | Tentativas, material gasto, gil e estado do grupo, inclusive se o preparo só recupera uma vez. |
+| Antes e depois de Varmont | Estoque disponível, peças compradas, tempo e tentativas, consumo de itens e comandos de Vivi depois da Âncora. |
+
+Depois da rota principal, compare uma Travessia exploratória à direta. Repita a outra rota de Glin na Floresta e o registro de Dali com o Vidro. No jogo, confira o amarelo das indicações, as quebras de linha, os ícones no menu e na loja, o retrato de Glin e o corrimão da passarela diante de Vivi.

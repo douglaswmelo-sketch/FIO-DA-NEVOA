@@ -15,7 +15,7 @@ Auditoria estática da rota jogável e das revisitas previstas, com `MergeScript
 
 Os menus com texto de desenvolvimento em 1652 e 1803 só existem nos blocos dos moogles originais, que a campanha não cria. A máscara das escolhas desses blocos também exclui a entrada de depuração.
 
-## Nomes de alvos ainda visíveis
+## Nomes encontrados antes da edição de teste
 
 | Local e campo | Formação | Nome na lista do jogo em inglês | Nome da campanha |
 | --- | --- | --- | --- |
@@ -25,3 +25,5 @@ Os menus com texto de desenvolvimento em 1652 e 1803 só existem nos blocos dos 
 | Sala do resgate de Iifa, 1652 | 116 | Soulcage | Guardião de Iifa |
 
 Os ajustes de batalha já selecionam campo e fase para atributos, recompensas e ataques. O nome mostrado vem do banco de texto associado à formação. A troca deve ser aplicada somente aos encontros da campanha para preservar o nome dos inimigos nas demais utilizações da mesma formação. [Aplicação do BattlePatch no Memoria](https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Memoria/Configuration/DataPatchers.cs) · [Carregamento dos nomes na batalha](https://github.com/Albeoris/Memoria/blob/main/Assembly-CSharp/Global/btl_init.cs)
+
+A edição de teste apresenta os nomes acima pelo gancho de inicialização em campo, formação e fase da campanha. A formação 922 continua apresentando a Unidade Zero no duelo de Dali.
