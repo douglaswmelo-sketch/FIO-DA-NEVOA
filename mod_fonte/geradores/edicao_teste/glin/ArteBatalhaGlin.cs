@@ -27,6 +27,10 @@ namespace FioDaNevoa.Batalhas
 
                 try
                 {
+#if FORMA_GLIN
+                    FormaGlin.Aplicar(combatente.originalGo);
+                    FormaGlin.Aplicar(combatente.tranceGo);
+#endif
                     PintarModelo(combatente.originalGo, combatente.texanimptr);
                     PintarModelo(combatente.tranceGo, combatente.tranceTexanimptr);
                 }
@@ -56,7 +60,11 @@ namespace FioDaNevoa.Batalhas
                     animacao.TextureMapping[indice] = tinta;
                     RenderTexture destino;
                     if (animacao.RenderTexMapping.TryGetValue(indice, out destino))
-                        Graphics.Blit(tinta, destino);
+                    {
+                        RenderTexture anterior = RenderTexture.active;
+                        try { Graphics.Blit(tinta, destino); }
+                        finally { RenderTexture.active = anterior; }
+                    }
                 }
             }
 
@@ -82,7 +90,7 @@ namespace FioDaNevoa.Batalhas
             if (tinta != null && tinta.width == origem.width && tinta.height == origem.height)
                 return tinta;
 
-            tinta = new Texture2D(origem.width, origem.height, TextureFormat.RGBA32, origem.mipmapCount > 1)
+            tinta = new Texture2D(origem.width, origem.height, TextureFormat.ARGB32, origem.mipmapCount > 1)
             {
                 name = origem.name,
                 filterMode = origem.filterMode,
@@ -157,6 +165,42 @@ namespace FioDaNevoa.Batalhas
                 return Tom(cor, luz * 1.14f, 251, 237, 208);
             }
 
+            // As costuras do retrato acompanham as ilhas de UV da roupa.
+            float fechoU = (u - 0.862f) / 0.014f;
+            float fechoV = (v - 0.217f) / 0.046f;
+            float fecho = fechoU * fechoU + fechoV * fechoV;
+            if (fecho <= 1f)
+            {
+                float brilho = (0.57f + luz * 0.50f + fechoU * 0.12f) * (fecho > 0.68f ? 0.70f : 1f);
+                return Tom(cor, brilho, 236, 181, 90);
+            }
+            if (vermelho && u > 0.80f && u < 0.92f && v > 0.17f && v < 0.29f)
+                return Tom(cor, 0.12f + luz, 130, 84, 52);
+
+            bool tecido = (b > r + 7 && b > 30) || (g > r + 6 && g > 39);
+            if (tecido)
+            {
+                bool roupaInterior = (u > 0.065f && u < 0.275f && v > 0.350f && v < 0.527f)
+                    || (u > 0.015f && u < 0.285f && v > 0.870f);
+                if (roupaInterior)
+                    return Tom(cor, 0.27f + luz * 0.82f, 103, 94, 89);
+
+                float bordaPunho = v + 0.52f * u;
+                float passoPunho = (v - 0.20f * u) / 0.034f;
+                float pontoPunho = Math.Abs(passoPunho - (float)Math.Floor(passoPunho) - 0.5f) * 2f;
+                bool punho = u > 0.62f && u < 0.86f && v > 0.875f && v < 0.986f
+                    && bordaPunho < 1.330f && bordaPunho > 1.286f + 0.044f * pontoPunho;
+
+                float passoBarra = (v - 0.273f) / 0.038f;
+                float pontoBarra = Math.Abs(passoBarra - (float)Math.Floor(passoBarra) - 0.5f) * 2f;
+                bool barra = v > 0.275f && v < 0.385f && u > 0.600f && u < 0.638f - 0.038f * pontoBarra;
+                float passoCostas = (v - 0.085f) / 0.038f;
+                float pontoCostas = Math.Abs(passoCostas - (float)Math.Floor(passoCostas) - 0.5f) * 2f;
+                bool barraCostas = v > 0.085f && v < 0.275f && u > 0.271f && u < 0.326f - 0.055f * pontoCostas;
+                if (punho || barra || barraCostas)
+                    return Tom(cor, 0.21f + luz * 1.02f, 191, 62, 45);
+            }
+
             bool couro = (u < 0.36f && v > 0.62f && v < 0.88f && vermelho)
                          || (u < 0.27f && v < 0.128f && r > b + 12);
             if (couro)
@@ -164,7 +208,6 @@ namespace FioDaNevoa.Batalhas
             if (vermelho)
                 return Tom(cor, luz * 1.43f, 197, 61, 42);
 
-            bool tecido = (b > r + 7 && b > 30) || (g > r + 6 && g > 39);
             if (!tecido)
                 return cor;
 

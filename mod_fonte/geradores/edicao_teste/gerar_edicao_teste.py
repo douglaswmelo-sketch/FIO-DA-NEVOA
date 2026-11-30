@@ -79,8 +79,8 @@ def main() -> None:
     compile_fields(fields, history, out, game, args.hades.resolve(strict=True))
     package = out / NAME
     write_dialogue(game, package)
-    art_source = Path(__file__).resolve().parent / 'glin/ArteBatalhaGlin.cs'
-    write_battles_and_shop(package, game, NAME, glin_art_source=art_source)
+    art = Path(__file__).resolve().parent / 'glin'
+    write_battles_and_shop(package, game, NAME, art / 'ArteBatalhaGlin.cs', art / 'FormaGlin.cs')
     escrever_visual_glin(game, package)
     (package / 'ModDescription.xml').write_text(DESCRIPTION, encoding='utf-8')
 
