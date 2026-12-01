@@ -36,7 +36,15 @@
     "[MOVE=18,0]Visit the village\n",
     "[MOVE=18,0]See earlier destinations\n",
     "[MOVE=18,0]Visit the docks\n",
-    "[MOVE=18,0]Stay aboard[ENDN]"
+    "[MOVE=18,0]Stay aboard[ENDN][TXID=1670][STRT=230,3][QUIN]\n",
+    "Quina make soup. Vivi want some?\n",
+    "If hand gets heavy, Quina help hold.[ENDN][TXID=1671][STRT=194,3][VIVI]\n",
+    "I do. My hand's heavy already.\n",
+    "Will you hold it with me?[ENDN][TXID=1672][STRT=140,3][QUIN]\n",
+    "Quina take this side.\n",
+    "Vivi take the other.[ENDN][TXID=1673][STRT=244,2]Vivi and Quina hold the bowl together.\n",
+    "Steam rises between four hands.[ENDN][TXID=1674][STRT=205,2][VIVI]\n",
+    "Quina… can I have a little more?[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/es/field/290.mes": [
     "[TXID=470][STRT=201,3][MPOS=32,127][FLIM][EIKO]\n",
@@ -48,7 +56,9 @@
   "FF9_Data/embeddedasset/text/es/field/3.mes": [
     "[TXID=734][STRT=239,3][FLIM]Garnet\n",
     "Call the dockhands who loaded them.\n",
-    "Same permit number. New destination.[ENDN][TXID=962][STRT=215,3]Clerk\n",
+    "Same permit number. New destination.[ENDN][TXID=960][STRT=242,3][FLIM]Beatrix\n",
+    "You can read the copies with me.\n",
+    "Speak to [C8B040][HSHD]Garnet[C8C8C8][HSHD] to hear the witness.[ENDN][TXID=962][STRT=215,3]Clerk\n",
     "This is the signed dock permit.\n",
     "The Dali order copies its number.[ENDN][TXID=963][STRT=206,3]Beatrix\n",
     "This is the copy Garnet signed.\n",
@@ -61,7 +71,20 @@
     "I kept the copy the queen signed.\n",
     "Only this one has the true destination.[ENDN][TXID=1104][STRT=250,3][FLIM]Beatrix\n",
     "I saw the seal and let it through.\n",
-    "I should have checked the destination.[ENDN]"
+    "I should have checked the destination.[ENDN][TXID=1730][STRT=164,3][PCHC=2,1][IMME]Beatrix has both copies.\n",
+    "[CHOO][MOVE=18,0]Compare the copies\n",
+    "[MOVE=18,0]Back[ENDN][TXID=1731][STRT=200,3][FLIM]Copy signed by Garnet\n",
+    "Permit 27. Stone for repairs.\n",
+    "Destination: [C8B040][HSHD]Alexandria docks[C8C8C8][HSHD].[ENDN][TXID=1732][STRT=228,3][FLIM]Copy that travelled with the cargo\n",
+    "Permit 27. Stone for repairs.\n",
+    "Destination: [C8B040][HSHD]Dali[C8C8C8][HSHD].[ENDN][TXID=1733][STRT=223,4][PCHC=3,2][IMME]What changed between the copies?\n",
+    "[CHOO][MOVE=18,0]The destination\n",
+    "[MOVE=18,0]The permit number\n",
+    "[MOVE=18,0]Back[ENDN][TXID=1734][STRT=206,3][FLIM]Beatrix\n",
+    "Yes. Anyone who saw the number\n",
+    "thought it was the same order.[ENDN][TXID=1735][STRT=182,3][FLIM]Beatrix\n",
+    "Look for 27 on both copies.\n",
+    "Now read the last line.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/es/field/32.mes": [
     "[TXID=405][STRT=215,3][TAIL=UPLF]Priest\n",
@@ -210,7 +233,15 @@
     "stone. I'll hold this with my hands.[ENDN][TXID=1234][STRT=248,3]Glin\n",
     "I counted with the water last time.\n",
     "Mikoto, this time I'll count with you.[ENDN][TXID=1235][STRT=188,2]Rescue supplies recovered.\n",
-    "The party gained experience.[ENDN]"
+    "The party gained experience.[ENDN][TXID=1700][STRT=166,3][FLIM]Student\n",
+    "The duct's still rattling.\n",
+    "What if it shuts again?[ENDN][TXID=1701][STRT=197,3][FLIM]First student\n",
+    "I counted stars in my capsule.\n",
+    "Want to count with me? One.[ENDN][TXID=1702][STRT=176,2][FLIM]Student\n",
+    "Two. I can see the way out.[ENDN][TXID=1703][STRT=192,3][FLIM]First student\n",
+    "Three. You're through. Count\n",
+    "at your own pace. I'll listen.[ENDN][TXID=1704][STRT=207,2][FLIM]Student\n",
+    "Four. Just because I wanted to.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/es/field/63.mes": [
     "[TXID=329][STRT=207,3][MPOS=90,140][FLIM]Dockworker\n",
@@ -239,7 +270,17 @@
     "My messengers pass the checkpoints.\n",
     "I'll send word if the orders change.[ENDN][TXID=840][STRT=230,3]Freya\n",
     "The Duke took the Rain to Dali.\n",
-    "Burmecia still has people standing.[ENDN]"
+    "Burmecia still has people standing.[ENDN][TXID=1670][STRT=201,3]Narel\n",
+    "Glin, got a minute? A few steps\n",
+    "came loose. Help me mark them?[ENDN][TXID=1671][STRT=194,2]Glin\n",
+    "I can. Where do I put my foot?[ENDN][TXID=1672][STRT=204,3]Narel\n",
+    "In the middle. Chalk the loose\n",
+    "edges. They'll show from above.[ENDN][TXID=1673][STRT=218,2]Narel points out the steps.\n",
+    "Glin marks the stones that shift.[ENDN][TXID=1674][STRT=214,3]Glin\n",
+    "Done. Now whoever comes next\n",
+    "knows where to plant their boot.[ENDN][TXID=1675][STRT=215,3]Narel\n",
+    "If rain washes it off, I'll redo it.\n",
+    "Thanks, Glin.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/es/field/8.mes": [
     "[TXID=110][STRT=248,3][VIVI]\n",
@@ -261,7 +302,15 @@
     "If we can change the future[SPED=2]...[SPED=-1]\n",
     "I want to try for all of us.[ENDN][TXID=177][STRT=239,3]The passage ahead is closed.\n",
     "Look for the shard at the [C8B040][HSHD]waterfall[C8C8C8][HSHD].\n",
-    "You can save with the moogle.[ENDN]"
+    "You can save with the moogle.[ENDN][TXID=1650][STRT=238,3]Glin\n",
+    "Wait, Vivi. Just the tip of your boot.\n",
+    "That's how you showed me.[ENDN][TXID=1651][STRT=98,2][VIVI]\n",
+    "What if I slip?[ENDN][TXID=1652][STRT=204,3]Glin\n",
+    "I'll wait. And I'll catch your hat\n",
+    "if it tries to go first.[ENDN][TXID=1653][STRT=278,3][VIVI]\n",
+    "Stay there so I can see where you stepped.\n",
+    "My hat will have to wait.[ENDN][TXID=1654][STRT=210,2]Glin\n",
+    "See? Your boot got there first.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/es/field/88.mes": [
     "[TXID=137][STRT=208,4]Duke Varmont\n",
@@ -341,7 +390,15 @@
     "[MOVE=18,0]Visit the village\n",
     "[MOVE=18,0]See earlier destinations\n",
     "[MOVE=18,0]Visit the docks\n",
-    "[MOVE=18,0]Stay aboard[ENDN]"
+    "[MOVE=18,0]Stay aboard[ENDN][TXID=1670][STRT=230,3][QUIN]\n",
+    "Quina make soup. Vivi want some?\n",
+    "If hand gets heavy, Quina help hold.[ENDN][TXID=1671][STRT=194,3][VIVI]\n",
+    "I do. My hand's heavy already.\n",
+    "Will you hold it with me?[ENDN][TXID=1672][STRT=140,3][QUIN]\n",
+    "Quina take this side.\n",
+    "Vivi take the other.[ENDN][TXID=1673][STRT=244,2]Vivi and Quina hold the bowl together.\n",
+    "Steam rises between four hands.[ENDN][TXID=1674][STRT=205,2][VIVI]\n",
+    "Quina… can I have a little more?[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/fr/field/290.mes": [
     "[TXID=470][STRT=201,3][MPOS=32,127][FLIM][EIKO]\n",
@@ -353,7 +410,9 @@
   "FF9_Data/embeddedasset/text/fr/field/3.mes": [
     "[TXID=734][STRT=239,3][FLIM]Garnet\n",
     "Call the dockhands who loaded them.\n",
-    "Same permit number. New destination.[ENDN][TXID=962][STRT=215,3]Clerk\n",
+    "Same permit number. New destination.[ENDN][TXID=960][STRT=242,3][FLIM]Beatrix\n",
+    "You can read the copies with me.\n",
+    "Speak to [C8B040][HSHD]Garnet[C8C8C8][HSHD] to hear the witness.[ENDN][TXID=962][STRT=215,3]Clerk\n",
     "This is the signed dock permit.\n",
     "The Dali order copies its number.[ENDN][TXID=963][STRT=206,3]Beatrix\n",
     "This is the copy Garnet signed.\n",
@@ -366,7 +425,20 @@
     "I kept the copy the queen signed.\n",
     "Only this one has the true destination.[ENDN][TXID=1104][STRT=250,3][FLIM]Beatrix\n",
     "I saw the seal and let it through.\n",
-    "I should have checked the destination.[ENDN]"
+    "I should have checked the destination.[ENDN][TXID=1730][STRT=164,3][PCHC=2,1][IMME]Beatrix has both copies.\n",
+    "[CHOO][MOVE=18,0]Compare the copies\n",
+    "[MOVE=18,0]Back[ENDN][TXID=1731][STRT=200,3][FLIM]Copy signed by Garnet\n",
+    "Permit 27. Stone for repairs.\n",
+    "Destination: [C8B040][HSHD]Alexandria docks[C8C8C8][HSHD].[ENDN][TXID=1732][STRT=228,3][FLIM]Copy that travelled with the cargo\n",
+    "Permit 27. Stone for repairs.\n",
+    "Destination: [C8B040][HSHD]Dali[C8C8C8][HSHD].[ENDN][TXID=1733][STRT=223,4][PCHC=3,2][IMME]What changed between the copies?\n",
+    "[CHOO][MOVE=18,0]The destination\n",
+    "[MOVE=18,0]The permit number\n",
+    "[MOVE=18,0]Back[ENDN][TXID=1734][STRT=206,3][FLIM]Beatrix\n",
+    "Yes. Anyone who saw the number\n",
+    "thought it was the same order.[ENDN][TXID=1735][STRT=182,3][FLIM]Beatrix\n",
+    "Look for 27 on both copies.\n",
+    "Now read the last line.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/fr/field/32.mes": [
     "[TXID=405][STRT=215,3][TAIL=UPLF]Priest\n",
@@ -515,7 +587,15 @@
     "stone. I'll hold this with my hands.[ENDN][TXID=1234][STRT=248,3]Glin\n",
     "I counted with the water last time.\n",
     "Mikoto, this time I'll count with you.[ENDN][TXID=1235][STRT=188,2]Rescue supplies recovered.\n",
-    "The party gained experience.[ENDN]"
+    "The party gained experience.[ENDN][TXID=1700][STRT=166,3][FLIM]Student\n",
+    "The duct's still rattling.\n",
+    "What if it shuts again?[ENDN][TXID=1701][STRT=197,3][FLIM]First student\n",
+    "I counted stars in my capsule.\n",
+    "Want to count with me? One.[ENDN][TXID=1702][STRT=176,2][FLIM]Student\n",
+    "Two. I can see the way out.[ENDN][TXID=1703][STRT=192,3][FLIM]First student\n",
+    "Three. You're through. Count\n",
+    "at your own pace. I'll listen.[ENDN][TXID=1704][STRT=207,2][FLIM]Student\n",
+    "Four. Just because I wanted to.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/fr/field/63.mes": [
     "[TXID=329][STRT=207,3][MPOS=90,140][FLIM]Dockworker\n",
@@ -544,7 +624,17 @@
     "My messengers pass the checkpoints.\n",
     "I'll send word if the orders change.[ENDN][TXID=840][STRT=230,3]Freya\n",
     "The Duke took the Rain to Dali.\n",
-    "Burmecia still has people standing.[ENDN]"
+    "Burmecia still has people standing.[ENDN][TXID=1670][STRT=201,3]Narel\n",
+    "Glin, got a minute? A few steps\n",
+    "came loose. Help me mark them?[ENDN][TXID=1671][STRT=194,2]Glin\n",
+    "I can. Where do I put my foot?[ENDN][TXID=1672][STRT=204,3]Narel\n",
+    "In the middle. Chalk the loose\n",
+    "edges. They'll show from above.[ENDN][TXID=1673][STRT=218,2]Narel points out the steps.\n",
+    "Glin marks the stones that shift.[ENDN][TXID=1674][STRT=214,3]Glin\n",
+    "Done. Now whoever comes next\n",
+    "knows where to plant their boot.[ENDN][TXID=1675][STRT=215,3]Narel\n",
+    "If rain washes it off, I'll redo it.\n",
+    "Thanks, Glin.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/fr/field/8.mes": [
     "[TXID=110][STRT=248,3][VIVI]\n",
@@ -566,7 +656,15 @@
     "If we can change the future[SPED=2]...[SPED=-1]\n",
     "I want to try for all of us.[ENDN][TXID=177][STRT=239,3]The passage ahead is closed.\n",
     "Look for the shard at the [C8B040][HSHD]waterfall[C8C8C8][HSHD].\n",
-    "You can save with the moogle.[ENDN]"
+    "You can save with the moogle.[ENDN][TXID=1650][STRT=238,3]Glin\n",
+    "Wait, Vivi. Just the tip of your boot.\n",
+    "That's how you showed me.[ENDN][TXID=1651][STRT=98,2][VIVI]\n",
+    "What if I slip?[ENDN][TXID=1652][STRT=204,3]Glin\n",
+    "I'll wait. And I'll catch your hat\n",
+    "if it tries to go first.[ENDN][TXID=1653][STRT=278,3][VIVI]\n",
+    "Stay there so I can see where you stepped.\n",
+    "My hat will have to wait.[ENDN][TXID=1654][STRT=210,2]Glin\n",
+    "See? Your boot got there first.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/fr/field/88.mes": [
     "[TXID=137][STRT=208,4]Duke Varmont\n",
@@ -646,7 +744,15 @@
     "[MOVE=18,0]Visit the village\n",
     "[MOVE=18,0]See earlier destinations\n",
     "[MOVE=18,0]Visit the docks\n",
-    "[MOVE=18,0]Stay aboard[ENDN]"
+    "[MOVE=18,0]Stay aboard[ENDN][TXID=1670][STRT=230,3][QUIN]\n",
+    "Quina make soup. Vivi want some?\n",
+    "If hand gets heavy, Quina help hold.[ENDN][TXID=1671][STRT=194,3][VIVI]\n",
+    "I do. My hand's heavy already.\n",
+    "Will you hold it with me?[ENDN][TXID=1672][STRT=140,3][QUIN]\n",
+    "Quina take this side.\n",
+    "Vivi take the other.[ENDN][TXID=1673][STRT=244,2]Vivi and Quina hold the bowl together.\n",
+    "Steam rises between four hands.[ENDN][TXID=1674][STRT=205,2][VIVI]\n",
+    "Quina… can I have a little more?[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/gr/field/290.mes": [
     "[TXID=470][STRT=201,3][MPOS=32,127][FLIM][EIKO]\n",
@@ -658,7 +764,9 @@
   "FF9_Data/embeddedasset/text/gr/field/3.mes": [
     "[TXID=734][STRT=239,3][FLIM]Garnet\n",
     "Call the dockhands who loaded them.\n",
-    "Same permit number. New destination.[ENDN][TXID=962][STRT=215,3]Clerk\n",
+    "Same permit number. New destination.[ENDN][TXID=960][STRT=242,3][FLIM]Beatrix\n",
+    "You can read the copies with me.\n",
+    "Speak to [C8B040][HSHD]Garnet[C8C8C8][HSHD] to hear the witness.[ENDN][TXID=962][STRT=215,3]Clerk\n",
     "This is the signed dock permit.\n",
     "The Dali order copies its number.[ENDN][TXID=963][STRT=206,3]Beatrix\n",
     "This is the copy Garnet signed.\n",
@@ -671,7 +779,20 @@
     "I kept the copy the queen signed.\n",
     "Only this one has the true destination.[ENDN][TXID=1104][STRT=250,3][FLIM]Beatrix\n",
     "I saw the seal and let it through.\n",
-    "I should have checked the destination.[ENDN]"
+    "I should have checked the destination.[ENDN][TXID=1730][STRT=164,3][PCHC=2,1][IMME]Beatrix has both copies.\n",
+    "[CHOO][MOVE=18,0]Compare the copies\n",
+    "[MOVE=18,0]Back[ENDN][TXID=1731][STRT=200,3][FLIM]Copy signed by Garnet\n",
+    "Permit 27. Stone for repairs.\n",
+    "Destination: [C8B040][HSHD]Alexandria docks[C8C8C8][HSHD].[ENDN][TXID=1732][STRT=228,3][FLIM]Copy that travelled with the cargo\n",
+    "Permit 27. Stone for repairs.\n",
+    "Destination: [C8B040][HSHD]Dali[C8C8C8][HSHD].[ENDN][TXID=1733][STRT=223,4][PCHC=3,2][IMME]What changed between the copies?\n",
+    "[CHOO][MOVE=18,0]The destination\n",
+    "[MOVE=18,0]The permit number\n",
+    "[MOVE=18,0]Back[ENDN][TXID=1734][STRT=206,3][FLIM]Beatrix\n",
+    "Yes. Anyone who saw the number\n",
+    "thought it was the same order.[ENDN][TXID=1735][STRT=182,3][FLIM]Beatrix\n",
+    "Look for 27 on both copies.\n",
+    "Now read the last line.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/gr/field/32.mes": [
     "[TXID=405][STRT=215,3][TAIL=UPLF]Priest\n",
@@ -820,7 +941,15 @@
     "stone. I'll hold this with my hands.[ENDN][TXID=1234][STRT=248,3]Glin\n",
     "I counted with the water last time.\n",
     "Mikoto, this time I'll count with you.[ENDN][TXID=1235][STRT=188,2]Rescue supplies recovered.\n",
-    "The party gained experience.[ENDN]"
+    "The party gained experience.[ENDN][TXID=1700][STRT=166,3][FLIM]Student\n",
+    "The duct's still rattling.\n",
+    "What if it shuts again?[ENDN][TXID=1701][STRT=197,3][FLIM]First student\n",
+    "I counted stars in my capsule.\n",
+    "Want to count with me? One.[ENDN][TXID=1702][STRT=176,2][FLIM]Student\n",
+    "Two. I can see the way out.[ENDN][TXID=1703][STRT=192,3][FLIM]First student\n",
+    "Three. You're through. Count\n",
+    "at your own pace. I'll listen.[ENDN][TXID=1704][STRT=207,2][FLIM]Student\n",
+    "Four. Just because I wanted to.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/gr/field/63.mes": [
     "[TXID=329][STRT=207,3][MPOS=90,140][FLIM]Dockworker\n",
@@ -849,7 +978,17 @@
     "My messengers pass the checkpoints.\n",
     "I'll send word if the orders change.[ENDN][TXID=840][STRT=230,3]Freya\n",
     "The Duke took the Rain to Dali.\n",
-    "Burmecia still has people standing.[ENDN]"
+    "Burmecia still has people standing.[ENDN][TXID=1670][STRT=201,3]Narel\n",
+    "Glin, got a minute? A few steps\n",
+    "came loose. Help me mark them?[ENDN][TXID=1671][STRT=194,2]Glin\n",
+    "I can. Where do I put my foot?[ENDN][TXID=1672][STRT=204,3]Narel\n",
+    "In the middle. Chalk the loose\n",
+    "edges. They'll show from above.[ENDN][TXID=1673][STRT=218,2]Narel points out the steps.\n",
+    "Glin marks the stones that shift.[ENDN][TXID=1674][STRT=214,3]Glin\n",
+    "Done. Now whoever comes next\n",
+    "knows where to plant their boot.[ENDN][TXID=1675][STRT=215,3]Narel\n",
+    "If rain washes it off, I'll redo it.\n",
+    "Thanks, Glin.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/gr/field/8.mes": [
     "[TXID=110][STRT=248,3][VIVI]\n",
@@ -871,7 +1010,15 @@
     "If we can change the future[SPED=2]...[SPED=-1]\n",
     "I want to try for all of us.[ENDN][TXID=177][STRT=239,3]The passage ahead is closed.\n",
     "Look for the shard at the [C8B040][HSHD]waterfall[C8C8C8][HSHD].\n",
-    "You can save with the moogle.[ENDN]"
+    "You can save with the moogle.[ENDN][TXID=1650][STRT=238,3]Glin\n",
+    "Wait, Vivi. Just the tip of your boot.\n",
+    "That's how you showed me.[ENDN][TXID=1651][STRT=98,2][VIVI]\n",
+    "What if I slip?[ENDN][TXID=1652][STRT=204,3]Glin\n",
+    "I'll wait. And I'll catch your hat\n",
+    "if it tries to go first.[ENDN][TXID=1653][STRT=278,3][VIVI]\n",
+    "Stay there so I can see where you stepped.\n",
+    "My hat will have to wait.[ENDN][TXID=1654][STRT=210,2]Glin\n",
+    "See? Your boot got there first.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/gr/field/88.mes": [
     "[TXID=137][STRT=208,4]Duke Varmont\n",
@@ -951,7 +1098,15 @@
     "[MOVE=18,0]Visit the village\n",
     "[MOVE=18,0]See earlier destinations\n",
     "[MOVE=18,0]Visit the docks\n",
-    "[MOVE=18,0]Stay aboard[ENDN]"
+    "[MOVE=18,0]Stay aboard[ENDN][TXID=1670][STRT=230,3][QUIN]\n",
+    "Quina make soup. Vivi want some?\n",
+    "If hand gets heavy, Quina help hold.[ENDN][TXID=1671][STRT=194,3][VIVI]\n",
+    "I do. My hand's heavy already.\n",
+    "Will you hold it with me?[ENDN][TXID=1672][STRT=140,3][QUIN]\n",
+    "Quina take this side.\n",
+    "Vivi take the other.[ENDN][TXID=1673][STRT=244,2]Vivi and Quina hold the bowl together.\n",
+    "Steam rises between four hands.[ENDN][TXID=1674][STRT=205,2][VIVI]\n",
+    "Quina… can I have a little more?[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/it/field/290.mes": [
     "[TXID=470][STRT=201,3][MPOS=32,127][FLIM][EIKO]\n",
@@ -963,7 +1118,9 @@
   "FF9_Data/embeddedasset/text/it/field/3.mes": [
     "[TXID=734][STRT=239,3][FLIM]Garnet\n",
     "Call the dockhands who loaded them.\n",
-    "Same permit number. New destination.[ENDN][TXID=962][STRT=215,3]Clerk\n",
+    "Same permit number. New destination.[ENDN][TXID=960][STRT=242,3][FLIM]Beatrix\n",
+    "You can read the copies with me.\n",
+    "Speak to [C8B040][HSHD]Garnet[C8C8C8][HSHD] to hear the witness.[ENDN][TXID=962][STRT=215,3]Clerk\n",
     "This is the signed dock permit.\n",
     "The Dali order copies its number.[ENDN][TXID=963][STRT=206,3]Beatrix\n",
     "This is the copy Garnet signed.\n",
@@ -976,7 +1133,20 @@
     "I kept the copy the queen signed.\n",
     "Only this one has the true destination.[ENDN][TXID=1104][STRT=250,3][FLIM]Beatrix\n",
     "I saw the seal and let it through.\n",
-    "I should have checked the destination.[ENDN]"
+    "I should have checked the destination.[ENDN][TXID=1730][STRT=164,3][PCHC=2,1][IMME]Beatrix has both copies.\n",
+    "[CHOO][MOVE=18,0]Compare the copies\n",
+    "[MOVE=18,0]Back[ENDN][TXID=1731][STRT=200,3][FLIM]Copy signed by Garnet\n",
+    "Permit 27. Stone for repairs.\n",
+    "Destination: [C8B040][HSHD]Alexandria docks[C8C8C8][HSHD].[ENDN][TXID=1732][STRT=228,3][FLIM]Copy that travelled with the cargo\n",
+    "Permit 27. Stone for repairs.\n",
+    "Destination: [C8B040][HSHD]Dali[C8C8C8][HSHD].[ENDN][TXID=1733][STRT=223,4][PCHC=3,2][IMME]What changed between the copies?\n",
+    "[CHOO][MOVE=18,0]The destination\n",
+    "[MOVE=18,0]The permit number\n",
+    "[MOVE=18,0]Back[ENDN][TXID=1734][STRT=206,3][FLIM]Beatrix\n",
+    "Yes. Anyone who saw the number\n",
+    "thought it was the same order.[ENDN][TXID=1735][STRT=182,3][FLIM]Beatrix\n",
+    "Look for 27 on both copies.\n",
+    "Now read the last line.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/it/field/32.mes": [
     "[TXID=405][STRT=215,3][TAIL=UPLF]Priest\n",
@@ -1125,7 +1295,15 @@
     "stone. I'll hold this with my hands.[ENDN][TXID=1234][STRT=248,3]Glin\n",
     "I counted with the water last time.\n",
     "Mikoto, this time I'll count with you.[ENDN][TXID=1235][STRT=188,2]Rescue supplies recovered.\n",
-    "The party gained experience.[ENDN]"
+    "The party gained experience.[ENDN][TXID=1700][STRT=166,3][FLIM]Student\n",
+    "The duct's still rattling.\n",
+    "What if it shuts again?[ENDN][TXID=1701][STRT=197,3][FLIM]First student\n",
+    "I counted stars in my capsule.\n",
+    "Want to count with me? One.[ENDN][TXID=1702][STRT=176,2][FLIM]Student\n",
+    "Two. I can see the way out.[ENDN][TXID=1703][STRT=192,3][FLIM]First student\n",
+    "Three. You're through. Count\n",
+    "at your own pace. I'll listen.[ENDN][TXID=1704][STRT=207,2][FLIM]Student\n",
+    "Four. Just because I wanted to.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/it/field/63.mes": [
     "[TXID=329][STRT=207,3][MPOS=90,140][FLIM]Dockworker\n",
@@ -1154,7 +1332,17 @@
     "My messengers pass the checkpoints.\n",
     "I'll send word if the orders change.[ENDN][TXID=840][STRT=230,3]Freya\n",
     "The Duke took the Rain to Dali.\n",
-    "Burmecia still has people standing.[ENDN]"
+    "Burmecia still has people standing.[ENDN][TXID=1670][STRT=201,3]Narel\n",
+    "Glin, got a minute? A few steps\n",
+    "came loose. Help me mark them?[ENDN][TXID=1671][STRT=194,2]Glin\n",
+    "I can. Where do I put my foot?[ENDN][TXID=1672][STRT=204,3]Narel\n",
+    "In the middle. Chalk the loose\n",
+    "edges. They'll show from above.[ENDN][TXID=1673][STRT=218,2]Narel points out the steps.\n",
+    "Glin marks the stones that shift.[ENDN][TXID=1674][STRT=214,3]Glin\n",
+    "Done. Now whoever comes next\n",
+    "knows where to plant their boot.[ENDN][TXID=1675][STRT=215,3]Narel\n",
+    "If rain washes it off, I'll redo it.\n",
+    "Thanks, Glin.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/it/field/8.mes": [
     "[TXID=110][STRT=248,3][VIVI]\n",
@@ -1176,7 +1364,15 @@
     "If we can change the future[SPED=2]...[SPED=-1]\n",
     "I want to try for all of us.[ENDN][TXID=177][STRT=239,3]The passage ahead is closed.\n",
     "Look for the shard at the [C8B040][HSHD]waterfall[C8C8C8][HSHD].\n",
-    "You can save with the moogle.[ENDN]"
+    "You can save with the moogle.[ENDN][TXID=1650][STRT=238,3]Glin\n",
+    "Wait, Vivi. Just the tip of your boot.\n",
+    "That's how you showed me.[ENDN][TXID=1651][STRT=98,2][VIVI]\n",
+    "What if I slip?[ENDN][TXID=1652][STRT=204,3]Glin\n",
+    "I'll wait. And I'll catch your hat\n",
+    "if it tries to go first.[ENDN][TXID=1653][STRT=278,3][VIVI]\n",
+    "Stay there so I can see where you stepped.\n",
+    "My hat will have to wait.[ENDN][TXID=1654][STRT=210,2]Glin\n",
+    "See? Your boot got there first.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/it/field/88.mes": [
     "[TXID=137][STRT=208,4]Duke Varmont\n",
@@ -1256,7 +1452,15 @@
     "[MOVE=18,0]Visit the village\n",
     "[MOVE=18,0]See earlier destinations\n",
     "[MOVE=18,0]Visit the docks\n",
-    "[MOVE=18,0]Stay aboard[ENDN]"
+    "[MOVE=18,0]Stay aboard[ENDN][TXID=1670][STRT=230,3][QUIN]\n",
+    "Quina make soup. Vivi want some?\n",
+    "If hand gets heavy, Quina help hold.[ENDN][TXID=1671][STRT=194,3][VIVI]\n",
+    "I do. My hand's heavy already.\n",
+    "Will you hold it with me?[ENDN][TXID=1672][STRT=140,3][QUIN]\n",
+    "Quina take this side.\n",
+    "Vivi take the other.[ENDN][TXID=1673][STRT=244,2]Vivi and Quina hold the bowl together.\n",
+    "Steam rises between four hands.[ENDN][TXID=1674][STRT=205,2][VIVI]\n",
+    "Quina… can I have a little more?[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/jp/field/290.mes": [
     "[TXID=470][STRT=201,3][MPOS=32,127][FLIM][EIKO]\n",
@@ -1268,7 +1472,9 @@
   "FF9_Data/embeddedasset/text/jp/field/3.mes": [
     "[TXID=734][STRT=239,3][FLIM]Garnet\n",
     "Call the dockhands who loaded them.\n",
-    "Same permit number. New destination.[ENDN][TXID=962][STRT=215,3]Clerk\n",
+    "Same permit number. New destination.[ENDN][TXID=960][STRT=242,3][FLIM]Beatrix\n",
+    "You can read the copies with me.\n",
+    "Speak to [C8B040][HSHD]Garnet[C8C8C8][HSHD] to hear the witness.[ENDN][TXID=962][STRT=215,3]Clerk\n",
     "This is the signed dock permit.\n",
     "The Dali order copies its number.[ENDN][TXID=963][STRT=206,3]Beatrix\n",
     "This is the copy Garnet signed.\n",
@@ -1281,7 +1487,20 @@
     "I kept the copy the queen signed.\n",
     "Only this one has the true destination.[ENDN][TXID=1104][STRT=250,3][FLIM]Beatrix\n",
     "I saw the seal and let it through.\n",
-    "I should have checked the destination.[ENDN]"
+    "I should have checked the destination.[ENDN][TXID=1730][STRT=164,3][PCHC=2,1][IMME]Beatrix has both copies.\n",
+    "[CHOO][MOVE=18,0]Compare the copies\n",
+    "[MOVE=18,0]Back[ENDN][TXID=1731][STRT=200,3][FLIM]Copy signed by Garnet\n",
+    "Permit 27. Stone for repairs.\n",
+    "Destination: [C8B040][HSHD]Alexandria docks[C8C8C8][HSHD].[ENDN][TXID=1732][STRT=228,3][FLIM]Copy that travelled with the cargo\n",
+    "Permit 27. Stone for repairs.\n",
+    "Destination: [C8B040][HSHD]Dali[C8C8C8][HSHD].[ENDN][TXID=1733][STRT=223,4][PCHC=3,2][IMME]What changed between the copies?\n",
+    "[CHOO][MOVE=18,0]The destination\n",
+    "[MOVE=18,0]The permit number\n",
+    "[MOVE=18,0]Back[ENDN][TXID=1734][STRT=206,3][FLIM]Beatrix\n",
+    "Yes. Anyone who saw the number\n",
+    "thought it was the same order.[ENDN][TXID=1735][STRT=182,3][FLIM]Beatrix\n",
+    "Look for 27 on both copies.\n",
+    "Now read the last line.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/jp/field/32.mes": [
     "[TXID=405][STRT=215,3][TAIL=UPLF]Priest\n",
@@ -1430,7 +1649,15 @@
     "stone. I'll hold this with my hands.[ENDN][TXID=1234][STRT=248,3]Glin\n",
     "I counted with the water last time.\n",
     "Mikoto, this time I'll count with you.[ENDN][TXID=1235][STRT=188,2]Rescue supplies recovered.\n",
-    "The party gained experience.[ENDN]"
+    "The party gained experience.[ENDN][TXID=1700][STRT=166,3][FLIM]Student\n",
+    "The duct's still rattling.\n",
+    "What if it shuts again?[ENDN][TXID=1701][STRT=197,3][FLIM]First student\n",
+    "I counted stars in my capsule.\n",
+    "Want to count with me? One.[ENDN][TXID=1702][STRT=176,2][FLIM]Student\n",
+    "Two. I can see the way out.[ENDN][TXID=1703][STRT=192,3][FLIM]First student\n",
+    "Three. You're through. Count\n",
+    "at your own pace. I'll listen.[ENDN][TXID=1704][STRT=207,2][FLIM]Student\n",
+    "Four. Just because I wanted to.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/jp/field/63.mes": [
     "[TXID=329][STRT=207,3][MPOS=90,140][FLIM]Dockworker\n",
@@ -1459,7 +1686,17 @@
     "My messengers pass the checkpoints.\n",
     "I'll send word if the orders change.[ENDN][TXID=840][STRT=230,3]Freya\n",
     "The Duke took the Rain to Dali.\n",
-    "Burmecia still has people standing.[ENDN]"
+    "Burmecia still has people standing.[ENDN][TXID=1670][STRT=201,3]Narel\n",
+    "Glin, got a minute? A few steps\n",
+    "came loose. Help me mark them?[ENDN][TXID=1671][STRT=194,2]Glin\n",
+    "I can. Where do I put my foot?[ENDN][TXID=1672][STRT=204,3]Narel\n",
+    "In the middle. Chalk the loose\n",
+    "edges. They'll show from above.[ENDN][TXID=1673][STRT=218,2]Narel points out the steps.\n",
+    "Glin marks the stones that shift.[ENDN][TXID=1674][STRT=214,3]Glin\n",
+    "Done. Now whoever comes next\n",
+    "knows where to plant their boot.[ENDN][TXID=1675][STRT=215,3]Narel\n",
+    "If rain washes it off, I'll redo it.\n",
+    "Thanks, Glin.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/jp/field/8.mes": [
     "[TXID=110][STRT=248,3][VIVI]\n",
@@ -1481,7 +1718,15 @@
     "If we can change the future[SPED=2]...[SPED=-1]\n",
     "I want to try for all of us.[ENDN][TXID=177][STRT=239,3]The passage ahead is closed.\n",
     "Look for the shard at the [C8B040][HSHD]waterfall[C8C8C8][HSHD].\n",
-    "You can save with the moogle.[ENDN]"
+    "You can save with the moogle.[ENDN][TXID=1650][STRT=238,3]Glin\n",
+    "Wait, Vivi. Just the tip of your boot.\n",
+    "That's how you showed me.[ENDN][TXID=1651][STRT=98,2][VIVI]\n",
+    "What if I slip?[ENDN][TXID=1652][STRT=204,3]Glin\n",
+    "I'll wait. And I'll catch your hat\n",
+    "if it tries to go first.[ENDN][TXID=1653][STRT=278,3][VIVI]\n",
+    "Stay there so I can see where you stepped.\n",
+    "My hat will have to wait.[ENDN][TXID=1654][STRT=210,2]Glin\n",
+    "See? Your boot got there first.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/jp/field/88.mes": [
     "[TXID=137][STRT=208,4]Duke Varmont\n",
@@ -1561,7 +1806,15 @@
     "[MOVE=18,0]Visit the village\n",
     "[MOVE=18,0]See earlier destinations\n",
     "[MOVE=18,0]Visit the docks\n",
-    "[MOVE=18,0]Stay aboard[ENDN]"
+    "[MOVE=18,0]Stay aboard[ENDN][TXID=1670][STRT=230,3][QUIN]\n",
+    "Quina make soup. Vivi want some?\n",
+    "If hand gets heavy, Quina help hold.[ENDN][TXID=1671][STRT=194,3][VIVI]\n",
+    "I do. My hand's heavy already.\n",
+    "Will you hold it with me?[ENDN][TXID=1672][STRT=140,3][QUIN]\n",
+    "Quina take this side.\n",
+    "Vivi take the other.[ENDN][TXID=1673][STRT=244,2]Vivi and Quina hold the bowl together.\n",
+    "Steam rises between four hands.[ENDN][TXID=1674][STRT=205,2][VIVI]\n",
+    "Quina… can I have a little more?[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/uk/field/290.mes": [
     "[TXID=470][STRT=201,3][MPOS=32,127][FLIM][EIKO]\n",
@@ -1573,7 +1826,9 @@
   "FF9_Data/embeddedasset/text/uk/field/3.mes": [
     "[TXID=734][STRT=239,3][FLIM]Garnet\n",
     "Call the dockhands who loaded them.\n",
-    "Same permit number. New destination.[ENDN][TXID=962][STRT=215,3]Clerk\n",
+    "Same permit number. New destination.[ENDN][TXID=960][STRT=242,3][FLIM]Beatrix\n",
+    "You can read the copies with me.\n",
+    "Speak to [C8B040][HSHD]Garnet[C8C8C8][HSHD] to hear the witness.[ENDN][TXID=962][STRT=215,3]Clerk\n",
     "This is the signed dock permit.\n",
     "The Dali order copies its number.[ENDN][TXID=963][STRT=206,3]Beatrix\n",
     "This is the copy Garnet signed.\n",
@@ -1586,7 +1841,20 @@
     "I kept the copy the queen signed.\n",
     "Only this one has the true destination.[ENDN][TXID=1104][STRT=250,3][FLIM]Beatrix\n",
     "I saw the seal and let it through.\n",
-    "I should have checked the destination.[ENDN]"
+    "I should have checked the destination.[ENDN][TXID=1730][STRT=164,3][PCHC=2,1][IMME]Beatrix has both copies.\n",
+    "[CHOO][MOVE=18,0]Compare the copies\n",
+    "[MOVE=18,0]Back[ENDN][TXID=1731][STRT=200,3][FLIM]Copy signed by Garnet\n",
+    "Permit 27. Stone for repairs.\n",
+    "Destination: [C8B040][HSHD]Alexandria docks[C8C8C8][HSHD].[ENDN][TXID=1732][STRT=228,3][FLIM]Copy that travelled with the cargo\n",
+    "Permit 27. Stone for repairs.\n",
+    "Destination: [C8B040][HSHD]Dali[C8C8C8][HSHD].[ENDN][TXID=1733][STRT=223,4][PCHC=3,2][IMME]What changed between the copies?\n",
+    "[CHOO][MOVE=18,0]The destination\n",
+    "[MOVE=18,0]The permit number\n",
+    "[MOVE=18,0]Back[ENDN][TXID=1734][STRT=206,3][FLIM]Beatrix\n",
+    "Yes. Anyone who saw the number\n",
+    "thought it was the same order.[ENDN][TXID=1735][STRT=182,3][FLIM]Beatrix\n",
+    "Look for 27 on both copies.\n",
+    "Now read the last line.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/uk/field/32.mes": [
     "[TXID=405][STRT=215,3][TAIL=UPLF]Priest\n",
@@ -1735,7 +2003,15 @@
     "stone. I'll hold this with my hands.[ENDN][TXID=1234][STRT=248,3]Glin\n",
     "I counted with the water last time.\n",
     "Mikoto, this time I'll count with you.[ENDN][TXID=1235][STRT=188,2]Rescue supplies recovered.\n",
-    "The party gained experience.[ENDN]"
+    "The party gained experience.[ENDN][TXID=1700][STRT=166,3][FLIM]Student\n",
+    "The duct's still rattling.\n",
+    "What if it shuts again?[ENDN][TXID=1701][STRT=197,3][FLIM]First student\n",
+    "I counted stars in my capsule.\n",
+    "Want to count with me? One.[ENDN][TXID=1702][STRT=176,2][FLIM]Student\n",
+    "Two. I can see the way out.[ENDN][TXID=1703][STRT=192,3][FLIM]First student\n",
+    "Three. You're through. Count\n",
+    "at your own pace. I'll listen.[ENDN][TXID=1704][STRT=207,2][FLIM]Student\n",
+    "Four. Just because I wanted to.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/uk/field/63.mes": [
     "[TXID=329][STRT=207,3][MPOS=90,140][FLIM]Dockworker\n",
@@ -1764,7 +2040,17 @@
     "My messengers pass the checkpoints.\n",
     "I'll send word if the orders change.[ENDN][TXID=840][STRT=230,3]Freya\n",
     "The Duke took the Rain to Dali.\n",
-    "Burmecia still has people standing.[ENDN]"
+    "Burmecia still has people standing.[ENDN][TXID=1670][STRT=201,3]Narel\n",
+    "Glin, got a minute? A few steps\n",
+    "came loose. Help me mark them?[ENDN][TXID=1671][STRT=194,2]Glin\n",
+    "I can. Where do I put my foot?[ENDN][TXID=1672][STRT=204,3]Narel\n",
+    "In the middle. Chalk the loose\n",
+    "edges. They'll show from above.[ENDN][TXID=1673][STRT=218,2]Narel points out the steps.\n",
+    "Glin marks the stones that shift.[ENDN][TXID=1674][STRT=214,3]Glin\n",
+    "Done. Now whoever comes next\n",
+    "knows where to plant their boot.[ENDN][TXID=1675][STRT=215,3]Narel\n",
+    "If rain washes it off, I'll redo it.\n",
+    "Thanks, Glin.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/uk/field/8.mes": [
     "[TXID=110][STRT=248,3][VIVI]\n",
@@ -1786,7 +2072,15 @@
     "If we can change the future[SPED=2]...[SPED=-1]\n",
     "I want to try for all of us.[ENDN][TXID=177][STRT=239,3][MPOS=73,140][FLIM]The passage ahead is closed.\n",
     "Look for the shard at the [C8B040][HSHD]waterfall[C8C8C8][HSHD].\n",
-    "You can save with the moogle.[ENDN]"
+    "You can save with the moogle.[ENDN][TXID=1650][STRT=238,3]Glin\n",
+    "Wait, Vivi. Just the tip of your boot.\n",
+    "That's how you showed me.[ENDN][TXID=1651][STRT=98,2][VIVI]\n",
+    "What if I slip?[ENDN][TXID=1652][STRT=204,3]Glin\n",
+    "I'll wait. And I'll catch your hat\n",
+    "if it tries to go first.[ENDN][TXID=1653][STRT=278,3][VIVI]\n",
+    "Stay there so I can see where you stepped.\n",
+    "My hat will have to wait.[ENDN][TXID=1654][STRT=210,2]Glin\n",
+    "See? Your boot got there first.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/uk/field/88.mes": [
     "[TXID=137][STRT=208,4][TAIL=UPLF]Duke Varmont\n",
@@ -1866,7 +2160,15 @@
     "[MOVE=18,0]Visitar a Vila\n",
     "[MOVE=18,0]Ver destinos anteriores\n",
     "[MOVE=18,0]Visitar o cais\n",
-    "[MOVE=18,0]Ficar na nave[ENDN]"
+    "[MOVE=18,0]Ficar na nave[ENDN][TXID=1670][STRT=232,3][QUIN]\n",
+    "Quina fez sopa. Vivi quer?\n",
+    "Se a mão pesar, Quina segura junto.[ENDN][TXID=1671][STRT=207,3][VIVI]\n",
+    "Eu quero. A mão já está pesada.\n",
+    "Pode segurar comigo?[ENDN][TXID=1672][STRT=143,3][QUIN]\n",
+    "Quina pega este lado.\n",
+    "Vivi pega o outro.[ENDN][TXID=1673][STRT=237,2]Vivi e Quina seguram a tigela juntos.\n",
+    "O vapor sobe entre quatro mãos.[ENDN][TXID=1674][STRT=203,2][VIVI]\n",
+    "Quina… pode pôr um pouco mais?[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/us/field/290.mes": [
     "[TXID=470][STRT=197,3][MPOS=32,127][FLIM][EIKO]\n",
@@ -1878,7 +2180,9 @@
   "FF9_Data/embeddedasset/text/us/field/3.mes": [
     "[TXID=734][STRT=219,3][FLIM]Garnet\n",
     "Chamem quem carregou as caixas.\n",
-    "O número é igual. O destino mudou.[ENDN][TXID=962][STRT=211,3]Conferente\n",
+    "O número é igual. O destino mudou.[ENDN][TXID=960][STRT=267,3][FLIM]Beatrix\n",
+    "Veja as vias comigo se quiser.\n",
+    "Fale com [C8B040][HSHD]Garnet[C8C8C8][HSHD] para ouvir a testemunha.[ENDN][TXID=962][STRT=211,3]Conferente\n",
     "Esta é a ordem assinada do cais.\n",
     "A de Dali copia o mesmo número.[ENDN][TXID=963][STRT=212,3]Beatrix\n",
     "Esta é a via que Garnet assinou.\n",
@@ -1891,7 +2195,20 @@
     "Guardei a via que a rainha assinou.\n",
     "Só esta traz o destino verdadeiro.[ENDN][TXID=1104][STRT=216,3][FLIM]Beatrix\n",
     "Vi o selo e deixei a carga passar.\n",
-    "Devia ter conferido o destino.[ENDN]"
+    "Devia ter conferido o destino.[ENDN][TXID=1730][STRT=168,3][PCHC=2,1][IMME]Beatrix tem as duas vias.\n",
+    "[CHOO][MOVE=18,0]Examinar as vias\n",
+    "[MOVE=18,0]Voltar[ENDN][TXID=1731][STRT=214,3][FLIM]Via assinada por Garnet\n",
+    "Licença 27. Pedra para as obras.\n",
+    "Destino: [C8B040][HSHD]cais de Alexandria[C8C8C8][HSHD].[ENDN][TXID=1732][STRT=214,3][FLIM]Via que acompanhou a carga\n",
+    "Licença 27. Pedra para as obras.\n",
+    "Destino: [C8B040][HSHD]Dali[C8C8C8][HSHD].[ENDN][TXID=1733][STRT=239,4][PCHC=3,2][IMME]O que mudou de uma via para a outra?\n",
+    "[CHOO][MOVE=18,0]O destino\n",
+    "[MOVE=18,0]O número da licença\n",
+    "[MOVE=18,0]Voltar[ENDN][TXID=1734][STRT=200,3][FLIM]Beatrix\n",
+    "Isso. Quem via o número achava\n",
+    "que era a mesma ordem.[ENDN][TXID=1735][STRT=163,3][FLIM]Beatrix\n",
+    "Veja o 27 nas duas vias.\n",
+    "Agora leia a última linha.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/us/field/32.mes": [
     "[TXID=405][STRT=222,3][TAIL=UPLF]Sacerdote\n",
@@ -2040,7 +2357,15 @@
     "Desta vez, seguro o fio com as mãos.[ENDN][TXID=1234][STRT=236,3]Glin\n",
     "Da margem eu contei com a água.\n",
     "Mikoto, desta vez eu conto com você.[ENDN][TXID=1235][STRT=230,2]Suprimentos de resgate recuperados.\n",
-    "A equipe ganhou experiência.[ENDN]"
+    "A equipe ganhou experiência.[ENDN][TXID=1700][STRT=168,3][FLIM]Aluno\n",
+    "O duto ainda faz barulho.\n",
+    "E se fechar de novo?[ENDN][TXID=1701][STRT=218,3][FLIM]Primeiro aluno\n",
+    "Contei estrelas na minha cápsula.\n",
+    "Quer contar comigo? Um.[ENDN][TXID=1702][STRT=172,2][FLIM]Aluno\n",
+    "Dois. Já tô vendo a saída.[ENDN][TXID=1703][STRT=213,3][FLIM]Primeiro aluno\n",
+    "Três. Chegou. Agora pode contar\n",
+    "no seu ritmo. Eu escuto.[ENDN][TXID=1704][STRT=175,2][FLIM]Aluno\n",
+    "Quatro. Só porque eu quis.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/us/field/63.mes": [
     "[TXID=329][STRT=225,3][MPOS=87,140][FLIM]Carregador\n",
@@ -2069,7 +2394,17 @@
     "Meus mensageiros passam pelos postos.\n",
     "Mando recado se mudarem as ordens.[ENDN][TXID=840][STRT=206,3]Freya\n",
     "O Duque levou a Chuva pra Dali.\n",
-    "Burmecia ainda tem gente de pé.[ENDN]"
+    "Burmecia ainda tem gente de pé.[ENDN][TXID=1670][STRT=256,3]Narel\n",
+    "Glin, tem um minuto? A chuva\n",
+    "soltou uns degraus. Me ajuda a marcar?[ENDN][TXID=1671][STRT=178,2]Glin\n",
+    "Posso. Onde eu ponho o pé?[ENDN][TXID=1672][STRT=204,3]Narel\n",
+    "No meio. Risca os cantos soltos\n",
+    "com giz. Dá pra ver de cima.[ENDN][TXID=1673][STRT=204,2]Narel aponta os degraus.\n",
+    "Glin risca as pedras que cedem.[ENDN][TXID=1674][STRT=182,3]Glin\n",
+    "Pronto. Quem vier depois\n",
+    "já sabe onde firmar a bota.[ENDN][TXID=1675][STRT=236,3]Narel\n",
+    "Se a chuva apagar, eu risco de novo.\n",
+    "Obrigado, Glin.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/us/field/8.mes": [
     "[TXID=110][STRT=242,3][VIVI]\n",
@@ -2091,7 +2426,15 @@
     "Se dá pra mudar o futuro[SPED=2]...[SPED=-1]\n",
     "eu quero tentar por todos nós.[ENDN][TXID=177][STRT=228,3][MPOS=84,140][FLIM]A passagem adiante está fechada.\n",
     "Procure o fragmento na [C8B040][HSHD]cascata[C8C8C8][HSHD].\n",
-    "O moogle pode guardar sua partida.[ENDN]"
+    "O moogle pode guardar sua partida.[ENDN][TXID=1650][STRT=212,3]Glin\n",
+    "Espera, Vivi. Só a ponta da bota.\n",
+    "Foi assim que você me mostrou.[ENDN][TXID=1651][STRT=138,2][VIVI]\n",
+    "E se eu escorregar?[ENDN][TXID=1652][STRT=206,3]Glin\n",
+    "Eu espero. E seguro seu chapéu\n",
+    "se ele quiser ir na frente.[ENDN][TXID=1653][STRT=229,3][VIVI]\n",
+    "Fica aí pra eu ver onde você pisou.\n",
+    "Meu chapéu vai ter que esperar.[ENDN][TXID=1654][STRT=186,2]Glin\n",
+    "Viu? A bota chegou primeiro.[ENDN]"
   ],
   "FF9_Data/embeddedasset/text/us/field/88.mes": [
     "[TXID=137][STRT=229,4][TAIL=UPLF]Duque Varmont\n",

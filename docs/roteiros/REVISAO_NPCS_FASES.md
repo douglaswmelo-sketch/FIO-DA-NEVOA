@@ -17,12 +17,15 @@ A revisão acompanha 56 falas e quatro versões do menu do Cid nos bancos efetiv
 | Dali e Alexandria | Eiko distingue a descarga de Carbuncle da circulação de ar nas cápsulas. Unidade Zero diz por que baixou a mão. Cid muda a orientação após a retomada, o retorno do ar, a saída dos alunos e a aula, com o cais nas quatro opções de fase. |
 | Âncora e epílogo | Eiko avisa o custo da Âncora antes do consentimento. No jardim, Vivi espera o calor de Fogo. A carta retoma o pacto de Iifa, e Glin oferece a Lume uma página do caderno. |
 
-## Conversas para desenvolver
+## Cenas acrescentadas
 
-- Na saída do Gelo, deixe Glin escolher como testar a firmeza de um trecho curto do chão. Vivi pode aceitar a orientação e brincar com o primeiro escorregão. A inversão prepara o apoio de Glin na Floresta.
-- Em Burmecia, Narel pode convidar Glin a marcar degraus soltos depois da cura. A mesma técnica que o ajudou a se acalmar ganha uma utilidade fora da magia.
-- Na nave depois de Iifa, Quina pode oferecer a Vivi ajuda para segurar a tigela se a mão pesar. O gesto põe o pacto em prática num momento tranquilo.
-- Em Dali, deixe o primeiro aluno repetir a contagem do resgate para ajudar outro a passar pelo duto. Na audiência, uma inspeção das duas vias pode deixar o jogador descobrir o número igual e os destinos diferentes antes do depoimento.
+| Local | Como encontrar | O que acontece |
+| --- | --- | --- |
+| Caverna de Gelo | Siga para a saída depois da lição na cascata. | Glin testa o gelo, orienta Vivi e brinca que vai segurar o chapéu dele se o vento o levar. |
+| Burmecia | Fale novamente com Narel depois da cura, antes do ataque à Vila. | Narel pede a ajuda de Glin para marcar com giz os degraus soltos. |
+| Ponte da nave | Fale com Quina depois que Vivi despertar em Iifa e antes da detenção de Garnet. | Vivi aceita a ajuda de Quina para segurar a tigela. |
+| Coração da Âncora | Acione a Luz das Estrelas depois do confronto com Varmont. | O primeiro aluno usa a contagem do resgate para ajudar outro a sair. |
+| Julgamento em Alexandria | Fale com Beatrix antes de iniciar o depoimento com Garnet. | Vivi pode comparar as duas vias da licença 27 e dizer o que mudou. As opções de voltar devolvem o controle no mesmo ponto. |
 
 ## Percurso desde o jogo novo
 

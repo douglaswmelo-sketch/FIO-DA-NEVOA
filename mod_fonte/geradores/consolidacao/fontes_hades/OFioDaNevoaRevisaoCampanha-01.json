@@ -3672,10 +3672,10 @@
     "id": 311,
     "tipo": "field",
     "nome": "Ice Cavern/Exit",
-    "camada": "OFioDaNevoaRevisaoCampanha",
-    "sha256_binario_us": "b0a79fba10e0a6629cb4676dd9d33b1f0d8b75e6d3a84f5828415b3fba00bf94",
+    "camada": "OFioDaNevoaRevisaoHistoria",
+    "sha256_binario_us": "46e66af67d7195fe24fae78e89c4adb039060383d39c38be8515cf479016b72a",
     "original": "10170b105aed6a1989f9ba97c0e84f4be7e33f0997f22d8ce1154d4494abc76d",
-    "final": "cd3766108775250ef30453ca469962356a98282c4da5c96cab580fa258b97361",
+    "final": "e8a8002851d1dcf0e294088bb422fe5dfa1a01341096d1b1aa90b397f7d20c72",
     "edicoes": [
       [
         8,
@@ -3693,6 +3693,38 @@
         44,
         [
           "    InitObject( 5, 0 ) // Vivi"
+        ]
+      ],
+      [
+        139,
+        139,
+        [
+          "    if ( ( ( General_ScenarioCounter == 12060 ) && ( VARL_GenBool_13208 == 0 ) ) && IsInParty(11) ) {",
+          "        if ( ( General_FieldEntrance == 0 ) || ( General_FieldEntrance == 10000 ) ) {",
+          "            DisableMove(  )",
+          "            DisableMenu(  )",
+          "            InitObject( 6, 0 ) // Glin",
+          "            Wait( 17 )",
+          "            TimedTurnEx( 5, AngleOfVector(( GetEntryPosX(6) - GetEntryPosX(5) ), ( GetEntryPosY(6) - GetEntryPosY(5) )), 12 ) // Vivi olha para Glin",
+          "            WindowSyncEx( 6, 0, 128, 1650 ) // Glin",
+          "            WindowSyncEx( 5, 0, 128, 1651 ) // Vivi",
+          "            RunScriptSync( 2, 6, 20 ) // Glin testa o primeiro passo",
+          "            TimedTurnEx( 6, AngleOfVector(( GetEntryPosX(5) - GetEntryPosX(6) ), ( GetEntryPosY(5) - GetEntryPosY(6) )), 12 ) // Glin espera Vivi",
+          "            WindowSyncEx( 6, 0, 128, 1652 ) // Glin",
+          "            WindowSyncEx( 5, 0, 128, 1653 ) // Vivi",
+          "            RunScriptSync( 2, 5, 20 ) // Vivi segue",
+          "            TimedTurnEx( 5, AngleOfVector(( GetEntryPosX(6) - GetEntryPosX(5) ), ( GetEntryPosY(6) - GetEntryPosY(5) )), 12 ) // Vivi",
+          "            WindowSyncEx( 6, 0, 128, 1654 ) // Glin",
+          "            set VARL_GenBool_13208 = 1",
+          "            if ( VAR_GlobBool_156 == 0 ) {",
+          "                EnableMove(  )",
+          "                SetTriangleFlagMask( 255 )",
+          "                if ( VAR_GlobBool_144 == 0 ) {",
+          "                    EnableMenu(  )",
+          "                }",
+          "            }",
+          "        }",
+          "    }"
         ]
       ],
       [
@@ -3882,6 +3914,44 @@
         509,
         [
           "Function Vivi_Loop"
+        ]
+      ],
+      [
+        520,
+        520,
+        [
+          "",
+          "#HW newfunction 20",
+          "Function Vivi_20",
+          "    InitWalk(  )",
+          "    Walk( 14, 185 )",
+          "    return",
+          "",
+          "",
+          "#HW newentry 6",
+          "#HW newfunction 0",
+          "Function Glin_Init",
+          "    SetModel( 14950, 61 )",
+          "    CreateObject( -55, 125 )",
+          "    TurnInstant( 100 )",
+          "    SetStandAnimation( 148 )",
+          "    SetWalkAnimation( 571 )",
+          "    SetRunAnimation( 419 )",
+          "    SetLeftAnimation( 917 )",
+          "    SetRightAnimation( 918 )",
+          "    SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "    SetObjectLogicalSize( 12, 18, 0 )",
+          "    SetObjectFlags( 9 )",
+          "    SetPathing( 1 )",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 20",
+          "Function Glin_20",
+          "    SetWalkSpeed( 12 )",
+          "    InitWalk(  )",
+          "    Walk( -55, 55 )",
+          "    return"
         ]
       ]
     ]

@@ -7,7 +7,7 @@ es/command/com_help.mes	OFioDaNevoaDueloDali	1	121	09bed6c089d32cea220bef866abf3
 es/command/com_help.mes	BeatrixMod	48	0-47	db5cd68445b4ffdc0b0c9c6f04ba898a1296a559c5af53a1f22768102518b719
 es/command/com_name.mes	OFioDaNevoaDueloDali	1	121	03aec45162acdf82ca287d5c75d111069f39cea2a47ac9f67b6107b8103272f8
 es/command/com_name.mes	BeatrixMod	48	0-47	1508fb1f0c71254b3703db8041fa949e0ae2f62fde7a9f0d0f256f9c2ee4af3b
-es/field/186.mes	OFioDaNevoaRevisaoHistoria	8	284,1250,1252-1257	2c73fd37000797dcd1c1a92f948241a8c5c69b36e0c46f9c4b29c74b7956cb60
+es/field/186.mes	OFioDaNevoaRevisaoHistoria	13	284,1250,1252-1257,1670-1674	8c6f1d08606973f8ad907a2e36495d6cbee66c532c05d23c24b8c823d609b38c
 es/field/186.mes	OFioDaNevoaEdicaoTeste	2	641,902	8ea5c9becfb7a8b770f49e6162677bbde70125af843bd068bf0cad792aecf4ca
 es/field/186.mes	OFioDaNevoaFechoHistoria	2	904-905	dd4ded454e44bf0302d9e917d68a8d3d7f0c9ac978bef9b66848a50f83a67444
 es/field/186.mes	OFioDaNevoaFimAto3	3	900-901,903	63f92dd7d436bcf7e5fc4213eaa5130bf81749d586cb07ad11165ee9e17fe386
@@ -22,9 +22,9 @@ es/field/290.mes	OFioDaNevoaCoracaoAncora	4	800-803	dcf3b488bfefc52e5f8dc4b8e582
 es/field/290.mes	OFioDaNevoaResgateIifa	3	460,483,486	b22d236de326810de0dcdf8c96d39dc9b401f0bf9bd1ac1d11d3cb98f140b441
 es/field/290.mes	OFioDaNevoaCleyra	16	461-463,471-478,480-482,484-485	4344deaf9a0c69aa01a415591b9bff95677d49ff89bb0ef5e3f919e57dd35c0f
 es/field/290.mes	Steam (Unity)	402	0-401	81c5de93edcff5b9a1c5cbf9a1ed494d33fca686f8941e35824342f793c6c686
-es/field/3.mes	OFioDaNevoaRevisaoHistoria	8	734,962-963,969,982,1102-1104	31b88843627ca37ddafa3ff01c9cc53c2500bea609b63e1b2a9441c9f71077d2
+es/field/3.mes	OFioDaNevoaRevisaoHistoria	15	734,960,962-963,969,982,1102-1104,1730-1735	3a07dc16f09a99bc3b6132c389716f632966efbd0ddc26bab19b74e3e71a2af1
 es/field/3.mes	OFioDaNevoaFechoHistoria	13	1100-1101,1105-1115	48addb39d6f1de48a3982c592b349d38706d645d1c1644a82e2b347328964531
-es/field/3.mes	OFioDaNevoaFimAto3	25	960-961,964-968,970-975,980-981,983-992	4758e115b8b479a8472367e4f80842cd137592176b375bc7fc12b7237f3e5879
+es/field/3.mes	OFioDaNevoaFimAto3	24	961,964-968,970-975,980-981,983-992	9d9e6e60e07a731c8a3ea3fc1ec70505d95b6ee715c905c05c381f36ddc2eeb1
 es/field/3.mes	OFioDaNevoaAtaqueVila	13	730-733,735-743	385972ad9d616a9c89998adfb085291bddbc831a82eec88ed6ff8760ad1da2b7
 es/field/3.mes	Steam (Unity)	338	0-337	0d4b5ee599f942dcd5fcc89c1ae82dd797fb7b4ed72d97f753f32a36ef2c0c10
 es/field/32.mes	OFioDaNevoaRevisaoHistoria	4	405,425,431,434	af28b026bed8f02d93f5ad6a693ab12f97c0bc1531521397d12dba829e6da0cb
@@ -50,7 +50,7 @@ es/field/4.mes	Steam (Unity)	256	0-255	513e8af17d30248e0491fc0796e55ecc04a6bdef2
 es/field/47.mes	OFioDaNevoaResgateDali	3	263-265	eff5e663e7741c46246466371f02e26397c62a1f40dbf574f7ee4897208fc4fc
 es/field/47.mes	OFioDaNevoaIncursaoDali	2	260-261	fff2a662be8781afcc7ec4914a6e66ab3fa7599352ec1491d26914721c053cbe
 es/field/47.mes	Steam (Unity)	593	0-259,262,266-597	088c9a722db0c98303592b8440b95590d9c8ae2f4f8eb676a2322dfb96c3cd9b
-es/field/50.mes	OFioDaNevoaRevisaoHistoria	21	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235	c9eac2f4b0cad65bb9a5f9d4e99c3eae684b33c642845ea7c065e86115e141ec
+es/field/50.mes	OFioDaNevoaRevisaoHistoria	26	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235,1700-1704	0504d7a441db38a56d9844719395cbab3777dcd4b66b63df5f0934348fe1858c
 es/field/50.mes	OFioDaNevoaEdicaoTeste	4	582,597-598,960	2775f19d5b769e4cefaaae095bbde5f8b3a1c230958ae26b95edf3e005017df9
 es/field/50.mes	OFioDaNevoaFechoHistoria	6	975-976,1100-1103	44771edc0aa09ef68548ccac52f5033d1497e4f9b362ea084e1aa28c07c551ae
 es/field/50.mes	OFioDaNevoaFimAto3	13	961-962,964-974	05376c8e851982ded23587d457620ef981fccbd6e7fce3d3515aaf89b8a460a7
@@ -68,13 +68,13 @@ es/field/738.mes	OFioDaNevoaEdicaoTeste	2	407,416	5bf15c3fbbff1a2ebcf4bdf5aaaa76
 es/field/738.mes	OFioDaNevoaCoracaoAncora	5	800-804	2afcd7ec06a6a58630e6e31e9f0c0d91d79ecbbdbbe0e3285ae21e49ef28dfa7
 es/field/738.mes	OFioDaNevoaResgateIifa	39	370-383,390-393,395-402,404-406,408,410,413-415,417-421	8311e5536c4a533c395fe5087e9de6a0007cd1d512b5ed4cdbdc63c3f07ae78a
 es/field/738.mes	Steam (Unity)	335	0-334	9b7962c95d176ad44336e6a57055b46dacc3684ec224e01575a9d9819ebf0708
-es/field/77.mes	OFioDaNevoaRevisaoHistoria	4	354,371,404,840	eb1809edea33ae10599b393f3ab9ba74dd9db4d67cae6b98a4ec4e450e7bbd15
+es/field/77.mes	OFioDaNevoaRevisaoHistoria	10	354,371,404,840,1670-1675	397ba55bd64a63ef819649773bf5a2d650400c150dcb0f65d894196dc9bc274a
 es/field/77.mes	OFioDaNevoaEdicaoTeste	1	382	862779df06769e491ca0abbc9e63d82c64cd036988aee4a13bb7a7d2de41ecfe
 es/field/77.mes	OFioDaNevoaCoracaoAncora	9	800-808	595062b22fa6b571e65567dc350fbdb1fad6e71e403dd024f2363700f391ccbb
 es/field/77.mes	OFioDaNevoaResgateIifa	5	379,383-384,402,405	b2184c8dd33f5ce0c594816ad9b7cbc7beab587719900a11795bed07aeeea034
 es/field/77.mes	OFioDaNevoaResgateBurmecia	34	350-353,355-361,370,372-378,380-381,390-401,403	705a03497891def1253b4c8c72b5973380f67756027ed524bc2a0db1a2403a1e
 es/field/77.mes	Steam (Unity)	336	0-335	e172d89e702a64ee0f02e8fccfd9900783a12bca66559f6a594cf8d65e3c8f79
-es/field/8.mes	OFioDaNevoaRevisaoHistoria	10	110,116-117,128,130,135,140,143,154,177	97e31892480f398f203c817e04d8401989270691f3702af4b4a76d0e260ddfec
+es/field/8.mes	OFioDaNevoaRevisaoHistoria	15	110,116-117,128,130,135,140,143,154,177,1650-1654	7b78a0c4441dfec29bece449ed35e5612360a7674bb059f96f61450baf3bbd69
 es/field/8.mes	OFioDaNevoaEdicaoTeste	1	1120	9ff00d29e399c0615beab85a8cac638ed7fe4a35244343db09632e4174766844
 es/field/8.mes	OFioDaNevoaCoracaoAncora	1	660	bf80fe82d0752003cb344f74631b500886171e98874ec90b09bb2e6a1b3bc07a
 es/field/8.mes	OFioDaNevoaResgateIifa	4	148-149,228,280	7e16fdee99f6630fb50a61db569c37c052b5f92dbc4a6baae4b322316d5cc993
@@ -130,7 +130,7 @@ fr/command/com_help.mes	OFioDaNevoaDueloDali	1	121	09bed6c089d32cea220bef866abf3
 fr/command/com_help.mes	BeatrixMod	48	0-47	b12bf9b9a103180047038504cabbdc22b409ea140c4884ad6466c421f3a87972
 fr/command/com_name.mes	OFioDaNevoaDueloDali	1	121	03aec45162acdf82ca287d5c75d111069f39cea2a47ac9f67b6107b8103272f8
 fr/command/com_name.mes	BeatrixMod	48	0-47	7356c067a9eaee0cc55fcfa4972d1c0e007bf654410f1e800043ff35886be210
-fr/field/186.mes	OFioDaNevoaRevisaoHistoria	8	284,1250,1252-1257	2c73fd37000797dcd1c1a92f948241a8c5c69b36e0c46f9c4b29c74b7956cb60
+fr/field/186.mes	OFioDaNevoaRevisaoHistoria	13	284,1250,1252-1257,1670-1674	8c6f1d08606973f8ad907a2e36495d6cbee66c532c05d23c24b8c823d609b38c
 fr/field/186.mes	OFioDaNevoaEdicaoTeste	2	641,902	8ea5c9becfb7a8b770f49e6162677bbde70125af843bd068bf0cad792aecf4ca
 fr/field/186.mes	OFioDaNevoaFechoHistoria	2	904-905	dd4ded454e44bf0302d9e917d68a8d3d7f0c9ac978bef9b66848a50f83a67444
 fr/field/186.mes	OFioDaNevoaFimAto3	3	900-901,903	63f92dd7d436bcf7e5fc4213eaa5130bf81749d586cb07ad11165ee9e17fe386
@@ -145,9 +145,9 @@ fr/field/290.mes	OFioDaNevoaCoracaoAncora	4	800-803	28f0821fe054755ccbd27f1c54d2
 fr/field/290.mes	OFioDaNevoaResgateIifa	3	460,483,486	aefe0e5156498a82e78449012c09d047722c5910ae885c4705fce5a793339db1
 fr/field/290.mes	OFioDaNevoaCleyra	16	461-463,471-478,480-482,484-485	4344deaf9a0c69aa01a415591b9bff95677d49ff89bb0ef5e3f919e57dd35c0f
 fr/field/290.mes	Steam (Unity)	402	0-401	270e958fd871c769bddfbc69f746ebe4e1832d0dec1b6e923bd7003c9c27aca8
-fr/field/3.mes	OFioDaNevoaRevisaoHistoria	8	734,962-963,969,982,1102-1104	31b88843627ca37ddafa3ff01c9cc53c2500bea609b63e1b2a9441c9f71077d2
+fr/field/3.mes	OFioDaNevoaRevisaoHistoria	15	734,960,962-963,969,982,1102-1104,1730-1735	3a07dc16f09a99bc3b6132c389716f632966efbd0ddc26bab19b74e3e71a2af1
 fr/field/3.mes	OFioDaNevoaFechoHistoria	13	1100-1101,1105-1115	fd12703bd70a9ded6e9c69440d67d621fb99f4eb1beb91b928268e8374a6336f
-fr/field/3.mes	OFioDaNevoaFimAto3	25	960-961,964-968,970-975,980-981,983-992	6132d3b3344509aa19fd95e741609ad5f349da9132446e18535f5170ed4aae45
+fr/field/3.mes	OFioDaNevoaFimAto3	24	961,964-968,970-975,980-981,983-992	8fb4876384f993f0493ca7d1f82b5f6c33b7b7590715bdf38f89aadcc54b974f
 fr/field/3.mes	OFioDaNevoaAtaqueVila	13	730-733,735-743	385972ad9d616a9c89998adfb085291bddbc831a82eec88ed6ff8760ad1da2b7
 fr/field/3.mes	Steam (Unity)	338	0-337	20faf53c25018d524b3d3356f29f60a36910377025cd10ce060df9476f7f5588
 fr/field/32.mes	OFioDaNevoaRevisaoHistoria	4	405,425,431,434	af28b026bed8f02d93f5ad6a693ab12f97c0bc1531521397d12dba829e6da0cb
@@ -173,7 +173,7 @@ fr/field/4.mes	Steam (Unity)	251	0-250	8a0fd31595c2e9423f640531fbef555d01ec4c0fa
 fr/field/47.mes	OFioDaNevoaResgateDali	3	263-265	742ae851a9197952666850d02a8d7809d2f800c416eaab3a20947ca784b03355
 fr/field/47.mes	OFioDaNevoaIncursaoDali	2	260-261	fff2a662be8781afcc7ec4914a6e66ab3fa7599352ec1491d26914721c053cbe
 fr/field/47.mes	Steam (Unity)	604	0-259,262,266-608	c6c7ec8e993f67060a1c32fc1f985fd5104bc674aa4710c07ba514ba8dd871cd
-fr/field/50.mes	OFioDaNevoaRevisaoHistoria	21	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235	c9eac2f4b0cad65bb9a5f9d4e99c3eae684b33c642845ea7c065e86115e141ec
+fr/field/50.mes	OFioDaNevoaRevisaoHistoria	26	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235,1700-1704	0504d7a441db38a56d9844719395cbab3777dcd4b66b63df5f0934348fe1858c
 fr/field/50.mes	OFioDaNevoaEdicaoTeste	4	582,597-598,960	2775f19d5b769e4cefaaae095bbde5f8b3a1c230958ae26b95edf3e005017df9
 fr/field/50.mes	OFioDaNevoaFechoHistoria	6	975-976,1100-1103	abc4c2aa28114112d44565a4209efb6c180494825788424eb197ab5ee3e4b627
 fr/field/50.mes	OFioDaNevoaFimAto3	13	961-962,964-974	f009bccfb46da5aefdde2b32d5627dd155dba92647831752a70cc30294fa9611
@@ -191,13 +191,13 @@ fr/field/738.mes	OFioDaNevoaEdicaoTeste	2	407,416	5bf15c3fbbff1a2ebcf4bdf5aaaa76
 fr/field/738.mes	OFioDaNevoaCoracaoAncora	5	800-804	d926ff72841488a4691c18cc7c7cfdf3a6458e015345ef9e90d6a94b8601afd0
 fr/field/738.mes	OFioDaNevoaResgateIifa	39	370-383,390-393,395-402,404-406,408,410,413-415,417-421	8311e5536c4a533c395fe5087e9de6a0007cd1d512b5ed4cdbdc63c3f07ae78a
 fr/field/738.mes	Steam (Unity)	342	0-341	f4137e05dbb529c2bb05634e042fc5223bf874d3b313cad0afe98823914fec3e
-fr/field/77.mes	OFioDaNevoaRevisaoHistoria	4	354,371,404,840	eb1809edea33ae10599b393f3ab9ba74dd9db4d67cae6b98a4ec4e450e7bbd15
+fr/field/77.mes	OFioDaNevoaRevisaoHistoria	10	354,371,404,840,1670-1675	397ba55bd64a63ef819649773bf5a2d650400c150dcb0f65d894196dc9bc274a
 fr/field/77.mes	OFioDaNevoaEdicaoTeste	1	382	862779df06769e491ca0abbc9e63d82c64cd036988aee4a13bb7a7d2de41ecfe
 fr/field/77.mes	OFioDaNevoaCoracaoAncora	9	800-808	83f6c7704756ca93a60deee9b85b0d34bb004b3cc99463ddbbef5121b0ff807a
 fr/field/77.mes	OFioDaNevoaResgateIifa	5	379,383-384,402,405	2bd82df24b28b31fc7242053f3d1fdc92fae62c72df5104dc545d7d2521c8e7a
 fr/field/77.mes	OFioDaNevoaResgateBurmecia	34	350-353,355-361,370,372-378,380-381,390-401,403	705a03497891def1253b4c8c72b5973380f67756027ed524bc2a0db1a2403a1e
 fr/field/77.mes	Steam (Unity)	336	0-335	0caecf639c7c509b8076c9909626565ebcda5d2cb9dc49ece20e212faf1eca07
-fr/field/8.mes	OFioDaNevoaRevisaoHistoria	10	110,116-117,128,130,135,140,143,154,177	823bed2ef0c33c5f6f806074eca121216561d9f5cbd2cf6dcef40be48a3b85c9
+fr/field/8.mes	OFioDaNevoaRevisaoHistoria	15	110,116-117,128,130,135,140,143,154,177,1650-1654	2ce8665f1b987b399efca8bd5eb6d8e38e0da989d30fc266b10c3ecce4c1d624
 fr/field/8.mes	OFioDaNevoaEdicaoTeste	1	1120	d533e006b909ea11ea6b8387b3e4bc768c909b6517ed1519819331af01dbbab6
 fr/field/8.mes	OFioDaNevoaCoracaoAncora	1	660	bf80fe82d0752003cb344f74631b500886171e98874ec90b09bb2e6a1b3bc07a
 fr/field/8.mes	OFioDaNevoaResgateIifa	4	148-149,228,280	7e16fdee99f6630fb50a61db569c37c052b5f92dbc4a6baae4b322316d5cc993
@@ -253,7 +253,7 @@ gr/command/com_help.mes	OFioDaNevoaDueloDali	1	121	09bed6c089d32cea220bef866abf3
 gr/command/com_help.mes	BeatrixMod	48	0-47	f626b62f8c7d85c7dc4486ac426f0ad83e5038cd0b5efa200023146408f3b84f
 gr/command/com_name.mes	OFioDaNevoaDueloDali	1	121	03aec45162acdf82ca287d5c75d111069f39cea2a47ac9f67b6107b8103272f8
 gr/command/com_name.mes	BeatrixMod	48	0-47	d98e1954188982c591486d4756ada3b296c926344f14fa08915d28ca00b008c4
-gr/field/186.mes	OFioDaNevoaRevisaoHistoria	8	284,1250,1252-1257	2c73fd37000797dcd1c1a92f948241a8c5c69b36e0c46f9c4b29c74b7956cb60
+gr/field/186.mes	OFioDaNevoaRevisaoHistoria	13	284,1250,1252-1257,1670-1674	8c6f1d08606973f8ad907a2e36495d6cbee66c532c05d23c24b8c823d609b38c
 gr/field/186.mes	OFioDaNevoaEdicaoTeste	2	641,902	8ea5c9becfb7a8b770f49e6162677bbde70125af843bd068bf0cad792aecf4ca
 gr/field/186.mes	OFioDaNevoaFechoHistoria	2	904-905	dd4ded454e44bf0302d9e917d68a8d3d7f0c9ac978bef9b66848a50f83a67444
 gr/field/186.mes	OFioDaNevoaFimAto3	3	900-901,903	63f92dd7d436bcf7e5fc4213eaa5130bf81749d586cb07ad11165ee9e17fe386
@@ -268,9 +268,9 @@ gr/field/290.mes	OFioDaNevoaCoracaoAncora	4	800-803	28f0821fe054755ccbd27f1c54d2
 gr/field/290.mes	OFioDaNevoaResgateIifa	3	460,483,486	aefe0e5156498a82e78449012c09d047722c5910ae885c4705fce5a793339db1
 gr/field/290.mes	OFioDaNevoaCleyra	16	461-463,471-478,480-482,484-485	4344deaf9a0c69aa01a415591b9bff95677d49ff89bb0ef5e3f919e57dd35c0f
 gr/field/290.mes	Steam (Unity)	402	0-401	a727fd1fb015d7569b424e57675f04bde933154b74d8e3ac6c87fc640b99915d
-gr/field/3.mes	OFioDaNevoaRevisaoHistoria	8	734,962-963,969,982,1102-1104	31b88843627ca37ddafa3ff01c9cc53c2500bea609b63e1b2a9441c9f71077d2
+gr/field/3.mes	OFioDaNevoaRevisaoHistoria	15	734,960,962-963,969,982,1102-1104,1730-1735	3a07dc16f09a99bc3b6132c389716f632966efbd0ddc26bab19b74e3e71a2af1
 gr/field/3.mes	OFioDaNevoaFechoHistoria	13	1100-1101,1105-1115	fd12703bd70a9ded6e9c69440d67d621fb99f4eb1beb91b928268e8374a6336f
-gr/field/3.mes	OFioDaNevoaFimAto3	25	960-961,964-968,970-975,980-981,983-992	6132d3b3344509aa19fd95e741609ad5f349da9132446e18535f5170ed4aae45
+gr/field/3.mes	OFioDaNevoaFimAto3	24	961,964-968,970-975,980-981,983-992	8fb4876384f993f0493ca7d1f82b5f6c33b7b7590715bdf38f89aadcc54b974f
 gr/field/3.mes	OFioDaNevoaAtaqueVila	13	730-733,735-743	385972ad9d616a9c89998adfb085291bddbc831a82eec88ed6ff8760ad1da2b7
 gr/field/3.mes	Steam (Unity)	338	0-337	0b77f22cedfb721b66dcd19ce20449ad2a82830a6ed9274765f8574fab9400e3
 gr/field/32.mes	OFioDaNevoaRevisaoHistoria	4	405,425,431,434	af28b026bed8f02d93f5ad6a693ab12f97c0bc1531521397d12dba829e6da0cb
@@ -296,7 +296,7 @@ gr/field/4.mes	Steam (Unity)	256	0-255	4ecfdb8a02b524e5219b7ed2d543fabeaee3c4db5
 gr/field/47.mes	OFioDaNevoaResgateDali	3	263-265	742ae851a9197952666850d02a8d7809d2f800c416eaab3a20947ca784b03355
 gr/field/47.mes	OFioDaNevoaIncursaoDali	2	260-261	fff2a662be8781afcc7ec4914a6e66ab3fa7599352ec1491d26914721c053cbe
 gr/field/47.mes	Steam (Unity)	607	0-259,262,266-611	9e71d66947059e37b2ac8772aa9a4b1620b3c70d3de7b8657878a4bf8e79ad46
-gr/field/50.mes	OFioDaNevoaRevisaoHistoria	21	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235	c9eac2f4b0cad65bb9a5f9d4e99c3eae684b33c642845ea7c065e86115e141ec
+gr/field/50.mes	OFioDaNevoaRevisaoHistoria	26	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235,1700-1704	0504d7a441db38a56d9844719395cbab3777dcd4b66b63df5f0934348fe1858c
 gr/field/50.mes	OFioDaNevoaEdicaoTeste	4	582,597-598,960	2775f19d5b769e4cefaaae095bbde5f8b3a1c230958ae26b95edf3e005017df9
 gr/field/50.mes	OFioDaNevoaFechoHistoria	6	975-976,1100-1103	abc4c2aa28114112d44565a4209efb6c180494825788424eb197ab5ee3e4b627
 gr/field/50.mes	OFioDaNevoaFimAto3	13	961-962,964-974	f009bccfb46da5aefdde2b32d5627dd155dba92647831752a70cc30294fa9611
@@ -314,13 +314,13 @@ gr/field/738.mes	OFioDaNevoaEdicaoTeste	2	407,416	5bf15c3fbbff1a2ebcf4bdf5aaaa76
 gr/field/738.mes	OFioDaNevoaCoracaoAncora	5	800-804	d926ff72841488a4691c18cc7c7cfdf3a6458e015345ef9e90d6a94b8601afd0
 gr/field/738.mes	OFioDaNevoaResgateIifa	39	370-383,390-393,395-402,404-406,408,410,413-415,417-421	8311e5536c4a533c395fe5087e9de6a0007cd1d512b5ed4cdbdc63c3f07ae78a
 gr/field/738.mes	Steam (Unity)	334	0-333	4cf6959ccdf7b2326ca8ececf20f0c8815df4bc5f19ad8f47491f15b3f930f9b
-gr/field/77.mes	OFioDaNevoaRevisaoHistoria	4	354,371,404,840	eb1809edea33ae10599b393f3ab9ba74dd9db4d67cae6b98a4ec4e450e7bbd15
+gr/field/77.mes	OFioDaNevoaRevisaoHistoria	10	354,371,404,840,1670-1675	397ba55bd64a63ef819649773bf5a2d650400c150dcb0f65d894196dc9bc274a
 gr/field/77.mes	OFioDaNevoaEdicaoTeste	1	382	862779df06769e491ca0abbc9e63d82c64cd036988aee4a13bb7a7d2de41ecfe
 gr/field/77.mes	OFioDaNevoaCoracaoAncora	9	800-808	83f6c7704756ca93a60deee9b85b0d34bb004b3cc99463ddbbef5121b0ff807a
 gr/field/77.mes	OFioDaNevoaResgateIifa	5	379,383-384,402,405	2bd82df24b28b31fc7242053f3d1fdc92fae62c72df5104dc545d7d2521c8e7a
 gr/field/77.mes	OFioDaNevoaResgateBurmecia	34	350-353,355-361,370,372-378,380-381,390-401,403	705a03497891def1253b4c8c72b5973380f67756027ed524bc2a0db1a2403a1e
 gr/field/77.mes	Steam (Unity)	337	0-336	be507dea062f405e26ad72ae0c1cee0feb80a8911c985d7f0536f032007089a4
-gr/field/8.mes	OFioDaNevoaRevisaoHistoria	10	110,116-117,128,130,135,140,143,154,177	823bed2ef0c33c5f6f806074eca121216561d9f5cbd2cf6dcef40be48a3b85c9
+gr/field/8.mes	OFioDaNevoaRevisaoHistoria	15	110,116-117,128,130,135,140,143,154,177,1650-1654	2ce8665f1b987b399efca8bd5eb6d8e38e0da989d30fc266b10c3ecce4c1d624
 gr/field/8.mes	OFioDaNevoaEdicaoTeste	1	1120	d533e006b909ea11ea6b8387b3e4bc768c909b6517ed1519819331af01dbbab6
 gr/field/8.mes	OFioDaNevoaCoracaoAncora	1	660	bf80fe82d0752003cb344f74631b500886171e98874ec90b09bb2e6a1b3bc07a
 gr/field/8.mes	OFioDaNevoaResgateIifa	4	148-149,228,280	7e16fdee99f6630fb50a61db569c37c052b5f92dbc4a6baae4b322316d5cc993
@@ -376,7 +376,7 @@ it/command/com_help.mes	OFioDaNevoaDueloDali	1	121	09bed6c089d32cea220bef866abf3
 it/command/com_help.mes	BeatrixMod	48	0-47	986def294ab2f2b1f0a851a68a7a0aa2426cc4cf16b53b1503897f29113de95c
 it/command/com_name.mes	OFioDaNevoaDueloDali	1	121	03aec45162acdf82ca287d5c75d111069f39cea2a47ac9f67b6107b8103272f8
 it/command/com_name.mes	BeatrixMod	48	0-47	89149da3483dd3925397797bd304d4e08b2fc6cf9e1bc18783a01f7b7d1464b2
-it/field/186.mes	OFioDaNevoaRevisaoHistoria	8	284,1250,1252-1257	2c73fd37000797dcd1c1a92f948241a8c5c69b36e0c46f9c4b29c74b7956cb60
+it/field/186.mes	OFioDaNevoaRevisaoHistoria	13	284,1250,1252-1257,1670-1674	8c6f1d08606973f8ad907a2e36495d6cbee66c532c05d23c24b8c823d609b38c
 it/field/186.mes	OFioDaNevoaEdicaoTeste	2	641,902	8ea5c9becfb7a8b770f49e6162677bbde70125af843bd068bf0cad792aecf4ca
 it/field/186.mes	OFioDaNevoaFechoHistoria	2	904-905	dd4ded454e44bf0302d9e917d68a8d3d7f0c9ac978bef9b66848a50f83a67444
 it/field/186.mes	OFioDaNevoaFimAto3	3	900-901,903	63f92dd7d436bcf7e5fc4213eaa5130bf81749d586cb07ad11165ee9e17fe386
@@ -391,9 +391,9 @@ it/field/290.mes	OFioDaNevoaCoracaoAncora	4	800-803	28f0821fe054755ccbd27f1c54d2
 it/field/290.mes	OFioDaNevoaResgateIifa	3	460,483,486	aefe0e5156498a82e78449012c09d047722c5910ae885c4705fce5a793339db1
 it/field/290.mes	OFioDaNevoaCleyra	16	461-463,471-478,480-482,484-485	4344deaf9a0c69aa01a415591b9bff95677d49ff89bb0ef5e3f919e57dd35c0f
 it/field/290.mes	Steam (Unity)	402	0-401	a5ce3b666e22b7d50078aabba6516ac0112381185a4132bc34da3e580c4e2ef6
-it/field/3.mes	OFioDaNevoaRevisaoHistoria	8	734,962-963,969,982,1102-1104	31b88843627ca37ddafa3ff01c9cc53c2500bea609b63e1b2a9441c9f71077d2
+it/field/3.mes	OFioDaNevoaRevisaoHistoria	15	734,960,962-963,969,982,1102-1104,1730-1735	3a07dc16f09a99bc3b6132c389716f632966efbd0ddc26bab19b74e3e71a2af1
 it/field/3.mes	OFioDaNevoaFechoHistoria	13	1100-1101,1105-1115	fd12703bd70a9ded6e9c69440d67d621fb99f4eb1beb91b928268e8374a6336f
-it/field/3.mes	OFioDaNevoaFimAto3	25	960-961,964-968,970-975,980-981,983-992	6132d3b3344509aa19fd95e741609ad5f349da9132446e18535f5170ed4aae45
+it/field/3.mes	OFioDaNevoaFimAto3	24	961,964-968,970-975,980-981,983-992	8fb4876384f993f0493ca7d1f82b5f6c33b7b7590715bdf38f89aadcc54b974f
 it/field/3.mes	OFioDaNevoaAtaqueVila	13	730-733,735-743	385972ad9d616a9c89998adfb085291bddbc831a82eec88ed6ff8760ad1da2b7
 it/field/3.mes	Steam (Unity)	338	0-337	2932396589513b65d4e44310e9ed617695b7c47a6f55ad8579377aa195d728c1
 it/field/32.mes	OFioDaNevoaRevisaoHistoria	4	405,425,431,434	af28b026bed8f02d93f5ad6a693ab12f97c0bc1531521397d12dba829e6da0cb
@@ -419,7 +419,7 @@ it/field/4.mes	Steam (Unity)	244	0-243	4c12156a821989b6dd6ee8be9dd6e2a311655bb71
 it/field/47.mes	OFioDaNevoaResgateDali	3	263-265	742ae851a9197952666850d02a8d7809d2f800c416eaab3a20947ca784b03355
 it/field/47.mes	OFioDaNevoaIncursaoDali	2	260-261	fff2a662be8781afcc7ec4914a6e66ab3fa7599352ec1491d26914721c053cbe
 it/field/47.mes	Steam (Unity)	607	0-259,262,266-611	37ad88f549c28a0bb3dada6009d6a5ef18b2742e5f7c5b2b1ed718f17e19e19c
-it/field/50.mes	OFioDaNevoaRevisaoHistoria	21	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235	c9eac2f4b0cad65bb9a5f9d4e99c3eae684b33c642845ea7c065e86115e141ec
+it/field/50.mes	OFioDaNevoaRevisaoHistoria	26	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235,1700-1704	0504d7a441db38a56d9844719395cbab3777dcd4b66b63df5f0934348fe1858c
 it/field/50.mes	OFioDaNevoaEdicaoTeste	4	582,597-598,960	2775f19d5b769e4cefaaae095bbde5f8b3a1c230958ae26b95edf3e005017df9
 it/field/50.mes	OFioDaNevoaFechoHistoria	6	975-976,1100-1103	abc4c2aa28114112d44565a4209efb6c180494825788424eb197ab5ee3e4b627
 it/field/50.mes	OFioDaNevoaFimAto3	13	961-962,964-974	f009bccfb46da5aefdde2b32d5627dd155dba92647831752a70cc30294fa9611
@@ -437,13 +437,13 @@ it/field/738.mes	OFioDaNevoaEdicaoTeste	2	407,416	5bf15c3fbbff1a2ebcf4bdf5aaaa76
 it/field/738.mes	OFioDaNevoaCoracaoAncora	5	800-804	d926ff72841488a4691c18cc7c7cfdf3a6458e015345ef9e90d6a94b8601afd0
 it/field/738.mes	OFioDaNevoaResgateIifa	39	370-383,390-393,395-402,404-406,408,410,413-415,417-421	8311e5536c4a533c395fe5087e9de6a0007cd1d512b5ed4cdbdc63c3f07ae78a
 it/field/738.mes	Steam (Unity)	335	0-334	6e767a44214c9898e3a167fe48faf908595b2ff291ae53a822c4be46ce34655c
-it/field/77.mes	OFioDaNevoaRevisaoHistoria	4	354,371,404,840	eb1809edea33ae10599b393f3ab9ba74dd9db4d67cae6b98a4ec4e450e7bbd15
+it/field/77.mes	OFioDaNevoaRevisaoHistoria	10	354,371,404,840,1670-1675	397ba55bd64a63ef819649773bf5a2d650400c150dcb0f65d894196dc9bc274a
 it/field/77.mes	OFioDaNevoaEdicaoTeste	1	382	862779df06769e491ca0abbc9e63d82c64cd036988aee4a13bb7a7d2de41ecfe
 it/field/77.mes	OFioDaNevoaCoracaoAncora	9	800-808	83f6c7704756ca93a60deee9b85b0d34bb004b3cc99463ddbbef5121b0ff807a
 it/field/77.mes	OFioDaNevoaResgateIifa	5	379,383-384,402,405	2bd82df24b28b31fc7242053f3d1fdc92fae62c72df5104dc545d7d2521c8e7a
 it/field/77.mes	OFioDaNevoaResgateBurmecia	34	350-353,355-361,370,372-378,380-381,390-401,403	705a03497891def1253b4c8c72b5973380f67756027ed524bc2a0db1a2403a1e
 it/field/77.mes	Steam (Unity)	336	0-335	5f38a99f0b7355f2a446c01d91f981ad41612e6cdd08c2d64c8f6d665409afca
-it/field/8.mes	OFioDaNevoaRevisaoHistoria	10	110,116-117,128,130,135,140,143,154,177	823bed2ef0c33c5f6f806074eca121216561d9f5cbd2cf6dcef40be48a3b85c9
+it/field/8.mes	OFioDaNevoaRevisaoHistoria	15	110,116-117,128,130,135,140,143,154,177,1650-1654	2ce8665f1b987b399efca8bd5eb6d8e38e0da989d30fc266b10c3ecce4c1d624
 it/field/8.mes	OFioDaNevoaEdicaoTeste	1	1120	d533e006b909ea11ea6b8387b3e4bc768c909b6517ed1519819331af01dbbab6
 it/field/8.mes	OFioDaNevoaCoracaoAncora	1	660	bf80fe82d0752003cb344f74631b500886171e98874ec90b09bb2e6a1b3bc07a
 it/field/8.mes	OFioDaNevoaResgateIifa	4	148-149,228,280	7e16fdee99f6630fb50a61db569c37c052b5f92dbc4a6baae4b322316d5cc993
@@ -499,7 +499,7 @@ jp/command/com_help.mes	OFioDaNevoaDueloDali	1	121	09bed6c089d32cea220bef866abf3
 jp/command/com_help.mes	BeatrixMod	48	0-47	0519c3c93b8d673c1c3f539f366f65cd065332fa96e703b849e5c4fef6f6168a
 jp/command/com_name.mes	OFioDaNevoaDueloDali	1	121	03aec45162acdf82ca287d5c75d111069f39cea2a47ac9f67b6107b8103272f8
 jp/command/com_name.mes	BeatrixMod	48	0-47	b199c728e7e9d4b52e3c0328568702659a4a37bfea78e805eca8047d8d2cd6c4
-jp/field/186.mes	OFioDaNevoaRevisaoHistoria	8	284,1250,1252-1257	2c73fd37000797dcd1c1a92f948241a8c5c69b36e0c46f9c4b29c74b7956cb60
+jp/field/186.mes	OFioDaNevoaRevisaoHistoria	13	284,1250,1252-1257,1670-1674	8c6f1d08606973f8ad907a2e36495d6cbee66c532c05d23c24b8c823d609b38c
 jp/field/186.mes	OFioDaNevoaEdicaoTeste	2	641,902	8ea5c9becfb7a8b770f49e6162677bbde70125af843bd068bf0cad792aecf4ca
 jp/field/186.mes	OFioDaNevoaFechoHistoria	2	904-905	dd4ded454e44bf0302d9e917d68a8d3d7f0c9ac978bef9b66848a50f83a67444
 jp/field/186.mes	OFioDaNevoaFimAto3	3	900-901,903	63f92dd7d436bcf7e5fc4213eaa5130bf81749d586cb07ad11165ee9e17fe386
@@ -514,9 +514,9 @@ jp/field/290.mes	OFioDaNevoaCoracaoAncora	4	800-803	28f0821fe054755ccbd27f1c54d2
 jp/field/290.mes	OFioDaNevoaResgateIifa	3	460,483,486	aefe0e5156498a82e78449012c09d047722c5910ae885c4705fce5a793339db1
 jp/field/290.mes	OFioDaNevoaCleyra	16	461-463,471-478,480-482,484-485	4344deaf9a0c69aa01a415591b9bff95677d49ff89bb0ef5e3f919e57dd35c0f
 jp/field/290.mes	Steam (Unity)	402	0-401	ad214a99e560be60d3c8728ba6b428f20076e217af3f824845d2ce7c4827f169
-jp/field/3.mes	OFioDaNevoaRevisaoHistoria	8	734,962-963,969,982,1102-1104	31b88843627ca37ddafa3ff01c9cc53c2500bea609b63e1b2a9441c9f71077d2
+jp/field/3.mes	OFioDaNevoaRevisaoHistoria	15	734,960,962-963,969,982,1102-1104,1730-1735	3a07dc16f09a99bc3b6132c389716f632966efbd0ddc26bab19b74e3e71a2af1
 jp/field/3.mes	OFioDaNevoaFechoHistoria	13	1100-1101,1105-1115	fd12703bd70a9ded6e9c69440d67d621fb99f4eb1beb91b928268e8374a6336f
-jp/field/3.mes	OFioDaNevoaFimAto3	25	960-961,964-968,970-975,980-981,983-992	6132d3b3344509aa19fd95e741609ad5f349da9132446e18535f5170ed4aae45
+jp/field/3.mes	OFioDaNevoaFimAto3	24	961,964-968,970-975,980-981,983-992	8fb4876384f993f0493ca7d1f82b5f6c33b7b7590715bdf38f89aadcc54b974f
 jp/field/3.mes	OFioDaNevoaAtaqueVila	13	730-733,735-743	385972ad9d616a9c89998adfb085291bddbc831a82eec88ed6ff8760ad1da2b7
 jp/field/3.mes	Steam (Unity)	338	0-337	260ad2c0d80a4e55710fb848aa5676c43ed1b1f20c95fd0b9ff1e8bf47049305
 jp/field/32.mes	OFioDaNevoaRevisaoHistoria	4	405,425,431,434	af28b026bed8f02d93f5ad6a693ab12f97c0bc1531521397d12dba829e6da0cb
@@ -542,7 +542,7 @@ jp/field/4.mes	Steam (Unity)	255	0-254	c924613fdf13d928373303439197bd64649d08294
 jp/field/47.mes	OFioDaNevoaResgateDali	3	263-265	742ae851a9197952666850d02a8d7809d2f800c416eaab3a20947ca784b03355
 jp/field/47.mes	OFioDaNevoaIncursaoDali	2	260-261	fff2a662be8781afcc7ec4914a6e66ab3fa7599352ec1491d26914721c053cbe
 jp/field/47.mes	Steam (Unity)	607	0-259,262,266-611	3d8ab2cd04b54bd5eab6d3ba739f769cb536cb3cabf98c49e02c059e328d8056
-jp/field/50.mes	OFioDaNevoaRevisaoHistoria	21	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235	c9eac2f4b0cad65bb9a5f9d4e99c3eae684b33c642845ea7c065e86115e141ec
+jp/field/50.mes	OFioDaNevoaRevisaoHistoria	26	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235,1700-1704	0504d7a441db38a56d9844719395cbab3777dcd4b66b63df5f0934348fe1858c
 jp/field/50.mes	OFioDaNevoaEdicaoTeste	4	582,597-598,960	2775f19d5b769e4cefaaae095bbde5f8b3a1c230958ae26b95edf3e005017df9
 jp/field/50.mes	OFioDaNevoaFechoHistoria	6	975-976,1100-1103	abc4c2aa28114112d44565a4209efb6c180494825788424eb197ab5ee3e4b627
 jp/field/50.mes	OFioDaNevoaFimAto3	13	961-962,964-974	f009bccfb46da5aefdde2b32d5627dd155dba92647831752a70cc30294fa9611
@@ -560,13 +560,13 @@ jp/field/738.mes	OFioDaNevoaEdicaoTeste	2	407,416	5bf15c3fbbff1a2ebcf4bdf5aaaa76
 jp/field/738.mes	OFioDaNevoaCoracaoAncora	5	800-804	d926ff72841488a4691c18cc7c7cfdf3a6458e015345ef9e90d6a94b8601afd0
 jp/field/738.mes	OFioDaNevoaResgateIifa	39	370-383,390-393,395-402,404-406,408,410,413-415,417-421	8311e5536c4a533c395fe5087e9de6a0007cd1d512b5ed4cdbdc63c3f07ae78a
 jp/field/738.mes	Steam (Unity)	359	0-358	424ce6f6d7edd9464c9153dd80af49bcf5b0537a383b40a9bcd84508e04ac97d
-jp/field/77.mes	OFioDaNevoaRevisaoHistoria	4	354,371,404,840	eb1809edea33ae10599b393f3ab9ba74dd9db4d67cae6b98a4ec4e450e7bbd15
+jp/field/77.mes	OFioDaNevoaRevisaoHistoria	10	354,371,404,840,1670-1675	397ba55bd64a63ef819649773bf5a2d650400c150dcb0f65d894196dc9bc274a
 jp/field/77.mes	OFioDaNevoaEdicaoTeste	1	382	862779df06769e491ca0abbc9e63d82c64cd036988aee4a13bb7a7d2de41ecfe
 jp/field/77.mes	OFioDaNevoaCoracaoAncora	9	800-808	83f6c7704756ca93a60deee9b85b0d34bb004b3cc99463ddbbef5121b0ff807a
 jp/field/77.mes	OFioDaNevoaResgateIifa	5	379,383-384,402,405	2bd82df24b28b31fc7242053f3d1fdc92fae62c72df5104dc545d7d2521c8e7a
 jp/field/77.mes	OFioDaNevoaResgateBurmecia	34	350-353,355-361,370,372-378,380-381,390-401,403	705a03497891def1253b4c8c72b5973380f67756027ed524bc2a0db1a2403a1e
 jp/field/77.mes	Steam (Unity)	336	0-335	a5c9c4e71c7cca07321d6b33350a53c01d9cde4432194fea47c46f69f14f719a
-jp/field/8.mes	OFioDaNevoaRevisaoHistoria	10	110,116-117,128,130,135,140,143,154,177	823bed2ef0c33c5f6f806074eca121216561d9f5cbd2cf6dcef40be48a3b85c9
+jp/field/8.mes	OFioDaNevoaRevisaoHistoria	15	110,116-117,128,130,135,140,143,154,177,1650-1654	2ce8665f1b987b399efca8bd5eb6d8e38e0da989d30fc266b10c3ecce4c1d624
 jp/field/8.mes	OFioDaNevoaEdicaoTeste	1	1120	d533e006b909ea11ea6b8387b3e4bc768c909b6517ed1519819331af01dbbab6
 jp/field/8.mes	OFioDaNevoaCoracaoAncora	1	660	bf80fe82d0752003cb344f74631b500886171e98874ec90b09bb2e6a1b3bc07a
 jp/field/8.mes	OFioDaNevoaResgateIifa	4	148-149,228,280	7e16fdee99f6630fb50a61db569c37c052b5f92dbc4a6baae4b322316d5cc993
@@ -622,7 +622,7 @@ uk/command/com_help.mes	OFioDaNevoaDueloDali	1	121	09bed6c089d32cea220bef866abf3
 uk/command/com_help.mes	BeatrixMod	48	0-47	3408a624e2f6edb4b74bb05dbc90963f0e4f000777ee66ea59fd57ab03c72988
 uk/command/com_name.mes	OFioDaNevoaDueloDali	1	121	03aec45162acdf82ca287d5c75d111069f39cea2a47ac9f67b6107b8103272f8
 uk/command/com_name.mes	BeatrixMod	48	0-47	12dab5c548cc7e2876e5cf29b1924b69973ffbc1d9a612f28f62a1f55a8aee83
-uk/field/186.mes	OFioDaNevoaRevisaoHistoria	8	284,1250,1252-1257	2c73fd37000797dcd1c1a92f948241a8c5c69b36e0c46f9c4b29c74b7956cb60
+uk/field/186.mes	OFioDaNevoaRevisaoHistoria	13	284,1250,1252-1257,1670-1674	8c6f1d08606973f8ad907a2e36495d6cbee66c532c05d23c24b8c823d609b38c
 uk/field/186.mes	OFioDaNevoaEdicaoTeste	2	641,902	8ea5c9becfb7a8b770f49e6162677bbde70125af843bd068bf0cad792aecf4ca
 uk/field/186.mes	OFioDaNevoaFechoHistoria	2	904-905	dd4ded454e44bf0302d9e917d68a8d3d7f0c9ac978bef9b66848a50f83a67444
 uk/field/186.mes	OFioDaNevoaFimAto3	3	900-901,903	63f92dd7d436bcf7e5fc4213eaa5130bf81749d586cb07ad11165ee9e17fe386
@@ -637,9 +637,9 @@ uk/field/290.mes	OFioDaNevoaCoracaoAncora	4	800-803	28f0821fe054755ccbd27f1c54d2
 uk/field/290.mes	OFioDaNevoaResgateIifa	3	460,483,486	aefe0e5156498a82e78449012c09d047722c5910ae885c4705fce5a793339db1
 uk/field/290.mes	OFioDaNevoaCleyra	16	461-463,471-478,480-482,484-485	4344deaf9a0c69aa01a415591b9bff95677d49ff89bb0ef5e3f919e57dd35c0f
 uk/field/290.mes	Steam (Unity)	394	0-393	c9ffecae3fff20abce5be676c71dac3faf730fad512c2bdecca03bf29ef8844c
-uk/field/3.mes	OFioDaNevoaRevisaoHistoria	8	734,962-963,969,982,1102-1104	31b88843627ca37ddafa3ff01c9cc53c2500bea609b63e1b2a9441c9f71077d2
+uk/field/3.mes	OFioDaNevoaRevisaoHistoria	15	734,960,962-963,969,982,1102-1104,1730-1735	3a07dc16f09a99bc3b6132c389716f632966efbd0ddc26bab19b74e3e71a2af1
 uk/field/3.mes	OFioDaNevoaFechoHistoria	13	1100-1101,1105-1115	fd12703bd70a9ded6e9c69440d67d621fb99f4eb1beb91b928268e8374a6336f
-uk/field/3.mes	OFioDaNevoaFimAto3	25	960-961,964-968,970-975,980-981,983-992	6132d3b3344509aa19fd95e741609ad5f349da9132446e18535f5170ed4aae45
+uk/field/3.mes	OFioDaNevoaFimAto3	24	961,964-968,970-975,980-981,983-992	8fb4876384f993f0493ca7d1f82b5f6c33b7b7590715bdf38f89aadcc54b974f
 uk/field/3.mes	OFioDaNevoaAtaqueVila	13	730-733,735-743	385972ad9d616a9c89998adfb085291bddbc831a82eec88ed6ff8760ad1da2b7
 uk/field/3.mes	Steam (Unity)	338	0-337	93b15305b267fbc041db8751782ea43a6889eb16c1d0e5a675e545b24a83917a
 uk/field/32.mes	OFioDaNevoaRevisaoHistoria	4	405,425,431,434	af28b026bed8f02d93f5ad6a693ab12f97c0bc1531521397d12dba829e6da0cb
@@ -665,7 +665,7 @@ uk/field/4.mes	Steam (Unity)	256	0-255	0c30ad6cd7bed42d831c8846cf06b83f157ceed89
 uk/field/47.mes	OFioDaNevoaResgateDali	3	263-265	742ae851a9197952666850d02a8d7809d2f800c416eaab3a20947ca784b03355
 uk/field/47.mes	OFioDaNevoaIncursaoDali	2	260-261	fff2a662be8781afcc7ec4914a6e66ab3fa7599352ec1491d26914721c053cbe
 uk/field/47.mes	Steam (Unity)	595	0-259,262,266-599	b31c8d3495c1a8d5c4ce4f36a14f29cf729aec0b27c7251022978a6c44948df1
-uk/field/50.mes	OFioDaNevoaRevisaoHistoria	21	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235	c9eac2f4b0cad65bb9a5f9d4e99c3eae684b33c642845ea7c065e86115e141ec
+uk/field/50.mes	OFioDaNevoaRevisaoHistoria	26	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235,1700-1704	0504d7a441db38a56d9844719395cbab3777dcd4b66b63df5f0934348fe1858c
 uk/field/50.mes	OFioDaNevoaEdicaoTeste	4	582,597-598,960	2775f19d5b769e4cefaaae095bbde5f8b3a1c230958ae26b95edf3e005017df9
 uk/field/50.mes	OFioDaNevoaFechoHistoria	6	975-976,1100-1103	abc4c2aa28114112d44565a4209efb6c180494825788424eb197ab5ee3e4b627
 uk/field/50.mes	OFioDaNevoaFimAto3	13	961-962,964-974	f009bccfb46da5aefdde2b32d5627dd155dba92647831752a70cc30294fa9611
@@ -683,13 +683,13 @@ uk/field/738.mes	OFioDaNevoaEdicaoTeste	2	407,416	5bf15c3fbbff1a2ebcf4bdf5aaaa76
 uk/field/738.mes	OFioDaNevoaCoracaoAncora	5	800-804	d926ff72841488a4691c18cc7c7cfdf3a6458e015345ef9e90d6a94b8601afd0
 uk/field/738.mes	OFioDaNevoaResgateIifa	39	370-383,390-393,395-402,404-406,408,410,413-415,417-421	8311e5536c4a533c395fe5087e9de6a0007cd1d512b5ed4cdbdc63c3f07ae78a
 uk/field/738.mes	Steam (Unity)	334	0-333	5fdeea52eee14e3debf285ecc50493651c8e35240c19699d7aad0cabcc494ad1
-uk/field/77.mes	OFioDaNevoaRevisaoHistoria	4	354,371,404,840	eb1809edea33ae10599b393f3ab9ba74dd9db4d67cae6b98a4ec4e450e7bbd15
+uk/field/77.mes	OFioDaNevoaRevisaoHistoria	10	354,371,404,840,1670-1675	397ba55bd64a63ef819649773bf5a2d650400c150dcb0f65d894196dc9bc274a
 uk/field/77.mes	OFioDaNevoaEdicaoTeste	1	382	862779df06769e491ca0abbc9e63d82c64cd036988aee4a13bb7a7d2de41ecfe
 uk/field/77.mes	OFioDaNevoaCoracaoAncora	9	800-808	83f6c7704756ca93a60deee9b85b0d34bb004b3cc99463ddbbef5121b0ff807a
 uk/field/77.mes	OFioDaNevoaResgateIifa	5	379,383-384,402,405	2bd82df24b28b31fc7242053f3d1fdc92fae62c72df5104dc545d7d2521c8e7a
 uk/field/77.mes	OFioDaNevoaResgateBurmecia	34	350-353,355-361,370,372-378,380-381,390-401,403	705a03497891def1253b4c8c72b5973380f67756027ed524bc2a0db1a2403a1e
 uk/field/77.mes	Steam (Unity)	338	0-337	addde028c0465972eb18c52773bc17a73ae97ac7743574f58c9ad5a371576698
-uk/field/8.mes	OFioDaNevoaRevisaoHistoria	10	110,116-117,128,130,135,140,143,154,177	e2022fd5740eea25b7538c3bf0fd4eb8a86ed3d6a6c5a140d8f543193c254f88
+uk/field/8.mes	OFioDaNevoaRevisaoHistoria	15	110,116-117,128,130,135,140,143,154,177,1650-1654	113264f1993faff44e0ebdff03d2262de687ddca471f26dad4c6aeb0bd9a6ef9
 uk/field/8.mes	OFioDaNevoaEdicaoTeste	1	1120	d533e006b909ea11ea6b8387b3e4bc768c909b6517ed1519819331af01dbbab6
 uk/field/8.mes	OFioDaNevoaCoracaoAncora	1	660	bf80fe82d0752003cb344f74631b500886171e98874ec90b09bb2e6a1b3bc07a
 uk/field/8.mes	OFioDaNevoaResgateIifa	6	114,121,148-149,228,280	3df8f21dd449af97d8de9e39289e2b0e8791281d2e9c31ff612fb8b0c2d91bc6
@@ -747,7 +747,7 @@ us/command/com_help.mes	OFioDaNevoaDueloDali	1	121	9d19f3cc025765e36b036359d3047
 us/command/com_help.mes	BeatrixMod	48	0-47	3408a624e2f6edb4b74bb05dbc90963f0e4f000777ee66ea59fd57ab03c72988
 us/command/com_name.mes	OFioDaNevoaDueloDali	1	121	d907f8e0abfcf2c49cf35e580eb0cb50074534bec0c0efe653baa4ec3759cc01
 us/command/com_name.mes	BeatrixMod	48	0-47	12dab5c548cc7e2876e5cf29b1924b69973ffbc1d9a612f28f62a1f55a8aee83
-us/field/186.mes	OFioDaNevoaRevisaoHistoria	8	284,1250,1252-1257	e44b54a41414cbdc6f31973d1c87c4883f01c9908b3cbca2e3a309dcd06c57d6
+us/field/186.mes	OFioDaNevoaRevisaoHistoria	13	284,1250,1252-1257,1670-1674	10bbc0532bfd4578d1e4007cbe86abfd8a11e2b64607270ca3b504de4600feec
 us/field/186.mes	OFioDaNevoaEdicaoTeste	2	641,902	8e5487cb865447e7b9cb3f26b9d5c1c8a2557dc5f81cd592d41638d85f563765
 us/field/186.mes	OFioDaNevoaFechoHistoria	2	904-905	f3898f8cf1cfff771eafbe3105696126bd6e2b1633d1086f3ca740acafbc9b05
 us/field/186.mes	OFioDaNevoaFimAto3	3	900-901,903	26bf59e23039cb2d0ab46ce7f3ec3a2d2ff36019d61ef73c4db1a1f1f21d33b0
@@ -762,9 +762,9 @@ us/field/290.mes	OFioDaNevoaCoracaoAncora	4	800-803	22a7bad5c2f5d9c0af07f5b7adb8
 us/field/290.mes	OFioDaNevoaResgateIifa	3	460,483,486	0ccbe52700ca8ea43ccf5f80c0edb84f0557c4e8176543bd5e3dda2ef773216c
 us/field/290.mes	OFioDaNevoaCleyra	16	461-463,471-478,480-482,484-485	be0f6a4d36057a491aa3a97a4712f57036c2c0a7321b4e88f8868e61ecb09d59
 us/field/290.mes	Steam (Unity)	394	0-393	7396f2c9692e095007769dbf07632abb4b360b57f8b62dae6ed13a5dda830b24
-us/field/3.mes	OFioDaNevoaRevisaoHistoria	8	734,962-963,969,982,1102-1104	ee8453364a9f2bba5a3c29cfca275f70b73c99aa95e6b9d0b39baff906b21999
+us/field/3.mes	OFioDaNevoaRevisaoHistoria	15	734,960,962-963,969,982,1102-1104,1730-1735	8b07704b40eba46acf76cf39e1bed80e140351033c1f3fc9ae598542848964b8
 us/field/3.mes	OFioDaNevoaFechoHistoria	13	1100-1101,1105-1115	99eb5e928d1e87ff6eebe15413c7b26cd5ab82bbd9d4d1a20ea7320c97817f16
-us/field/3.mes	OFioDaNevoaFimAto3	25	960-961,964-968,970-975,980-981,983-992	1ef4724f55961e8bf23eeace735fba6a7c2838da59b985bc99b91d376f66be3a
+us/field/3.mes	OFioDaNevoaFimAto3	24	961,964-968,970-975,980-981,983-992	a59a08135c1ccc99f05645131d34ac459cba815a421ab0d55169f89cdf31b0d7
 us/field/3.mes	OFioDaNevoaAtaqueVila	13	730-733,735-743	a9f84d418cc75575263a60f9ea3f62eda78a6ae93d709509197e371afa9b2c5a
 us/field/3.mes	Steam (Unity)	338	0-337	92efaf7711efafae5c8350d41e79f60756863798dd35d4a21f84b5e1e5d30a2b
 us/field/32.mes	OFioDaNevoaRevisaoHistoria	4	405,425,431,434	95059269649a273163666bcc839dc9d0447f78d1f975cdab0a6ef4622c37eb95
@@ -790,7 +790,7 @@ us/field/4.mes	Steam (Unity)	256	0-255	3fdc42748151bbc61cb8954175797208a5753aa60
 us/field/47.mes	OFioDaNevoaResgateDali	3	263-265	b0ae63c336f0b77b28c6aeae76fccaa7aa7b8511a82e629bd2ce41ce46d75c62
 us/field/47.mes	OFioDaNevoaIncursaoDali	2	260-261	b02fd8d207d6e67e3b58d0dfc2814fa957ecb798e4118a2cc92d540d8ea9f6b5
 us/field/47.mes	Steam (Unity)	595	0-259,262,266-599	910a65c8f863882a15a661924176e29cf5c47dbf0932720aaeda0d1df37043fa
-us/field/50.mes	OFioDaNevoaRevisaoHistoria	21	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235	545463e13a0df0cf041360b9d0eaf6e04b8c2e20032588c26708351e87469e72
+us/field/50.mes	OFioDaNevoaRevisaoHistoria	26	271-275,574,581,590,599,637,648,651,653,671,963,1230-1235,1700-1704	76cf6c035244b6795622b357164ce330fbeeeb5b158bb0fce0814bd31979b81b
 us/field/50.mes	OFioDaNevoaEdicaoTeste	4	582,597-598,960	39b3fb4411b2bb277ebadb3d4ba497010ce55ea166f4b641a3c6ac2f28d7663f
 us/field/50.mes	OFioDaNevoaFechoHistoria	6	975-976,1100-1103	75a97eda3fc79a07d3a9dff672576aea6c0392636f08af8d072773321682f119
 us/field/50.mes	OFioDaNevoaFimAto3	13	961-962,964-974	69e0dc4abbb188cb8cbc18d9e23cde205c34d5d49224d7837fb877b9863450ae
@@ -808,13 +808,13 @@ us/field/738.mes	OFioDaNevoaEdicaoTeste	2	407,416	c6f5b3b502985a3ee6189a8ceafccc
 us/field/738.mes	OFioDaNevoaCoracaoAncora	5	800-804	b134460bb48dd174ab1f6e462f27379e8dad09e6cfbfa32a89f8e99b4454e24d
 us/field/738.mes	OFioDaNevoaResgateIifa	39	370-383,390-393,395-402,404-406,408,410,413-415,417-421	0d98ee19e01b7cc831b92f9de4fbfa75f802b8f63630c62e78246ff43248f4c8
 us/field/738.mes	Steam (Unity)	334	0-333	19969d7f6e86e4ede349e8b998abeaf0144c024124d3f60c2efb1406a2ac6c22
-us/field/77.mes	OFioDaNevoaRevisaoHistoria	4	354,371,404,840	0d2344d85169a99c2a195b497d2d153ce34160979c5a7e16fe284f9e2cf78dd4
+us/field/77.mes	OFioDaNevoaRevisaoHistoria	10	354,371,404,840,1670-1675	b1a82a0023f0970d17af72a86cb6946965663bcb5f2c5514482e5c0638deb702
 us/field/77.mes	OFioDaNevoaEdicaoTeste	1	382	d1d30b4f850f126a7ea11f658b860e733a73d6abfdf6138641348a4cb75c34f5
 us/field/77.mes	OFioDaNevoaCoracaoAncora	9	800-808	6041961c3304861b5cba6fd9da0cc6489ebbecddfa742a9c3892e720b0cf82c1
 us/field/77.mes	OFioDaNevoaResgateIifa	5	379,383-384,402,405	50308be4918e75e700071aed00d18a36df228aa88f0ce44d42df7e99bd848517
 us/field/77.mes	OFioDaNevoaResgateBurmecia	34	350-353,355-361,370,372-378,380-381,390-401,403	03def75c6a145f3fa0164910bc2a6991e3603c2bd0151ae052a03e3a441fd202
 us/field/77.mes	Steam (Unity)	338	0-337	cd3d35e41abfabf69b10358a7781f6dd801c38b018d312e46a71c7d3d6bfd512
-us/field/8.mes	OFioDaNevoaRevisaoHistoria	10	110,116-117,128,130,135,140,143,154,177	715902570b30c65dc8eb75122fa365c34661e5f1733153c7cc0b159c8dc0be10
+us/field/8.mes	OFioDaNevoaRevisaoHistoria	15	110,116-117,128,130,135,140,143,154,177,1650-1654	eea2610ce1d6ac1e3f3004cd7aa1cda2440e5bf028014b3a1570d9b4c6c702f1
 us/field/8.mes	OFioDaNevoaEdicaoTeste	1	1120	13ed3147ed0607f923fb6b494d915aae58367809f24cc2602af4c9f88de4e571
 us/field/8.mes	OFioDaNevoaCoracaoAncora	1	660	8f1c81f65d254167c4c41b4c297e15d31946e4bcff48e158284f9c6d89dd53d2
 us/field/8.mes	OFioDaNevoaResgateIifa	6	114,121,148-149,228,280	78d7eac78376cf1880faa1985d32199e39d474978a21f019f13d02821bcca5cc
