@@ -17,7 +17,7 @@ DESCRIPTION = f'''<Mod>
 '''
 
 
-def write_battle(package: Path, game: Path) -> None:
+def write_battle(package: Path, game: Path, name: str = NAME, description: str = DESCRIPTION) -> None:
     generators = Path(__file__).resolve().parents[1]
     source = generators / 'edicao_teste'
     sys.path[:0] = [str(generators / 'resgate_iifa'), str(source)]
@@ -25,16 +25,12 @@ def write_battle(package: Path, game: Path) -> None:
     from glin.visual_glin import escrever_visual_glin
 
     art = source / 'glin'
-    compile_battle_names(package, game, NAME, art / 'ArteBatalhaGlin.cs', art / 'FormaGlin.cs')
+    compile_battle_names(package, game, name, art / 'ArteBatalhaGlin.cs', art / 'FormaGlin.cs')
     escrever_visual_glin(game, package)
-    (package / 'ModDescription.xml').write_text(DESCRIPTION, encoding='utf-8')
+    (package / 'ModDescription.xml').write_text(description, encoding='utf-8')
 
 
-def write_field(package: Path, game: Path, work: Path, hades: Path, out: Path) -> None:
-    from compilar_campos_glin import compilar_campos
-    from eventos_modelo_glin import escrever_eventos
-    from malha_campo import gerar
-
+def build_vertices_runner(game: Path, out: Path) -> Path:
     source = Path(__file__).resolve().parent
     forma = source.parent / 'edicao_teste/glin/FormaGlin.cs'
     managed = game / 'x64/FF9_Data/Managed'
@@ -47,6 +43,15 @@ def write_field(package: Path, game: Path, work: Path, hades: Path, out: Path) -
     subprocess.run([str(csc), '/nologo', '/codepage:65001', '/optimize+', '/target:exe', '/out:' + str(runner),
                     '/reference:' + str(unity), str(source / 'RemodelarVertices.cs'), str(forma)],
                    check=True, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+    return runner
+
+
+def write_field(package: Path, game: Path, work: Path, hades: Path, out: Path) -> None:
+    from compilar_campos_glin import compilar_campos
+    from eventos_modelo_glin import escrever_eventos
+    from malha_campo import gerar
+
+    runner = build_vertices_runner(game, out)
     prova = out / 'prova-campo'
     compilar_campos(work, game, hades, out / 'hades', prova)
     escrever_eventos(game, prova, package, NAME)
