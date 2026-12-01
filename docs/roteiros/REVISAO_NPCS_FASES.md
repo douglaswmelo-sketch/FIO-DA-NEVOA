@@ -4,6 +4,26 @@ Os diálogos de revisita leem o progresso da história. Glin lembra quem foi cur
 
 O texto fica em português na variante usada pelo mod e em inglês nas outras variantes. Os pontos de ação aparecem em amarelo, com retorno à cor normal no fim da pista.
 
+## Revisão das conversas dos três atos
+
+A revisão acompanha 56 falas e quatro versões do menu do Cid nos bancos efetivos da campanha. Em caixa de diálogo, as ações e os lugares que o jogador precisa encontrar conservam o destaque, e as expressões de cada personagem seguem a cena.
+
+| Trecho | Mudança |
+| --- | --- |
+| Vila e Travessia | O prazo dos magos volta a aparecer como medo do Vivi. O recado do Nº 288 ensina a contar devagar. O selo em Conde Petie dá motivo à barreira e o carregador prepara a saída do caixote. |
+| Alexandria e Caverna de Gelo | Garnet repreende Varmont durante o conselho. Quina mostra como percebeu o travamento de Vivi. Eiko distingue Glin pela roupa antes que ele mostre Cura. O aviso na saída da Caverna aponta para a cascata. |
+| Burmecia, Cleyra e Floresta | Glin pede a companhia de Vivi antes de curar Narel. O grupo lê o sinal da Areia, reconhece a vibração da Raiz ouvida na nave e descreve a ajuda pela posição da raiz e do pé de Vivi. |
+| Conde Petie, Iifa e ataque à Vila | As falas seguem a Montanha com o Duque e o enfraquecimento do Gelo. Zidane assume a escolha de ter ido sozinho. A investigação e a audiência usam o número da licença repetido nas remessas. |
+| Dali e Alexandria | Eiko distingue a descarga de Carbuncle da circulação de ar nas cápsulas. Unidade Zero diz por que baixou a mão. Cid muda a orientação após a retomada, o retorno do ar, a saída dos alunos e a aula, com o cais nas quatro opções de fase. |
+| Âncora e epílogo | Eiko avisa o custo da Âncora antes do consentimento. No jardim, Vivi espera o calor de Fogo. A carta retoma o pacto de Iifa, e Glin oferece a Lume uma página do caderno. |
+
+## Conversas para desenvolver
+
+- Na saída do Gelo, deixe Glin escolher como testar a firmeza de um trecho curto do chão. Vivi pode aceitar a orientação e brincar com o primeiro escorregão. A inversão prepara o apoio de Glin na Floresta.
+- Em Burmecia, Narel pode convidar Glin a marcar degraus soltos depois da cura. A mesma técnica que o ajudou a se acalmar ganha uma utilidade fora da magia.
+- Na nave depois de Iifa, Quina pode oferecer a Vivi ajuda para segurar a tigela se a mão pesar. O gesto põe o pacto em prática num momento tranquilo.
+- Em Dali, deixe o primeiro aluno repetir a contagem do resgate para ajudar outro a passar pelo duto. Na audiência, uma inspeção das duas vias pode deixar o jogador descobrir o número igual e os destinos diferentes antes do depoimento.
+
 ## Percurso desde o jogo novo
 
 | Trecho conferido | Quem fala e em que momento | Revisão entregue |

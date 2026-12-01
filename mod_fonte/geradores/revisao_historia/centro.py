@@ -1,6 +1,6 @@
 """Revisitas ao cais, carta da Mognet e continuidade da campanha."""
 
-from textwrap import indent
+from textwrap import dedent, indent
 
 
 CARTA = "ConvertKeyItemId(1014)"
@@ -10,6 +10,10 @@ RESPOSTA_LIDA = "VARL_GenBool_13152"
 VISITA_CAIS = "VARL_GenBool_13153"
 CAIS_ABERTO = "( VARL_GenBool_13102 != 0 )"
 NO_CAIS = f"( ( General_ScenarioCounter >= 12070 ) && {CAIS_ABERTO} && ( {VISITA_CAIS} != 0 ) )"
+DESTINOS_PT = ("Voltar a Dali", "Visitar a Vila", "Ver destinos anteriores",
+               "Visitar o cais", "Ficar na nave")
+DESTINOS_EN = ("Return to Dali", "Visit the village", "See earlier destinations",
+               "Visit the docks", "Stay aboard")
 
 
 def once(text, old, new):
@@ -86,11 +90,9 @@ def ship(source):
     menu_start = source.index("                EnableDialogChoices( 15, 3 )\n")
     menu_end = source.index("                if ( GetDialogChoice == 0 ) {\n", menu_start)
     current_menu = source[menu_start:menu_end]
-    new_menu = """                if ( VARL_GenBool_13102 != 0 ) {
-                    EnableDialogChoices( 31, 4 )
-                    WindowSync( 0, 16, 1250 )
-                } else {
-""" + indent(current_menu, "    ") + "                }\n"
+    new_menu = indent(conditional("VARL_GenBool_13102 != 0",
+                                  "EnableDialogChoices( 31, 4 )\n" + alexandria_briefing(),
+                                  dedent(current_menu)), "                ")
     source = source[:menu_start] + new_menu + source[menu_end:]
     return_track = """                if ( GetDialogChoice != 2 ) {
                     EnableMenu(  )"""
@@ -98,6 +100,12 @@ def ship(source):
                          f"set {VISITA_CAIS} = 1\n" + transfer(2458, 751, 2867))
     pos = source.index(return_track, menu_start + len(new_menu))
     return source[:pos] + indent(travel, "                ") + source[pos:]
+
+
+def alexandria_briefing():
+    briefing = conditional("VARL_GenBool_13070 != 0", say(1255), say(1250))
+    briefing = conditional("VARL_GenBool_13077 != 0", say(1256), briefing)
+    return conditional("VARL_GenBool_13093 != 0", say(1257), briefing)
 
 
 def dock(source):
@@ -210,16 +218,20 @@ WORDS = {
               "Cargo clerk\nI kept the dockhands' copy.\nYou can compare the destinations."),
     },
     186: {
-        1250: (menu("Cid\nO cais reabriu. Pra onde vamos?", "Descer em Dali", "Visitar a Vila",
-                    "Ver destinos anteriores", "Visitar o cais", "Ficar na nave"),
-               menu("Cid\nThe docks are open. Where to?", "Land at Dali", "Visit the village",
-                    "See earlier destinations", "Visit the docks", "Stay aboard")),
+        1250: (menu("Cid\nA guarda reabriu o cais.\nO núcleo de Dali espera por vocês.", *DESTINOS_PT),
+               menu("Cid\nThe guard reopened the docks.\nDali's core is waiting for you.", *DESTINOS_EN)),
         1252: (menu("A carta ainda está com Vivi.", "Entregar a carta", "Guardar por enquanto"),
                menu("Vivi is still carrying the letter.", "Deliver the letter", "Keep it for now")),
         1253: ("[ZDNE]\n«Com a turma». Parece que o\ncarteiro sabia mais do que eu.",
                "[ZDNE]\n'With the gang'. Guess the mail\ncarrier knew more than I did."),
         1254: ("[ZDNE]\nVou responder. Se demorar, manda\no moogle bater na minha porta.",
                "[ZDNE]\nI'll write back. If I'm late, tell\nthe moogle to knock on my door."),
+        1255: (menu("Cid\nO ar voltou às cápsulas.\nO próximo passo é o Coração.", *DESTINOS_PT),
+               menu("Cid\nThe capsules have air again.\nNext stop is the Heart.", *DESTINOS_EN)),
+        1256: (menu("Cid\nOs alunos saíram. Guardei lugar\nna nave pra quem quiser voltar.", *DESTINOS_PT),
+               menu("Cid\nThe children are out. There's room\naboard for anyone heading home.", *DESTINOS_EN)),
+        1257: (menu("Cid\nA aula acabou. Agora eu posso\npousar sem atrapalhar a turma.", *DESTINOS_PT),
+               menu("Cid\nClass is out. Now I can land\nwithout interrupting the lesson.", *DESTINOS_EN)),
     },
     946: {
         810: (menu("Vidraceiro\nO barco espera do outro lado.", "Voltar para a nave", "Ficar no cais"),

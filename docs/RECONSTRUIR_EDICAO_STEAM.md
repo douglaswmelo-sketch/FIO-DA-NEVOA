@@ -1,6 +1,6 @@
 # Reconstruir a edição Steam
 
-Esta edição reúne as 28 camadas ativas da campanha, do Novo Jogo na Vila dos Magos ao epílogo. O [manifesto](../mod_fonte/edicao_vigente/manifesto.json) fixa a ordem do Memoria e a assinatura SHA-256 de cada arquivo. A montagem lê a cópia Steam, aplica as fontes do projeto e confere os 2.249 arquivos antes de gerar o ZIP.
+Esta edição reúne as 28 camadas ativas da campanha, do Novo Jogo na Vila dos Magos ao epílogo. O [manifesto](../mod_fonte/edicao_vigente/manifesto.json) fixa a ordem do Memoria e a assinatura SHA-256 de cada arquivo. A montagem lê a cópia Steam, aplica as fontes do projeto e confere os 2.270 arquivos antes de gerar o ZIP.
 
 ## Preparar os arquivos de base
 
@@ -29,7 +29,7 @@ python .\mod_fonte\geradores\consolidacao\reconstruir.py montar `
   --steam $jogo --saida "$exportacoes\camadas" `
   --fbx-vivi "$exportacoes\8.fbx" `
   --atlas-floresta "$exportacoes\FBG_N04_EVFT_MAP072_EF_ENT_0.tex" `
-  --zip "$exportacoes\Fio_da_Nevoa_2026.11.30-teste1-historia.zip"
+  --zip "$exportacoes\Fio_da_Nevoa_2026.11.30-teste1-dialogos.zip"
 ```
 
 O programa valida os arquivos em uma pasta temporária e só então entrega as camadas. A opção `--zip` gera o pacote para o instalador do projeto. Para instalar, extraia `pacote_steam.py` do ZIP e passe o caminho desse pacote à opção `--archive` no [guia Steam](EDICAO_TESTE_STEAM.md).
@@ -69,7 +69,7 @@ Abra os arquivos `field-N.txt` em **Batch > Import Field Scripts** e os `world-N
 
 ## Verificação da edição
 
-- A reconstrução em uma pasta isolada, com os bancos da Steam e os dois exports de referência, conferiu 1.302 eventos, 839 bancos de texto e 108 recursos.
+- A reconstrução em uma pasta isolada, com os bancos da Steam e os dois exports de referência, conferiu 1.302 eventos, 860 bancos de texto e 108 recursos.
 - O Hades recompilou 73 dos 76 scripts editáveis com os mesmos bytes nos sete idiomas. A receita da edição reproduz todos os eventos, incluindo os campos 308, 1651 e 1652, nos quais a recompilação muda a representação binária.
 - Os seis complementos C# foram recompilados e comparados aos binários de referência com o [verificador dos plugins](../mod_fonte/edicao_vigente/recursos/validar_dlls.py). A comparação desconsidera a data do arquivo PE e os identificadores aleatórios que o compilador gera.
 - No campo 308, Glin entra no nível 15 com Manguito de Duas Linhas, Fio de Mãos Dadas, bastão básico, chapéu de couro e camisa de couro. O conjunto 16 é usado nessa cena. Cura vem do conjunto de habilidades 120.
