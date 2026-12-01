@@ -1,0 +1,585 @@
+[
+  {
+    "id": 1101,
+    "tipo": "field",
+    "nome": "Cleyra/Entrance",
+    "camada": "OFioDaNevoaCleyra",
+    "sha256_binario_us": "4f897e6c9b97ee4fd61e061ca0648435ddc29efb004d37e55168fd134348b269",
+    "original": "05826f3215e8bbee611fb872138db333a170a1005283f470c70ab13f1cdb3c4b",
+    "final": "2f951b35bf61b3d6e165a192e50f09ddc402e392a582876afddbd30f3e8331f7",
+    "edicoes": [
+      [
+        38,
+        38,
+        [
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetRandomBattleFrequency( 0 )",
+          "        SetWeather( 0, 0 )",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_155 = 0",
+          "        set VAR_GlobBool_156 = 0",
+          "        set VAR_GlobBool_158 = 0",
+          "        set Field_AmbientSoundState1 = 0",
+          "        set Field_AmbientSoundState2 = 0",
+          "        InitCode( 1, 0 ) // Code1",
+          "        InitObject( 25, 0 ) // Vivi",
+          "        InitRegion( 20, 0 ) // Region20",
+          "        InitRegion( 22, 0 ) // Region22",
+          "        RunSoundCode( 0, 89 ) // Play Music ; Mourning in the Sky",
+          "        while ( SyncSounds != 0 ) {",
+          "            Wait( 1 )",
+          "        }",
+          "        set Field_MusicVolume = 125",
+          "        RunSoundCode1( 16897, 89, Field_MusicVolume ) // Music Volume ; Mourning in the Sky",
+          "        set VAR_GlobBool_167 = 0",
+          "        SetTriangleFlagMask( 255 )",
+          "        Wait( 2 )",
+          "        RunTileAnimation( 0, 0 )",
+          "        SetTileAnimationFlags( 0, 16 )",
+          "        SetTileAnimationSpeed( 0, 128 )",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        Wait( 16 )",
+          "        if ( ( General_FieldEntrance == 697 ) && ( VARL_GenBool_13041 == 0 ) ) {",
+          "            WindowSync( 0, 16, 460 )",
+          "        }",
+          "        set VAR_GlobBool_159 = 1",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        62,
+        63,
+        [
+          "        InitObject( 25, 0 ) // Vivi"
+        ]
+      ],
+      [
+        74,
+        75,
+        [
+          "        InitObject( 25, 0 ) // Vivi"
+        ]
+      ],
+      [
+        95,
+        96,
+        [
+          "        InitObject( 25, 0 ) // Vivi"
+        ]
+      ],
+      [
+        112,
+        113,
+        [
+          "        InitObject( 25, 0 ) // Vivi"
+        ]
+      ],
+      [
+        178,
+        178,
+        [
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        SetRandomBattleFrequency( 0 )",
+          "        SetTriangleFlagMask( 255 )",
+          "        set VAR_GlobBool_158 = 1",
+          "        set VAR_GlobBool_159 = 1",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        542,
+        543,
+        [
+          "        TurnTowardObject( 25, 32 ) // Vivi"
+        ]
+      ],
+      [
+        685,
+        686,
+        [
+          "        TurnTowardObject( 25, 32 ) // Vivi"
+        ]
+      ],
+      [
+        2240,
+        2240,
+        [
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        Bubble( 1 )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        2280,
+        2280,
+        [
+          "#HW newfunction 3",
+          "Function Region22_SpeakBTN",
+          "    ifnot ( IsMovementEnabled ) {",
+          "        return",
+          "    }",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        RunSoundCode3( 54017, 1398, 0, 48, 0 ) // Sound Adjust Volume ; [Unknown Audio]",
+          "        set Field_MusicVolume = 0",
+          "        RunSoundCode2( 34305, 0, 48, Field_MusicVolume ) // All Musics Volume Intpl ; Battle",
+          "        set VAR_GlobBool_167 = 0",
+          "        if ( 1 ) {",
+          "            set VAR_GlobBool_167 = 1",
+          "        }",
+          "        CalculateExitPosition(  )",
+          "        ExitField(  )",
+          "        set VAR_GlobBool_158 = 0",
+          "        if ( VAR_GlobBool_159 == 1 ) {",
+          "            DisableMove(  )",
+          "            if ( VAR_GlobBool_144 == 0 ) {",
+          "                DisableMenu(  )",
+          "            } else {",
+          "                Wait( 1 )",
+          "            }",
+          "        }",
+          "        SetTriangleFlagMask( 127 )",
+          "        PreloadField( 5, 2850 ) // Hilda Garde 3/Bridge",
+          "        set VAR_GlobInt16_21 = 2850",
+          "        if ( VAR_GlobUInt8_17 == 255 ) {",
+          "            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))",
+          "        }",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )",
+          "        Wait( 25 )",
+          "        if ( VAR_GlobBool_167 == 1 ) {",
+          "            RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]",
+          "            set VAR_GlobBool_167 = 0",
+          "        }",
+          "        if ( VAR_GlobBool_162 == 0 ) {",
+          "        }",
+          "        if ( VAR_GlobBool_163 == 0 ) {",
+          "        }",
+          "        set General_FieldEntrance = 694",
+          "        Field( 2850 ) // Hilda Garde 3/Bridge",
+          "        return",
+          "    }",
+          "    return",
+          "",
+          ""
+        ]
+      ],
+      [
+        2302,
+        2303,
+        [
+          "    RunScriptSync( 2, 25, 14 ) // Vivi"
+        ]
+      ],
+      [
+        2338,
+        2339,
+        [
+          "    RunScriptSync( 2, 25, 15 ) // Vivi"
+        ]
+      ],
+      [
+        2354,
+        2355,
+        [
+          "Function Vivi_Init",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        SetModel( 8, 61 ) // Vivi",
+          "        if ( General_FieldEntrance == 811 ) {",
+          "            CreateObject( 1681, 3616 )",
+          "            TurnInstant( 68 )",
+          "        } else {",
+          "            CreateObject( -683, -1676 )",
+          "            TurnInstant( 170 )",
+          "        }",
+          "        SetStandAnimation( 148 ) // Idle",
+          "        SetWalkAnimation( 571 ) // Walk",
+          "        SetRunAnimation( 419 ) // Run",
+          "        SetLeftAnimation( 917 ) // Turn_L",
+          "        SetRightAnimation( 918 ) // Turn_R",
+          "        SetInactiveAnimation( 912 ) // Break1",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetHeadFocusMask( 65, 57 )",
+          "        SetObjectFlags( 7 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        set VAR_GlobBool_158 = 1",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        2472,
+        2473,
+        [
+          "Function Vivi_12"
+        ]
+      ],
+      [
+        2497,
+        2498,
+        [
+          "Function Vivi_13"
+        ]
+      ],
+      [
+        2550,
+        2551,
+        [
+          "Function Vivi_Loop",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        2812,
+        2813,
+        [
+          "Function Vivi_SpeakBTN"
+        ]
+      ],
+      [
+        2835,
+        2836,
+        [
+          "Function Vivi_14"
+        ]
+      ],
+      [
+        2848,
+        2849,
+        [
+          "Function Vivi_15"
+        ]
+      ],
+      [
+        3126,
+        3127,
+        [
+          "        TurnTowardObject( 25, 32 ) // Vivi"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1107,
+    "tipo": "field",
+    "nome": "Cleyra/Observation Poi",
+    "camada": "OFioDaNevoaCleyra",
+    "sha256_binario_us": "c97b43f1c613fc77cf43997d57180dcce97bca4e2a0d7cf0c951163e534967dd",
+    "original": "e7a5376bba02dee63a3a4aa90fba0a9df1ce97a87d042a82391b28780f8758b3",
+    "final": "cb93e15cb98840320a642d63491e3b2180eee7b93539474c3a40733e55b37452",
+    "edicoes": [
+      [
+        38,
+        38,
+        [
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetRandomBattleFrequency( 0 )",
+          "        SetWeather( 0, 0 )",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_155 = 0",
+          "        set VAR_GlobBool_156 = 0",
+          "        set VAR_GlobBool_158 = 0",
+          "        InitObject( 15, 0 ) // Vivi",
+          "        InitRegion( 14, 0 ) // Region14",
+          "        if ( VARL_GenBool_13041 == 0 ) {",
+          "            InitObject( 4, 0 ) // Black_Waltz1",
+          "        }",
+          "        RunSoundCode( 0, 89 ) // Play Music ; Mourning in the Sky",
+          "        while ( SyncSounds != 0 ) {",
+          "            Wait( 1 )",
+          "        }",
+          "        set Field_MusicVolume = 125",
+          "        RunSoundCode1( 16897, 89, Field_MusicVolume ) // Music Volume ; Mourning in the Sky",
+          "        set VAR_GlobBool_167 = 0",
+          "        SetTriangleFlagMask( 255 )",
+          "        Wait( 2 )",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        Wait( 16 )",
+          "        if ( VARL_GenBool_13041 == 0 ) {",
+          "            WindowSync( 0, 16, 470 )",
+          "        }",
+          "        set VAR_GlobBool_159 = 1",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        66,
+        67,
+        [
+          "        InitObject( 15, 0 ) // Vivi"
+        ]
+      ],
+      [
+        82,
+        83,
+        [
+          "        InitObject( 15, 0 ) // Vivi"
+        ]
+      ],
+      [
+        86,
+        88,
+        [
+          "        InitObject( 4, 0 ) // Black_Waltz1",
+          "        InitObject( 5, 0 ) // Black_MageA"
+        ]
+      ],
+      [
+        101,
+        103,
+        [
+          "        InitObject( 4, 0 ) // Black_Waltz1",
+          "        InitObject( 5, 0 ) // Black_MageA"
+        ]
+      ],
+      [
+        109,
+        112,
+        [
+          "        InitObject( 15, 0 ) // Vivi",
+          "        InitObject( 4, 0 ) // Black_Waltz1",
+          "        InitObject( 5, 0 ) // Black_MageA"
+        ]
+      ],
+      [
+        160,
+        160,
+        [
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 10",
+          "Function Main_Reinit",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        SetRandomBattleFrequency( 0 )",
+          "        SetTriangleFlagMask( 255 )",
+          "        set VAR_GlobBool_158 = 1",
+          "        set VAR_GlobBool_159 = 1",
+          "        CalculateScreenPosition( 250 ) // Player Character"
+        ]
+      ],
+      [
+        412,
+        413,
+        [
+          "Function Black_Waltz1_Init",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        SetModel( 169, 75 ) // Black Waltz1",
+          "        CreateObject( -966, -1091 )",
+          "        TurnInstant( 0 )",
+          "        SetStandAnimation( 2547 ) // Bw1_Idle",
+          "        SetWalkAnimation( 2546 ) // Bw1_Idle",
+          "        SetRunAnimation( 2546 ) // Bw1_Idle",
+          "        SetObjectLogicalSize( 32, 32, 45 )",
+          "        SetHeadFocusMask( 96, 1 )",
+          "        SetObjectFlags( 5 )",
+          "        SetModelColor( 255, 70, 70, 96 ) // This",
+          "        SetPathing( 1 )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        455,
+        456,
+        [
+          "Function Black_Waltz1_Loop",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        551,
+        552,
+        [
+          "Function Black_Waltz1_SpeakBTN",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        if ( ( !IsMovementEnabled ) || ( VARL_GenBool_13041 != 0 ) ) {",
+          "            return",
+          "        }",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        TurnTowardObject( 250, 12 ) // Player Character",
+          "        WaitTurn(  )",
+          "        WindowSync( 0, 16, 471 )",
+          "        WindowSync( 0, 16, 472 )",
+          "        BattleEx( 1, 0, 922 )",
+          "        Wait( 2 )",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        Wait( 16 )",
+          "        if ( ( GetBattleResult != 1 ) && ( GetBattleResult != 2 ) ) {",
+          "            EnableMove(  )",
+          "            EnableMenu(  )",
+          "            return",
+          "        }",
+          "        FadeFilter( 4, 8, -1, 225, 222, 209 )",
+          "        Wait( 9 )",
+          "        SetObjectFlags( 8 )",
+          "        SetPathing( 0 )",
+          "        InitObject( 5, 0 ) // Black_MageA",
+          "        Wait( 2 )",
+          "        FadeFilter( 4, 12, -1, 0, 0, 0 )",
+          "        Wait( 13 )",
+          "        WindowSync( 0, 16, 473 )",
+          "        WindowSync( 0, 16, 474 )",
+          "        WindowSync( 0, 16, 475 )",
+          "        WindowSync( 0, 16, 476 )",
+          "        WindowSync( 0, 16, 477 )",
+          "        WindowSync( 0, 16, 478 )",
+          "        WindowSync( 0, 16, 479 )",
+          "        WindowSync( 0, 16, 480 )",
+          "        Wait( 24 )",
+          "        WindowSync( 0, 16, 481 )",
+          "        WindowSync( 0, 16, 482 )",
+          "        RunScriptSync( 2, 5, 20 ) // Black_MageA",
+          "        TerminateEntry( 5 ) // Black_MageA",
+          "        set VARL_GenBool_13041 = 1",
+          "        WindowSync( 0, 16, 483 )",
+          "        WindowSync( 0, 16, 484 )",
+          "        WindowSync( 0, 16, 485 )",
+          "        WindowSync( 0, 16, 486 )",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        TerminateEntry( 255 ) // This",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        588,
+        589,
+        [
+          "Function Black_MageA_Init",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        SetModel( 53, 87 ) // Black MageA",
+          "        CreateObject( -966, -1091 )",
+          "        TurnInstant( 0 )",
+          "        SetStandAnimation( 1257 ) // Idle",
+          "        SetWalkAnimation( 1255 ) // Walk",
+          "        SetRunAnimation( 1243 ) // Run",
+          "        SetLeftAnimation( 1248 ) // Turn_L",
+          "        SetRightAnimation( 1244 ) // Turn_R",
+          "        SetObjectLogicalSize( 26, 26, 37 )",
+          "        SetHeadFocusMask( 0, 65 )",
+          "        SetObjectFlags( 9 )",
+          "        SetPathing( 1 )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        631,
+        632,
+        [
+          "Function Black_MageA_Loop",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        703,
+        704,
+        [
+          "Function Black_MageA_SpeakBTN",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        735,
+        735,
+        [
+          "    return",
+          "",
+          "",
+          "#HW newfunction 20",
+          "Function Black_MageA_20",
+          "    SetWalkAnimation( 1243 ) // Run",
+          "    SetWalkSpeed( 48 )",
+          "    InitWalk(  )",
+          "    Walk( -957, -1009 )",
+          "    InitWalk(  )",
+          "    Walk( -925, -760 )",
+          "    InitWalk(  )",
+          "    Walk( -896, -523 )",
+          "    InitWalk(  )",
+          "    Walk( -885, -207 )",
+          "    InitWalk(  )",
+          "    Walk( -924, 31 )",
+          "    InitWalk(  )",
+          "    Walk( -862, 156 )",
+          "    SetObjectFlags( 8 )"
+        ]
+      ],
+      [
+        1389,
+        1390,
+        [
+          "Function Vivi_Init",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        SetModel( 8, 61 ) // Vivi",
+          "        CreateObject( -800, -1524 )",
+          "        TurnInstant( 126 )",
+          "        SetStandAnimation( 148 ) // Idle",
+          "        SetWalkAnimation( 571 ) // Walk",
+          "        SetRunAnimation( 419 ) // Run",
+          "        SetLeftAnimation( 917 ) // Turn_L",
+          "        SetRightAnimation( 918 ) // Turn_R",
+          "        SetInactiveAnimation( 912 ) // Break1",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetHeadFocusMask( 65, 57 )",
+          "        SetObjectFlags( 7 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        set VAR_GlobBool_158 = 1",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1503,
+        1504,
+        [
+          "Function Vivi_Loop",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13040 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1884,
+        1885,
+        [
+          "        TurnTowardObject( 15, 32 ) // Vivi"
+        ]
+      ]
+    ]
+  }
+]

@@ -1,0 +1,787 @@
+[
+  {
+    "id": 356,
+    "tipo": "field",
+    "nome": "Dali/Windmill 1F",
+    "camada": "OFioDaNevoaResgateDali",
+    "sha256_binario_us": "ae48cfc20075247622e8dafb982f314783c16234a32c35a78b9b153a78b0ce8c",
+    "original": "8001fa979606ab21e466024257a60a4e47116ecad16489bf3cba5ce8fcb0ab82",
+    "final": "f7dd17e9be5ebcbb930ae6868e926002fe4a6156e355f0093ee79ff0500902aa",
+    "edicoes": [
+      [
+        11,
+        11,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( ( General_FieldEntrance == 1 ) || ( General_FieldEntrance == 11 ) ) ) {",
+          "        set VARL_GenBool_13029 = 1",
+          "        set VARL_GenBool_13030 = 0",
+          "        set VARL_GenBool_13031 = 0",
+          "    }"
+        ]
+      ],
+      [
+        41,
+        46,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_155 = 0",
+          "        set VAR_GlobBool_156 = 0",
+          "        InitObject( 16, 0 ) // Vivi",
+          "        InitRegion( 8, 0 ) // Region8",
+          "        InitRegion( 10, 0 ) // Region10"
+        ]
+      ],
+      [
+        47,
+        69,
+        [
+          "        InitCode( 1, 0 ) // Code1",
+          "        set VAR_GlobBool_153 = 1",
+          "        InitCode( 2, 0 ) // Code2",
+          "        if ( IsInParty(0) ) {",
+          "            InitObject( 16, 0 ) // Vivi"
+        ]
+      ],
+      [
+        70,
+        72,
+        [
+          "            InitObject( 18, 0 ) // Dagger",
+          "        }",
+          "        if ( ( General_ScenarioCounter >= 6990 ) && ( General_ScenarioCounter < 11090 ) ) {",
+          "            InitObject( 4, 0 ) // Chocobo",
+          "        }",
+          "        if ( General_ScenarioCounter >= 11090 ) {",
+          "            InitObject( 5, 0 ) // Dali_ManA",
+          "        }",
+          "        InitRegion( 8, 0 ) // Region8",
+          "        InitRegion( 9, 0 ) // Region9",
+          "        InitRegion( 14, 0 ) // Region14",
+          "        if ( VARL_GenBool_2418 == 1 ) {",
+          "            InitRegion( 15, 0 ) // Region15",
+          "        } else {",
+          "            InitRegion( 12, 0 ) // Region12",
+          "        }",
+          "        InitRegion( 13, 0 ) // Region13",
+          "        if ( General_ScenarioCounter < 2660 ) {",
+          "            InitObject( 6, 0 ) // Dali_ManA",
+          "        } else {",
+          "            if ( General_ScenarioCounter < 2990 ) {",
+          "                InitRegion( 10, 0 ) // Region10"
+        ]
+      ],
+      [
+        73,
+        74,
+        [
+          "                if ( General_ScenarioCounter < 6990 ) {",
+          "                    InitObject( 6, 0 ) // Dali_ManA",
+          "                } else {",
+          "                    InitRegion( 11, 0 ) // Region11",
+          "                }"
+        ]
+      ],
+      [
+        191,
+        191,
+        [
+          "    if ( ( ( ( ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13063 != 0 ) ) && ( VARL_GenBool_13064 != 0 ) ) && ( VARL_GenBool_13029 != 0 ) ) && ( VARL_GenBool_13031 == 0 ) ) && ( General_FieldEntrance == 730 ) ) && ( VARL_GenBool_13065 == 0 ) ) {",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        Wait( 17 )",
+          "        WindowSync( 0, 16, 263 )",
+          "        WindowSync( 0, 16, 264 )",
+          "        WindowSync( 0, 16, 265 )",
+          "        EnableMenu(  )",
+          "        EnableMove(  )",
+          "    }",
+          "    if ( ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) && ( ( ( General_FieldEntrance == 1 ) || ( General_FieldEntrance == 11 ) ) || ( General_FieldEntrance == 691 ) ) ) {",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        Wait( 17 )",
+          "        WindowSync( 0, 16, 260 )",
+          "        WindowSync( 0, 16, 261 )",
+          "        EnableMenu(  )",
+          "        EnableMove(  )",
+          "    }"
+        ]
+      ],
+      [
+        207,
+        207,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        955,
+        956,
+        [
+          "    TurnTowardObject( 16, 16 ) // Vivi"
+        ]
+      ],
+      [
+        1179,
+        1180,
+        [
+          "    SetRegion( ( 1968, -1350 ), ( 2270, -906 ), ( 1014, -78 ), ( 744, -228 ), ( 744, -588 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        1186,
+        1186,
+        [
+          "        return",
+          "    }",
+          "    if ( ( ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13063 != 0 ) ) && ( VARL_GenBool_13064 != 0 ) ) && ( VARL_GenBool_13029 != 0 ) ) && ( VARL_GenBool_13031 == 0 ) ) {",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        set VAR_GlobBool_158 = 0",
+          "        CalculateExitPosition(  )",
+          "        ExitField(  )",
+          "        SetTriangleFlagMask( 127 )",
+          "        PreloadField( 5, 2850 ) // Hilda Garde 3/Bridge",
+          "        set VAR_GlobInt16_21 = 2850",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 6, 24, -1, 255, 255, 255 )",
+          "        Wait( 25 )",
+          "        RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]",
+          "        RunSoundCode1( 20864, 1490, 0 ) // Stop Sound Res ; [Unknown Audio]",
+          "        set Field_AmbientSoundState1 = 0",
+          "        set VAR_GlobBool_167 = 0",
+          "        set VARL_GenBool_13029 = 0",
+          "        set General_FieldEntrance = 694",
+          "        Field( 2850 ) // Hilda Garde 3/Bridge",
+          "        return",
+          "    }",
+          "    if ( ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) && ( VARL_GenBool_13031 != 0 ) ) {",
+          "        RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]",
+          "        CalculateExitPosition(  )",
+          "        ExitField(  )",
+          "        set VAR_GlobBool_158 = 0",
+          "        if ( VAR_GlobBool_159 == 1 ) {",
+          "            DisableMove(  )",
+          "            if ( VAR_GlobBool_144 == 0 ) {",
+          "                DisableMenu(  )",
+          "            } else {",
+          "                Wait( 1 )",
+          "            }",
+          "        }",
+          "        SetTriangleFlagMask( 127 )",
+          "        PreloadField( 5, 311 ) // Ice Cavern/Exit",
+          "        set VAR_GlobInt16_21 = 311",
+          "        if ( VAR_GlobUInt8_17 == 255 ) {",
+          "            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))",
+          "        }",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )",
+          "        Wait( 25 )",
+          "        if ( VAR_GlobBool_167 == 1 ) {",
+          "            RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]",
+          "            set VAR_GlobBool_167 = 0",
+          "        }",
+          "        if ( VAR_GlobBool_162 == 0 ) {",
+          "            if ( Field_AmbientSoundState1 < 9 ) {",
+          "                set Field_AmbientSoundState1 = 3",
+          "            }",
+          "            RunSoundCode1( 20864, 1490, 0 ) // Stop Sound Res ; [Unknown Audio]",
+          "        }",
+          "        if ( VAR_GlobBool_163 == 0 ) {",
+          "        }",
+          "        set VARL_GenBool_13029 = 0",
+          "        set VARL_GenBool_13030 = 0",
+          "        set VARL_GenBool_13031 = 0",
+          "        set General_FieldEntrance = 682",
+          "        Field( 311 ) // Ice Cavern/Exit"
+        ]
+      ],
+      [
+        1230,
+        1231,
+        [
+          "    SetRegion( ( -460, -2153 ), ( -89, -2151 ), ( -75, -1211 ), ( -277, -1100 ), ( -487, -1190 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        1377,
+        1378,
+        [
+          "    SetRegion( ( 575, -449 ), ( 421, -196 ), ( 163, -124 ), ( -77, -214 ), ( -211, -498 ), ( -144, -700 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        1397,
+        1397,
+        [
+          "        return",
+          "    }",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        Wait( 8 )",
+          "        RunTileAnimationEx( 0, 0, 4 )",
+          "        SetTileAnimationSpeed( 0, 256 )",
+          "        RunSoundCode1( 25089, 65535, 127 ) // Stream Volume ; [Unknown Audio]",
+          "        RunSoundCode2( 40960, 196, 128, 0 ) // Play Stream ; [Unknown Audio]",
+          "        Wait( 16 )",
+          "        set Field_MusicVolume = 0",
+          "        RunSoundCode2( 34305, 0, 48, Field_MusicVolume ) // All Musics Volume Intpl ; Battle",
+          "        set VAR_GlobBool_167 = 0",
+          "        if ( 1 ) {",
+          "            set VAR_GlobBool_167 = 1",
+          "        }",
+          "        RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]",
+          "        set VAR_GlobBool_158 = 0",
+          "        if ( VAR_GlobBool_159 == 1 ) {",
+          "            DisableMove(  )",
+          "            if ( VAR_GlobBool_144 == 0 ) {",
+          "                DisableMenu(  )",
+          "            } else {",
+          "                Wait( 1 )",
+          "            }",
+          "        }",
+          "        SetTriangleFlagMask( 127 )",
+          "        PreloadField( 5, 404 ) // Dali/Entrance",
+          "        set VAR_GlobInt16_21 = 404",
+          "        if ( VAR_GlobUInt8_17 == 255 ) {",
+          "            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))",
+          "        }",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )",
+          "        Wait( 25 )",
+          "        if ( VAR_GlobBool_167 == 1 ) {",
+          "            RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]",
+          "            set VAR_GlobBool_167 = 0",
+          "        }",
+          "        if ( VAR_GlobBool_162 == 0 ) {",
+          "            if ( Field_AmbientSoundState1 < 9 ) {",
+          "                set Field_AmbientSoundState1 = 3",
+          "            }",
+          "            RunSoundCode1( 20864, 1490, 0 ) // Stop Sound Res ; [Unknown Audio]",
+          "        }",
+          "        if ( VAR_GlobBool_163 == 0 ) {",
+          "        }",
+          "        set VARL_GenBool_13030 = 0",
+          "        set General_FieldEntrance = 11",
+          "        Field( 404 ) // Dali/Entrance"
+        ]
+      ],
+      [
+        1436,
+        1437,
+        [
+          "    SetRegion( ( 575, -449 ), ( 421, -196 ), ( 163, -124 ), ( -77, -214 ), ( -211, -498 ), ( -144, -700 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        1481,
+        1482,
+        [
+          "    SetRegion( ( 858, 1299 ), ( 738, 1239 ), ( 858, 1059 ), ( 1001, 1178 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        1530,
+        1531,
+        [
+          "    SetRegion( ( -664, 890 ), ( -376, 886 ), ( -688, 1282 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        1580,
+        1581,
+        [
+          "    SetRegion( ( -815, 148 ), ( -903, 292 ), ( -1102, 313 ), ( -1360, 262 ), ( -1368, 121 ), ( -1035, -35 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        1625,
+        1626,
+        [
+          "    SetRegion( ( 1297, 1878 ), ( 1552, 1348 ), ( 1051, 1160 ), ( 761, 1295 ), ( 739, 1616 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        1702,
+        1703,
+        [
+          "Function Vivi_Init",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        if ( General_FieldEntrance == 35 ) {",
+          "            set VAR_GlobInt16_0 = 350",
+          "            set VAR_GlobInt16_4 = 65378",
+          "            set VAR_GlobInt16_6 = 148",
+          "        } else {",
+          "            set VAR_GlobInt16_0 = 608",
+          "            set VAR_GlobInt16_4 = 65349",
+          "            set VAR_GlobInt16_6 = 94",
+          "        }",
+          "        SetModel( 8, 61 ) // Vivi",
+          "        CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )",
+          "        TurnInstant( VAR_GlobInt16_6 )",
+          "        SetStandAnimation( 148 ) // Idle",
+          "        SetWalkAnimation( 571 ) // Walk",
+          "        SetRunAnimation( 419 ) // Run",
+          "        SetLeftAnimation( 917 ) // Turn_L",
+          "        SetRightAnimation( 918 ) // Turn_R",
+          "        SetInactiveAnimation( 912 ) // Break1",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetHeadFocusMask( 65, 57 )",
+          "        SetObjectFlags( 7 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        set VAR_GlobBool_158 = 1",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1822,
+        1823,
+        [
+          "Function Vivi_12"
+        ]
+      ],
+      [
+        1847,
+        1848,
+        [
+          "Function Vivi_Loop",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1990,
+        1991,
+        [
+          "Function Vivi_13"
+        ]
+      ],
+      [
+        1997,
+        1998,
+        [
+          "Function Vivi_14"
+        ]
+      ],
+      [
+        2014,
+        2015,
+        [
+          "Function Vivi_15"
+        ]
+      ],
+      [
+        2236,
+        2237,
+        [
+          "Function Vivi_22"
+        ]
+      ],
+      [
+        2255,
+        2256,
+        [
+          "Function Vivi_11"
+        ]
+      ],
+      [
+        2340,
+        2341,
+        [
+          "Function Vivi_18"
+        ]
+      ],
+      [
+        2421,
+        2422,
+        [
+          "Function Vivi_23"
+        ]
+      ],
+      [
+        2453,
+        2454,
+        [
+          "Function Vivi_24"
+        ]
+      ],
+      [
+        2485,
+        2486,
+        [
+          "Function Vivi_20"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 403,
+    "tipo": "field",
+    "nome": "Dali/Production Area",
+    "camada": "OFioDaNevoaResgateDali",
+    "sha256_binario_us": "4fa6b5aef45786ddae0c39e792371181849b4ece5400b4570cf02952507805d0",
+    "original": "da27e4ff404a95bb153e283b1097ca9bcf581d27d78f23f533c95caf49f9cc5f",
+    "final": "8e52851dee628a945500bd91f77a874993584ac19efc38f2774c7e031d41e042",
+    "edicoes": [
+      [
+        37,
+        37,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        if ( General_FieldEntrance == 10000 ) {",
+          "            set General_FieldEntrance = 38",
+          "        }",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetControlDirection( -12, -12 )",
+          "        SetRandomBattleFrequency( 0 )",
+          "        InitObject( 15, 0 ) // Vivi",
+          "        InitRegion( 10, 0 ) // Region10",
+          "        InitRegion( 11, 0 ) // Region11",
+          "        RunSoundCode( 0, 30 ) // Play Music ; The Evil Within",
+          "        while ( SyncSounds != 0 ) {",
+          "            Wait( 1 )",
+          "        }",
+          "        set Field_MusicVolume = 125",
+          "        RunSoundCode1( 16897, 30, Field_MusicVolume ) // Music Volume ; The Evil Within",
+          "        set VAR_GlobBool_167 = 0",
+          "        set VAR_GlobBool_155 = 0",
+          "        set Field_AmbientSoundState1 = 2",
+          "        RunSoundCode3( 53376, 1493, 0, -128, 87 ) // Play Sound Res ; [Unknown Audio]",
+          "        RunSoundCode3( 54145, 1493, 0, -128, 87 ) // Sound Res Volume Intpl ; [Unknown Audio]",
+          "        Wait( 2 )",
+          "        set VAR_GlobBool_156 = 0",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_159 = 1",
+          "        set VAR_GlobBool_158 = 1",
+          "        SetTriangleFlagMask( 255 )",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        Wait( 16 )",
+          "        if ( General_FieldEntrance == 38 ) {",
+          "            if ( ( ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13063 != 0 ) ) && ( VARL_GenBool_13064 != 0 ) ) && ( VARL_GenBool_13029 != 0 ) ) && ( VARL_GenBool_13031 == 0 ) ) {",
+          "                if ( VARL_GenBool_13065 == 0 ) {",
+          "                    WindowSync( 0, 16, 263 )",
+          "                    WindowSync( 0, 16, 264 )",
+          "                    WindowSync( 0, 16, 265 )",
+          "                }",
+          "            } else {",
+          "                WindowSync( 0, 16, 260 )",
+          "                WindowSync( 0, 16, 261 )",
+          "                WindowSync( 0, 16, 262 )",
+          "            }",
+          "        }",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        40,
+        41,
+        [
+          "    InitObject( 15, 0 ) // Vivi"
+        ]
+      ],
+      [
+        165,
+        165,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        171,
+        171,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        SetRandomBattleFrequency( 0 )",
+          "        set VAR_GlobBool_156 = 0",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_159 = 1",
+          "        set VAR_GlobBool_158 = 1",
+          "        SetTriangleFlagMask( 255 )",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        Wait( 16 )",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        609,
+        610,
+        [
+          "    SetRegion( ( 551, 399 ), ( 1006, -77 ), ( 936, -243 ), ( 566, -3 ), ( 413, 395 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        646,
+        647,
+        [
+          "    SetRegion( ( 1496, -539 ), ( 1612, -782 ), ( 1375, -879 ), ( 1255, -586 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        672,
+        673,
+        [
+          "    SetRegion( ( 2268, -536 ), ( 2061, -296 ), ( 1725, -422 ), ( 1818, -728 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        723,
+        724,
+        [
+          "    SetRegion( ( -3285, -937 ), ( -3251, -640 ), ( -1994, -830 ), ( -1801, -1030 ), ( -2113, -1147 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        773,
+        774,
+        [
+          "    SetRegion( ( -899, 1686 ), ( -567, 1818 ), ( -90, 773 ), ( -310, 481 ), ( -671, 581 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        780,
+        780,
+        [
+          "        return",
+          "    }",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]",
+          "        RunSoundCode3( 54145, 1493, 0, 24, 0 ) // Sound Res Volume Intpl ; [Unknown Audio]",
+          "        CalculateExitPosition(  )",
+          "        ExitField(  )",
+          "        set VAR_GlobBool_158 = 0",
+          "        if ( VAR_GlobBool_159 == 1 ) {",
+          "            DisableMove(  )",
+          "            if ( VAR_GlobBool_144 == 0 ) {",
+          "                DisableMenu(  )",
+          "            } else {",
+          "                Wait( 1 )",
+          "            }",
+          "        }",
+          "        SetTriangleFlagMask( 127 )",
+          "        PreloadField( 5, 405 ) // Dali/Underground",
+          "        set VAR_GlobInt16_21 = 405",
+          "        if ( VAR_GlobUInt8_17 == 255 ) {",
+          "            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))",
+          "        }",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )",
+          "        Wait( 25 )",
+          "        if ( VAR_GlobBool_167 == 1 ) {",
+          "            RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]",
+          "            set VAR_GlobBool_167 = 0",
+          "        }",
+          "        if ( VAR_GlobBool_162 == 0 ) {",
+          "            if ( Field_AmbientSoundState1 < 9 ) {",
+          "                set Field_AmbientSoundState1 = 3",
+          "            }",
+          "            RunSoundCode1( 20864, 1493, 0 ) // Stop Sound Res ; [Unknown Audio]",
+          "        }",
+          "        if ( VAR_GlobBool_163 == 0 ) {",
+          "        }",
+          "        set VARL_GenBool_13030 = 0",
+          "        set General_FieldEntrance = 39",
+          "        Field( 405 ) // Dali/Underground"
+        ]
+      ],
+      [
+        917,
+        918,
+        [
+          "    return"
+        ]
+      ],
+      [
+        923,
+        924,
+        [
+          "    SetRegion( ( 1058, -1410 ), ( 1043, -1617 ), ( 929, -1534 ), ( 1007, -1375 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        968,
+        969,
+        [
+          "    SetRegion( ( -1674, -1708 ), ( -1619, -1830 ), ( -1551, -1911 ), ( -1455, -1775 ), ( -1551, -1683 ) ) // [Invalid Animation ID]"
+        ]
+      ],
+      [
+        1159,
+        1160,
+        [
+          "Function Vivi_Init"
+        ]
+      ],
+      [
+        1178,
+        1178,
+        [
+          "    }",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        SetModel( 8, 61 ) // Vivi",
+          "        CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )",
+          "        TurnInstant( VAR_GlobInt16_6 )",
+          "        SetStandAnimation( 148 ) // Idle",
+          "        SetWalkAnimation( 571 ) // Walk",
+          "        SetRunAnimation( 419 ) // Run",
+          "        SetLeftAnimation( 917 ) // Turn_L",
+          "        SetRightAnimation( 918 ) // Turn_R",
+          "        SetInactiveAnimation( 912 ) // Break1",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetHeadFocusMask( 65, 57 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        set VAR_GlobBool_158 = 1",
+          "        return"
+        ]
+      ],
+      [
+        1235,
+        1236,
+        [
+          "Function Vivi_13"
+        ]
+      ],
+      [
+        1260,
+        1261,
+        [
+          "Function Vivi_15"
+        ]
+      ],
+      [
+        1272,
+        1273,
+        [
+          "Function Vivi_16"
+        ]
+      ],
+      [
+        1282,
+        1283,
+        [
+          "Function Vivi_Loop",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1409,
+        1410,
+        [
+          "        RunScriptSync( 4, 15, 18 ) // Vivi"
+        ]
+      ],
+      [
+        1611,
+        1612,
+        [
+          "Function Vivi_21"
+        ]
+      ],
+      [
+        1618,
+        1619,
+        [
+          "Function Vivi_22"
+        ]
+      ],
+      [
+        1635,
+        1636,
+        [
+          "Function Vivi_23"
+        ]
+      ],
+      [
+        1790,
+        1791,
+        [
+          "Function Vivi_24"
+        ]
+      ],
+      [
+        1845,
+        1846,
+        [
+          "Function Vivi_18"
+        ]
+      ],
+      [
+        1858,
+        1859,
+        [
+          "Function Vivi_25"
+        ]
+      ],
+      [
+        1868,
+        1869,
+        [
+          "Function Vivi_26"
+        ]
+      ],
+      [
+        1875,
+        1876,
+        [
+          "Function Vivi_27"
+        ]
+      ],
+      [
+        1882,
+        1883,
+        [
+          "Function Vivi_28"
+        ]
+      ],
+      [
+        1988,
+        1989,
+        [
+          "        TurnTowardObject( 15, 16 ) // Vivi"
+        ]
+      ],
+      [
+        1994,
+        1995,
+        [
+          "        RunScriptAsync( 4, 15, 25 ) // Vivi"
+        ]
+      ],
+      [
+        2054,
+        2055,
+        [
+          "        RunScript( 4, 15, 26 ) // Vivi"
+        ]
+      ],
+      [
+        2210,
+        2211,
+        [
+          "    TurnTowardObject( 15, 16 ) // Vivi"
+        ]
+      ]
+    ]
+  }
+]

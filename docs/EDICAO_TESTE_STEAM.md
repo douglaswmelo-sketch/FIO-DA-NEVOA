@@ -4,6 +4,8 @@ A edição `2026.11.30-teste1` inclui os três atos, a retomada de Alexandria e 
 
 Consulte o [roteiro de teste da campanha](roteiros/TESTE_CAMPANHA_COMPLETA.md) e o [estado dos capítulos e catálogos](roteiros/ESTADO_EDICAO_TESTE.md). A prioridade é testar a rota inteira e registrar o mapa e a última ação se o controle ou a história pararem de avançar.
 
+As fontes no GitHub permitem montar as 27 camadas vigentes, incluindo o modelo e o traje creme e vermelho de Glin, com os arquivos da sua própria cópia Steam. [Guia de reconstrução](https://github.com/douglaswmelo-sketch/FIO-DA-NEVOA/blob/main/docs/RECONSTRUIR_EDICAO_STEAM.md)
+
 ## Instalar o ZIP
 
 O ZIP contém as camadas ordenadas do projeto e um manifesto que confere os arquivos. Os nomes das pastas são mantidos porque o Memoria usa sua prioridade para resolver campos e localizar as DLLs das batalhas. É necessário ter o jogo Steam e o Memoria instalados. A referência visual de campo é a instalação com Moguri do projeto.

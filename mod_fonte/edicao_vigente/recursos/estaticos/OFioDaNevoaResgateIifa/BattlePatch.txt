@@ -1,0 +1,83 @@
+// Guardião de Iifa. Arena usada nas batalhas nativas do campo 1652.
+== Condition: ScenarioCounter >= 12070 and FieldId = 1652 ==
+== Battle: 116 ==
+BattleBackground: BBG_B077
+Runaway: False
+NoGameOver: False
+NoExp: False
+AfterEvent: False
+SpecialStart: True
+BackAttack: False
+Preemptive: False
+WinPose: True
+= Pattern: 0 =
+AP: 5
+= Enemy: 0 =
+Level: 17
+MaxHP: 1550
+MaxMP: 24
+Speed: 16
+Strength: 14
+Magic: 13
+PhysicalDefence: 8
+MagicalDefence: 8
+MaxDamageLimit: 95
+Category: 0
+ResistStatus: Death,Petrify,GradualPetrify
+GuardElement: 0
+AbsorbElement: 0
+HalfElement: 0
+WeakElement: 0
+WinExp: 1050
+WinGil: 500
+WinItems: 238 255 255 255
+StealItems: 236 255 255 255
+WinCardRate: 0
+BlueMagic: 0
+= Attack: 0 =
+Power: 14
+= Attack: 1 =
+// Mustard Bomb mantém a animação e causa dano sem aplicar Heat.
+ScriptId: 9
+Power: 12
+Elements: 0
+AddStatusNo: 0
+= Attack: 2 =
+Power: 12
+= Attack: 3 =
+// Converte o efeito coletivo de LV5 Death em dano baixo sem condição de nível.
+ScriptId: 9
+Power: 8
+Elements: 0
+AddStatusNo: 0
+= Attack: 4 =
+Power: 14
+= Attack: 5 =
+Power: 15
+= Attack: 6 =
+Power: 12
+== Condition: None ==
+
+// A versão autoral do encontro de gelo usa as duas criaturas e fases originais.
+== Condition: ScenarioCounter = 12005 and FieldId = 308 ==
+== Battle: 21 ==
+= EnemyByName: Black Waltz 1 =
+Level: 15
+MaxHP: 1300
+Speed: 16
+Strength: 14
+Magic: 14
+Spirit: 14
+MaxDamageLimit: 100
+WinExp: 550
+WinGil: 420
+= EnemyByName: Sealion =
+Level: 14
+MaxHP: 800
+Speed: 16
+Strength: 14
+Magic: 13
+MaxDamageLimit: 90
+WinExp: 430
+WinGil: 260
+== Condition: None ==

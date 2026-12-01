@@ -3,10 +3,11 @@
 O projeto tem três atos e um epílogo montados para teste no FFIX Steam com Memoria. A edição de teste segue do **Novo Jogo** na Vila dos Magos até o resgate em Dali, o julgamento e a cena final de Iifa.
 
 - [Edição de teste da Steam](docs/EDICAO_TESTE_STEAM.md)
+- [Fontes vigentes e reconstrução em outro PC](docs/RECONSTRUIR_EDICAO_STEAM.md)
 - [Roteiro vigente da primeira partida](docs/roteiros/TESTE_CAMPANHA_COMPLETA.md)
 - [Auditoria estrutural da campanha](docs/roteiros/AUDITORIA_CONTINUIDADE.md)
 
-A documentação da primeira passagem de bastão continua disponível para consultar os detalhes do Ato 1 e reconstruir os exports antigos:
+A documentação da primeira passagem de bastão registra a montagem inicial do Ato 1. As fontes finais seguem o manifesto da edição Steam e têm seu próprio guia de reconstrução.
 
 1. **Este arquivo** (visão geral, regras, como trabalhar com o Douglas).
 2. `docs/ESTADO_ATUAL_E_PENDENCIAS.md` (o que está pronto, o que falta testar, a fila de tarefas).
@@ -42,8 +43,7 @@ fragmentos. Também há o **Cavaleiro Sem Rosto**.
 | Pasta do mod | O que o jogo carrega | `E:\...\FINAL FANTASY IX\OFioDaNevoa` |
 | Pasta do projeto | Fontes, docs, .hws | `C:\Users\Douglas\Desktop\FFIX - PARTE II` (subpasta `mod_fonte`) |
 
-O arquivo de projeto do HW é `mod_fonte\O_Fio_da_Nevoa_v2.hws` (textos + mapas-múndi + mapas). Ele **não está
-neste repositório** (é binário e grande); fica no PC do Douglas. Os textos e scripts dele estão aqui em texto puro.
+O projeto Hades `O_Fio_da_Nevoa_v2.hws` pertence à montagem inicial. A edição vigente usa os insumos da cópia Steam e as fontes indicadas no [guia de reconstrução](docs/RECONSTRUIR_EDICAO_STEAM.md).
 
 ## 3. Como o trabalho funciona (o fluxo)
 
@@ -85,6 +85,9 @@ docs/
   PROGRESSO_historico.md          diário antigo do projeto (12/10 a 22/10)
   roteiros/                       história, plano de 20h, arcos, conteúdo novo, intro CGI
 mod_fonte/
+  edicao_vigente/                 manifesto das camadas e recursos finais
+  textos/finais/                  diferenças dos textos finais por ID e camada
+  geradores/consolidacao/         reconstrução e conferência da edição Steam
   ato1_scripts.txt / ato1_textos.txt   base do Ato 1 para o Hades
   campos/field_N.txt              campos de base, um por arquivo
   textos/bloco_N.txt              os 6 blocos de texto do mod

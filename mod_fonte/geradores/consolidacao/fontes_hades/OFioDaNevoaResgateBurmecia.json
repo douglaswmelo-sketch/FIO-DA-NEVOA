@@ -1,0 +1,306 @@
+[
+  {
+    "id": 754,
+    "tipo": "field",
+    "nome": "Burmecia/Residence",
+    "camada": "OFioDaNevoaResgateBurmecia",
+    "sha256_binario_us": "97f88d29583b9e8e846d7b65161f9fac0dc5c26393d737146b9dc96cdfddc4d1",
+    "original": "b06293cb73c03c585c3b8d893ebfcbffc56a2af092bc5b8007c3a3150332cf60",
+    "final": "c37670827f84dbd9b25cccefeb3d1cc17e796dc796ccafbe6225445cccafc125",
+    "edicoes": [
+      [
+        38,
+        38,
+        [
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13038 != 0 ) ) {",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetRandomBattleFrequency( 0 )",
+          "        SetWeather( 0, 0 )",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_155 = 0",
+          "        set VAR_GlobBool_156 = 0",
+          "        InitObject( 6, 0 ) // Vivi",
+          "        InitRegion( 5, 0 ) // Region5",
+          "        InitObject( 2, 0 ) // SouthGate_Soldier",
+          "        InitObject( 3, 0 ) // Freya",
+          "        SetTriangleFlagMask( 255 )",
+          "        Wait( 2 )",
+          "        SetTileAnimationFlags( 0, 16 )",
+          "        SetTileAnimationSpeed( 0, 58 )",
+          "        RunTileAnimation( 0, 1 )",
+          "        RunSoundCode( 0, 68 ) // Play Music ; Burmecia",
+          "        while ( SyncSounds != 0 ) {",
+          "            Wait( 1 )",
+          "        }",
+          "        set Field_MusicVolume = 125",
+          "        RunSoundCode1( 16897, 68, Field_MusicVolume ) // Music Volume ; Burmecia",
+          "        set VAR_GlobBool_167 = 0",
+          "        set Field_AmbientSoundState1 = 2",
+          "        set Field_AmbientSoundState2 = 2",
+          "        RunSoundCode3( 53376, 1321, 0, -128, 90 ) // Play Sound Res ; [Unknown Audio]",
+          "        RunSoundCode3( 53440, 1322, 0, -128, 90 ) // Play Sound Res channel 2 ; [Unknown Audio]",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        Wait( 16 )",
+          "        set VAR_GlobBool_159 = 1",
+          "        EnableMenu(  )",
+          "        EnableMove(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        43,
+        44,
+        [
+          "    InitObject( 6, 0 ) // Vivi"
+        ]
+      ],
+      [
+        46,
+        47,
+        [
+          "    InitObject( 2, 0 ) // SouthGate_Soldier"
+        ]
+      ],
+      [
+        48,
+        49,
+        [
+          "        InitObject( 3, 0 ) // Freya"
+        ]
+      ],
+      [
+        140,
+        140,
+        [
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13038 != 0 ) ) {",
+          "        SetTriangleFlagMask( 255 )",
+          "        SetRandomBattleFrequency( 0 )",
+          "        set VAR_GlobBool_158 = 1",
+          "        set VAR_GlobBool_159 = 1",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        248,
+        249,
+        [
+          "Function SouthGate_Soldier_Init",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13038 != 0 ) ) {",
+          "        SetModel( 182, 100 ) // SouthGate Soldier",
+          "        CreateObject( -277, 2494 )",
+          "        TurnInstant( 0 )",
+          "        SetStandAnimation( 2370 ) // Idle",
+          "        SetObjectLogicalSize( 20, 20, 30 )",
+          "        SetHeadFocusMask( 64, 1 )",
+          "        SetObjectFlags( 5 )",
+          "        SetPathing( 1 )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        270,
+        270,
+        [
+          "#HW newfunction 3",
+          "Function SouthGate_Soldier_SpeakBTN",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13038 != 0 ) ) {",
+          "        ifnot ( IsMovementEnabled ) {",
+          "            return",
+          "        }",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        if ( VARL_GenBool_13039 == 0 ) {",
+          "            WindowSync( 0, 16, 390 )",
+          "            WindowSync( 0, 16, 391 )",
+          "            WindowSync( 0, 16, 392 )",
+          "            BattleEx( 1, 0, 26 )",
+          "            Wait( 2 )",
+          "            FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "            Wait( 16 )",
+          "            if ( ( GetBattleResult != 1 ) && ( GetBattleResult != 2 ) ) {",
+          "                EnableMove(  )",
+          "                EnableMenu(  )",
+          "                return",
+          "            }",
+          "            set VARL_GenBool_13039 = 1",
+          "        }",
+          "        if ( VARL_GenBool_13040 == 0 ) {",
+          "            WindowSync( 0, 16, 393 )",
+          "            FadeFilter( 4, 12, -1, 188, 206, 239 )",
+          "            Wait( 13 )",
+          "            FadeFilter( 4, 16, -1, 0, 0, 0 )",
+          "            Wait( 17 )",
+          "            WindowSync( 0, 16, 394 )",
+          "            WindowSync( 0, 16, 395 )",
+          "            WindowSync( 0, 16, 396 )",
+          "            FadeFilter( 4, 12, -1, 188, 206, 239 )",
+          "            Wait( 13 )",
+          "            FadeFilter( 4, 16, -1, 0, 0, 0 )",
+          "            Wait( 17 )",
+          "            WindowSync( 0, 16, 397 )",
+          "            WindowSync( 0, 16, 398 )",
+          "            WindowSync( 0, 16, 399 )",
+          "            WindowSync( 0, 16, 400 )",
+          "            WindowSync( 0, 16, 401 )",
+          "            if ( GetItemCount(ConvertKeyItemId(1005)) == 0 ) {",
+          "                AddItem( ConvertKeyItemId(1005), 1 )",
+          "            }",
+          "            set VARL_GenBool_13040 = 1",
+          "            WindowSync( 0, 16, 402 )",
+          "            WindowSync( 0, 16, 403 )",
+          "            WindowSync( 0, 16, 404 )",
+          "        } else {",
+          "            WindowSync( 0, 16, 405 )",
+          "        }",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }",
+          "    return",
+          "",
+          ""
+        ]
+      ],
+      [
+        271,
+        272,
+        [
+          "Function SouthGate_Soldier_Range",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13038 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        360,
+        361,
+        [
+          "Function SouthGate_Soldier_15"
+        ]
+      ],
+      [
+        367,
+        368,
+        [
+          "Function SouthGate_Soldier_16"
+        ]
+      ],
+      [
+        374,
+        375,
+        [
+          "Function SouthGate_Soldier_17"
+        ]
+      ],
+      [
+        381,
+        382,
+        [
+          "Function SouthGate_Soldier_18"
+        ]
+      ],
+      [
+        387,
+        388,
+        [
+          "Function Freya_Init",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13038 != 0 ) ) {",
+          "        SetModel( 192, 94 ) // Freya",
+          "        CreateObject( -639, 2677 )",
+          "        TurnInstant( 32 )",
+          "        SetStandAnimation( 2556 ) // Idle",
+          "        SetObjectLogicalSize( 26, 34, 48 )",
+          "        SetHeadFocusMask( 105, 53 )",
+          "        SetObjectFlags( 9 )",
+          "        SetPathing( 1 )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        408,
+        409,
+        [
+          "Function Freya_Range",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13038 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        547,
+        548,
+        [
+          "Function Vivi_Init",
+          "    if ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13038 != 0 ) ) {",
+          "        SetModel( 8, 61 ) // Vivi",
+          "        CreateObject( -523, 2278 )",
+          "        TurnInstant( 128 )",
+          "        SetStandAnimation( 148 ) // Idle",
+          "        SetWalkAnimation( 571 ) // Walk",
+          "        SetRunAnimation( 419 ) // Run",
+          "        SetLeftAnimation( 917 ) // Turn_L",
+          "        SetRightAnimation( 918 ) // Turn_R",
+          "        SetInactiveAnimation( 912 ) // Break1",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetHeadFocusMask( 65, 57 )",
+          "        SetObjectFlags( 7 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        set VAR_GlobBool_158 = 1",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        609,
+        610,
+        [
+          "Function Vivi_11"
+        ]
+      ],
+      [
+        634,
+        635,
+        [
+          "Function Vivi_12"
+        ]
+      ],
+      [
+        646,
+        647,
+        [
+          "Function Vivi_13"
+        ]
+      ],
+      [
+        656,
+        658,
+        [
+          "Function Vivi_14",
+          "    TurnTowardObject( 3, 32 ) // Freya"
+        ]
+      ],
+      [
+        663,
+        664,
+        [
+          "    TerminateEntry( 3 ) // Freya"
+        ]
+      ],
+      [
+        681,
+        682,
+        [
+          "Function Vivi_Loop"
+        ]
+      ]
+    ]
+  }
+]

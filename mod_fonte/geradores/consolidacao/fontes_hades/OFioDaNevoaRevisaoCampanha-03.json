@@ -1,0 +1,2773 @@
+[
+  {
+    "id": 2456,
+    "tipo": "field",
+    "nome": "Alexandria/Steeple",
+    "camada": "OFioDaNevoaRevisaoCampanha",
+    "sha256_binario_us": "9a8bd98869f62c446f41e6a766797b5fda7c6399f7299dcc2c5f627d0f102601",
+    "original": "257fd4325e7479e3ccb7aeb11043d25ce18067b4f9387c99125d4c68b910a5ab",
+    "final": "c0d9d1d310afd86baf415a373e35eb8d5c0a3a294941de89dab7fb2c985a0f87",
+    "edicoes": [
+      [
+        0,
+        1,
+        [
+          "#HW fileid 2456"
+        ]
+      ],
+      [
+        89,
+        90,
+        [
+          "        WindowAsync( 6, 0, 68 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        96,
+        97,
+        [
+          "        WindowAsync( 6, 0, 68 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        138,
+        139,
+        [
+          "        WindowAsync( 6, 0, 68 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        145,
+        146,
+        [
+          "        WindowAsync( 6, 0, 68 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        245,
+        247,
+        [
+          "        [us,uk] WindowSync( 1, 128, 268 ) // \"Chesnut “Play more and raise your rank!”\"",
+          "        [jp,gr,fr,it,es] WindowSync( 1, 128, 275 ) // \"クルミ 「ナワトビ、がんばるクポ!\""
+        ]
+      ],
+      [
+        248,
+        250,
+        [
+          "        [us,uk] WindowSync( 1, 128, 267 ) // \"Chesnut “Do you wanna see the jump rope ranking?” Yes No\"",
+          "        [jp,gr,fr,it,es] WindowSync( 1, 128, 274 ) // \"クルミ 「ナワトビ•ランキングを見るクポ!?   見る   見ない\""
+        ]
+      ],
+      [
+        254,
+        256,
+        [
+          "            [us,uk] WindowSync( 1, 0, 269 ) // \" Jump-rope Champions  First: 0 jumps Second: 0 jumps Third: 0 jumps \"",
+          "            [jp,gr,fr,it,es] WindowSync( 1, 0, 276 ) // \"  = ナワトビ•ランキング =      1位 : 回     2位 : 回     3位 : 回  \""
+        ]
+      ],
+      [
+        257,
+        259,
+        [
+          "            [us,uk] WindowSync( 1, 128, 268 ) // \"Chesnut “Play more and raise your rank!”\"",
+          "            [jp,gr,fr,it,es] WindowSync( 1, 128, 275 ) // \"クルミ 「ナワトビ、がんばるクポ!\""
+        ]
+      ],
+      [
+        432,
+        434,
+        [
+          "        [us,uk] WindowAsync( 3, 128, 251 ) // \"Sure, Eiko can play!\"",
+          "        [jp,gr,fr,it,es] WindowAsync( 3, 128, 258 ) // \"ちゃんならイイよ!\""
+        ]
+      ],
+      [
+        435,
+        437,
+        [
+          "        [us,uk] WindowAsync( 3, 128, 250 ) // \"Sure, Vivi can play!\"",
+          "        [jp,gr,fr,it,es] WindowAsync( 3, 128, 257 ) // \"君ならイイよ!\""
+        ]
+      ],
+      [
+        470,
+        472,
+        [
+          "        [us,uk] WindowAsync( 4, 128, 254 ) // \"It’s gonna get faster after 20!\"",
+          "        [jp,gr,fr,it,es] WindowAsync( 4, 128, 261 ) // \"20回を超えたら速くなるよ!\""
+        ]
+      ],
+      [
+        481,
+        483,
+        [
+          "                [us,uk] WindowAsync( 6, 0, 265 ) // \" Received Item Card! \"",
+          "                [jp,gr,fr,it,es] WindowAsync( 6, 0, 272 ) // \" のカードを獲得! \""
+        ]
+      ],
+      [
+        487,
+        489,
+        [
+          "                [us,uk] WindowAsync( 6, 0, 266 ) // \" Received 0 Gil! \"",
+          "                [jp,gr,fr,it,es] WindowAsync( 6, 0, 273 ) // \" ギルを獲得! \""
+        ]
+      ],
+      [
+        493,
+        495,
+        [
+          "        [us,uk] WindowAsync( 4, 128, 255 ) // \"Getting faster!\"",
+          "        [jp,gr,fr,it,es] WindowAsync( 4, 128, 262 ) // \"速くなるよ!\""
+        ]
+      ],
+      [
+        509,
+        511,
+        [
+          "        [us,uk] WindowAsync( 4, 128, 256 ) // \"It’s gonna get even faster after 50!\"",
+          "        [jp,gr,fr,it,es] WindowAsync( 4, 128, 263 ) // \"50回を超えると、もっと速くなるよ!\""
+        ]
+      ],
+      [
+        520,
+        522,
+        [
+          "                [us,uk] WindowAsync( 6, 0, 265 ) // \" Received Item Card! \"",
+          "                [jp,gr,fr,it,es] WindowAsync( 6, 0, 272 ) // \" のカードを獲得! \""
+        ]
+      ],
+      [
+        526,
+        528,
+        [
+          "                [us,uk] WindowAsync( 6, 0, 266 ) // \" Received 0 Gil! \"",
+          "                [jp,gr,fr,it,es] WindowAsync( 6, 0, 273 ) // \" ギルを獲得! \""
+        ]
+      ],
+      [
+        532,
+        534,
+        [
+          "        [us,uk] WindowAsync( 4, 128, 257 ) // \"You can do it!\"",
+          "        [jp,gr,fr,it,es] WindowAsync( 4, 128, 264 ) // \"がんばれーっ!\""
+        ]
+      ],
+      [
+        548,
+        550,
+        [
+          "        [us,uk] WindowAsync( 4, 128, 258 ) // \"Almost 100!\"",
+          "        [jp,gr,fr,it,es] WindowAsync( 4, 128, 265 ) // \"もうすぐ100回よ!\""
+        ]
+      ],
+      [
+        559,
+        561,
+        [
+          "                [us,uk] WindowAsync( 6, 0, 265 ) // \" Received Item Card! \"",
+          "                [jp,gr,fr,it,es] WindowAsync( 6, 0, 272 ) // \" のカードを獲得! \""
+        ]
+      ],
+      [
+        565,
+        567,
+        [
+          "                [us,uk] WindowAsync( 6, 0, 266 ) // \" Received 0 Gil! \"",
+          "                [jp,gr,fr,it,es] WindowAsync( 6, 0, 273 ) // \" ギルを獲得! \""
+        ]
+      ],
+      [
+        571,
+        573,
+        [
+          "        [us,uk] WindowAsync( 4, 128, 259 ) // \"Yeah!  You jumped 100 times!\"",
+          "        [jp,gr,fr,it,es] WindowAsync( 4, 128, 266 ) // \"やったあ、100回達成!!\""
+        ]
+      ],
+      [
+        587,
+        589,
+        [
+          "        [us,uk] WindowAsync( 4, 128, 260 ) // \"Gonna get tricky after 200!\"",
+          "        [jp,gr,fr,it,es] WindowAsync( 4, 128, 267 ) // \"200回を超えたらテクニカルジャンプ!\""
+        ]
+      ],
+      [
+        598,
+        600,
+        [
+          "                [us,uk] WindowAsync( 6, 0, 265 ) // \" Received Item Card! \"",
+          "                [jp,gr,fr,it,es] WindowAsync( 6, 0, 272 ) // \" のカードを獲得! \""
+        ]
+      ],
+      [
+        604,
+        606,
+        [
+          "                [us,uk] WindowAsync( 6, 0, 266 ) // \" Received 0 Gil! \"",
+          "                [jp,gr,fr,it,es] WindowAsync( 6, 0, 273 ) // \" ギルを獲得! \""
+        ]
+      ],
+      [
+        610,
+        612,
+        [
+          "        [us,uk] WindowAsync( 4, 128, 261 ) // \"Go!  Go!\"",
+          "        [jp,gr,fr,it,es] WindowAsync( 4, 128, 268 ) // \"ごーごー、テクニカルジャーンプ!!!\""
+        ]
+      ],
+      [
+        625,
+        627,
+        [
+          "        [us,uk] WindowAsync( 4, 128, 262 ) // \"High-speed jumps after 300!\"",
+          "        [jp,gr,fr,it,es] WindowAsync( 4, 128, 269 ) // \"300回を超えたらハイスピードジャンプだよっ!\""
+        ]
+      ],
+      [
+        636,
+        638,
+        [
+          "                [us,uk] WindowAsync( 6, 0, 265 ) // \" Received Item Card! \"",
+          "                [jp,gr,fr,it,es] WindowAsync( 6, 0, 272 ) // \" のカードを獲得! \""
+        ]
+      ],
+      [
+        642,
+        644,
+        [
+          "                [us,uk] WindowAsync( 6, 0, 266 ) // \" Received 0 Gil! \"",
+          "                [jp,gr,fr,it,es] WindowAsync( 6, 0, 273 ) // \" ギルを獲得! \""
+        ]
+      ],
+      [
+        648,
+        650,
+        [
+          "        [us,uk] WindowAsync( 4, 128, 263 ) // \"Jump!  Jump!\"",
+          "        [jp,gr,fr,it,es] WindowAsync( 4, 128, 270 ) // \"ハイスピードジャーーーンプ!!!\""
+        ]
+      ],
+      [
+        677,
+        679,
+        [
+          "    [us,uk] WindowSync( 3, 128, 264 ) // \"Come play with us again!\"",
+          "    [jp,gr,fr,it,es] WindowSync( 3, 128, 271 ) // \"また遊ぼうねっ!\""
+        ]
+      ],
+      [
+        684,
+        685,
+        [
+          "            WindowSync( 7, 0, 69 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        686,
+        687,
+        [
+          "            WindowSync( 7, 0, 70 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        938,
+        938,
+        [
+          "            if ( General_ScenarioCounter >= 12000 ) {",
+          "                set VAR_LocUInt8_10 = 67",
+          "            }"
+        ]
+      ],
+      [
+        941,
+        942,
+        [
+          "                WindowAsync( 2, 8, 3 ) // \"Token “Can I help you, kupo?” Save Tent Mognet Mogshop Switch party members Debug Cancel\""
+        ]
+      ],
+      [
+        954,
+        955,
+        [
+          "                    WindowAsync( 2, 8, 4 ) // \"Token “Save, kupo?” Save Don’t save\""
+        ]
+      ],
+      [
+        988,
+        989,
+        [
+          "                        WindowAsync( 1, 128, 7 ) // \"Let’s save, kupo!\""
+        ]
+      ],
+      [
+        1033,
+        1034,
+        [
+          "                        WindowAsync( 1, 128, 6 ) // \"Token “You don’t have any tents, kupo!”\""
+        ]
+      ],
+      [
+        1041,
+        1042,
+        [
+          "                        WindowAsync( 1, 8, 5 ) // \"Token “Rest inside a tent, kupo?” (Tent(s) Remaining=0) Rest Don’t rest\""
+        ]
+      ],
+      [
+        1124,
+        1125,
+        [
+          "                        WindowSync( 0, 0, 10 ) // \"Old letter data. Erasing...\""
+        ]
+      ],
+      [
+        1141,
+        1142,
+        [
+          "                        WindowSync( 1, 128, 34 ) // \"Token “Kupo!  I’ll tell you about Mognet!”\""
+        ]
+      ],
+      [
+        1143,
+        1144,
+        [
+          "                            WindowSync( 1, 128, 35 ) // \"Token “Mognet is a mail delivery  system between moogles!”\""
+        ]
+      ],
+      [
+        1145,
+        1146,
+        [
+          "                            WindowSync( 1, 128, 36 ) // \"Token “Mognet is a mail delivery  system between moogles!”\""
+        ]
+      ],
+      [
+        1147,
+        1149,
+        [
+          "                        WindowSync( 1, 128, 37 ) // \"Token “We can send and receive letters  to and from moogles in other  locations!  Kupo!”\"",
+          "                        WindowSync( 1, 128, 38 ) // \"Token “But delivery has been  very sporadic lately!”\""
+        ]
+      ],
+      [
+        1154,
+        1155,
+        [
+          "                            WindowSync( 1, 128, 42 ) // \"Token “What’s Mognet?  I’ve never  even heard of it, kupo.”\""
+        ]
+      ],
+      [
+        1178,
+        1179,
+        [
+          "                            WindowAsync( 5, 8, 11 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        1181,
+        1182,
+        [
+          "                            WindowAsync( 5, 8, 12 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1184,
+        1185,
+        [
+          "                            WindowAsync( 5, 8, 13 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1187,
+        1188,
+        [
+          "                            WindowAsync( 5, 8, 14 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1190,
+        1191,
+        [
+          "                            WindowAsync( 5, 8, 15 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        1193,
+        1194,
+        [
+          "                            WindowAsync( 5, 8, 16 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1196,
+        1197,
+        [
+          "                            WindowAsync( 5, 8, 17 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1199,
+        1200,
+        [
+          "                            WindowAsync( 5, 8, 18 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1232,
+        1233,
+        [
+          "                            WindowAsync( 2, 8, 8 ) // \"Token “What do you want to do?  Kupo?” Give Token a letter Read mail Cancel\""
+        ]
+      ],
+      [
+        1251,
+        1252,
+        [
+          "                                    WindowAsync( 2, 8, 44 ) // \"Token “Which letter do you want to read?” The Most Important Thing in Life Vanity My Vagabond Life Superslick Letter 04 Letter 05 Letter 06 Letter 07 Letter 08 Letter 09 Letter 10 Letter 11 Letter 12 Letter 13 Letter 14 Cancel\""
+        ]
+      ],
+      [
+        1315,
+        1316,
+        [
+          "                                            WindowAsync( 3, 16, 46 ) // \"[IMG][IMG][IMG]From Token to Token   Fossil Roo is very comfortable! I like it here.  Kupo!  We play hide-and-seek every day! The most important things in life are to work hard and play hard!  Kupo! \""
+        ]
+      ],
+      [
+        1318,
+        1320,
+        [
+          "                                            [us,uk,jp,gr,fr,es] WindowAsync( 3, 16, 49 ) // \"[IMG][IMG][IMG]From Token to Token   Even moogles want to look beautiful!  I use my special item very carefully.  You don’t come across it very often.  It’s very special to me.  Kupo! \"",
+          "                                            [it] WindowAsync( 3, 16, 63 ) // \"Mittente:   Destinatario:     Caro , noi moguri dobbiamo prenderci cura del nostro corpo, lo sai? Perciò anch’io uso quella cosa preziosa, kupò! Tuttavia bisogna usarla con parsimonia, perché non è mica facile trovarla, kupò!          ♥   \""
+        ]
+      ],
+      [
+        1322,
+        1324,
+        [
+          "                                            [us,uk,jp,gr,fr,es] WindowAsync( 3, 16, 52 ) // \"[IMG][IMG][IMG]From Token to Token   Alexandria is a great place to be. It’s comfortable and fun.  But... The travel bug stung me once again.  So, I’m going on another trip. \"",
+          "                                            [it] WindowAsync( 3, 16, 49 ) // \"Mittente:   Destinatario:     Caro , Alexandria è una città molto carina, ma per me è fin troppo tranquilla, kupò! Il mio spirito d’avventura non riesce a placarsi, perciò ho deciso di ripartire! Spero di rivederti presto.           \""
+        ]
+      ],
+      [
+        1326,
+        1328,
+        [
+          "                                            [us,uk,jp,gr,fr,es] WindowAsync( 3, 16, 63 ) // \"[IMG][IMG][IMG]A letter from Token to Token   I now know what’s needed to run the machine   in Mognet Central!  It’s ‘Superslick’!  I heard a rumor about it! The rumor said that someone in Alexandria has it!  That’s what I heard!  Kupo! Find it and send it to Central right away! \"",
+          "                                            [it] WindowAsync( 3, 16, 59 ) // \"Mittente:   Destinatario:     Caro , ho capito cos’è che serve per far funzionare bene il meccanismo della centrale Mogu-net, kupò! È l’“Olio profumato” di cui ho sentito tanto parlare, kupò! Ce l’ha qualcuno di Alexandria! Lo troverò e lo porterò alla centrale Mogu-net! ─ \""
+        ]
+      ],
+      [
+        1450,
+        1451,
+        [
+          "                                    WindowSync( 3, 128, 45 ) // \"Token “My big brother sent me a letter!  Kupo!  Where has he been!?  I’ve been worried!”\""
+        ]
+      ],
+      [
+        1453,
+        1455,
+        [
+          "                                    [us,uk,jp,gr,fr,es] WindowSync( 3, 128, 48 ) // \"Token “Artemicion just delivered a letter  to me from far away!  Let’s read it.”\"",
+          "                                    [it] WindowSync( 3, 128, 62 ) // \" ─Artemisio mi ha consegnato una lettera che viene da molto lontano. Leggiamola insieme kupò!\""
+        ]
+      ],
+      [
+        1457,
+        1459,
+        [
+          "                                    [us,uk,jp,gr,fr,es] WindowSync( 3, 128, 51 ) // \"Token “Stiltzkin went on a journey again!  He left a letter!  Kupo!”\"",
+          "                                    [it] WindowSync( 3, 128, 48 ) // \" ─Stilzkin è partito di nuovo. Mi ha lasciato una lettera, kupò!\""
+        ]
+      ],
+      [
+        1461,
+        1463,
+        [
+          "                                    [us,uk,jp,gr,fr,es] WindowSync( 3, 128, 62 ) // \"Token “A letter from Token?”\"",
+          "                                    [it] WindowSync( 3, 128, 58 ) // \" ─Una lettera da , kupò?\""
+        ]
+      ],
+      [
+        1472,
+        1473,
+        [
+          "                                        WindowAsync( 3, 16, 46 ) // \"[IMG][IMG][IMG]From Token to Token   Fossil Roo is very comfortable! I like it here.  Kupo!  We play hide-and-seek every day! The most important things in life are to work hard and play hard!  Kupo! \""
+        ]
+      ],
+      [
+        1475,
+        1477,
+        [
+          "                                        [us,uk,jp,gr,fr,es] WindowAsync( 3, 16, 49 ) // \"[IMG][IMG][IMG]From Token to Token   Even moogles want to look beautiful!  I use my special item very carefully.  You don’t come across it very often.  It’s very special to me.  Kupo! \"",
+          "                                        [it] WindowAsync( 3, 16, 63 ) // \"Mittente:   Destinatario:     Caro , noi moguri dobbiamo prenderci cura del nostro corpo, lo sai? Perciò anch’io uso quella cosa preziosa, kupò! Tuttavia bisogna usarla con parsimonia, perché non è mica facile trovarla, kupò!          ♥   \""
+        ]
+      ],
+      [
+        1479,
+        1481,
+        [
+          "                                        [us,uk,jp,gr,fr,es] WindowAsync( 3, 16, 52 ) // \"[IMG][IMG][IMG]From Token to Token   Alexandria is a great place to be. It’s comfortable and fun.  But... The travel bug stung me once again.  So, I’m going on another trip. \"",
+          "                                        [it] WindowAsync( 3, 16, 49 ) // \"Mittente:   Destinatario:     Caro , Alexandria è una città molto carina, ma per me è fin troppo tranquilla, kupò! Il mio spirito d’avventura non riesce a placarsi, perciò ho deciso di ripartire! Spero di rivederti presto.           \""
+        ]
+      ],
+      [
+        1483,
+        1485,
+        [
+          "                                        [us,uk,jp,gr,fr,es] WindowAsync( 3, 16, 63 ) // \"[IMG][IMG][IMG]A letter from Token to Token   I now know what’s needed to run the machine   in Mognet Central!  It’s ‘Superslick’!  I heard a rumor about it! The rumor said that someone in Alexandria has it!  That’s what I heard!  Kupo! Find it and send it to Central right away! \"",
+          "                                        [it] WindowAsync( 3, 16, 59 ) // \"Mittente:   Destinatario:     Caro , ho capito cos’è che serve per far funzionare bene il meccanismo della centrale Mogu-net, kupò! È l’“Olio profumato” di cui ho sentito tanto parlare, kupò! Ce l’ha qualcuno di Alexandria! Lo troverò e lo porterò alla centrale Mogu-net! ─ \""
+        ]
+      ],
+      [
+        1691,
+        1692,
+        [
+          "                                        WindowSync( 3, 128, 47 ) // \"Token “I’m glad my big brother  is doing well, kupo!”\""
+        ]
+      ],
+      [
+        1694,
+        1696,
+        [
+          "                                        [us,uk,jp,gr,fr,es] WindowSync( 3, 128, 50 ) // \"Token “Oh, it’s a letter from Mogrika,  the most beautiful moogle in the world!  What a pleasant surprise!  Kupo!”\"",
+          "                                        [it] WindowSync( 3, 128, 64 ) // \" ─È una lettera di Moliscia, la moguri più bella del mondo! Come sono felice, kupò kupò ♪\""
+        ]
+      ],
+      [
+        1698,
+        1700,
+        [
+          "                                        [us,uk,jp,gr,fr,es] WindowSync( 3, 128, 53 ) // \"Token “I hope he sends me another letter!  Kupo!”\"",
+          "                                        [it] WindowSync( 3, 128, 50 ) // \" ─Chissà se mi riscriverà, kupò!\""
+        ]
+      ],
+      [
+        1702,
+        1704,
+        [
+          "                                        [us,uk,jp,gr,fr,es] WindowSync( 3, 128, 64 ) // \"Token “Ah, ‘Superslick’!  Kupo!  But I don’t know who has any...”\"",
+          "                                        [it] WindowSync( 3, 128, 60 ) // \" ─Ah, l’“Olio profumato”! Ma chi ce l’avrà, kupò?!\""
+        ]
+      ],
+      [
+        1707,
+        1708,
+        [
+          "                                        WindowSync( 1, 128, 27 ) // \"Token “I’ll give you this in exchange  for delivery!”\""
+        ]
+      ],
+      [
+        1712,
+        1713,
+        [
+          "                                            WindowSync( 7, 0, 69 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        1714,
+        1715,
+        [
+          "                                            WindowSync( 7, 0, 70 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        1730,
+        1732,
+        [
+          "                            WindowSync( 1, 128, 30 ) // \"Token “I want you to deliver my letter, but  you can’t hold any more, kupo.”\"",
+          "                            WindowSync( 5, 8, 31 ) // \"Throw away a letter? Throw away a letter from Token to Token Throw away a letter from Token to Token Throw away a letter from Token to Token Don’t throw away\""
+        ]
+      ],
+      [
+        1771,
+        1772,
+        [
+          "                                WindowSync( 1, 128, 32 ) // \"Token “That’s too bad, kupo...”\""
+        ]
+      ],
+      [
+        1780,
+        1782,
+        [
+          "                            WindowSync( 0, 128, 61 ) // \"Token “I think we’re getting close to  solving the mystery of Mognet!  Kupo!”\"",
+          "                            WindowSync( 0, 128, 29 ) // \"Token “I want you to deliver a letter to Token!” Okay No way\""
+        ]
+      ],
+      [
+        1784,
+        1786,
+        [
+          "                            WindowSync( 0, 128, 28 ) // \"Token “I have a favor to ask, kupo!”\"",
+          "                            WindowSync( 0, 128, 29 ) // \"Token “I want you to deliver a letter to Token!” Okay No way\""
+        ]
+      ],
+      [
+        2032,
+        2033,
+        [
+          "                                WindowAsync( 5, 8, 11 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        2035,
+        2036,
+        [
+          "                                WindowAsync( 5, 8, 12 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        2038,
+        2039,
+        [
+          "                                WindowAsync( 5, 8, 13 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        2041,
+        2042,
+        [
+          "                                WindowAsync( 5, 8, 14 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        2044,
+        2045,
+        [
+          "                                WindowAsync( 5, 8, 15 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        2047,
+        2048,
+        [
+          "                                WindowAsync( 5, 8, 16 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        2050,
+        2051,
+        [
+          "                                WindowAsync( 5, 8, 17 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        2053,
+        2054,
+        [
+          "                                WindowAsync( 5, 8, 18 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        2056,
+        2057,
+        [
+          "                            WindowSync( 1, 128, 26 ) // \"Token “Thanks, kupo!”\""
+        ]
+      ],
+      [
+        2059,
+        2060,
+        [
+          "                            WindowSync( 1, 128, 33 ) // \"Token “I’m so sad, kupo...”\""
+        ]
+      ],
+      [
+        2066,
+        2067,
+        [
+          "                                WindowAsync( 1, 128, 24 ) // \"Token “Oh, I love Mognet!  Kupo!”\""
+        ]
+      ],
+      [
+        2073,
+        2074,
+        [
+          "                                    WindowAsync( 1, 128, 25 ) // \"Token “What’s Mognet?”\""
+        ]
+      ],
+      [
+        2080,
+        2081,
+        [
+          "                                        WindowAsync( 1, 128, 19 ) // \"Token “I want mail!  Kupo!”\""
+        ]
+      ],
+      [
+        2087,
+        2088,
+        [
+          "                                            WindowAsync( 1, 128, 20 ) // \"Token “I haven’t received any mail lately, kupo.”\""
+        ]
+      ],
+      [
+        2094,
+        2095,
+        [
+          "                                                WindowAsync( 1, 128, 21 ) // \"Token “Artemicion is delivering  mail again, kupo.”\""
+        ]
+      ],
+      [
+        2100,
+        2101,
+        [
+          "                                                WindowAsync( 1, 128, 22 ) // \"Token “Thanks for helping out with  the mail, kupo!”\""
+        ]
+      ],
+      [
+        2111,
+        2112,
+        [
+          "                            WindowAsync( 1, 128, 23 ) // \"Token “Oh, no...”\""
+        ]
+      ],
+      [
+        2357,
+        2357,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        set VAR_GlobBool_158 = 0",
+          "        DisableMove(  )",
+          "        if ( VAR_GlobBool_144 == 0 ) {",
+          "            DisableMenu(  )",
+          "        }",
+          "        SetTriangleFlagMask( 127 )",
+          "        WaitTurn(  )",
+          "        set VAR_GlobUInt8_16 = GetEntryAngle(255)",
+          "        TurnTowardObject( 250, 32 )",
+          "        WaitTurn(  )",
+          "        if ( VARL_GenBool_13055 != 0 ) {",
+          "            WindowSync( 0, 128, 325 )",
+          "        } else {",
+          "            WindowSync( 1, 128, 322 )",
+          "            if ( GetDialogChoice == 0 ) {",
+          "                if ( ( ( GetItemCount(236) >= 99 ) || ( GetItemCount(237) >= 99 ) ) || ( GetItemCount(243) >= 99 ) ) {",
+          "                    WindowSync( 0, 128, 326 )",
+          "                } else {",
+          "                    if ( GetGil < 250 ) {",
+          "                        WindowSync( 0, 128, 324 )",
+          "                    } else {",
+          "                        RemoveGil( 250 )",
+          "                        AddItem( 236, 1 )",
+          "                        AddItem( 237, 1 )",
+          "                        AddItem( 243, 1 )",
+          "                        set VARL_GenBool_13055 = 1",
+          "                        RunSoundCode3( 53248, 108, 0, -128, 125 )",
+          "                        WindowSync( 0, 128, 323 )",
+          "                    }",
+          "                }",
+          "            }",
+          "        }",
+          "        set VAR_GlobBool_158 = 1",
+          "        SetTriangleFlagMask( 255 )",
+          "        if ( VAR_GlobBool_144 == 0 ) {",
+          "            EnableMenu(  )",
+          "        }",
+          "        EnableMove(  )",
+          "        TimedTurn( VAR_GlobUInt8_16, 16 )",
+          "        WaitTurn(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        2373,
+        2375,
+        [
+          "        [us,uk] WindowSync( 1, 128, 276 ) // \"Stiltzkin “I tried to figure out what Artemicion  was doing, but I didn’t understand  how he felt.”\"",
+          "        [jp,gr,fr,it,es] WindowSync( 1, 128, 255 ) // \"スティルツキン 「ちょっとアルテミシオンのことを調べて みたんだけどよ、う〜ん、なんだかなぁ、 俺にはわかんなかったぜ、奴の気持ちは\""
+        ]
+      ],
+      [
+        2389,
+        2391,
+        [
+          "            [us,uk] WindowSync( 1, 128, 275 ) // \"Stiltzkin “Oh, I wanted to do something for you,  ’cause you always buy stuff from me.”\"",
+          "            [jp,gr,fr,it,es] WindowSync( 1, 128, 256 ) // \"スティルツキン 「そうそう、これまで色んな物を買ってくれたから、 ちょっとはお返ししようと思ってな……\""
+        ]
+      ],
+      [
+        2400,
+        2401,
+        [
+          "                WindowSync( 7, 0, 71 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        2410,
+        2411,
+        [
+          "                            WindowSync( 7, 0, 69 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        2414,
+        2415,
+        [
+          "                                WindowSync( 7, 0, 70 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        2419,
+        2420,
+        [
+          "                                WindowSync( 7, 0, 71 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        2426,
+        2427,
+        [
+          "                        WindowSync( 7, 0, 73 ) // \"  Cannot carry another Item.  \""
+        ]
+      ],
+      [
+        2428,
+        2429,
+        [
+          "                        WindowSync( 7, 0, 74 ) // \"  Cannot hold more Cards.  \""
+        ]
+      ],
+      [
+        2452,
+        2454,
+        [
+          "            [us,uk] WindowSync( 1, 128, 246 ) // \"Stiltzkin “You wanna buy a set of Item,  Item, and Item for  0 Gil?” Yes No\"",
+          "            [gr,fr,it,es] WindowSync( 1, 128, 251 ) // \"Stilzkin: Willst du nicht das 3-Teile-Set, bestehend aus ,  und  für  Gil? Kaufen. Nicht kaufen.\""
+        ]
+      ],
+      [
+        2465,
+        2466,
+        [
+          "                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 71 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        2475,
+        2476,
+        [
+          "                                    [us,uk,gr,fr,it,es] WindowSync( 7, 0, 69 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        2479,
+        2480,
+        [
+          "                                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 70 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        2484,
+        2485,
+        [
+          "                                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 71 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        2491,
+        2492,
+        [
+          "                                [us,uk,gr,fr,it,es] WindowSync( 7, 0, 73 ) // \"  Cannot carry another Item.  \""
+        ]
+      ],
+      [
+        2493,
+        2494,
+        [
+          "                                [us,uk,gr,fr,it,es] WindowSync( 7, 0, 74 ) // \"  Cannot hold more Cards.  \""
+        ]
+      ],
+      [
+        2505,
+        2506,
+        [
+          "                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 71 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        2515,
+        2516,
+        [
+          "                                    [us,uk,gr,fr,it,es] WindowSync( 7, 0, 69 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        2519,
+        2520,
+        [
+          "                                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 70 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        2524,
+        2525,
+        [
+          "                                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 71 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        2531,
+        2532,
+        [
+          "                                [us,uk,gr,fr,it,es] WindowSync( 7, 0, 73 ) // \"  Cannot carry another Item.  \""
+        ]
+      ],
+      [
+        2533,
+        2534,
+        [
+          "                                [us,uk,gr,fr,it,es] WindowSync( 7, 0, 74 ) // \"  Cannot hold more Cards.  \""
+        ]
+      ],
+      [
+        2545,
+        2546,
+        [
+          "                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 71 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        2555,
+        2556,
+        [
+          "                                    [us,uk,gr,fr,it,es] WindowSync( 7, 0, 69 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        2559,
+        2560,
+        [
+          "                                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 70 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        2564,
+        2565,
+        [
+          "                                        [us,uk,gr,fr,it,es] WindowSync( 7, 0, 71 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        2571,
+        2572,
+        [
+          "                                [us,uk,gr,fr,it,es] WindowSync( 7, 0, 73 ) // \"  Cannot carry another Item.  \""
+        ]
+      ],
+      [
+        2573,
+        2574,
+        [
+          "                                [us,uk,gr,fr,it,es] WindowSync( 7, 0, 74 ) // \"  Cannot hold more Cards.  \""
+        ]
+      ],
+      [
+        2581,
+        2583,
+        [
+          "                    [us,uk] WindowSync( 1, 128, 249 ) // \"Stiltzkin “Thanks, buddy.  I’ll sell you  stuff again when I get more.”\"",
+          "                    [gr,fr,it,es] WindowSync( 1, 128, 254 ) // \"Stilzkin: Besten Dank auch, mit dem Geld kann ich wieder für eine Weile auf Reisen gehen.\""
+        ]
+      ],
+      [
+        2585,
+        2587,
+        [
+          "                    [us,uk] WindowSync( 1, 128, 248 ) // \"Stiltzkin “That’s not enough.”\"",
+          "                    [gr,fr,it,es] WindowSync( 1, 128, 253 ) // \"Stilzkin: Hoppla, hast du nicht ein bißchen zu wenig Gil dabei?\""
+        ]
+      ],
+      [
+        2590,
+        2592,
+        [
+          "            [us,uk] WindowSync( 1, 128, 247 ) // \"Stiltzkin “I thought I’d sell you a set of  Item, Item, and Item,  but you already have everything.”\"",
+          "            [gr,fr,it,es] WindowSync( 1, 128, 252 ) // \"Stilzkin: Eigentlich wollte ich dir ja das 3-Teile-Set, bestehend aus ,  und  verkaufen, aber da du es ja schon hast, brauchst du es wohl nicht?\""
+        ]
+      ],
+      [
+        2594,
+        2596,
+        [
+          "        [us,uk] WindowSync( 1, 128, 245 ) // \"Stiltzkin “Traveling the world has taught  me how little I know!”\"",
+          "        [gr,fr,it,es] WindowSync( 1, 128, 250 ) // \"Stilzkin: Wenn man die Welt so bereist hat wie ich, dann begreift man schnell eines: Man ist nur ein Sandkorn in der Wüste!\""
+        ]
+      ],
+      [
+        2615,
+        2616,
+        [
+          "            [jp] WindowSync( 1, 128, 251 ) // \"スティルツキン 「、、の 3点セットをギルで買わないか?   買う   買わない\""
+        ]
+      ],
+      [
+        2627,
+        2628,
+        [
+          "                        [jp] WindowSync( 7, 0, 71 ) // \"   ギルを手にいれた   \""
+        ]
+      ],
+      [
+        2637,
+        2638,
+        [
+          "                                    [jp] WindowSync( 7, 0, 69 ) // \"   を手にいれた   \""
+        ]
+      ],
+      [
+        2641,
+        2642,
+        [
+          "                                        [jp] WindowSync( 7, 0, 70 ) // \"   のカードを手にいれた   \""
+        ]
+      ],
+      [
+        2646,
+        2647,
+        [
+          "                                        [jp] WindowSync( 7, 0, 71 ) // \"   ギルを手にいれた   \""
+        ]
+      ],
+      [
+        2653,
+        2654,
+        [
+          "                                [jp] WindowSync( 7, 0, 73 ) // \"   をこれ以上もてない   \""
+        ]
+      ],
+      [
+        2655,
+        2656,
+        [
+          "                                [jp] WindowSync( 7, 0, 74 ) // \"   カードをこれ以上もてない   \""
+        ]
+      ],
+      [
+        2667,
+        2668,
+        [
+          "                        [jp] WindowSync( 7, 0, 71 ) // \"   ギルを手にいれた   \""
+        ]
+      ],
+      [
+        2677,
+        2678,
+        [
+          "                                    [jp] WindowSync( 7, 0, 69 ) // \"   を手にいれた   \""
+        ]
+      ],
+      [
+        2681,
+        2682,
+        [
+          "                                        [jp] WindowSync( 7, 0, 70 ) // \"   のカードを手にいれた   \""
+        ]
+      ],
+      [
+        2686,
+        2687,
+        [
+          "                                        [jp] WindowSync( 7, 0, 71 ) // \"   ギルを手にいれた   \""
+        ]
+      ],
+      [
+        2693,
+        2694,
+        [
+          "                                [jp] WindowSync( 7, 0, 73 ) // \"   をこれ以上もてない   \""
+        ]
+      ],
+      [
+        2695,
+        2696,
+        [
+          "                                [jp] WindowSync( 7, 0, 74 ) // \"   カードをこれ以上もてない   \""
+        ]
+      ],
+      [
+        2707,
+        2708,
+        [
+          "                        [jp] WindowSync( 7, 0, 71 ) // \"   ギルを手にいれた   \""
+        ]
+      ],
+      [
+        2717,
+        2718,
+        [
+          "                                    [jp] WindowSync( 7, 0, 69 ) // \"   を手にいれた   \""
+        ]
+      ],
+      [
+        2721,
+        2722,
+        [
+          "                                        [jp] WindowSync( 7, 0, 70 ) // \"   のカードを手にいれた   \""
+        ]
+      ],
+      [
+        2726,
+        2727,
+        [
+          "                                        [jp] WindowSync( 7, 0, 71 ) // \"   ギルを手にいれた   \""
+        ]
+      ],
+      [
+        2733,
+        2734,
+        [
+          "                                [jp] WindowSync( 7, 0, 73 ) // \"   をこれ以上もてない   \""
+        ]
+      ],
+      [
+        2735,
+        2736,
+        [
+          "                                [jp] WindowSync( 7, 0, 74 ) // \"   カードをこれ以上もてない   \""
+        ]
+      ],
+      [
+        2743,
+        2744,
+        [
+          "                    [jp] WindowSync( 1, 128, 254 ) // \"スティルツキン 「ありがとよ、また品物が安く 手に入ったら、分けてやるぜ\""
+        ]
+      ],
+      [
+        2745,
+        2746,
+        [
+          "                    [jp] WindowSync( 1, 128, 253 ) // \"スティルツキン 「おっと、ギルが足りないんじゃないのか?\""
+        ]
+      ],
+      [
+        2749,
+        2750,
+        [
+          "            [jp] WindowSync( 1, 128, 252 ) // \"スティルツキン 「、、の 3点セットを売ってやろうと思ったんだけど、 すでに持ってるようだから、要らないよな?\""
+        ]
+      ],
+      [
+        2752,
+        2753,
+        [
+          "        [jp] WindowSync( 1, 128, 250 ) // \"スティルツキン 「まあ、なんだな、世界を色々まわっては見たけど、 分かったことは、俺は何も知らなかったってことぐれえだな!\""
+        ]
+      ],
+      [
+        2809,
+        2809,
+        [
+          "    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita \"Error Env Play\" no proximo mapa",
+          "        set Field_AmbientSoundState1 = 3",
+          "    }",
+          "    if ( Field_AmbientSoundState2 < 9 ) {",
+          "        set Field_AmbientSoundState2 = 3",
+          "    }"
+        ]
+      ],
+      [
+        2911,
+        2912,
+        [
+          "    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        2914,
+        2921,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 148 ) // Idle",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        2922,
+        2923,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        2925,
+        2928,
+        [
+          "    RunModelCode( 16, 571, 4, 912 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 912 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2930,
+        2933,
+        [
+          "    RunModelCode( 16, 571, 13, 912 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 912 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2935,
+        2938,
+        [
+          "    RunModelCode( 16, 419, 0, 912 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 912 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2940,
+        2943,
+        [
+          "    RunModelCode( 16, 419, 8, 912 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 912 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2975,
+        2978,
+        [
+          "    RunModelCode( 16, 571, 4, 912 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 912 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2980,
+        2983,
+        [
+          "    RunModelCode( 16, 571, 13, 912 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 912 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2985,
+        2988,
+        [
+          "    RunModelCode( 16, 419, 0, 912 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 912 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2990,
+        2993,
+        [
+          "    RunModelCode( 16, 419, 8, 912 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 912 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        3028,
+        3028,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) { // O Fio da Nevoa: o proprio Vivi pula, esconde o jogador",
+          "        SetObjectFlags( 14 )",
+          "    }"
+        ]
+      ],
+      [
+        3030,
+        3032,
+        [
+          "    RunAnimation( 148 ) // Idle",
+          "    SetStandAnimation( 7502 ) // Sit_Ground_1_2"
+        ]
+      ],
+      [
+        3038,
+        3038,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) { // O Fio da Nevoa: volta a mostrar o jogador",
+          "        SetObjectFlags( 7 )",
+          "    }"
+        ]
+      ],
+      [
+        3049,
+        3050,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        3081,
+        3082,
+        [
+          "        SetJumpAnimation( 10281, 2, 6 ) // Ladder_1_1"
+        ]
+      ],
+      [
+        3097,
+        3098,
+        [
+          "        SetJumpAnimation( 10437, 3, 9 ) // Ladder_2_1"
+        ]
+      ],
+      [
+        3140,
+        3141,
+        [
+          "            RunAnimation( 10277 ) // Ladder_1_2"
+        ]
+      ],
+      [
+        3148,
+        3149,
+        [
+          "        SetJumpAnimation( 10435, 2, 8 ) // Ladder_2_3"
+        ]
+      ],
+      [
+        3163,
+        3164,
+        [
+          "        SetJumpAnimation( 10279, 2, 10 ) // Ladder_1_3"
+        ]
+      ],
+      [
+        3280,
+        3282,
+        [
+          "    [us,uk] WindowAsync( 0, 0, 252 ) // \"  0 times \"",
+          "    [jp,gr,fr,it,es] WindowAsync( 0, 0, 259 ) // \" 0回 \""
+        ]
+      ],
+      [
+        3297,
+        3299,
+        [
+          "        [us,uk] WindowAsync( 0, 0, 253 ) // \"  0 times  \"",
+          "        [jp,gr,fr,it,es] WindowAsync( 0, 0, 260 ) // \" 回 \""
+        ]
+      ],
+      [
+        3481,
+        3483,
+        [
+          "    [us,uk] WindowAsync( 0, 0, 252 ) // \"  0 times \"",
+          "    [jp,gr,fr,it,es] WindowAsync( 0, 0, 259 ) // \" 0回 \""
+        ]
+      ],
+      [
+        3498,
+        3500,
+        [
+          "        [us,uk] WindowAsync( 0, 0, 253 ) // \"  0 times  \"",
+          "        [jp,gr,fr,it,es] WindowAsync( 0, 0, 260 ) // \" 回 \""
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 9000,
+    "tipo": "world",
+    "nome": "World Map: No Transport",
+    "camada": "OFioDaNevoaRevisaoCampanha",
+    "sha256_binario_us": "33a1a600a4088d2c1a703d664ff79c1d332ac48d889c993d7365c0149f9c427a",
+    "original": "9398c1743fd595009a40d1d99ba9ea8c457ebd2fdb7791a52ed85acafb4a88c6",
+    "final": "22fd7ab325b2b1f8407f085542e9791fd4a017a6d7ff95fb34d8fd30f877ec16",
+    "edicoes": [
+      [
+        19,
+        20,
+        [
+          "    InitObject( 11, 0 ) // Vivi"
+        ]
+      ],
+      [
+        92,
+        93,
+        [
+          "    SetObjectSize( 11, 67, 67, 67 ) // Vivi"
+        ]
+      ],
+      [
+        586,
+        586,
+        [
+          "#HW newfunction 35441",
+          "Function Main_x28_y10_T1",
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( VAR_GlobUInt8_24 == 100 ) && ( !World_CurrentTransport ) ) {",
+          "        set VAR_GlobUInt8_39 = 33",
+          "        RunScriptAsync( 6, 1, 11 )",
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 35697",
+          "Function Main_x28_y11_T1",
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( VAR_GlobUInt8_24 == 100 ) && ( !World_CurrentTransport ) ) {",
+          "        set VAR_GlobUInt8_39 = 33",
+          "        RunScriptAsync( 6, 1, 11 )",
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 35957",
+          "Function Main_x29_y12_T1",
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( VAR_GlobUInt8_24 == 100 ) && ( !World_CurrentTransport ) ) {",
+          "        set VAR_GlobUInt8_39 = 31",
+          "        RunScriptAsync( 6, 1, 11 )",
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 35701",
+          "Function Main_x29_y11_T1",
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( VAR_GlobUInt8_24 == 100 ) && ( !World_CurrentTransport ) ) {",
+          "        set VAR_GlobUInt8_39 = 31",
+          "        RunScriptAsync( 6, 1, 11 )",
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 35961",
+          "Function Main_x30_y12_T1",
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( VAR_GlobUInt8_24 == 100 ) && ( !World_CurrentTransport ) ) {",
+          "        set VAR_GlobUInt8_39 = 31",
+          "        RunScriptAsync( 6, 1, 11 )",
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 35705",
+          "Function Main_x30_y11_T1",
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( VAR_GlobUInt8_24 == 100 ) && ( !World_CurrentTransport ) ) {",
+          "        set VAR_GlobUInt8_39 = 31",
+          "        RunScriptAsync( 6, 1, 11 )",
+          "    }",
+          "    return",
+          "",
+          ""
+        ]
+      ],
+      [
+        660,
+        661,
+        [
+          "                        Field( 2300 )"
+        ]
+      ],
+      [
+        665,
+        666,
+        [
+          "                            Field( 2500 )"
+        ]
+      ],
+      [
+        668,
+        669,
+        [
+          "                                Field( 2500 )"
+        ]
+      ],
+      [
+        670,
+        671,
+        [
+          "                                Field( 2501 )"
+        ]
+      ],
+      [
+        675,
+        676,
+        [
+          "                        Field( 2250 )"
+        ]
+      ],
+      [
+        678,
+        679,
+        [
+          "                        Field( 2800 )"
+        ]
+      ],
+      [
+        682,
+        683,
+        [
+          "                            Field( 1650 )"
+        ]
+      ],
+      [
+        684,
+        685,
+        [
+          "                            Field( 1757 )"
+        ]
+      ],
+      [
+        688,
+        689,
+        [
+          "                        Field( 1557 )"
+        ]
+      ],
+      [
+        691,
+        692,
+        [
+          "                        Field( 1555 )"
+        ]
+      ],
+      [
+        694,
+        695,
+        [
+          "                        Field( 1500 )"
+        ]
+      ],
+      [
+        697,
+        698,
+        [
+          "                        Field( 1425 )"
+        ]
+      ],
+      [
+        700,
+        700,
+        [
+          "                        if ( General_ScenarioCounter == 12010 ) {",
+          "                            set General_FieldEntrance = 0",
+          "                            Field( 1450 )",
+          "                            return",
+          "                        }"
+        ]
+      ],
+      [
+        702,
+        703,
+        [
+          "                            Field( 1463 )"
+        ]
+      ],
+      [
+        705,
+        706,
+        [
+          "                                Field( 1450 )"
+        ]
+      ],
+      [
+        707,
+        708,
+        [
+          "                                Field( 3050 )"
+        ]
+      ],
+      [
+        713,
+        714,
+        [
+          "                            Field( 1600 )"
+        ]
+      ],
+      [
+        715,
+        716,
+        [
+          "                            Field( 1700 )"
+        ]
+      ],
+      [
+        719,
+        720,
+        [
+          "                        Field( 2200 )"
+        ]
+      ],
+      [
+        722,
+        723,
+        [
+          "                        Field( 2212 )"
+        ]
+      ],
+      [
+        725,
+        726,
+        [
+          "                        Field( 3100 )"
+        ]
+      ],
+      [
+        728,
+        729,
+        [
+          "                        Field( 262 )"
+        ]
+      ],
+      [
+        732,
+        733,
+        [
+          "                            Field( 852 )"
+        ]
+      ],
+      [
+        734,
+        735,
+        [
+          "                            Field( 856 )"
+        ]
+      ],
+      [
+        739,
+        740,
+        [
+          "                            Field( 851 )"
+        ]
+      ],
+      [
+        741,
+        742,
+        [
+          "                            Field( 855 )"
+        ]
+      ],
+      [
+        745,
+        746,
+        [
+          "                        Field( 300 )"
+        ]
+      ],
+      [
+        749,
+        750,
+        [
+          "                            Field( 312 )"
+        ]
+      ],
+      [
+        751,
+        752,
+        [
+          "                            Field( 311 )"
+        ]
+      ],
+      [
+        756,
+        757,
+        [
+          "                            Field( 359 )"
+        ]
+      ],
+      [
+        758,
+        759,
+        [
+          "                            Field( 350 )"
+        ]
+      ],
+      [
+        762,
+        763,
+        [
+          "                        Field( 455 )"
+        ]
+      ],
+      [
+        765,
+        766,
+        [
+          "                        Field( 800 )"
+        ]
+      ],
+      [
+        769,
+        770,
+        [
+          "                            Field( 850 )"
+        ]
+      ],
+      [
+        771,
+        772,
+        [
+          "                            Field( 854 )"
+        ]
+      ],
+      [
+        775,
+        776,
+        [
+          "                        Field( 806 )"
+        ]
+      ],
+      [
+        778,
+        779,
+        [
+          "                        Field( 853 )"
+        ]
+      ],
+      [
+        781,
+        782,
+        [
+          "                        Field( 807 )"
+        ]
+      ],
+      [
+        785,
+        786,
+        [
+          "                            Field( 550 )"
+        ]
+      ],
+      [
+        788,
+        789,
+        [
+          "                                Field( 1300 )"
+        ]
+      ],
+      [
+        790,
+        791,
+        [
+          "                                Field( 2100 )"
+        ]
+      ],
+      [
+        796,
+        797,
+        [
+          "                            Field( 2152 )"
+        ]
+      ],
+      [
+        799,
+        800,
+        [
+          "                                Field( 1352 )"
+        ]
+      ],
+      [
+        801,
+        802,
+        [
+          "                                Field( 602 )"
+        ]
+      ],
+      [
+        806,
+        807,
+        [
+          "                        Field( 1256 )"
+        ]
+      ],
+      [
+        810,
+        811,
+        [
+          "                            Field( 700 )"
+        ]
+      ],
+      [
+        812,
+        813,
+        [
+          "                            Field( 701 )"
+        ]
+      ],
+      [
+        816,
+        817,
+        [
+          "                        Field( 707 )"
+        ]
+      ],
+      [
+        819,
+        820,
+        [
+          "                        Field( 706 )"
+        ]
+      ],
+      [
+        822,
+        823,
+        [
+          "                        Field( 750 )"
+        ]
+      ],
+      [
+        825,
+        826,
+        [
+          "                        Field( 1000 )"
+        ]
+      ],
+      [
+        829,
+        830,
+        [
+          "                            Field( 908 )"
+        ]
+      ],
+      [
+        831,
+        832,
+        [
+          "                            Field( 1908 )"
+        ]
+      ],
+      [
+        835,
+        836,
+        [
+          "                        Field( 1950 )"
+        ]
+      ],
+      [
+        839,
+        840,
+        [
+          "                            Field( 1856 )"
+        ]
+      ],
+      [
+        841,
+        842,
+        [
+          "                            Field( 2450 )"
+        ]
+      ],
+      [
+        846,
+        847,
+        [
+          "                        Field( 650 )"
+        ]
+      ],
+      [
+        850,
+        851,
+        [
+          "                        Field( 650 )"
+        ]
+      ],
+      [
+        854,
+        855,
+        [
+          "                        Field( 650 )"
+        ]
+      ],
+      [
+        858,
+        859,
+        [
+          "                        Field( 650 )"
+        ]
+      ],
+      [
+        921,
+        922,
+        [
+          "                            Field( 2951 )"
+        ]
+      ],
+      [
+        924,
+        925,
+        [
+          "                            Field( 2954 )"
+        ]
+      ],
+      [
+        982,
+        983,
+        [
+          "                        Field( 2950 )"
+        ]
+      ],
+      [
+        1067,
+        1068,
+        [
+          "                        Field( 2300 )"
+        ]
+      ],
+      [
+        1072,
+        1073,
+        [
+          "                            Field( 2500 )"
+        ]
+      ],
+      [
+        1075,
+        1076,
+        [
+          "                                Field( 2500 )"
+        ]
+      ],
+      [
+        1077,
+        1078,
+        [
+          "                                Field( 2501 )"
+        ]
+      ],
+      [
+        1082,
+        1083,
+        [
+          "                        Field( 2250 )"
+        ]
+      ],
+      [
+        1085,
+        1086,
+        [
+          "                        Field( 2800 )"
+        ]
+      ],
+      [
+        1089,
+        1090,
+        [
+          "                            Field( 1650 )"
+        ]
+      ],
+      [
+        1091,
+        1092,
+        [
+          "                            Field( 1757 )"
+        ]
+      ],
+      [
+        1095,
+        1096,
+        [
+          "                        Field( 1557 )"
+        ]
+      ],
+      [
+        1098,
+        1099,
+        [
+          "                        Field( 1555 )"
+        ]
+      ],
+      [
+        1101,
+        1102,
+        [
+          "                        Field( 1500 )"
+        ]
+      ],
+      [
+        1104,
+        1105,
+        [
+          "                        Field( 1425 )"
+        ]
+      ],
+      [
+        1107,
+        1107,
+        [
+          "                        if ( General_ScenarioCounter == 12010 ) {",
+          "                            set General_FieldEntrance = 0",
+          "                            Field( 1450 )",
+          "                            return",
+          "                        }"
+        ]
+      ],
+      [
+        1109,
+        1110,
+        [
+          "                            Field( 1463 )"
+        ]
+      ],
+      [
+        1112,
+        1113,
+        [
+          "                                Field( 1450 )"
+        ]
+      ],
+      [
+        1114,
+        1115,
+        [
+          "                                Field( 3050 )"
+        ]
+      ],
+      [
+        1120,
+        1121,
+        [
+          "                            Field( 1600 )"
+        ]
+      ],
+      [
+        1122,
+        1123,
+        [
+          "                            Field( 1700 )"
+        ]
+      ],
+      [
+        1126,
+        1127,
+        [
+          "                        Field( 2200 )"
+        ]
+      ],
+      [
+        1129,
+        1130,
+        [
+          "                        Field( 2212 )"
+        ]
+      ],
+      [
+        1132,
+        1133,
+        [
+          "                        Field( 3100 )"
+        ]
+      ],
+      [
+        1135,
+        1136,
+        [
+          "                        Field( 262 )"
+        ]
+      ],
+      [
+        1139,
+        1140,
+        [
+          "                            Field( 852 )"
+        ]
+      ],
+      [
+        1141,
+        1142,
+        [
+          "                            Field( 856 )"
+        ]
+      ],
+      [
+        1146,
+        1147,
+        [
+          "                            Field( 851 )"
+        ]
+      ],
+      [
+        1148,
+        1149,
+        [
+          "                            Field( 855 )"
+        ]
+      ],
+      [
+        1152,
+        1153,
+        [
+          "                        Field( 300 )"
+        ]
+      ],
+      [
+        1156,
+        1157,
+        [
+          "                            Field( 312 )"
+        ]
+      ],
+      [
+        1158,
+        1159,
+        [
+          "                            Field( 311 )"
+        ]
+      ],
+      [
+        1163,
+        1164,
+        [
+          "                            Field( 359 )"
+        ]
+      ],
+      [
+        1165,
+        1166,
+        [
+          "                            Field( 350 )"
+        ]
+      ],
+      [
+        1169,
+        1170,
+        [
+          "                        Field( 455 )"
+        ]
+      ],
+      [
+        1172,
+        1173,
+        [
+          "                        Field( 800 )"
+        ]
+      ],
+      [
+        1176,
+        1177,
+        [
+          "                            Field( 850 )"
+        ]
+      ],
+      [
+        1178,
+        1179,
+        [
+          "                            Field( 854 )"
+        ]
+      ],
+      [
+        1182,
+        1183,
+        [
+          "                        Field( 806 )"
+        ]
+      ],
+      [
+        1185,
+        1186,
+        [
+          "                        Field( 853 )"
+        ]
+      ],
+      [
+        1188,
+        1189,
+        [
+          "                        Field( 807 )"
+        ]
+      ],
+      [
+        1192,
+        1193,
+        [
+          "                            Field( 550 )"
+        ]
+      ],
+      [
+        1195,
+        1196,
+        [
+          "                                Field( 1300 )"
+        ]
+      ],
+      [
+        1197,
+        1198,
+        [
+          "                                Field( 2100 )"
+        ]
+      ],
+      [
+        1203,
+        1204,
+        [
+          "                            Field( 2152 )"
+        ]
+      ],
+      [
+        1206,
+        1207,
+        [
+          "                                Field( 1352 )"
+        ]
+      ],
+      [
+        1208,
+        1209,
+        [
+          "                                Field( 602 )"
+        ]
+      ],
+      [
+        1213,
+        1214,
+        [
+          "                        Field( 1256 )"
+        ]
+      ],
+      [
+        1217,
+        1218,
+        [
+          "                            Field( 700 )"
+        ]
+      ],
+      [
+        1219,
+        1220,
+        [
+          "                            Field( 701 )"
+        ]
+      ],
+      [
+        1223,
+        1224,
+        [
+          "                        Field( 707 )"
+        ]
+      ],
+      [
+        1226,
+        1227,
+        [
+          "                        Field( 706 )"
+        ]
+      ],
+      [
+        1229,
+        1230,
+        [
+          "                        Field( 750 )"
+        ]
+      ],
+      [
+        1232,
+        1233,
+        [
+          "                        Field( 1000 )"
+        ]
+      ],
+      [
+        1236,
+        1237,
+        [
+          "                            Field( 908 )"
+        ]
+      ],
+      [
+        1238,
+        1239,
+        [
+          "                            Field( 1908 )"
+        ]
+      ],
+      [
+        1242,
+        1243,
+        [
+          "                        Field( 1950 )"
+        ]
+      ],
+      [
+        1246,
+        1247,
+        [
+          "                            Field( 1856 )"
+        ]
+      ],
+      [
+        1248,
+        1249,
+        [
+          "                            Field( 2450 )"
+        ]
+      ],
+      [
+        1253,
+        1254,
+        [
+          "                        Field( 650 )"
+        ]
+      ],
+      [
+        1257,
+        1258,
+        [
+          "                        Field( 650 )"
+        ]
+      ],
+      [
+        1261,
+        1262,
+        [
+          "                        Field( 650 )"
+        ]
+      ],
+      [
+        1265,
+        1266,
+        [
+          "                        Field( 650 )"
+        ]
+      ],
+      [
+        1327,
+        1328,
+        [
+          "                            Field( 2951 )"
+        ]
+      ],
+      [
+        1330,
+        1331,
+        [
+          "                            Field( 2954 )"
+        ]
+      ],
+      [
+        1387,
+        1388,
+        [
+          "                        Field( 2950 )"
+        ]
+      ],
+      [
+        1411,
+        1411,
+        [
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( VAR_GlobUInt8_39 != 31 ) && ( VAR_GlobUInt8_39 != 33 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1473,
+        1474,
+        [
+          "        RunScriptAsync( 6, 11, 13 ) // Vivi"
+        ]
+      ],
+      [
+        1475,
+        1476,
+        [
+          "        AttachObject( 11, 5, 23 ) // Vivi ; World_Chocobo"
+        ]
+      ],
+      [
+        1526,
+        1528,
+        [
+          "        AttachObject( 11, 5, 23 ) // Vivi ; World_Chocobo",
+          "        RunScriptAsync( 6, 11, 14 ) // Vivi"
+        ]
+      ],
+      [
+        1556,
+        1558,
+        [
+          "        AttachObject( 11, 5, 23 ) // Vivi ; World_Chocobo",
+          "        RunScriptAsync( 6, 11, 15 ) // Vivi"
+        ]
+      ],
+      [
+        1565,
+        1567,
+        [
+          "        AttachObject( 11, 5, 23 ) // Vivi ; World_Chocobo",
+          "        RunScriptAsync( 6, 11, 16 ) // Vivi"
+        ]
+      ],
+      [
+        1576,
+        1577,
+        [
+          "        DetachObject( 11 ) // Vivi"
+        ]
+      ],
+      [
+        1578,
+        1579,
+        [
+          "        RunScriptAsync( 6, 11, 17 ) // Vivi"
+        ]
+      ],
+      [
+        1593,
+        1594,
+        [
+          "        AttachObject( 11, 5, 23 ) // Vivi ; World_Chocobo"
+        ]
+      ],
+      [
+        1596,
+        1597,
+        [
+          "        RunScriptAsync( 6, 11, 18 ) // Vivi"
+        ]
+      ],
+      [
+        1604,
+        1605,
+        [
+          "        AttachObject( 11, 5, 23 ) // Vivi ; World_Chocobo"
+        ]
+      ],
+      [
+        1606,
+        1607,
+        [
+          "        RunScriptAsync( 6, 11, 19 ) // Vivi"
+        ]
+      ],
+      [
+        1616,
+        1617,
+        [
+          "        RunScriptAsync( 6, 11, 20 ) // Vivi"
+        ]
+      ],
+      [
+        2256,
+        2257,
+        [
+          "        AttachObject( 11, 5, 23 ) // Vivi ; World_Chocobo"
+        ]
+      ],
+      [
+        2295,
+        2296,
+        [
+          "            AttachObject( 11, 5, 23 ) // Vivi ; World_Chocobo"
+        ]
+      ],
+      [
+        2391,
+        2392,
+        [
+          "    AttachObject( 11, 5, 23 ) // Vivi ; World_Chocobo"
+        ]
+      ],
+      [
+        2667,
+        2668,
+        [
+          "            Field( 3100 )"
+        ]
+      ],
+      [
+        2719,
+        2720,
+        [
+          "            Field( 2954 )"
+        ]
+      ],
+      [
+        3677,
+        3678,
+        [
+          "            Field( 2953 )"
+        ]
+      ],
+      [
+        3772,
+        3848,
+        [
+          "    if ( ( ( ( General_ScenarioCounter == 12010 ) && ( World_CurrentTransport == 0 ) ) && IsInParty(1) ) && ( !( ( ( ( ( ( ( ( ( ( IsInParty(0) || IsInParty(2) ) || IsInParty(3) ) || IsInParty(4) ) || IsInParty(5) ) || IsInParty(6) ) || IsInParty(7) ) || IsInParty(8) ) || IsInParty(9) ) || IsInParty(10) ) || IsInParty(11) ) ) ) {",
+          "        SetRandomBattleFrequency( 0 )",
+          "    } else {",
+          "        switch 25 ( GetWorldZone ) from 0 {",
+          "        case +0:",
+          "            set VAR_LocUInt8_0 = 12",
+          "            break",
+          "        case +1:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +2:",
+          "            set VAR_LocUInt8_0 = 11",
+          "            break",
+          "        case +3:",
+          "            set VAR_LocUInt8_0 = 14",
+          "            break",
+          "        case +4:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +5:",
+          "            set VAR_LocUInt8_0 = 14",
+          "            break",
+          "        case +6:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +7:",
+          "            set VAR_LocUInt8_0 = 14",
+          "            break",
+          "        case +8:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +9:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +10:",
+          "            set VAR_LocUInt8_0 = 24",
+          "            break",
+          "        case +11:",
+          "            set VAR_LocUInt8_0 = 12",
+          "            break",
+          "        case +12:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +13:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +14:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +15:",
+          "            set VAR_LocUInt8_0 = 11",
+          "            break",
+          "        case +16:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +17:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +18:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +19:",
+          "            set VAR_LocUInt8_0 = 14",
+          "            break",
+          "        case +20:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +21:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +22:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        case +23:",
+          "            set VAR_LocUInt8_0 = 32",
+          "            break",
+          "        case +24:",
+          "            set VAR_LocUInt8_0 = 16",
+          "            break",
+          "        }",
+          "        SetRandomBattleFrequency( VAR_LocUInt8_0 )"
+        ]
+      ],
+      [
+        3849,
+        3850,
+        []
+      ],
+      [
+        3903,
+        3904,
+        [
+          "allocate 25"
+        ]
+      ],
+      [
+        3907,
+        3908,
+        [
+          "Function Vivi_Init"
+        ]
+      ],
+      [
+        3909,
+        3910,
+        [
+          "    if ( ( General_ScenarioCounter >= 12000 ) && ( General_ScenarioCounter < 13000 ) ) {",
+          "        SetModel( 8, 100 ) // Vivi",
+          "    } else {",
+          "        SetModel( 310, 100 ) // World Zidane",
+          "    }"
+        ]
+      ],
+      [
+        3912,
+        3913,
+        [
+          "    SetObjectSize( 11, 67, 67, 67 ) // Vivi"
+        ]
+      ],
+      [
+        3938,
+        3938,
+        [
+          "    if ( ( ( ( General_ScenarioCounter == 12010 ) && ( World_CurrentTransport == 0 ) ) && IsInParty(1) ) && ( !( ( ( ( ( ( ( ( ( ( IsInParty(0) || IsInParty(2) ) || IsInParty(3) ) || IsInParty(4) ) || IsInParty(5) ) || IsInParty(6) ) || IsInParty(7) ) || IsInParty(8) ) || IsInParty(9) ) || IsInParty(10) ) || IsInParty(11) ) ) ) {",
+          "        set VAR_LocInt24_9 = GetEntryPosX(255)",
+          "        set VAR_LocInt24_12 = GetEntryPosY(255)",
+          "        set VAR_LocInt16_21 = 0",
+          "        set VAR_LocInt16_23 = ( 4800 + ( GetRandom * 24 ) )",
+          "    }"
+        ]
+      ],
+      [
+        3942,
+        3943,
+        [
+          "Function Vivi_Loop"
+        ]
+      ],
+      [
+        3947,
+        3952,
+        [
+          "            if ( ( General_ScenarioCounter >= 12000 ) && ( General_ScenarioCounter < 13000 ) ) {",
+          "                SetStandAnimation( 148 ) // Idle",
+          "                SetInactiveAnimation( 912 ) // Break1",
+          "                SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "                SetWalkAnimation( 419 ) // Run",
+          "                SetRunAnimation( 419 ) // Run",
+          "            } else {",
+          "                SetStandAnimation( 4720 ) // Stand",
+          "                SetInactiveAnimation( 4715 ) // Idle1",
+          "                SetAnimationStandSpeed( 16, 32, 16, 16 )",
+          "                SetWalkAnimation( 4721 ) // Run",
+          "                SetRunAnimation( 4721 ) // Run",
+          "            }"
+        ]
+      ],
+      [
+        3961,
+        3970,
+        [
+          "            if ( ( ( ( General_ScenarioCounter == 12010 ) && ( World_CurrentTransport == 0 ) ) && IsInParty(1) ) && ( !( ( ( ( ( ( ( ( ( ( IsInParty(0) || IsInParty(2) ) || IsInParty(3) ) || IsInParty(4) ) || IsInParty(5) ) || IsInParty(6) ) || IsInParty(7) ) || IsInParty(8) ) || IsInParty(9) ) || IsInParty(10) ) || IsInParty(11) ) ) ) {",
+          "                set VAR_LocInt24_15 = ( GetEntryPosX(255) - VAR_LocInt24_9 )",
+          "                set VAR_LocInt24_18 = ( GetEntryPosY(255) - VAR_LocInt24_12 )",
+          "                set VAR_LocInt24_9 = GetEntryPosX(255)",
+          "                set VAR_LocInt24_12 = GetEntryPosY(255)",
+          "                if ( VAR_LocInt24_15 < 0 ) {",
+          "                    set VAR_LocInt24_15 = ( 0 - VAR_LocInt24_15 )",
+          "                }",
+          "                if ( VAR_LocInt24_18 < 0 ) {",
+          "                    set VAR_LocInt24_18 = ( 0 - VAR_LocInt24_18 )",
+          "                }",
+          "                set VAR_LocInt24_15 += VAR_LocInt24_18",
+          "                if ( VAR_LocInt24_15 > 2048 ) {",
+          "                    set VAR_LocInt16_21 = 0",
+          "                    set VAR_LocInt16_23 = ( 4800 + ( GetRandom * 24 ) )",
+          "                } else {",
+          "                    if ( IsMovementEnabled && ( VAR_LocInt24_15 > 0 ) ) {",
+          "                        set VAR_LocInt16_21 += VAR_LocInt24_15",
+          "                        if ( VAR_LocInt16_21 >= VAR_LocInt16_23 ) {",
+          "                            set VAR_LocInt16_21 = 0",
+          "                            set VAR_LocInt16_23 = ( 4800 + ( GetRandom * 24 ) )",
+          "                            if ( GetRandom < 164 ) {",
+          "                                BattleEx( 0, 0, 185 )",
+          "                            } else {",
+          "                                BattleEx( 0, 2, 201 )",
+          "                            }",
+          "                        }",
+          "                    }",
+          "                }",
+          "            } else {",
+          "                if ( IsMouseEncounterable ) {",
+          "                    if ( ( !VARL_GenBool_1609 ) && ( !VARL_GenBool_1608 ) ) {",
+          "                        switch 2 ( GetWorldTerrainType ) from 36 {",
+          "                        case +0:",
+          "                            Battle( 0, 942 )",
+          "                            break",
+          "                        case +1:",
+          "                            Battle( 0, 941 )",
+          "                            break",
+          "                        }"
+        ]
+      ],
+      [
+        3995,
+        3996,
+        [
+          "Function Vivi_13"
+        ]
+      ],
+      [
+        4009,
+        4010,
+        [
+          "Function Vivi_14"
+        ]
+      ],
+      [
+        4021,
+        4022,
+        [
+          "Function Vivi_15"
+        ]
+      ],
+      [
+        4040,
+        4041,
+        [
+          "Function Vivi_16"
+        ]
+      ],
+      [
+        4059,
+        4060,
+        [
+          "Function Vivi_17"
+        ]
+      ],
+      [
+        4081,
+        4082,
+        [
+          "Function Vivi_18"
+        ]
+      ],
+      [
+        4099,
+        4100,
+        [
+          "Function Vivi_19"
+        ]
+      ],
+      [
+        4123,
+        4124,
+        [
+          "Function Vivi_20"
+        ]
+      ],
+      [
+        4143,
+        4144,
+        [
+          "Function Vivi_24"
+        ]
+      ],
+      [
+        4157,
+        4158,
+        [
+          "Function Vivi_34"
+        ]
+      ],
+      [
+        4168,
+        4169,
+        [
+          "Function Vivi_35"
+        ]
+      ]
+    ]
+  }
+]

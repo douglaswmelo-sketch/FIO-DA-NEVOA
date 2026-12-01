@@ -21,7 +21,7 @@ Selecione **English (US)** para o português do mod e comece um **Novo Jogo**. S
 
 1. Peça a Cid para descer em Dali. Abra o alçapão do moinho. Na oficina, leia o registro com Eiko e Carbuncle e escolha **Descer às cápsulas**. O Vidro do cais permite registrar o Caderno adicional.
 2. Ao chegar às Cápsulas pela primeira vez, experimente **Continuar** pelo autosave antes de usar a válvula. Depois do carregamento, Vivi deve conduzir o grupo e encontrar Eiko no mesmo trecho. Escolha **Isolar a cápsula** e ouça o primeiro aluno.
-3. Confirme a entrada no núcleo. Em Alexandria, como Zidane, fale com Garnet na Torre Oeste e no salão. Após a audiência e o sino, prossiga como Vivi na porta do núcleo.
+3. Confirme a entrada no núcleo. Em Alexandria, assuma Zidane, já resgatado em Iifa, e reencontre Garnet na Torre Oeste. Fale com ela no salão. Após a audiência e o sino, prossiga como Vivi na porta do núcleo.
 4. Escolha falar com a Unidade Zero no núcleo. Use **Conversar** três vezes durante o duelo. Depois, verifique a volta do quarteto, o comando de Vivi e o controle de ar. Se quiser testar derrota ou recuo, faça esse teste antes de vencer o duelo e confira que é possível tentar de novo.
 5. No Coração da Âncora, fale com Mikoto, veja a memória de Kuja e vença Varmont. Encaixe Gelo, Chuva, Areia, Montanha e Raiz e acione a Luz das Estrelas. Confira os alunos livres e o estado da sala ao sair e voltar.
 

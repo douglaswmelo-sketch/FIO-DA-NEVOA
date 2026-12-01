@@ -1,0 +1,3 @@
+// O Fio da Nevoa: modelos novos
+// 662 era a variante "ViviB" usada so em Memoria e no final original
+3DModel 662 GEO_MAIN_F0_WHM

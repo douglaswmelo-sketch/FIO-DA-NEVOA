@@ -1,0 +1,41 @@
+>SA Global+ O Fio da Nevoa - pares de viagem
+
+Permanent
+[code=Condition] WristId == 1400 && AccessoryId == 1401 [/code]
+[code=Spirit] Spirit + 1 [/code]
+
+Permanent
+[code=Condition] ArmorId == 1402 && AccessoryId == 1403 [/code]
+[code=MaxHP] MaxHP + 16 [/code]
+
+Permanent
+[code=Condition] WristId == 1404 && AccessoryId == 1405 [/code]
+[code=Magic] Magic + 1 [/code]
+
+Permanent
+[code=Condition] WristId == 1406 && AccessoryId == 1407 [/code]
+[code=MaxMP] MaxMP + 4 [/code]
+
+Permanent
+[code=Condition] ArmorId == 1408 && AccessoryId == 1409 [/code]
+[code=Speed] Speed + 1 [/code]
+
+Permanent
+[code=Condition] HeadId == 1410 && AccessoryId == 1411 [/code]
+[code=MaxMP] MaxMP + 6 [/code]
+
+Permanent
+[code=Condition] ArmorId == 1412 && AccessoryId == 1413 [/code]
+[code=Defence] Defence + 1 [/code]
+
+Permanent
+[code=Condition] WristId == 1414 && AccessoryId == 1415 [/code]
+[code=Strength] Strength + 1 [/code]
+
+Permanent
+[code=Condition] ArmorId == 1416 && AccessoryId == 1417 [/code]
+[code=Spirit] Spirit + 1 [/code]
+
+Permanent
+[code=Condition] WristId == 1418 && AccessoryId == 1419 [/code]
+[code=Speed] Speed + 1 [/code]

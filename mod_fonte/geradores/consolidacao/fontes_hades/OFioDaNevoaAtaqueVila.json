@@ -1,0 +1,777 @@
+[
+  {
+    "id": 1803,
+    "tipo": "field",
+    "nome": "A. Castle/Guardhouse",
+    "camada": "OFioDaNevoaAtaqueVila",
+    "sha256_binario_us": "2be645dd7a144d94604f2da4d39f3b5d64be01bafb161d2e7184e88869a7ae1a",
+    "original": "de3bfd2c78fa0d542eb6a6fced7a99a1be941661fdae3045a4fc3140fcab5fd8",
+    "final": "e71acc18c016a3ccb9745f549d8916725dab473623f7dffee685b0c48b98ddf9",
+    "edicoes": [
+      [
+        0,
+        1,
+        [
+          "#HW fileid 1803"
+        ]
+      ],
+      [
+        38,
+        38,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13045 != 0 ) && ( VARL_GenBool_13056 != 0 ) && ( VARL_GenBool_13058 == 0 ) && ( ( General_FieldEntrance == 710 ) || ( General_FieldEntrance == 10000 ) ) ) {",
+          "        ShowTile( 12, 0 )",
+          "        ShowTile( 13, 0 )",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        set VAR_GlobBool_158 = 0",
+          "        SetRandomBattleFrequency( 0 )",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_155 = 0",
+          "        set VAR_GlobBool_156 = 0",
+          "        set VAR_GlobBool_159 = 0",
+          "        set Field_AmbientSoundState1 = 0",
+          "        set Field_AmbientSoundState2 = 0",
+          "        SetDialogProgression( 0 )",
+          "        InitObject( 12, 0 )",
+          "        InitObject( 3, 0 )",
+          "        InitObject( 4, 0 )",
+          "        if ( VARL_GenBool_13057 == 0 ) {",
+          "            InitObject( 6, 0 )",
+          "        }",
+          "        RunSoundCode( 0, 27 )",
+          "        while ( SyncSounds != 0 ) {",
+          "            Wait( 1 )",
+          "        }",
+          "        RunSoundCode1( 16897, 27, 105 )",
+          "        set VAR_GlobBool_167 = 0",
+          "        SetTriangleFlagMask( 255 )",
+          "        Wait( 2 )",
+          "        CalculateScreenPosition( 250 )",
+          "        FadeFilter( 7, 16, 255, 0, 0, 0 )",
+          "        Wait( 17 )",
+          "        set VAR_GlobBool_159 = 1",
+          "        if ( VARL_GenBool_13057 == 0 ) {",
+          "            WindowSync( 0, 16, 730 )",
+          "            WindowSync( 0, 16, 731 )",
+          "            WindowSync( 0, 16, 732 )",
+          "        }",
+          "        set VAR_GlobBool_158 = 1",
+          "        EnableMenu(  )",
+          "        EnableMove(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        175,
+        176,
+        [
+          "        WindowAsync( 6, 0, 56 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        182,
+        183,
+        [
+          "        WindowAsync( 6, 0, 56 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        279,
+        279,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13045 != 0 ) && ( VARL_GenBool_13056 != 0 ) && ( VARL_GenBool_13058 == 0 ) && ( ( General_FieldEntrance == 710 ) || ( General_FieldEntrance == 10000 ) ) ) {",
+          "        SetModel( 204, 100 )",
+          "        CreateObject( -780, 375 )",
+          "        MoveInstantXZY( -780, 0, 375 )",
+          "        TurnInstant( 70 )",
+          "        SetStandAnimation( 2978 )",
+          "        SetWalkAnimation( 2975 )",
+          "        SetRunAnimation( 2981 )",
+          "        SetLeftAnimation( 2980 )",
+          "        SetRightAnimation( 2974 )",
+          "        SetObjectLogicalSize( 22, 28, 38 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetObjectFlags( 5 )",
+          "        SetPathing( 1 )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        299,
+        299,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13045 != 0 ) && ( VARL_GenBool_13056 != 0 ) && ( VARL_GenBool_13058 == 0 ) && ( ( General_FieldEntrance == 710 ) || ( General_FieldEntrance == 10000 ) ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        301,
+        302,
+        [
+          "        WindowAsync( 5, 128, 204 ) // \"Tot “Ha ha...  It was my pleasure, my lady.”\""
+        ]
+      ],
+      [
+        310,
+        311,
+        [
+          "        WindowAsync( 5, 128, 209 ) // \"Tot “From Madain Sari...?”\""
+        ]
+      ],
+      [
+        315,
+        318,
+        [
+          "        WindowSync( 5, 128, 210 ) // \"Tot “Madain Sari is the  village of summoners...”\"",
+          "        WindowSync( 5, 128, 211 ) // \"Tot “But I thought it was  only a legend.”\"",
+          "        WindowSync( 5, 128, 212 ) // \"Tot “What could this mean...?”\""
+        ]
+      ],
+      [
+        323,
+        324,
+        [
+          "            WindowAsync( 6, 0, 55 ) // \"Error Set Scenario Counter() Old=0, New=0 Choose Seq=0 [BTN]: Overwrite [BTN]: Skip\""
+        ]
+      ],
+      [
+        372,
+        372,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13045 != 0 ) && ( VARL_GenBool_13056 != 0 ) && ( VARL_GenBool_13058 == 0 ) && ( ( General_FieldEntrance == 710 ) || ( General_FieldEntrance == 10000 ) ) ) {",
+          "        ifnot ( IsMovementEnabled ) {",
+          "            return",
+          "        }",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        set VAR_GlobBool_158 = 0",
+          "        if ( VARL_GenBool_13057 == 0 ) {",
+          "            WindowSync( 0, 16, 732 )",
+          "            set VAR_GlobBool_158 = 1",
+          "            EnableMenu(  )",
+          "            EnableMove(  )",
+          "            return",
+          "        }",
+          "        WindowSync( 0, 16, 743 )",
+          "        WindowSync( 0, 16, 748 )",
+          "        set VAR_GlobBool_162 = 1",
+          "        set VAR_GlobBool_163 = 1",
+          "        CalculateExitPosition(  )",
+          "        ExitField(  )",
+          "        SetTriangleFlagMask( 127 )",
+          "        PreloadField( 5, 151 )",
+          "        set VAR_GlobInt16_21 = 151",
+          "        CalculateScreenPosition( 250 )",
+          "        FadeFilter( 6, 24, 255, 0, 0, 0 )",
+          "        Wait( 25 )",
+          "        set General_FieldEntrance = 711",
+          "        Field( 151 )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        389,
+        390,
+        [
+          "    WindowAsync( 5, 128, 213 ) // \"Tot “What is going on here...?”\""
+        ]
+      ],
+      [
+        415,
+        415,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13045 != 0 ) && ( VARL_GenBool_13056 != 0 ) && ( VARL_GenBool_13058 == 0 ) && ( ( General_FieldEntrance == 710 ) || ( General_FieldEntrance == 10000 ) ) ) {",
+          "        SetModel( 5489, 104 )",
+          "        CreateObject( -970, 130 )",
+          "        MoveInstantXZY( -970, 0, 130 )",
+          "        TurnInstant( 64 )",
+          "        SetStandAnimation( 2001 )",
+          "        SetWalkAnimation( 1996 )",
+          "        SetRunAnimation( 2005 )",
+          "        SetLeftAnimation( 1986 )",
+          "        SetRightAnimation( 2010 )",
+          "        SetObjectLogicalSize( 22, 28, 38 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetObjectFlags( 5 )",
+          "        SetPathing( 1 )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        436,
+        436,
+        [
+          "",
+          "",
+          "#HW newfunction 3",
+          "Function Moogle_LetterA_SpeakBTN",
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13045 != 0 ) && ( VARL_GenBool_13056 != 0 ) && ( VARL_GenBool_13058 == 0 ) && ( ( General_FieldEntrance == 710 ) || ( General_FieldEntrance == 10000 ) ) ) {",
+          "        ifnot ( IsMovementEnabled ) {",
+          "            return",
+          "        }",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        set VAR_GlobBool_158 = 0",
+          "        if ( VARL_GenBool_13057 == 0 ) {",
+          "            WindowSync( 0, 16, 744 )",
+          "            WindowSync( 0, 16, 745 )",
+          "            WindowSync( 0, 16, 746 )",
+          "        } else {",
+          "            WindowSync( 0, 16, 747 )",
+          "        }",
+          "        set VAR_GlobBool_158 = 1",
+          "        EnableMenu(  )",
+          "        EnableMove(  )",
+          "        return",
+          "    }",
+          "    return"
+        ]
+      ],
+      [
+        596,
+        597,
+        [
+          "                WindowAsync( 2, 8, 3 ) // \"Token “Can I help you, kupo?” Save Tent Mognet Mogshop Switch party members Debug Cancel\""
+        ]
+      ],
+      [
+        609,
+        610,
+        [
+          "                    WindowAsync( 2, 8, 4 ) // \"Token “Save, kupo?” Save Don’t save\""
+        ]
+      ],
+      [
+        643,
+        644,
+        [
+          "                        WindowAsync( 1, 128, 7 ) // \"Let’s save, kupo!\""
+        ]
+      ],
+      [
+        688,
+        689,
+        [
+          "                        WindowAsync( 1, 128, 6 ) // \"Token “You don’t have any tents, kupo!”\""
+        ]
+      ],
+      [
+        696,
+        697,
+        [
+          "                        WindowAsync( 1, 8, 5 ) // \"Token “Rest inside a tent, kupo?” (Tent(s) Remaining=0) Rest Don’t rest\""
+        ]
+      ],
+      [
+        779,
+        780,
+        [
+          "                        WindowSync( 0, 0, 10 ) // \"Old letter data. Erasing...\""
+        ]
+      ],
+      [
+        796,
+        797,
+        [
+          "                        WindowSync( 1, 128, 34 ) // \"Token “Kupo!  I’ll tell you about Mognet!”\""
+        ]
+      ],
+      [
+        798,
+        799,
+        [
+          "                            WindowSync( 1, 128, 35 ) // \"Token “Mognet is a mail delivery  system between moogles!”\""
+        ]
+      ],
+      [
+        800,
+        801,
+        [
+          "                            WindowSync( 1, 128, 36 ) // \"Token “Mognet is a mail delivery  system between moogles!”\""
+        ]
+      ],
+      [
+        802,
+        804,
+        [
+          "                        WindowSync( 1, 128, 37 ) // \"Token “We can send and receive letters  to and from moogles in other  locations!  Kupo!”\"",
+          "                        WindowSync( 1, 128, 38 ) // \"Token “But delivery has been  very sporadic lately!”\""
+        ]
+      ],
+      [
+        809,
+        810,
+        [
+          "                            WindowSync( 1, 128, 42 ) // \"Token “What’s Mognet?  I’ve never  even heard of it, kupo.”\""
+        ]
+      ],
+      [
+        833,
+        834,
+        [
+          "                            WindowAsync( 5, 8, 11 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        836,
+        837,
+        [
+          "                            WindowAsync( 5, 8, 12 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        839,
+        840,
+        [
+          "                            WindowAsync( 5, 8, 13 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        842,
+        843,
+        [
+          "                            WindowAsync( 5, 8, 14 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        845,
+        846,
+        [
+          "                            WindowAsync( 5, 8, 15 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        848,
+        849,
+        [
+          "                            WindowAsync( 5, 8, 16 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        851,
+        852,
+        [
+          "                            WindowAsync( 5, 8, 17 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        854,
+        855,
+        [
+          "                            WindowAsync( 5, 8, 18 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        877,
+        878,
+        [
+          "                            WindowAsync( 2, 8, 8 ) // \"Token “What do you want to do?  Kupo?” Give Token a letter Read mail Cancel\""
+        ]
+      ],
+      [
+        896,
+        897,
+        [
+          "                                    WindowAsync( 2, 8, 44 ) // \"Token “Which letter do you want to read?” Jump-rope Champion Appears! Rumor About Princess Garnet Letter 02 Letter 03 Letter 04 Letter 05 Letter 06 Letter 07 Letter 08 Letter 09 Letter 10 Letter 11 Letter 12 Letter 13 Letter 14 Cancel\""
+        ]
+      ],
+      [
+        962,
+        963,
+        [
+          "                                            WindowAsync( 3, 16, 47 ) // \"[IMG][IMG][IMG]From Token to Token   There was a kid who jump-roped 0 times in a row today! It was amazing!  Kupo! How did he do that? Can Token jump 0 times? My best record is 0! \""
+        ]
+      ],
+      [
+        966,
+        967,
+        [
+          "                                                WindowAsync( 3, 16, 50 ) // \"[IMG][IMG][IMG]From Token to Token   Kupo!  What’s going on in Alexandria!? Soldiers are everywhere!  I heard a rumor that Princess Garnet returned to Alexandria!  Princess Garnet left the castle, but I guess she still believes in Queen Brahne! \""
+        ]
+      ],
+      [
+        968,
+        969,
+        [
+          "                                                WindowAsync( 3, 16, 51 ) // \"[IMG][IMG][IMG]From Token to Token   Kupo!  What’s going on in Alexandria!? Soldiers are everywhere!  I heard a rumor that Princess Garnet returned to Alexandria!  I guess Princess Garnet left the castle because she suspected Queen Brahne! \""
+        ]
+      ],
+      [
+        1085,
+        1086,
+        [
+          "                                    WindowSync( 0, 128, 45 ) // \"Token “Kupo!  I just received a letter from  Token!  Do you wanna read it with me?” Yes No\""
+        ]
+      ],
+      [
+        1088,
+        1089,
+        [
+          "                                        WindowSync( 0, 128, 46 ) // \"Token “Kupo!  Are you sure?” Okay, I’ll read it I don’t wanna read it\""
+        ]
+      ],
+      [
+        1093,
+        1094,
+        [
+          "                                    WindowSync( 0, 128, 49 ) // \"Token “Kupo!  I just received a letter from  Token!  Let’s read it together!”\""
+        ]
+      ],
+      [
+        1105,
+        1106,
+        [
+          "                                        WindowAsync( 3, 16, 47 ) // \"[IMG][IMG][IMG]From Token to Token   There was a kid who jump-roped 0 times in a row today! It was amazing!  Kupo! How did he do that? Can Token jump 0 times? My best record is 0! \""
+        ]
+      ],
+      [
+        1109,
+        1110,
+        [
+          "                                            WindowAsync( 3, 16, 50 ) // \"[IMG][IMG][IMG]From Token to Token   Kupo!  What’s going on in Alexandria!? Soldiers are everywhere!  I heard a rumor that Princess Garnet returned to Alexandria!  Princess Garnet left the castle, but I guess she still believes in Queen Brahne! \""
+        ]
+      ],
+      [
+        1111,
+        1112,
+        [
+          "                                            WindowAsync( 3, 16, 51 ) // \"[IMG][IMG][IMG]From Token to Token   Kupo!  What’s going on in Alexandria!? Soldiers are everywhere!  I heard a rumor that Princess Garnet returned to Alexandria!  I guess Princess Garnet left the castle because she suspected Queen Brahne! \""
+        ]
+      ],
+      [
+        1319,
+        1320,
+        [
+          "                                        WindowSync( 0, 128, 48 ) // \"Token “That’s really amazing!  Kupo!  I heard something great happens if  you jump-rope lots of times!”\""
+        ]
+      ],
+      [
+        1322,
+        1323,
+        [
+          "                                        WindowSync( 0, 128, 52 ) // \"Token “What could Princess Garnet and  Queen Brahne be thinking?  Kupo!  I don’t understand how the  royal family thinks...”\""
+        ]
+      ],
+      [
+        1326,
+        1327,
+        [
+          "                                        WindowSync( 1, 128, 27 ) // \"Token “I’ll give you this in exchange  for delivery!”\""
+        ]
+      ],
+      [
+        1331,
+        1332,
+        [
+          "                                            WindowSync( 7, 0, 57 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        1333,
+        1334,
+        [
+          "                                            WindowSync( 7, 0, 58 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        1349,
+        1351,
+        [
+          "                            WindowSync( 1, 128, 30 ) // \"Token “I want you to deliver my letter, but  you can’t hold any more, kupo.”\"",
+          "                            WindowSync( 5, 8, 31 ) // \"Throw away a letter? Throw away a letter from Token to Token Throw away a letter from Token to Token Throw away a letter from Token to Token Don’t throw away\""
+        ]
+      ],
+      [
+        1390,
+        1391,
+        [
+          "                                WindowSync( 1, 128, 32 ) // \"Token “That’s too bad, kupo...”\""
+        ]
+      ],
+      [
+        1397,
+        1399,
+        [
+          "                        WindowSync( 0, 128, 28 ) // \"Token “I have a favor to ask, kupo!”\"",
+          "                        WindowSync( 0, 128, 29 ) // \"Token “I want you to deliver a letter to Token!” Okay No way\""
+        ]
+      ],
+      [
+        1643,
+        1644,
+        [
+          "                                WindowAsync( 5, 8, 11 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        1646,
+        1647,
+        [
+          "                                WindowAsync( 5, 8, 12 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1649,
+        1650,
+        [
+          "                                WindowAsync( 5, 8, 13 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1652,
+        1653,
+        [
+          "                                WindowAsync( 5, 8, 14 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1655,
+        1656,
+        [
+          "                                WindowAsync( 5, 8, 15 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        1658,
+        1659,
+        [
+          "                                WindowAsync( 5, 8, 16 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1661,
+        1662,
+        [
+          "                                WindowAsync( 5, 8, 17 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1664,
+        1665,
+        [
+          "                                WindowAsync( 5, 8, 18 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1667,
+        1668,
+        [
+          "                            WindowSync( 1, 128, 26 ) // \"Token “Thanks, kupo!”\""
+        ]
+      ],
+      [
+        1670,
+        1671,
+        [
+          "                            WindowSync( 1, 128, 33 ) // \"Token “I’m so sad, kupo...”\""
+        ]
+      ],
+      [
+        1677,
+        1678,
+        [
+          "                                WindowAsync( 1, 128, 24 ) // \"Token “Oh, I love Mognet!  Kupo!”\""
+        ]
+      ],
+      [
+        1684,
+        1685,
+        [
+          "                                    WindowAsync( 1, 128, 25 ) // \"Token “What’s Mognet?”\""
+        ]
+      ],
+      [
+        1691,
+        1692,
+        [
+          "                                        WindowAsync( 1, 128, 19 ) // \"Token “I want mail!  Kupo!”\""
+        ]
+      ],
+      [
+        1698,
+        1699,
+        [
+          "                                            WindowAsync( 1, 128, 20 ) // \"Token “I haven’t received any mail lately, kupo.”\""
+        ]
+      ],
+      [
+        1705,
+        1706,
+        [
+          "                                                WindowAsync( 1, 128, 21 ) // \"Token “Artemicion is delivering  mail again, kupo.”\""
+        ]
+      ],
+      [
+        1711,
+        1712,
+        [
+          "                                                WindowAsync( 1, 128, 22 ) // \"Token “Thanks for helping out with  the mail, kupo!”\""
+        ]
+      ],
+      [
+        1722,
+        1723,
+        [
+          "                            WindowAsync( 1, 128, 23 ) // \"Token “Oh, no...”\""
+        ]
+      ],
+      [
+        1783,
+        1783,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13045 != 0 ) && ( VARL_GenBool_13056 != 0 ) && ( VARL_GenBool_13058 == 0 ) && ( ( General_FieldEntrance == 710 ) || ( General_FieldEntrance == 10000 ) ) ) {",
+          "        SetModel( 118, 87 )",
+          "        CreateObject( 180, 0 )",
+          "        MoveInstantXZY( 180, 0, 0 )",
+          "        TurnInstant( 95 )",
+          "        SetStandAnimation( 1921 )",
+          "        SetWalkAnimation( 1920 )",
+          "        SetRunAnimation( 1924 )",
+          "        SetLeftAnimation( 1926 )",
+          "        SetRightAnimation( 1918 )",
+          "        SetObjectLogicalSize( 22, 28, 38 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetObjectFlags( 5 )",
+          "        SetPathing( 1 )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1797,
+        1797,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13045 != 0 ) && ( VARL_GenBool_13056 != 0 ) && ( VARL_GenBool_13058 == 0 ) && ( ( General_FieldEntrance == 710 ) || ( General_FieldEntrance == 10000 ) ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1823,
+        1823,
+        [
+          "    return",
+          "",
+          "",
+          "#HW newfunction 3",
+          "Function Moogle_Book_SpeakBTN",
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13045 != 0 ) && ( VARL_GenBool_13056 != 0 ) && ( VARL_GenBool_13058 == 0 ) && ( ( General_FieldEntrance == 710 ) || ( General_FieldEntrance == 10000 ) ) ) {",
+          "        ifnot ( IsMovementEnabled ) {",
+          "            return",
+          "        }",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        set VAR_GlobBool_158 = 0",
+          "        if ( VARL_GenBool_13057 == 0 ) {",
+          "            WindowSync( 0, 16, 733 )",
+          "            WindowSync( 0, 16, 734 )",
+          "            WindowSync( 0, 16, 735 )",
+          "            WindowSync( 0, 16, 736 )",
+          "            WindowSync( 0, 16, 737 )",
+          "            WindowSync( 0, 16, 738 )",
+          "            WindowSync( 0, 16, 739 )",
+          "            WindowSync( 0, 16, 740 )",
+          "            WindowSync( 0, 16, 741 )",
+          "            WindowSync( 0, 16, 742 )",
+          "            set VARL_GenBool_13057 = 1",
+          "            RunScriptAsync( 2, 6, 40 )",
+          "        }",
+          "        WindowSync( 0, 16, 743 )",
+          "        set VAR_GlobBool_158 = 1",
+          "        EnableMenu(  )",
+          "        EnableMove(  )",
+          "        return",
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 40",
+          "Function Moogle_Book_40",
+          "    SetObjectFlags( 14 )",
+          "    SetObjectLogicalSize( 1, 0, 0 )"
+        ]
+      ],
+      [
+        2050,
+        2050,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13045 != 0 ) && ( VARL_GenBool_13056 != 0 ) && ( VARL_GenBool_13058 == 0 ) && ( ( General_FieldEntrance == 710 ) || ( General_FieldEntrance == 10000 ) ) ) {",
+          "        SetModel( 419, 91 )",
+          "        CreateObject( -1350, 382 )",
+          "        MoveInstantXZY( -1350, 0, 382 )",
+          "        TurnInstant( 196 )",
+          "        SetStandAnimation( 3602 )",
+          "        SetWalkAnimation( 3606 )",
+          "        SetRunAnimation( 3606 )",
+          "        SetLeftAnimation( 3606 )",
+          "        SetRightAnimation( 3606 )",
+          "        SetObjectLogicalSize( 22, 28, 38 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetObjectFlags( 7 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        2137,
+        2137,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13045 != 0 ) && ( VARL_GenBool_13056 != 0 ) && ( VARL_GenBool_13058 == 0 ) && ( ( General_FieldEntrance == 710 ) || ( General_FieldEntrance == 10000 ) ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        2283,
+        2285,
+        [
+          "        WindowSync( 3, 128, 201 ) // \"It’s finished!\"",
+          "        WindowSync( 3, 128, 202 ) // \"Eiko “Zidane will fall in love  with me the instant he reads  this letter!”\""
+        ]
+      ],
+      [
+        2287,
+        2288,
+        [
+          "        WindowSync( 3, 128, 203 ) // \"Eiko “Thanks, Mister!”\""
+        ]
+      ],
+      [
+        2292,
+        2293,
+        [
+          "        WindowAsync( 3, 128, 205 ) // \"Eiko “Oh, I forgot to tell you.  My name is Eiko!”\""
+        ]
+      ],
+      [
+        2297,
+        2298,
+        [
+          "        WindowAsync( 3, 128, 206 ) // \"Eiko “I’m from Madain Sari!”\""
+        ]
+      ],
+      [
+        2305,
+        2306,
+        [
+          "        WindowAsync( 3, 128, 207 ) // \"Eiko “I hope to see you again!”\""
+        ]
+      ],
+      [
+        2310,
+        2311,
+        [
+          "        WindowAsync( 3, 128, 208 ) // \"Buh-Bye!\""
+        ]
+      ]
+    ]
+  }
+]

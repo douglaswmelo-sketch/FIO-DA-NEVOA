@@ -1,0 +1,49 @@
+// Unidade Zero. BBG_B046 é a arena usada na própria fábrica.
+== Condition: ScenarioCounter >= 12070 and FieldId = 400 ==
+== Battle: 922 ==
+BattleBackground: BBG_B046
+Runaway: True
+NoGameOver: True
+NoExp: True
+AfterEvent: False
+SpecialStart: False
+BackAttack: False
+Preemptive: False
+WinPose: False
+= Pattern: 0 =
+AP: 0
+= Enemy: 0 =
+Level: 17
+MaxHP: 65000
+MaxMP: 24
+Speed: 14
+Strength: 10
+Magic: 10
+PhysicalDefence: 16
+MagicalDefence: 12
+MaxDamageLimit: 24
+Category: 0
+ResistStatus: Death,Petrify,GradualPetrify,Stop,Freeze,Heat,Venom,Sleep,Confuse,Berserk,Poison,EasyKill,Doom
+WinExp: 0
+WinGil: 0
+WinItems: 255 255 255 255
+StealItems: 255 255 255 255
+WinCardRate: 0
+BlueMagic: 0
+= Attack: 0 =
+ScriptId: 1602
+Power: 18
+AddStatusNo: 0
+= Attack: 2 =
+// Helm Divide usa a animação original com dano leve sem reduzir Vivi a 1 PV.
+ScriptId: 1602
+Power: 20
+AddStatusNo: 0
+= Attack: 3 =
+ScriptId: 1602
+Power: 24
+AddStatusNo: 0
+= Attack: 5 =
+// Protect substitui Vanish para manter a Unidade Zero selecionável.
+AddStatusNo: 7
+== Condition: None ==

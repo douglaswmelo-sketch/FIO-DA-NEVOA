@@ -1,0 +1,17 @@
+USE_BASE_SCENE
+
+OVERLAY
+CameraId: 0
+ViewportId: 0
+Position: 102, 176, 2218
+Size: 100, 32
+Image: passarela_tablado.png
+Shader: PSX/FieldMap_Abr_None
+
+OVERLAY
+CameraId: 0
+ViewportId: 0
+Position: 102, 176, 2166
+Size: 100, 32
+Image: passarela_corrimao.png
+Shader: PSX/FieldMap_Abr_None

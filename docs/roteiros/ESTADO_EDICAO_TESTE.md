@@ -4,7 +4,7 @@
 
 O corte desta edição liga a aula da Vila à escolha de Vivi em Dali. A primeira lição de Glin é retomada quando ele cura Narel e quando a Unidade Zero escolhe o próprio nome. Iifa ganha tempo para Vivi. O pulso de Dali ganha tempo para os alunos, que podem decidir sobre o próprio vínculo.
 
-Na Floresta, **Até a Pedra** dá a Glin duas formas de conduzir o resgate. A volta pela passarela, Ygg, a Raiz e a Flauta pertencem à rota. A carta de Garnet, os amuletos de seiva e os outros resgates ficam registrados como ideias de expansão. Em Alexandria, a distração do Tantalus acontece enquanto o jogador acompanha Zidane à Torre Oeste. O depoimento, o registro de Beatrix e o sino mostram a retomada da guarda. O retorno a Dali acontece na porta do núcleo.
+Na Floresta, **Até a Pedra** dá a Glin duas formas de conduzir o resgate. A volta pela passarela, Ygg, a Raiz e a Flauta pertencem à rota. A carta de Garnet, os amuletos de seiva e os outros resgates ficam registrados como ideias de expansão. Zidane é resgatado em Iifa no Ato 2. No Ato 3, a distração do Tantalus permite que ele chegue à Torre Oeste para reencontrar Garnet. O depoimento, o registro de Beatrix e o sino mostram a retomada da guarda. O retorno a Dali acontece na porta do núcleo.
 
 As pistas em amarelo se concentram em ações, como embarcar com Cid, encontrar Narel, usar Conversar com a barra cheia, desviar o ar e localizar a passagem atrás dos dutos. O jogador pode chegar às cápsulas sem ter pegado o Vidro. O Caderno continua sendo a recompensa pela leitura opcional.
 

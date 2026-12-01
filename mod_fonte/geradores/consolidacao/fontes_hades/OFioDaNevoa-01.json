@@ -1,0 +1,4100 @@
+[
+  {
+    "id": 301,
+    "tipo": "field",
+    "nome": "Ice Cavern/Ice Path",
+    "camada": "OFioDaNevoa",
+    "sha256_binario_us": "091cbae06d446368308730a64c4062bd0a779f69782b6017dd994c14523a9eaa",
+    "original": "79ca4537cc0167f16b7734f0cdddcac41ee74e423974d739705c3da0a3f92643",
+    "final": "4611fc830639d94fc97205bee903311293abdfa20a573483f736a9cdc59ce0f3",
+    "edicoes": [
+      [
+        81,
+        82,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        88,
+        89,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        137,
+        138,
+        [
+          "            WindowAsync( 6, 0, 52 ) // \"Error Set Scenario Counter() Old=0, New=0 Choose Seq=0 [BTN]: Overwrite [BTN]: Skip\""
+        ]
+      ],
+      [
+        210,
+        211,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        217,
+        218,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        985,
+        986,
+        [
+          "                WindowSync( 7, 0, 56 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        996,
+        997,
+        [
+          "                            WindowSync( 7, 0, 54 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        1000,
+        1001,
+        [
+          "                                WindowSync( 7, 0, 55 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        1005,
+        1006,
+        [
+          "                                WindowSync( 7, 0, 56 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        1012,
+        1013,
+        [
+          "                        WindowSync( 7, 0, 58 ) // \"  Cannot carry another Item.  \""
+        ]
+      ],
+      [
+        1014,
+        1015,
+        [
+          "                        WindowSync( 7, 0, 59 ) // \"  Cannot hold more Cards.  \""
+        ]
+      ],
+      [
+        1250,
+        1251,
+        [
+          "    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        1253,
+        1260,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        1261,
+        1262,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        1264,
+        1267,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1269,
+        1272,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1274,
+        1277,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1279,
+        1283,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch",
+          "    SetJumpAnimation( 11670, 4, 14 ) // Jump_1"
+        ]
+      ],
+      [
+        1292,
+        1295,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1297,
+        1300,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1302,
+        1305,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1307,
+        1310,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1318,
+        1320,
+        [
+          "        SetStandAnimation( 7024 ) // Hiza_2",
+          "        RunAnimation( 7020 ) // Hiza_1"
+        ]
+      ],
+      [
+        1328,
+        1330,
+        [
+          "        SetStandAnimation( 148 ) // Idle",
+          "        RunAnimation( 7022 ) // Hiza_3"
+        ]
+      ],
+      [
+        1359,
+        1360,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1377,
+        1380,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 103 ) // \"Zidane “Can we get moving?  I’m freezin’ here.”\"",
+          "    [es] WindowAsync( 0, 128, 102 ) // \" ─¡Venga, vamos, que hace frío!\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1381,
+        1382,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1383,
+        1384,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1579,
+        1581,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 99 ) // \"Garnet “Oh...!  What a beautiful place!”\"",
+          "    [es] WindowAsync( 1, 128, 98 ) // \"Garnet ─Oh... Es un lugar realmente bello...\""
+        ]
+      ],
+      [
+        1593,
+        1595,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 100 ) // \"Garnet “Seeing the actual cavern is so much  better than reading about it!”\"",
+          "    [es] WindowAsync( 1, 128, 99 ) // \"Garnet ─Aún más de lo que había imaginado.\""
+        ]
+      ],
+      [
+        1611,
+        1613,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 101 ) // \"Garnet “Oh, how pretty...  I wonder what kind of flower this is?”\"",
+          "    [es] WindowAsync( 1, 128, 100 ) // \"Garnet ─Qué flores tan hermosas... ¿Cómo se llamarán?\""
+        ]
+      ],
+      [
+        1661,
+        1663,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 2, 128, 102 ) // \"Steiner “Princess!  Please, don’t touch anything!”\"",
+          "    [es] WindowAsync( 2, 128, 101 ) // \" ─¡Princesa, os aconsejo que no las toquéis!\""
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 305,
+    "tipo": "field",
+    "nome": "Ice Cavern/Ice Path",
+    "camada": "OFioDaNevoa",
+    "sha256_binario_us": "ab3e2e01d46a879e2391c29c5a9b998af1db9b560d08243b0baa4460299b9365",
+    "original": "214b0ad8ceb1fe56a75deada9c3019e80966beed3d0475f15477d25a9c2ad8a0",
+    "final": "36cb09bed77a9a01e6ae4b0e51c5ad9303c53cfea33015cffe026314dc5ad4fa",
+    "edicoes": [
+      [
+        95,
+        96,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        102,
+        103,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        440,
+        441,
+        [
+          "    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        443,
+        450,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        451,
+        452,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        454,
+        457,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        459,
+        462,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        464,
+        467,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        469,
+        472,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        493,
+        496,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 204 ) // \"Zidane “...What am I doing?”\"",
+          "    [es] WindowAsync( 0, 128, 203 ) // \" ─¿Qué diablos estoy haciendo?\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        497,
+        498,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        499,
+        501,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 205 ) // \"Zidane “They’re gonna die if  if I leave them...”\"",
+          "    [es] WindowAsync( 0, 128, 204 ) // \" ─¡Mis compañeros están en peligro!\""
+        ]
+      ],
+      [
+        504,
+        505,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        506,
+        507,
+        [
+          "    RunAnimation( 7003 ) // Think_2_3"
+        ]
+      ],
+      [
+        508,
+        509,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 307,
+    "tipo": "field",
+    "nome": "Ice Cavern/Ice Path",
+    "camada": "OFioDaNevoa",
+    "sha256_binario_us": "41a30838053535e2a3b5d7f3965fdd7919a07153b066d1a5777c75370dbb79bb",
+    "original": "2cf35f39ec3bb37ab326fda0cde96f2b626d476d413585503e16eb1bd510a3cc",
+    "final": "bcaeb7925f5f26fbd1dafabf1c5c0714d9809d277fe0a8b2dcb7bad4f5dcae15",
+    "edicoes": [
+      [
+        145,
+        146,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        152,
+        153,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        284,
+        285,
+        [
+          "            WindowAsync( 6, 0, 52 ) // \"Error Set Scenario Counter() Old=0, New=0 Choose Seq=0 [BTN]: Overwrite [BTN]: Skip\""
+        ]
+      ],
+      [
+        583,
+        584,
+        [
+          "        WindowAsync( 6, 0, 52 ) // \"Error Set Scenario Counter() Old=0, New=0 Choose Seq=0 [BTN]: Overwrite [BTN]: Skip\""
+        ]
+      ],
+      [
+        710,
+        711,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        717,
+        718,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        1211,
+        1212,
+        [
+          "    if ( ( General_ScenarioCounter == 2510 ) || ( General_ScenarioCounter == 12005 ) ) {"
+        ]
+      ],
+      [
+        1251,
+        1251,
+        [
+          "        if ( General_ScenarioCounter == 12005 ) {",
+          "            set General_FieldEntrance = 508 // O Fio da Nevoa cena 8b",
+          "        }"
+        ]
+      ],
+      [
+        1324,
+        1325,
+        [
+          "    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        1327,
+        1334,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        1335,
+        1336,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        1338,
+        1341,
+        [
+          "    RunModelCode( 16, 571, 4, 911 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 911 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1343,
+        1346,
+        [
+          "    RunModelCode( 16, 571, 13, 911 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 911 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1348,
+        1351,
+        [
+          "    RunModelCode( 16, 419, 0, 911 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 911 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1353,
+        1356,
+        [
+          "    RunModelCode( 16, 419, 8, 911 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 911 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1379,
+        1382,
+        [
+          "    RunModelCode( 16, 571, 4, 911 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 911 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1384,
+        1387,
+        [
+          "    RunModelCode( 16, 571, 13, 911 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 911 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1389,
+        1392,
+        [
+          "    RunModelCode( 16, 419, 0, 911 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 911 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1394,
+        1397,
+        [
+          "    RunModelCode( 16, 419, 8, 911 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 911 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1402,
+        1406,
+        [
+          "    SetStandAnimation( 2469 ) // Cold_Idle",
+          "    SetWalkAnimation( 2458 ) // Cold_Walk",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetLeftAnimation( 917 ) // Turn_L"
+        ]
+      ],
+      [
+        1413,
+        1415,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowSync( 0, 128, 107 ) // \"Zidane “Vivi, hurry up, or  you’ll be left behind!”\"",
+          "    [es] WindowSync( 0, 128, 106 ) // \" ─¿Qué haces, ? ¡Vamos, deprisa!\""
+        ]
+      ],
+      [
+        1439,
+        1442,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 111 ) // \"Zidane “Yo, Rusty!  You’re...not alright, are you?”\"",
+          "    [es] WindowAsync( 0, 128, 110 ) // \" ─¡Eh, soldado! ¿Estás bien...? Parece que no.\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1443,
+        1444,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1445,
+        1448,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 112 ) // \"Zidane “What happened to you guys?”\"",
+          "    [es] WindowAsync( 0, 128, 111 ) // \" ─¿Qué os pasa, tíos?\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1453,
+        1454,
+        [
+          "    SetStandAnimation( 2469 ) // Cold_Idle"
+        ]
+      ],
+      [
+        1455,
+        1456,
+        [
+          "    SetJumpAnimation( 11674, 8, 24 ) // Jump_3"
+        ]
+      ],
+      [
+        1467,
+        1470,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 113 ) // \"Zidane “Hey, Rusty!  Move it or lose it!”\"",
+          "    [es] WindowAsync( 0, 128, 112 ) // \" ─¡Cabo! ¡No es hora de dormir!\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1477,
+        1480,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 114 ) // \"Zidane “Get up!”\"",
+          "    [es] WindowAsync( 0, 128, 113 ) // \" ─¡Coroneeel!\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1488,
+        1490,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 115 ) // \"Zidane “...It’s no use.”\"",
+          "    [es] WindowAsync( 0, 128, 114 ) // \" ─¡Pche! Es inútil...\""
+        ]
+      ],
+      [
+        1498,
+        1499,
+        [
+          "    SetJumpAnimation( 10281, 2, 6 ) // Ladder_1_1"
+        ]
+      ],
+      [
+        1518,
+        1519,
+        [
+          "        RunAnimation( 10277 ) // Ladder_1_2"
+        ]
+      ],
+      [
+        1522,
+        1523,
+        [
+          "    SetJumpAnimation( 10279, 2, 10 ) // Ladder_1_3"
+        ]
+      ],
+      [
+        1535,
+        1536,
+        [
+          "    SetWalkAnimation( 2458 ) // Cold_Walk"
+        ]
+      ],
+      [
+        1540,
+        1542,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowSync( 0, 128, 116 ) // \"Zidane “Oh no!  Garnet!  Not you, too?”\"",
+          "    [es] WindowSync( 0, 128, 115 ) // \" ─¡Garnet! ¿Tú también?\""
+        ]
+      ],
+      [
+        1548,
+        1551,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 117 ) // \"Zidane “Garnet?  She’s out cold...”\"",
+          "    [es] WindowAsync( 0, 128, 116 ) // \" ─Garnet, despierta... ... No hay tu tía.\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1552,
+        1553,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1557,
+        1559,
+        [
+          "    SetStandAnimation( 2469 ) // Cold_Idle",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1561,
+        1564,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 118 ) // \"Zidane “Shoot...  I’m falling asleep...”\"",
+          "    [es] WindowAsync( 0, 128, 117 ) // \" ─Mecachis... Me ha dado sueño a mí también...\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1597,
+        1600,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowSync( 0, 128, 119 ) // \"Zidane “What’s that sound...?”\"",
+          "    [es] WindowSync( 0, 128, 118 ) // \" ─¿Qué ha sido ese ruido?\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1603,
+        1605,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowSync( 0, 128, 120 ) // \"Zidane “It came from over there...  Is somebody there...?”\"",
+          "    [es] WindowSync( 0, 128, 119 ) // \" ─Venía de allá...\""
+        ]
+      ],
+      [
+        1617,
+        1619,
+        [
+          "    SetStandAnimation( 2469 ) // Cold_Idle",
+          "    SetWalkAnimation( 2458 ) // Cold_Walk"
+        ]
+      ],
+      [
+        1637,
+        1640,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 130 ) // \"Zidane “Hey, there.  Everybody okay?”\"",
+          "    [es] WindowAsync( 0, 128, 129 ) // \" ─¡Hola, compañía! ¿Estáis todos bien?\"",
+          "    RunAnimation( 906 ) // Talk"
+        ]
+      ],
+      [
+        1647,
+        1650,
+        [
+          "    RunAnimation( 910 ) // No",
+          "    [us,uk,jp,gr,fr,it] WindowSync( 0, 128, 132 ) // \"Zidane “It was no big deal.”\"",
+          "    [es] WindowSync( 0, 128, 131 ) // \" ─Pues nada, tío.\""
+        ]
+      ],
+      [
+        1656,
+        1659,
+        [
+          "    RunAnimation( 910 ) // No",
+          "    [us,uk,jp,gr,fr,it] WindowSync( 0, 128, 134 ) // \"Zidane “Hey, nothing happened.  You heard me.”\"",
+          "    [es] WindowSync( 0, 128, 133 ) // \" ─Te digo que no ha pasado nada, hombre.\""
+        ]
+      ],
+      [
+        1665,
+        1668,
+        [
+          "    RunAnimation( 910 ) // No",
+          "    [us,uk,jp,gr,fr,it] WindowSync( 0, 128, 136 ) // \"Zidane “Just what are you  accusing me of?”\"",
+          "    [es] WindowSync( 0, 128, 135 ) // \" ─¡Hey! ¡Menos lobos, Caperucita!\""
+        ]
+      ],
+      [
+        1676,
+        1677,
+        [
+          "    RunAnimation( 7015 ) // Think_2_1"
+        ]
+      ],
+      [
+        1678,
+        1679,
+        [
+          "    SetStandAnimation( 7009 ) // Think_2_2"
+        ]
+      ],
+      [
+        1688,
+        1690,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    RunAnimation( 7003 ) // Think_2_3"
+        ]
+      ],
+      [
+        1695,
+        1697,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 141 ) // \"Zidane “No... It’s nothing.”\"",
+          "    [es] WindowAsync( 0, 128, 140 ) // \" ─N... no... ¡No es nada!\""
+        ]
+      ],
+      [
+        1698,
+        1699,
+        [
+          "    RunAnimation( 910 ) // No"
+        ]
+      ],
+      [
+        1714,
+        1715,
+        [
+          "        SetJumpAnimation( 10281, 2, 6 ) // Ladder_1_1"
+        ]
+      ],
+      [
+        1730,
+        1731,
+        [
+          "        SetJumpAnimation( 10437, 3, 9 ) // Ladder_2_1"
+        ]
+      ],
+      [
+        1773,
+        1774,
+        [
+          "            RunAnimation( 10277 ) // Ladder_1_2"
+        ]
+      ],
+      [
+        1781,
+        1782,
+        [
+          "        SetJumpAnimation( 10435, 2, 8 ) // Ladder_2_3"
+        ]
+      ],
+      [
+        1796,
+        1797,
+        [
+          "        SetJumpAnimation( 10279, 2, 10 ) // Ladder_1_3"
+        ]
+      ],
+      [
+        1824,
+        1825,
+        [
+          "        SetJumpAnimation( 10281, 2, 6 ) // Ladder_1_1"
+        ]
+      ],
+      [
+        1840,
+        1841,
+        [
+          "        SetJumpAnimation( 10437, 3, 9 ) // Ladder_2_1"
+        ]
+      ],
+      [
+        1883,
+        1884,
+        [
+          "            RunAnimation( 10277 ) // Ladder_1_2"
+        ]
+      ],
+      [
+        1891,
+        1892,
+        [
+          "        SetJumpAnimation( 10435, 2, 8 ) // Ladder_2_3"
+        ]
+      ],
+      [
+        1906,
+        1907,
+        [
+          "        SetJumpAnimation( 10279, 2, 10 ) // Ladder_1_3"
+        ]
+      ],
+      [
+        1976,
+        1978,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowSync( 1, 128, 108 ) // \"Vivi “I...I’m coming.”\"",
+          "    [es] WindowSync( 1, 128, 107 ) // \" ─Sí, ya... voy...\""
+        ]
+      ],
+      [
+        2171,
+        2173,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 109 ) // \"Oh no!\"",
+          "    [es] WindowAsync( 1, 128, 108 ) // \"  ¡Ah!  \""
+        ]
+      ],
+      [
+        2245,
+        2247,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 129 ) // \"Garnet “Zidane!”\"",
+          "    [es] WindowAsync( 1, 128, 128 ) // \"Garnet ─¡Ah, !\""
+        ]
+      ],
+      [
+        2260,
+        2262,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 137 ) // \"Garnet “Steiner, he said nothing happened.  Why are you being so rude?”\"",
+          "    [es] WindowAsync( 1, 128, 136 ) // \"Garnet ─, no tenéis razón para desconfiar así de .\""
+        ]
+      ],
+      [
+        2281,
+        2283,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 139 ) // \"Garnet “Well, I’m glad everyone is safe.  Shall we move on?”\"",
+          "    [es] WindowAsync( 1, 128, 138 ) // \"Garnet ─Lo importante es que estamos todos bien. Sigamos adelante.\""
+        ]
+      ],
+      [
+        2293,
+        2295,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 140 ) // \"Garnet “Zidane?  Is something bothering you?”\"",
+          "    [es] WindowAsync( 1, 128, 139 ) // \"Garnet ─, ¿algún problema?\""
+        ]
+      ],
+      [
+        2375,
+        2377,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 2, 128, 110 ) // \"Steiner “Master Vivi!  Are you okay?”\"",
+          "    [es] WindowAsync( 2, 128, 109 ) // \" ─¡Don ...! ¿Estáis bien?\""
+        ]
+      ],
+      [
+        2514,
+        2516,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 2, 128, 131 ) // \"Steiner “You!  What just happened?”\"",
+          "    [es] WindowAsync( 2, 128, 130 ) // \" ─¿Qué ha pasado? ¡Habla, truhán!\""
+        ]
+      ],
+      [
+        2524,
+        2526,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 2, 128, 133 ) // \"Steiner “You’re hiding something!”\"",
+          "    [es] WindowAsync( 2, 128, 132 ) // \" ─¡No mientas!\""
+        ]
+      ],
+      [
+        2539,
+        2541,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 2, 128, 135 ) // \"Steiner “You...didn’t touch  the princess, did you?”\"",
+          "    [es] WindowAsync( 2, 128, 134 ) // \" ─¡Si le has hecho algo a la Princesa, yo...!\""
+        ]
+      ],
+      [
+        2549,
+        2551,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 2, 128, 138 ) // \"Steiner “...My apologies, Princess.”\"",
+          "    [es] WindowAsync( 2, 128, 137 ) // \" ─Grrr... Sí, Princesa.\""
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 309,
+    "tipo": "field",
+    "nome": "Ice Cavern/Waterfall",
+    "camada": "OFioDaNevoa",
+    "sha256_binario_us": "d1db694f18446ee4df8575d46c3cfce66889edf866237ab285910186afd7796c",
+    "original": "f23cf56accb08980e324b54bd83ea614228d66a7a83e92ce5c44a489ee95a5d7",
+    "final": "b4d60ea0b0ac103fc75b87b194f17e2b97ab6c56da11ae4334c32a8f2b4daf72",
+    "edicoes": [
+      [
+        46,
+        47,
+        [
+          "            WindowAsync( 6, 0, 52 ) // \"Error Set Scenario Counter() Old=0, New=0 Choose Seq=0 [BTN]: Overwrite [BTN]: Skip\""
+        ]
+      ],
+      [
+        148,
+        149,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        155,
+        156,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        190,
+        192,
+        [
+          "        [us,uk,jp,gr,fr,it] WindowSync( 1, 16, 125 ) // \"You defeated No. 1, but No. 2 and No. 3 will reclaim the princess!\"",
+          "        [es] WindowSync( 1, 16, 124 ) // \"Ha vencido a uno, pífate... ¡Pero los otros dos recuperarán sin falta a la Princesa, páfate!\""
+        ]
+      ],
+      [
+        284,
+        285,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        291,
+        292,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        530,
+        531,
+        [
+          "    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        533,
+        540,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        541,
+        542,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        544,
+        547,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        549,
+        552,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        554,
+        557,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        559,
+        562,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        570,
+        573,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        575,
+        578,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        580,
+        583,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        585,
+        588,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        610,
+        613,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 126 ) // \"Wh-Who’s there?\"",
+          "    [es] WindowAsync( 0, 128, 125 ) // \"  ¿Quién diablos...?  \"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        616,
+        619,
+        [
+          "    RunAnimation( 148 ) // Idle",
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 127 ) // \"Zidane “Oh, whatever...”\"",
+          "    [es] WindowAsync( 0, 128, 126 ) // \" ─Bah, qué más da...\""
+        ]
+      ],
+      [
+        620,
+        621,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        624,
+        627,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 128 ) // \"Zidane “I’ve gotta go back and  check on them!”\"",
+          "    [es] WindowAsync( 0, 128, 127 ) // \" ─Espero que aquellos no hayan estirado la pata...\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        630,
+        631,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 310,
+    "tipo": "field",
+    "nome": "Ice Cavern/Waterfall",
+    "camada": "OFioDaNevoa",
+    "sha256_binario_us": "2da9a292749067aeee94731f025b0e606b486ed12b7856338330d52d54c2e5df",
+    "original": "19dedfa116143fa4a7de923d0cff885c6f772d5d0dc3ed50d4b037fc63fb17ea",
+    "final": "dda5b2d0ed65d23692e38c84f691c100b88ff28aff7b346e40fca80bfbc9c413",
+    "edicoes": [
+      [
+        90,
+        91,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        97,
+        98,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        187,
+        188,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        194,
+        195,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        571,
+        572,
+        [
+          "    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        574,
+        581,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        582,
+        583,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        585,
+        588,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        590,
+        593,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        595,
+        598,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        600,
+        603,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        604,
+        605,
+        [
+          "    SetJumpAnimation( 11670, 4, 14 ) // Jump_1"
+        ]
+      ],
+      [
+        612,
+        615,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        617,
+        620,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        622,
+        625,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        627,
+        630,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 312,
+    "tipo": "field",
+    "nome": "Ice Cavern/Outside",
+    "camada": "OFioDaNevoa",
+    "sha256_binario_us": "7b4201b3ac0d63e77806f7abd63e7625eae61b6da951a5ee21098b70ab4b0024",
+    "original": "56e049afeb5d02dd059359842951fe6476e8ad8d1b3375366914ea179fe7a5c8",
+    "final": "2b0406103007aefe90964f9354f26e86fd17ab90dd1361f1601cef94dff3421b",
+    "edicoes": [
+      [
+        68,
+        69,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        75,
+        76,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        159,
+        160,
+        [
+          "        WindowAsync( 6, 0, 52 ) // \"Error Set Scenario Counter() Old=0, New=0 Choose Seq=0 [BTN]: Overwrite [BTN]: Skip\""
+        ]
+      ],
+      [
+        214,
+        214,
+        [
+          "    }",
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        WorldMap( 9000 ) // O Fio da Nevoa: mapa sem transporte, andando a pe como Vivi",
+          "        return"
+        ]
+      ],
+      [
+        398,
+        400,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 206 ) // \"Dali Villager “Don’t go inside the cavern!”\"",
+          "    [es] WindowAsync( 0, 128, 205 ) // \"Joven de Dali ─Si piensas entrar en la caverna, olvídalo.\""
+        ]
+      ],
+      [
+        403,
+        405,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 207 ) // \"Dali Villager “The ice is melting inside.  It might come crashing down.”\"",
+          "    [es] WindowAsync( 0, 128, 206 ) // \"Joven de Dali ─El hielo ha empezado a derretirse, y se derrumbará en cualquier momento.\""
+        ]
+      ],
+      [
+        427,
+        429,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 206 ) // \"Dali Villager “Don’t go inside the cavern!”\"",
+          "    [es] WindowAsync( 0, 128, 205 ) // \"Joven de Dali ─Si piensas entrar en la caverna, olvídalo.\""
+        ]
+      ],
+      [
+        432,
+        434,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 207 ) // \"Dali Villager “The ice is melting inside.  It might come crashing down.”\"",
+          "    [es] WindowAsync( 0, 128, 206 ) // \"Joven de Dali ─El hielo ha empezado a derretirse, y se derrumbará en cualquier momento.\""
+        ]
+      ],
+      [
+        541,
+        541,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        WorldMap( 9000 ) // O Fio da Nevoa: mapa sem transporte, andando a pe como Vivi",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        641,
+        642,
+        [
+          "    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        644,
+        651,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        652,
+        653,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        655,
+        658,
+        [
+          "    RunModelCode( 16, 571, 4, 907 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 907 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        660,
+        663,
+        [
+          "    RunModelCode( 16, 571, 13, 907 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 907 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        665,
+        668,
+        [
+          "    RunModelCode( 16, 419, 0, 907 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 907 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        670,
+        673,
+        [
+          "    RunModelCode( 16, 419, 8, 907 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 907 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        702,
+        703,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        706,
+        709,
+        [
+          "    RunAnimation( 148 ) // Idle",
+          "    [us,uk,jp,gr,fr,it] WindowSync( 2, 128, 144 ) // \"Zidane “Look, there’s a village.”\"",
+          "    [es] WindowSync( 2, 128, 143 ) // \" ─Mirad... Hay una aldea.\""
+        ]
+      ],
+      [
+        715,
+        718,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 145 ) // \"Zidane “I think I’ve been  there before...”\"",
+          "    [es] WindowAsync( 0, 128, 144 ) // \" ─Creo que la he visto antes...\"",
+          "    RunAnimation( 7017 ) // Think_1_1"
+        ]
+      ],
+      [
+        719,
+        720,
+        [
+          "    RunAnimation( 7011 ) // Think_1_2"
+        ]
+      ],
+      [
+        721,
+        722,
+        [
+          "    SetStandAnimation( 7011 ) // Think_1_2"
+        ]
+      ],
+      [
+        728,
+        732,
+        [
+          "    RunAnimation( 7005 ) // Think_1_3",
+          "    SetStandAnimation( 148 ) // Idle",
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 149 ) // \"Zidane “Wait.  Hold it.”\"",
+          "    [es] WindowAsync( 0, 128, 148 ) // \" ─¡Espera Garnet, espera!\""
+        ]
+      ],
+      [
+        743,
+        746,
+        [
+          "    RunAnimation( 906 ) // Talk",
+          "    [us,uk,jp,gr,fr,it] WindowSync( 0, 128, 150 ) // \"Zidane “You’re a princess!  You can’t just go rushing in there.”\"",
+          "    [es] WindowSync( 0, 128, 149 ) // \" ─Tú eres una princesa... ¿Sabes qué significa eso?\""
+        ]
+      ],
+      [
+        747,
+        750,
+        [
+          "    RunAnimation( 148 ) // Idle",
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 151 ) // \"Zidane “People are looking for you.  You need a new identity.”\"",
+          "    [es] WindowAsync( 0, 128, 150 ) // \" ─Quizá nos estén persiguiendo. Si se sabe que eres princesa, estaremos en peligro.\""
+        ]
+      ],
+      [
+        751,
+        752,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        754,
+        755,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        756,
+        757,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        774,
+        775,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        777,
+        778,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        779,
+        780,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        781,
+        782,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        787,
+        788,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        794,
+        795,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        796,
+        797,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        799,
+        802,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 155 ) // \"Zidane “Dammit, Rusty!  Why don’t you just shut up?”\"",
+          "    [es] WindowAsync( 0, 128, 154 ) // \" ─¡Basta de sermones, tío! No es cosa tuya.\"",
+          "    RunAnimation( 7302 ) // Talk_3_1"
+        ]
+      ],
+      [
+        803,
+        804,
+        [
+          "    RunAnimation( 7312 ) // Talk_3_2"
+        ]
+      ],
+      [
+        805,
+        806,
+        [
+          "    RunAnimation( 7320 ) // Talk_3_3"
+        ]
+      ],
+      [
+        808,
+        811,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 156 ) // \"Zidane “Who do you think you are?  I don’t  take orders from a stuck-up jerk like you!”\"",
+          "    [es] WindowAsync( 0, 128, 155 ) // \" ─¿Quién te crees que eres para darme órdenes, eh?\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        812,
+        813,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        815,
+        816,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        829,
+        832,
+        [
+          "    RunAnimation( 906 ) // Talk",
+          "    [us,uk,jp,gr,fr,it] WindowSync( 0, 128, 162 ) // \"Zidane “That?  That’s a dagger.”\"",
+          "    [es] WindowSync( 0, 128, 161 ) // \" ─Es una daga.\""
+        ]
+      ],
+      [
+        833,
+        835,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 163 ) // \"Zidane “All knives of that length  are called daggers.”\"",
+          "    [es] WindowAsync( 0, 128, 162 ) // \" ─Todas las armas de hoja corta como esta se llaman “dagas”.\""
+        ]
+      ],
+      [
+        836,
+        837,
+        [
+          "    RunAnimation( 914 ) // Yes"
+        ]
+      ],
+      [
+        839,
+        842,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 164 ) // \"Zidane “Short swords are a bit longer.  The big sword you hold with both hands  is called a broadsword.  And...”\"",
+          "    [es] WindowAsync( 0, 128, 163 ) // \" ─Después están las espadas cortas, los sables a dos manos, los cuchillos, que son más pequeños...\"",
+          "    RunAnimation( 906 ) // Talk"
+        ]
+      ],
+      [
+        843,
+        844,
+        [
+          "    RunAnimation( 906 ) // Talk"
+        ]
+      ],
+      [
+        846,
+        847,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        848,
+        849,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        857,
+        859,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        865,
+        866,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        867,
+        868,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        869,
+        870,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        871,
+        872,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        873,
+        874,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        880,
+        883,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 171 ) // \"Zidane “Is that okay with you?” Yes No\"",
+          "    [es] WindowAsync( 0, 128, 170 ) // \" ─¿De verdad te gusta ese nombre? Sí. No.\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        884,
+        885,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        886,
+        887,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        891,
+        894,
+        [
+          "        [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 171 ) // \"Zidane “Is that okay with you?” Yes No\"",
+          "        [es] WindowAsync( 0, 128, 170 ) // \" ─¿De verdad te gusta ese nombre? Sí. No.\"",
+          "        RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        895,
+        896,
+        [
+          "        RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        897,
+        898,
+        [
+          "        RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        906,
+        907,
+        [
+          "        WindowAsync( 6, 0, 52 ) // \"Error Set Scenario Counter() Old=0, New=0 Choose Seq=0 [BTN]: Overwrite [BTN]: Skip\""
+        ]
+      ],
+      [
+        918,
+        921,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 174 ) // \"Zidane “Great, Dagger.  Now, let’s work on your speech...”\"",
+          "    [es] WindowAsync( 0, 128, 173 ) // \" ─¡Muy bien, ! Ahora tienes que cambiar tu manera de hablar...\"",
+          "    RunAnimation( 906 ) // Talk"
+        ]
+      ],
+      [
+        923,
+        926,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 175 ) // \"Zidane “Try to sound more casual.  Like me.”\"",
+          "    [es] WindowAsync( 0, 128, 174 ) // \" ─Trata de hablar como nosotros, como la gente común.\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        927,
+        928,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        932,
+        934,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        936,
+        939,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 177 ) // \"Zidane “No, no, no...”\"",
+          "    [es] WindowAsync( 0, 128, 176 ) // \" ─¡No, no...! Debes decir...\"",
+          "    RunAnimation( 910 ) // No"
+        ]
+      ],
+      [
+        944,
+        947,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 178 ) // \"Zidane (What would Vivi say...?)\"",
+          "    [es] WindowAsync( 0, 128, 177 ) // \" (¿Cómo diría ...?)\"",
+          "    RunAnimation( 7017 ) // Think_1_1"
+        ]
+      ],
+      [
+        948,
+        949,
+        [
+          "    SetStandAnimation( 7011 ) // Think_1_2"
+        ]
+      ],
+      [
+        954,
+        956,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    RunAnimation( 7005 ) // Think_1_3"
+        ]
+      ],
+      [
+        959,
+        962,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 180 ) // \"Zidane “Just say...  ‘Alrighty.’”\"",
+          "    [es] WindowAsync( 0, 128, 179 ) // \" ─Debes decir “Vale, haré lo que pueda”.\"",
+          "    RunAnimation( 906 ) // Talk"
+        ]
+      ],
+      [
+        965,
+        967,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 182 ) // \"Zidane “You’re getting the hang of it!”\"",
+          "    [es] WindowAsync( 0, 128, 181 ) // \" ─¡Bravo, !\""
+        ]
+      ],
+      [
+        968,
+        969,
+        [
+          "    RunAnimation( 914 ) // Yes"
+        ]
+      ],
+      [
+        971,
+        972,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        973,
+        976,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 183 ) // \"Zidane “Well...  Let’s go.”\"",
+          "    [es] WindowAsync( 0, 128, 182 ) // \" ─Y ahora, ¡en marcha!\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        977,
+        978,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        979,
+        980,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1085,
+        1087,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 3, 128, 157 ) // \"Vivi “You guys!”\"",
+          "    [es] WindowAsync( 3, 128, 156 ) // \" ─¡No os peleéis!\""
+        ]
+      ],
+      [
+        1100,
+        1102,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 3, 128, 179 ) // \"?\"",
+          "    [es] WindowAsync( 3, 128, 178 ) // \"  ¿?  \""
+        ]
+      ],
+      [
+        1242,
+        1246,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowSync( 0, 128, 142 ) // \"Garnet “We made it through the Mist!”\"",
+          "    [es] WindowSync( 0, 128, 141 ) // \"Garnet ─¡Al fin estamos por encima de la “niebla”!\"",
+          "    [us,uk,jp,gr,fr,it] WindowSync( 1, 128, 143 ) // \"Garnet “Oh, the sun feels great!”\"",
+          "    [es] WindowSync( 1, 128, 142 ) // \"Garnet ─¡Qué bueno es estar bajo el cielo azul!\""
+        ]
+      ],
+      [
+        1262,
+        1264,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowSync( 1, 128, 146 ) // \"Garnet “It sounds like you’ve been  everywhere, Zidane.”\"",
+          "    [es] WindowSync( 1, 128, 145 ) // \"Garnet ─Se diría que sois hombre de mundo, ...\""
+        ]
+      ],
+      [
+        1265,
+        1267,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 147 ) // \"Garnet “The only other worlds I’ve  visited are in books.”\"",
+          "    [es] WindowAsync( 1, 128, 146 ) // \"Garnet ─El único mundo que yo conozco es el que he visto en los libros...\""
+        ]
+      ],
+      [
+        1270,
+        1272,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 148 ) // \"Garnet “You may have been to that village.  Let’s go visit.”\"",
+          "    [es] WindowAsync( 1, 128, 147 ) // \"Garnet ─Puede que sea la aldea que conocéis, . ¡Vamos!\""
+        ]
+      ],
+      [
+        1332,
+        1334,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 158 ) // \"Garnet “Stop it, you two!”\"",
+          "    [es] WindowAsync( 1, 128, 157 ) // \"Garnet ─¡Basta, los dos!\""
+        ]
+      ],
+      [
+        1346,
+        1348,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 159 ) // \"Garnet “...Steiner, I do not  intend to return to the castle.”\"",
+          "    [es] WindowAsync( 1, 128, 158 ) // \"Garnet ─... No tengo intención de volver al castillo.\""
+        ]
+      ],
+      [
+        1352,
+        1354,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 160 ) // \"Garnet “And I do see Zidane’s point.  I need a new name...”\"",
+          "    [es] WindowAsync( 1, 128, 159 ) // \"Garnet ─Por otra parte, quizá sea peligroso que me llaméis Garnet...\""
+        ]
+      ],
+      [
+        1367,
+        1369,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 161 ) // \"Garnet “Zidane...  What is this called?”\"",
+          "    [es] WindowAsync( 1, 128, 160 ) // \"Garnet ─... ¿Cómo se llama esta arma?\""
+        ]
+      ],
+      [
+        1389,
+        1391,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowSync( 1, 128, 165 ) // \"Garnet “Oh, okay...  I understand now.”\"",
+          "    [es] WindowSync( 1, 128, 164 ) // \"Garnet ─S... sí... Ya está bien, gracias.\""
+        ]
+      ],
+      [
+        1400,
+        1402,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowSync( 1, 128, 166 ) // \"Garnet “So this is called a ‘dagger’...”\"",
+          "    [es] WindowSync( 1, 128, 165 ) // \"Garnet ─De modo que esto es una daga...\""
+        ]
+      ],
+      [
+        1415,
+        1417,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowSync( 1, 128, 168 ) // \"Garnet “I’ve decided!  From now on, my name is...”\"",
+          "    [es] WindowSync( 1, 128, 167 ) // \"Garnet ─¡Lo he decidido! Desde ahora me llamaréis...\""
+        ]
+      ],
+      [
+        1424,
+        1426,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 169 ) // \"Garnet “I will be called Dagger from now on.  What do you think, Zidane?”\"",
+          "    [es] WindowAsync( 1, 128, 168 ) // \"Garnet ─Desde ahora me llamaréis . ¿Qué os parece, ?\""
+        ]
+      ],
+      [
+        1441,
+        1443,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 172 ) // \"Garnet “I’ll pick a different name.”\"",
+          "    [es] WindowAsync( 1, 128, 171 ) // \"Garnet ─No... Lo pensaré mejor.\""
+        ]
+      ],
+      [
+        1453,
+        1455,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 173 ) // \"Garnet “Let’s see...”\"",
+          "    [es] WindowAsync( 1, 128, 172 ) // \"Garnet ─Dejadme ver...\""
+        ]
+      ],
+      [
+        1472,
+        1474,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 170 ) // \"Garnet “I will be called Dagger from now on.  Is that better?”\"",
+          "    [es] WindowAsync( 1, 128, 169 ) // \"Garnet ─Bien, entonces seré . ¿De acuerdo, ?\""
+        ]
+      ],
+      [
+        1490,
+        1492,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowSync( 1, 128, 176 ) // \"Dagger “I shall try.”\"",
+          "    [es] WindowSync( 1, 128, 175 ) // \" ─Lo intentaré, os lo prometo.\""
+        ]
+      ],
+      [
+        1498,
+        1500,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 181 ) // \"Dagger “A-Alrighty!”\"",
+          "    [es] WindowAsync( 1, 128, 180 ) // \" ─... ¡Vale, haré lo que pueda!\""
+        ]
+      ],
+      [
+        1638,
+        1640,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 2, 128, 152 ) // \"Steiner “Insolent fool!  The princess need not sneak around!”\"",
+          "    [es] WindowAsync( 2, 128, 151 ) // \" ─¿Qué dices, granuja? ¡La Princesa no necesita esconderse ni fingir!\""
+        ]
+      ],
+      [
+        1659,
+        1661,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 2, 128, 153 ) // \"Steiner “Besides, we’re heading back to the  castle.  You leave her alone.”\"",
+          "    [es] WindowAsync( 2, 128, 152 ) // \" ─Además, regresaremos de inmediato al castillo.\""
+        ]
+      ],
+      [
+        1668,
+        1670,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowSync( 2, 128, 154 ) // \"Steiner “And you will address her as  ‘Princess’ from now on,  you silly peasant!”\"",
+          "    [es] WindowSync( 2, 128, 153 ) // \" ─A propósito, debes ser más respetuoso con la Princesa. ¡Nada de llamarla por el nombre!\""
+        ]
+      ],
+      [
+        1676,
+        1678,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 2, 128, 167 ) // \"Steiner “Princess!  It’s a weapon!  Please be careful.”\"",
+          "    [es] WindowAsync( 2, 128, 166 ) // \" ─¡Con cuidado, Princesa! Un arma es un arma, por pequeña que sea.\""
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1452,
+    "tipo": "field",
+    "nome": "Mage Village/Cemetery",
+    "camada": "OFioDaNevoa",
+    "sha256_binario_us": "46d17f61f0bcb453cf899d0f85685b790b5008d288f0d12495300fffc691665a",
+    "original": "8cfa36a4c5e9d530cadd466147603c33135aa1b9a082acbd0c8d080064c76c93",
+    "final": "db8b9a68d5959a78714a36c23d8f3bf3ac46c6eaeb23041737b2968393e4bb7f",
+    "edicoes": [
+      [
+        52,
+        52,
+        [
+          "    InitObject( 13, 0 ) // Luz das Luzes da Nevoa (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        112,
+        113,
+        [
+          "        WindowAsync( 6, 0, 55 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        119,
+        120,
+        [
+          "        WindowAsync( 6, 0, 55 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        172,
+        173,
+        [
+          "        WindowAsync( 6, 0, 55 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        179,
+        180,
+        [
+          "        WindowAsync( 6, 0, 55 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        217,
+        218,
+        [
+          "        WindowSyncEx( 8, 0, 128, 220 ) // Black_MageB ; \"Black Mage No. 288 “Is he the one who came here  with that group of humans?”\""
+        ]
+      ],
+      [
+        222,
+        223,
+        [
+          "        WindowSyncEx( 8, 0, 128, 221 ) // Black_MageB ; \"Black Mage No. 288 “He’s alright.  Look into his eyes.  He’s aware, just like us.”\""
+        ]
+      ],
+      [
+        225,
+        227,
+        [
+          "        WindowSyncEx( 12, 0, 128, 222 ) // Vivi ; \"Vivi “Th-Thanks... Um...  What are you all doing here?”\"",
+          "        WindowSyncEx( 8, 0, 128, 223 ) // Black_MageB ; \"Black Mage No. 288 “We escaped together from  Alexandria and the cargo ships.”\""
+        ]
+      ],
+      [
+        229,
+        230,
+        [
+          "        WindowSyncEx( 12, 0, 128, 224 ) // Vivi ; \"Vivi “This far!?”\""
+        ]
+      ],
+      [
+        231,
+        232,
+        [
+          "        WindowSyncEx( 8, 0, 128, 225 ) // Black_MageB ; \"Black Mage No. 288 “That’s right.  We wanted to live  in a world where there were no humans.  To find that, we had to cross the ocean.”\""
+        ]
+      ],
+      [
+        236,
+        237,
+        [
+          "        WindowSyncEx( 12, 0, 128, 226 ) // Vivi ; \"Vivi “I see...”\""
+        ]
+      ],
+      [
+        243,
+        244,
+        [
+          "        WindowSyncEx( 12, 0, 128, 227 ) // Vivi ; \"Vivi “So... Um, what’s this?”\""
+        ]
+      ],
+      [
+        247,
+        249,
+        [
+          "        WindowSyncEx( 7, 0, 128, 228 ) // Black_MageD ; \"Black Mage No. 56 “This is a...uh...  What’s the word...?”\"",
+          "        WindowSyncEx( 8, 0, 128, 229 ) // Black_MageB ; \"Black Mage No. 288 “It’s a cemetery.”\""
+        ]
+      ],
+      [
+        251,
+        253,
+        [
+          "        WindowSyncEx( 7, 0, 128, 230 ) // Black_MageD ; \"Black Mage No. 56 “Right.  A cemetery.”\"",
+          "        WindowSyncEx( 12, 0, 128, 231 ) // Vivi ; \"Vivi “A cemetery...?”\""
+        ]
+      ],
+      [
+        255,
+        256,
+        [
+          "        WindowSyncEx( 12, 0, 128, 232 ) // Vivi ; \"Vivi “So...  Underneath the ground─”\""
+        ]
+      ],
+      [
+        257,
+        258,
+        [
+          "        WindowSyncEx( 8, 0, 128, 233 ) // Black_MageB ; \"Black Mage No. 288 “Yes, our friends  are buried under here...”\""
+        ]
+      ],
+      [
+        259,
+        261,
+        [
+          "        WindowSyncEx( 12, 0, 128, 234 ) // Vivi ; \"Vivi “But...why?”\"",
+          "        WindowAsyncEx( 8, 1, 128, 235 ) // Black_MageB ; \"Black Mage No. 288 “That’s because...”\""
+        ]
+      ],
+      [
+        264,
+        266,
+        [
+          "        WindowSyncEx( 7, 0, 128, 236 ) // Black_MageD ; \"Black Mage No. 56 “I...I came here with Mr. 36.  We escaped together.”\"",
+          "        WindowSyncEx( 7, 0, 128, 237 ) // Black_MageD ; \"Black Mage No. 56 “We had so many things to learn.  It was really scary at first,  but we helped each other.”\""
+        ]
+      ],
+      [
+        267,
+        269,
+        [
+          "        WindowSyncEx( 7, 0, 128, 238 ) // Black_MageD ; \"Black Mage No. 56 “Then one day, Mr. 36 stopped moving.  He just stopped... Wouldn’t move or  say anything.”\"",
+          "        WindowSyncEx( 7, 0, 128, 239 ) // Black_MageD ; \"Black Mage No. 56 “My friend who knows lots of things  told me that this was what ‘death’  was, and we had to bury him.”\""
+        ]
+      ],
+      [
+        271,
+        273,
+        [
+          "        WindowSyncEx( 7, 0, 128, 240 ) // Black_MageD ; \"Black Mage No. 56 “Mr. 36 is buried under the ground now.  But I don’t understand why.”\"",
+          "        WindowSyncEx( 7, 0, 128, 241 ) // Black_MageD ; \"Black Mage No. 56 “He’s going to come out again one day,  right?  When he does, I’m going to  wash him off in the pond.”\""
+        ]
+      ],
+      [
+        276,
+        278,
+        [
+          "        WindowSyncEx( 12, 0, 128, 242 ) // Vivi ; \"Vivi “Wh-What’s he talking about...?”\"",
+          "        WindowSyncEx( 8, 0, 128, 245 ) // Black_MageB ; \"......\""
+        ]
+      ],
+      [
+        279,
+        281,
+        [
+          "        WindowSyncEx( 12, 0, 128, 243 ) // Vivi ; \"Vivi “Was it a disease?  Or was he hurt?”\"",
+          "        WindowSyncEx( 8, 0, 128, 245 ) // Black_MageB ; \"......\""
+        ]
+      ],
+      [
+        283,
+        285,
+        [
+          "        WindowSyncEx( 12, 0, 128, 244 ) // Vivi ; \"Vivi “Tell me!  Why?”\"",
+          "        WindowAsyncEx( 8, 0, 128, 235 ) // Black_MageB ; \"Black Mage No. 288 “That’s because...”\""
+        ]
+      ],
+      [
+        678,
+        679,
+        [
+          "            WindowSyncEx( 12, 0, 128, 390 ) // Vivi ; \"Vivi “Where is everyone!?”\""
+        ]
+      ],
+      [
+        680,
+        681,
+        [
+          "            WindowSyncEx( 8, 0, 128, 391 ) // Black_MageB ; \"Black Mage No. 288 “They went away with Kuja...  Two other guys stayed behind.  They’re probably at the chocobo shack...”\""
+        ]
+      ],
+      [
+        682,
+        683,
+        [
+          "            WindowSyncEx( 12, 0, 128, 392 ) // Vivi ; \"Vivi “Why!?  Why did they go with him!?”\""
+        ]
+      ],
+      [
+        684,
+        685,
+        [
+          "            WindowSyncEx( 8, 0, 128, 393 ) // Black_MageB ; \"Black Mage No. 288 “They learned about our lifespan...  We can live only for a given amount  of time.”\""
+        ]
+      ],
+      [
+        687,
+        688,
+        [
+          "            WindowSyncEx( 8, 0, 128, 394 ) // Black_MageB ; \"Black Mage No. 288 “Kuja said he knew how to extend our  life spans, so everyone followed him...”\""
+        ]
+      ],
+      [
+        690,
+        692,
+        [
+          "            WindowSyncEx( 12, 0, 128, 395 ) // Vivi ; \"Vivi “He’s lying!  I bet he’s lying!”\"",
+          "            WindowSyncEx( 12, 0, 128, 396 ) // Vivi ; \"Vivi “Look what he’s done to us.  He’s been  using us, treating us like puppets.”\""
+        ]
+      ],
+      [
+        694,
+        696,
+        [
+          "            WindowSyncEx( 8, 0, 128, 397 ) // Black_MageB ; \"Black Mage No. 288 “...Maybe we are just puppets,  created to serve humans.”\"",
+          "            WindowSyncEx( 12, 0, 128, 103 ) // Vivi ; \"!\""
+        ]
+      ],
+      [
+        697,
+        698,
+        [
+          "            WindowSyncEx( 11, 0, 128, 398 ) // Zidane ; \"Zidane “Come on.  That’s nonsense.”\""
+        ]
+      ],
+      [
+        701,
+        702,
+        [
+          "            WindowSyncEx( 12, 0, 128, 399 ) // Vivi ; \"Vivi “...Where did they go?”\""
+        ]
+      ],
+      [
+        705,
+        706,
+        [
+          "            WindowSyncEx( 8, 0, 128, 400 ) // Black_MageB ; \"Black Mage No. 288 “...I can’t tell you that.  I can’t betray them.”\""
+        ]
+      ],
+      [
+        709,
+        710,
+        [
+          "            WindowSyncEx( 12, 0, 128, 401 ) // Vivi ; \"Vivi “Then why didn’t you go with them?”\""
+        ]
+      ],
+      [
+        711,
+        712,
+        [
+          "            WindowSyncEx( 8, 0, 128, 245 ) // Black_MageB ; \"......\""
+        ]
+      ],
+      [
+        713,
+        714,
+        [
+          "            WindowSyncEx( 12, 0, 128, 402 ) // Vivi ; \"Vivi “You said the two other guys are  in the chocobo shack, right?”\""
+        ]
+      ],
+      [
+        715,
+        716,
+        [
+          "            WindowSyncEx( 8, 0, 128, 245 ) // Black_MageB ; \"......\""
+        ]
+      ],
+      [
+        721,
+        722,
+        [
+          "            WindowSyncEx( 11, 0, 128, 403 ) // Zidane ; \"Zidane “Vivi!”\""
+        ]
+      ],
+      [
+        731,
+        732,
+        [
+          "                WindowAsync( 6, 0, 54 ) // \"Error Set Scenario Counter() Old=0, New=0 Choose Seq=0 [BTN]: Overwrite [BTN]: Skip\""
+        ]
+      ],
+      [
+        762,
+        763,
+        [
+          "    WindowSyncEx( 11, 0, 128, 250 ) // Zidane ; \"Zidane “Hey, how come you  guys can all talk?”\""
+        ]
+      ],
+      [
+        764,
+        765,
+        [
+          "    WindowSyncEx( 8, 0, 128, 251 ) // Black_MageB ; \"Black Mage No. 288 “We became aware one day, each  under different circumstances.”\""
+        ]
+      ],
+      [
+        767,
+        768,
+        [
+          "    WindowSyncEx( 11, 0, 128, 252 ) // Zidane ; \"Zidane “Became aware?  How?”\""
+        ]
+      ],
+      [
+        770,
+        771,
+        [
+          "    WindowSyncEx( 8, 0, 128, 253 ) // Black_MageB ; \"Black Mage No. 288 “Do you remember being born?”\""
+        ]
+      ],
+      [
+        773,
+        774,
+        [
+          "    WindowSyncEx( 11, 0, 128, 254 ) // Zidane ; \"Zidane “No, not really.”\""
+        ]
+      ],
+      [
+        776,
+        778,
+        [
+          "    WindowSyncEx( 8, 0, 128, 255 ) // Black_MageB ; \"Black Mage No. 288 “It was the same with me.  I just woke up one day...”\"",
+          "    WindowSyncEx( 8, 0, 128, 256 ) // Black_MageB ; \"Black Mage No. 288 “...and there was a human body  lying next to me.”\""
+        ]
+      ],
+      [
+        779,
+        781,
+        [
+          "    WindowSyncEx( 8, 0, 128, 257 ) // Black_MageB ; \"Black Mage No. 288 “His body was covered in blood.”\"",
+          "    WindowSyncEx( 8, 0, 128, 258 ) // Black_MageB ; \"Black Mage No. 288 “It scared me...  I didn’t know what it meant.”\""
+        ]
+      ],
+      [
+        782,
+        784,
+        [
+          "    WindowSyncEx( 8, 0, 128, 259 ) // Black_MageB ; \"Black Mage No. 288 “I ran as fast as I could.  When I looked around, I was far away  from the front line.”\"",
+          "    WindowSyncEx( 8, 0, 128, 260 ) // Black_MageB ; \"Black Mage No. 288 “There were many others like me,  and we decided to escape together.”\""
+        ]
+      ],
+      [
+        786,
+        787,
+        [
+          "    WindowSyncEx( 8, 0, 128, 261 ) // Black_MageB ; \"Black Mage No. 288 “We heard about this village after  roaming around for a while.  That’s how I ended up here.”\""
+        ]
+      ],
+      [
+        788,
+        789,
+        [
+          "    WindowSyncEx( 11, 0, 128, 262 ) // Zidane ; \"Zidane “I see...”\""
+        ]
+      ],
+      [
+        963,
+        964,
+        [
+          "        [us,jp] WindowSync( 1, 64, 84 ) // \"Select event Life On The Run Different Language Visitor, Not Invader Gourmand’s Nose Everyday Life Life Cycle Dummy Dummy Dummy Dummy Dummy Dummy Dummy Dummy Dummy Cancel\""
+        ]
+      ],
+      [
+        974,
+        975,
+        [
+          "            [us,jp] WindowAsync( 0, 64, 85 ) // \"Life On The Run\""
+        ]
+      ],
+      [
+        1006,
+        1007,
+        [
+          "            [us,jp] WindowAsync( 0, 64, 86 ) // \"Different Language\""
+        ]
+      ],
+      [
+        1038,
+        1039,
+        [
+          "            [us,jp] WindowAsync( 0, 64, 87 ) // \"Visitor, Not Invader\""
+        ]
+      ],
+      [
+        1070,
+        1071,
+        [
+          "            [us,jp] WindowAsync( 0, 64, 88 ) // \"Gourmand’s Nose\""
+        ]
+      ],
+      [
+        1102,
+        1103,
+        [
+          "            [us,jp] WindowAsync( 0, 64, 89 ) // \"Everyday Life\""
+        ]
+      ],
+      [
+        1134,
+        1135,
+        [
+          "            [us,jp] WindowAsync( 0, 64, 90 ) // \"Life Cycle\""
+        ]
+      ],
+      [
+        1185,
+        1186,
+        [
+          "        [uk,gr,fr,it,es] WindowSync( 1, 64, 84 ) // \"Select event Life On The Run Different Language Visitor, Not Invader Gourmand’s Nose Everyday Life Life Cycle Dummy Dummy Dummy Dummy Dummy Dummy Dummy Dummy Dummy Cancel\""
+        ]
+      ],
+      [
+        1196,
+        1197,
+        [
+          "            [uk,gr,fr,it,es] WindowAsync( 0, 64, 85 ) // \"Life On The Run\""
+        ]
+      ],
+      [
+        1228,
+        1229,
+        [
+          "            [uk,gr,fr,it,es] WindowAsync( 0, 64, 86 ) // \"Different Language\""
+        ]
+      ],
+      [
+        1268,
+        1269,
+        [
+          "            [uk,gr,fr,it,es] WindowAsync( 0, 64, 87 ) // \"Visitor, Not Invader\""
+        ]
+      ],
+      [
+        1308,
+        1309,
+        [
+          "            [uk,gr,fr,it,es] WindowAsync( 0, 64, 88 ) // \"Gourmand’s Nose\""
+        ]
+      ],
+      [
+        1348,
+        1349,
+        [
+          "            [uk,gr,fr,it,es] WindowAsync( 0, 64, 89 ) // \"Everyday Life\""
+        ]
+      ],
+      [
+        1388,
+        1389,
+        [
+          "            [uk,gr,fr,it,es] WindowAsync( 0, 64, 90 ) // \"Life Cycle\""
+        ]
+      ],
+      [
+        1474,
+        1475,
+        [
+          "        WindowSync( 0, 128, 247 ) // \"Black Mage No. 56 “I wonder what it’s like down there?  Is it warm or cold?”\""
+        ]
+      ],
+      [
+        1476,
+        1477,
+        [
+          "        WindowSync( 0, 128, 481 ) // \"Black Mage No. 56 “The fear of death made me run away  from this village, but in the end, I realized  that this is my favorite place...”\"",
+          "        // tarefa da vila: flores (quem pede)",
+          "        if ( VARL_GenBool_12803 == 0 ) {",
+          "            WindowSync( 0, 128, 247 ) // pedido",
+          "            set VARL_GenBool_12803 = 1",
+          "        } else {",
+          "            if ( VARL_GenBool_12805 == 0 ) {",
+          "                if ( VARL_GenBool_12804 == 1 ) {",
+          "                    WindowSync( 0, 128, 386 ) // agradece",
+          "                    set VARL_GenBool_12805 = 1",
+          "                    RunSoundCode3( 53248, 108, 0, -128, 125 )",
+          "                    SetTextVariable( 0, 237 )",
+          "                    AddItem( 237, 2 )",
+          "                    WindowSync( 7, 0, 56 ) // \"  Received Item!  \"",
+          "                } else {",
+          "                    WindowSync( 0, 128, 247 ) // lembra o pedido",
+          "                }",
+          "            }",
+          "        }",
+          "        if ( VARL_GenBool_12801 == 0 ) { // presente de despedida: No 56, Phoenix Down",
+          "            set VARL_GenBool_12801 = 1",
+          "            RunSoundCode3( 53248, 108, 0, -128, 125 )",
+          "            SetTextVariable( 0, 240 )",
+          "            AddItem( 240, 1 )",
+          "            WindowSync( 7, 0, 56 ) // \"  Received Item!  \"",
+          "        }",
+          "        // Luzes da Nevoa (mini-jogo): liberado depois do recado das flores",
+          "        if ( VARL_GenBool_12805 == 1 ) {",
+          "            WindowSync( 0, 128, 250 ) // convite",
+          "            set VAR_GlobUInt8_48 = GetDialogChoice",
+          "            if ( VAR_GlobUInt8_48 == 1 ) {",
+          "                WindowSync( 0, 128, 252 ) // regras",
+          "                WindowSync( 0, 128, 250 ) // convite de novo",
+          "                set VAR_GlobUInt8_48 = GetDialogChoice",
+          "            }",
+          "            if ( VAR_GlobUInt8_48 == 0 ) {",
+          "                WindowSync( 5, 0, 254 ) // Naquela noite...",
+          "                if ( VAR_GlobUInt8_17 == 255 ) {",
+          "                    set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))",
+          "                }",
+          "                CalculateScreenPosition( 250 ) // Player Character",
+          "                FadeFilter( 6, 30, VAR_GlobUInt8_17, 100, 100, 40 )",
+          "                Wait( 30 )",
+          "                set VAR_GlobUInt8_40 = 0",
+          "                set VAR_GlobUInt8_41 = 0",
+          "                set VAR_GlobUInt8_42 = 6",
+          "                while ( VAR_GlobUInt8_41 < 10 ) {",
+          "                    Wait( 20 )",
+          "                    set VAR_GlobUInt8_43 = ( GetRandom % 4 )",
+          "                    set VAR_GlobInt16_44 = ( GetEntryPosX(250) - 320 )",
+          "                    set VAR_GlobInt16_46 = ( GetEntryPosY(250) + 260 )",
+          "                    set VAR_GlobInt16_50 = ( GetEntryPosZ(250) - 280 )",
+          "                    if ( ( VAR_GlobUInt8_43 & 1 ) != 0 ) {",
+          "                        set VAR_GlobInt16_44 += 640",
+          "                    }",
+          "                    if ( VAR_GlobUInt8_43 >= 2 ) {",
+          "                        set VAR_GlobInt16_46 -= 420",
+          "                    }",
+          "                    RunScriptSync( 2, 13, 20 ) // a luz aparece",
+          "                    RunScriptAsync( 2, 250, 41 ) // Vivi olha para a luz",
+          "                    set VAR_GlobInt16_52 = 1",
+          "                    set VAR_GlobUInt8_49 = 0",
+          "                    set VAR_GlobUInt8_48 = 0",
+          "                    while ( VAR_GlobUInt8_48 == 0 ) {",
+          "                        SetObjectSize( 13, VAR_GlobInt16_52, VAR_GlobInt16_52, VAR_GlobInt16_52 )",
+          "                        Wait( 1 )",
+          "                        if ( IsButton(131072L) ) {",
+          "                            if ( VAR_GlobInt16_52 >= 96 ) {",
+          "                                set VAR_GlobUInt8_48 = 1",
+          "                            } else {",
+          "                                set VAR_GlobUInt8_48 = 2",
+          "                            }",
+          "                        }",
+          "                        if ( VAR_GlobUInt8_49 == 0 ) {",
+          "                            set VAR_GlobInt16_52 += VAR_GlobUInt8_42",
+          "                            if ( VAR_GlobInt16_52 >= 127 ) {",
+          "                                set VAR_GlobUInt8_49 = 1",
+          "                            }",
+          "                        } else {",
+          "                            set VAR_GlobInt16_52 -= VAR_GlobUInt8_42",
+          "                            if ( VAR_GlobInt16_52 <= 4 ) {",
+          "                                set VAR_GlobUInt8_48 = 2",
+          "                            }",
+          "                        }",
+          "                    }",
+          "                    if ( VAR_GlobUInt8_48 == 1 ) {",
+          "                        RunScriptAsync( 2, 250, 40 ) // Vivi lanca Fogo",
+          "                        RunSoundCode3( 53248, 2490, 0, -73, 125 )",
+          "                        Wait( 12 )",
+          "                        RunSoundCode3( 53248, 2491, 0, -73, 125 )",
+          "                        while ( VAR_GlobInt16_52 < 220 ) {",
+          "                            set VAR_GlobInt16_52 += 12",
+          "                            SetObjectSize( 13, VAR_GlobInt16_52, VAR_GlobInt16_52, VAR_GlobInt16_52 )",
+          "                            Wait( 1 )",
+          "                        }",
+          "                        set VAR_GlobUInt8_40 += 1",
+          "                    } else {",
+          "                        RunSoundCode3( 53248, 103, 0, -128, 125 )",
+          "                        while ( VAR_GlobInt16_52 > 4 ) {",
+          "                            set VAR_GlobInt16_52 -= 8",
+          "                            SetObjectSize( 13, VAR_GlobInt16_52, VAR_GlobInt16_52, VAR_GlobInt16_52 )",
+          "                            Wait( 1 )",
+          "                        }",
+          "                    }",
+          "                    RunScriptSync( 2, 13, 21 ) // a luz some",
+          "                    set VAR_GlobUInt8_41 += 1",
+          "                    if ( VAR_GlobUInt8_42 < 14 ) {",
+          "                        set VAR_GlobUInt8_42 += 1",
+          "                    }",
+          "                }",
+          "                Wait( 20 )",
+          "                if ( VAR_GlobUInt8_17 == 255 ) {",
+          "                    set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))",
+          "                }",
+          "                CalculateScreenPosition( 250 ) // Player Character",
+          "                FadeFilter( 6, 30, VAR_GlobUInt8_17, 0, 0, 0 )",
+          "                Wait( 30 )",
+          "                SetTextVariable( 3, VAR_GlobUInt8_40 )",
+          "                WindowSync( 0, 128, 260 ) // resultado",
+          "                if ( VAR_GlobUInt8_40 > VARL_GenUInt16_1602 ) {",
+          "                    set VARL_GenUInt16_1602 = VAR_GlobUInt8_40",
+          "                    WindowSync( 0, 128, 261 ) // recorde",
+          "                }",
+          "                if ( VAR_GlobUInt8_40 >= 5 ) {",
+          "                    if ( VARL_GenBool_12812 == 0 ) {",
+          "                        set VARL_GenBool_12812 = 1",
+          "                        RunSoundCode3( 53248, 108, 0, -128, 125 )",
+          "                        SetTextVariable( 0, 237 )",
+          "                        AddItem( 237, 2 )",
+          "                        WindowSync( 7, 0, 56 ) // premio por 5 luzes",
+          "                    }",
+          "                }",
+          "                if ( VAR_GlobUInt8_40 >= 8 ) {",
+          "                    if ( VARL_GenBool_12813 == 0 ) {",
+          "                        set VARL_GenBool_12813 = 1",
+          "                        RunSoundCode3( 53248, 108, 0, -128, 125 )",
+          "                        SetTextVariable( 0, 238 )",
+          "                        AddItem( 238, 2 )",
+          "                        WindowSync( 7, 0, 56 ) // premio por 8 luzes",
+          "                    }",
+          "                }",
+          "                if ( VAR_GlobUInt8_40 >= 10 ) {",
+          "                    if ( VARL_GenBool_12814 == 0 ) {",
+          "                        set VARL_GenBool_12814 = 1",
+          "                        RunSoundCode3( 53248, 108, 0, -128, 125 )",
+          "                        SetTextVariable( 0, 239 )",
+          "                        AddItem( 239, 1 )",
+          "                        WindowSync( 7, 0, 56 ) // premio por 10 luzes",
+          "                    }",
+          "                }",
+          "            }",
+          "        }"
+        ]
+      ],
+      [
+        1515,
+        1516,
+        [
+          "            WindowSync( 0, 128, 92 ) // \"Black Mage No. 0 “Oh, you want to play a card game?” Yes No\""
+        ]
+      ],
+      [
+        1544,
+        1545,
+        [
+          "            WindowSync( 0, 128, 93 ) // \"Black Mage No. 0 “You need 5 cards to play.”\""
+        ]
+      ],
+      [
+        1547,
+        1548,
+        [
+          "        WindowSync( 0, 128, 94 ) // \"Black Mage No. 0 “...I don’t feel like  playing cards right now.”\""
+        ]
+      ],
+      [
+        1566,
+        1567,
+        [
+          "    WindowAsync( 0, 128, 102 ) // \"!\""
+        ]
+      ],
+      [
+        1628,
+        1630,
+        [
+          "                WindowSync( 0, 128, 248 ) // \"Black Mage No. 288 “Many of our friends stopped moving  recently.  The ones that were produced  earlier stopped first...”\"",
+          "                WindowSync( 0, 128, 249 ) // \"Black Mage No. 288 “Maybe our life span  is limited...”\""
+        ]
+      ],
+      [
+        1633,
+        1634,
+        [
+          "                WindowSync( 0, 128, 263 ) // \"Black Mage No. 288 “Please take good care of him.  We’ll be waiting to hear his stories.”\""
+        ]
+      ],
+      [
+        1641,
+        1642,
+        [
+          "            WindowSync( 0, 128, 245 ) // \"......\""
+        ]
+      ],
+      [
+        1643,
+        1645,
+        [
+          "            WindowSync( 0, 128, 482 ) // \"Black Mage No. 288 “We’re all perplexed about what happened...”\"",
+          "            WindowSync( 0, 128, 483 ) // \"Black Mage No. 288 “But life goes on, even while  we try to make sense of it.”\"",
+          "            // tarefa da vila: livro de estrelas (quem pede)",
+          "            if ( VARL_GenBool_12806 == 0 ) {",
+          "                WindowSync( 0, 128, 248 ) // pedido",
+          "                set VARL_GenBool_12806 = 1",
+          "            } else {",
+          "                if ( VARL_GenBool_12808 == 0 ) {",
+          "                    if ( VARL_GenBool_12807 == 1 ) {",
+          "                        WindowSync( 0, 128, 249 ) // agradece",
+          "                        set VARL_GenBool_12808 = 1",
+          "                        RunSoundCode3( 53248, 108, 0, -128, 125 )",
+          "                        SetTextVariable( 0, 239 )",
+          "                        AddItem( 239, 1 )",
+          "                        WindowSync( 7, 0, 56 ) // \"  Received Item!  \"",
+          "                    } else {",
+          "                        WindowSync( 0, 128, 248 ) // lembra o pedido",
+          "                    }",
+          "                }",
+          "            }",
+          "            if ( VARL_GenBool_12802 == 0 ) { // presente de despedida: No 288, Ether",
+          "                set VARL_GenBool_12802 = 1",
+          "                RunSoundCode3( 53248, 108, 0, -128, 125 )",
+          "                SetTextVariable( 0, 238 )",
+          "                AddItem( 238, 1 )",
+          "                WindowSync( 7, 0, 56 ) // \"  Received Item!  \"",
+          "            }"
+        ]
+      ],
+      [
+        1809,
+        1810,
+        [
+          "    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        1812,
+        1819,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        1820,
+        1821,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        1823,
+        1826,
+        [
+          "    RunModelCode( 16, 571, 4, 907 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1828,
+        1831,
+        [
+          "    RunModelCode( 16, 571, 13, 907 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1833,
+        1836,
+        [
+          "    RunModelCode( 16, 419, 0, 907 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1838,
+        1841,
+        [
+          "    RunModelCode( 16, 419, 8, 907 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1861,
+        1864,
+        [
+          "    RunModelCode( 16, 571, 4, 907 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1866,
+        1869,
+        [
+          "    RunModelCode( 16, 571, 13, 907 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1871,
+        1874,
+        [
+          "    RunModelCode( 16, 419, 0, 907 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1876,
+        1879,
+        [
+          "    RunModelCode( 16, 419, 8, 907 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1910,
+        1910,
+        [
+          "    return",
+          "",
+          "#HW newfunction 40",
+          "Function Zidane_40",
+          "    // Luzes da Nevoa: Vivi lanca Fogo",
+          "    TurnTowardObject( 13, 4 )",
+          "    RunAnimation( 12598 ) // Magic_Fire_M_1",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 12594 ) // Magic_Fire_M_3",
+          "    WaitAnimation(  )",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 41",
+          "Function Zidane_41",
+          "    // Luzes da Nevoa: Vivi olha para a luz",
+          "    TurnTowardObject( 13, 8 )"
+        ]
+      ],
+      [
+        2055,
+        2055,
+        [
+          "",
+          "#HW newentry 13",
+          "#HW newfunction 0",
+          "Function Luz_Init",
+          "    SetModel( 395, 93 ) // BlueMagicLight",
+          "    CreateObject( 0, 0 )",
+          "    SetStandAnimation( 2311 ) // Dummy B",
+          "    DisableShadow(  )",
+          "    SetObjectFlags( 14 )",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 1",
+          "Function Luz_Loop",
+          "    DisableShadow(  )",
+          "    Wait( 1 )",
+          "    loop",
+          "",
+          "",
+          "#HW newfunction 20",
+          "Function Luz_20",
+          "    MoveInstantXZY( VAR_GlobInt16_44, VAR_GlobInt16_50, VAR_GlobInt16_46 )",
+          "    SetObjectSize( 255, 1, 1, 1 ) // This",
+          "    SetObjectFlags( 7 )",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 21",
+          "Function Luz_21",
+          "    SetObjectFlags( 14 )",
+          "    return"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1453,
+    "tipo": "field",
+    "nome": "Mage Village/Cemetery",
+    "camada": "OFioDaNevoa",
+    "sha256_binario_us": "d6671c396c057b62578c8326e06ea1d59a2d050c53660ab57fa388eeef4c97bc",
+    "original": "df16f5180d8f8c30eaf69e65b2f660afde1f102bf262fc1b597f85ea171b4ec8",
+    "final": "39d02490d41782904a48381730e09eaecc49eb8ef510d173fa68062b7ac3289c",
+    "edicoes": [
+      [
+        48,
+        49,
+        [
+          "    InitObject( 6, 0 ) // Mikoto"
+        ]
+      ],
+      [
+        65,
+        66,
+        [
+          "        WindowAsync( 6, 0, 55 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        72,
+        73,
+        [
+          "        WindowAsync( 6, 0, 55 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        95,
+        97,
+        [
+          "    // O FIO DA NEVOA - Ato 1, Cena 1b: o cemiterio"
+        ]
+      ],
+      [
+        102,
+        107,
+        [
+          "    RunScriptSync( 2, 10, 23 ) // Vivi caminha ate os tumulos",
+          "    Wait( 20 )",
+          "    WindowSyncEx( 10, 0, 128, 339 ) // Vivi ; \"Oi, pessoal. Faz tempo que eu nao venho aqui.\"",
+          "    Wait( 15 )",
+          "    RunScriptAsync( 2, 10, 24 ) // Vivi abaixa a cabeca",
+          "    WindowSyncEx( 10, 0, 128, 340 ) // Vivi ; \"Hoje aconteceu de novo. Foi mais longo dessa vez.\"",
+          "    Wait( 30 )",
+          "    WindowSyncEx( 10, 0, 128, 341 ) // Vivi ; \"Voces sentiram medo quando chegou a hora?\"",
+          "    Wait( 60 )",
+          "    WindowSyncEx( 10, 0, 128, 342 ) // Vivi ; \"...Eu acho que eu sinto.\"",
+          "    Wait( 30 )",
+          "    // ----- Ato 1, Cena 2: a Mikoto -----",
+          "    RunScriptSync( 2, 10, 25 ) // Vivi trava de novo, por mais tempo",
+          "    Wait( 90 )",
+          "    RunScriptAsync( 2, 6, 23 ) // Mikoto aparece e se aproxima",
+          "    Wait( 240 )",
+          "    RunScriptSync( 2, 10, 26 ) // Vivi volta e se vira para a Mikoto",
+          "    while ( GetEntryScriptLevel(6) <= 2 ) {"
+        ]
+      ],
+      [
+        109,
+        112,
+        [
+          "    WindowSyncEx( 6, 0, 128, 343 ) // Mikoto ; \"Voce parou por onze segundos. Eu contei.\"",
+          "    Wait( 10 )",
+          "    WindowSyncEx( 10, 0, 128, 344 ) // Vivi ; \"Mikoto... Por favor, nao conta pra ninguem.\""
+        ]
+      ],
+      [
+        113,
+        114,
+        [
+          "    WindowSyncEx( 6, 0, 128, 345 ) // Mikoto ; \"Nao pretendo. Mas nao por causa do seu pedido.\"",
+          "    RunScriptAsync( 2, 6, 24 ) // Mikoto fala",
+          "    WindowSyncEx( 6, 0, 128, 346 ) // Mikoto ; \"Eu encontrei uma coisa nos registros de Bran Bal.\"",
+          "    WindowSyncEx( 6, 0, 128, 347 ) // Mikoto ; \"Os Genomas nao param...\"",
+          "    WindowSyncEx( 6, 0, 128, 348 ) // Mikoto ; \"Ele chamava de Ancora...\"",
+          "    Wait( 10 )",
+          "    WindowSyncEx( 10, 0, 128, 349 ) // Vivi ; \"Entao... existe um jeito?\""
+        ]
+      ],
+      [
+        115,
+        150,
+        [
+          "    WindowSyncEx( 6, 0, 128, 350 ) // Mikoto ; \"Existe mais uma coisa.\"",
+          "    WindowSyncEx( 6, 0, 128, 351 ) // Mikoto ; \"Os registros mostram que Kuja leu...\"",
+          "    Wait( 10 )",
+          "    RunScriptAsync( 2, 10, 24 ) // Vivi abaixa a cabeca",
+          "    WindowSyncEx( 10, 0, 128, 352 ) // Vivi ; \"...\"",
+          "    Wait( 20 )",
+          "    WindowSyncEx( 6, 0, 128, 353 ) // Mikoto ; \"Ele sabia como fazer voces durarem. E escolheu nao fazer.\"",
+          "    Wait( 40 )"
+        ]
+      ],
+      [
+        167,
+        168,
+        [
+          "    set General_FieldEntrance = 500 // O Fio da Nevoa: Cena 3",
+          "    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita \"Error Env Play\" no proximo mapa",
+          "        set Field_AmbientSoundState1 = 3"
+        ]
+      ],
+      [
+        169,
+        170,
+        [
+          "    if ( Field_AmbientSoundState2 < 9 ) {",
+          "        set Field_AmbientSoundState2 = 3"
+        ]
+      ],
+      [
+        171,
+        172,
+        []
+      ],
+      [
+        322,
+        328,
+        [
+          "Function Mikoto_Init",
+          "    set VAR_GlobInt16_0 = 510",
+          "    set VAR_GlobInt16_4 = 1051",
+          "    set VAR_GlobInt16_6 = 192",
+          "    SetModel( 539, 87 ) // Mikoto"
+        ]
+      ],
+      [
+        330,
+        336,
+        [
+          "    SetStandAnimation( 1717 ) // Idle",
+          "    SetWalkAnimation( 1738 ) // Walk",
+          "    SetRunAnimation( 1726 ) // Run",
+          "    SetLeftAnimation( 1730 ) // Turn_L",
+          "    SetRightAnimation( 1734 ) // Turn_R",
+          "    SetObjectLogicalSize( 20, 20, 30 )"
+        ]
+      ],
+      [
+        339,
+        339,
+        [
+          "    SetObjectFlags( 14 )"
+        ]
+      ],
+      [
+        343,
+        344,
+        [
+          "Function Mikoto_Loop"
+        ]
+      ],
+      [
+        348,
+        350,
+        [
+          "#HW newfunction 23",
+          "Function Mikoto_23",
+          "    SetObjectFlags( 7 )"
+        ]
+      ],
+      [
+        351,
+        359,
+        [
+          "    Walk( 113, 954 )",
+          "    InitWalk(  )",
+          "    Walk( -120, 960 )"
+        ]
+      ],
+      [
+        364,
+        368,
+        [
+          "#HW newfunction 24",
+          "Function Mikoto_24",
+          "    RunAnimation( 5549 ) // Talk_2_1",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 5553 ) // Talk_2_2",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 5557 ) // Talk_2_3",
+          "    WaitAnimation(  )"
+        ]
+      ],
+      [
+        412,
+        412,
+        [
+          "    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita \"Error Env Play\" no proximo mapa",
+          "        set Field_AmbientSoundState1 = 3",
+          "    }",
+          "    if ( Field_AmbientSoundState2 < 9 ) {",
+          "        set Field_AmbientSoundState2 = 3",
+          "    }"
+        ]
+      ],
+      [
+        443,
+        443,
+        [
+          "    DefinePlayerCharacter(  )",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 23",
+          "Function Vivi_23",
+          "    SetWalkSpeed( 15 )",
+          "    InitWalk(  )",
+          "    Walk( 113, 954 )",
+          "    InitWalk(  )",
+          "    Walk( -371, 958 )",
+          "    TimedTurn( 0, 16 )",
+          "    WaitTurn(  )",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 24",
+          "Function Vivi_24",
+          "    RunAnimation( 3974 ) // Utu_1",
+          "    WaitAnimation(  )",
+          "    SetStandAnimation( 3977 ) // Utu_2",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 25",
+          "Function Vivi_25",
+          "    SetStandAnimation( 148 ) // Idle",
+          "    RunAnimation( 3981 ) // Utu_3",
+          "    WaitAnimation(  )",
+          "    Wait( 8 )",
+          "    SetAnimationSpeed( 0 )",
+          "    StopTextureAnimation( 255, 2 ) // This (para de piscar)",
+          "    EnableTextureAnimation( 255, 0 ) // This (olhos fechados)",
+          "    Wait( 9 )",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 26",
+          "Function Vivi_26",
+          "    SetAnimationSpeed( 16 )",
+          "    StopTextureAnimation( 255, 0 ) // This (abre os olhos)",
+          "    EnableTextureAnimation( 255, 2 ) // This (volta a piscar)",
+          "    RunAnimation( 910 ) // No",
+          "    WaitAnimation(  )",
+          "    SetStandAnimation( 148 ) // Idle",
+          "    TurnTowardObject( 6, 16 ) // Mikoto",
+          "    WaitTurn(  )"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1457,
+    "tipo": "field",
+    "nome": "Mage Village/Rooftop",
+    "camada": "OFioDaNevoa",
+    "sha256_binario_us": "c90305e437ec7459efae6aeeda80de1c84efe0742a73d53d9d4f59366ecc37bb",
+    "original": "42b594c9ea32546309c395a84e287a5763907460a876d98d4f46181174840ee0",
+    "final": "1c25f9e6bd6efb93499e2dd303a164aa34eb8169bff32742c2625bf81fe87910",
+    "edicoes": [
+      [
+        56,
+        57,
+        [
+          "        WindowAsync( 6, 0, 55 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        63,
+        64,
+        [
+          "        WindowAsync( 6, 0, 55 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        95,
+        96,
+        [
+          "    WindowSyncEx( 4, 0, 128, 199 ) // Zidane ; \"Zidane “Huh?  I hear someone talking...”\""
+        ]
+      ],
+      [
+        101,
+        102,
+        [
+          "        WindowSyncEx( 4, 0, 128, 200 ) // Zidane ; \"I heard Mr. 163 ask for ‘the usual’ the other day...\""
+        ]
+      ],
+      [
+        103,
+        104,
+        [
+          "        WindowSyncEx( 4, 0, 128, 201 ) // Zidane ; \"What did he mean? What is ‘the usual’?\""
+        ]
+      ],
+      [
+        105,
+        106,
+        [
+          "        WindowSyncEx( 4, 0, 128, 202 ) // Zidane ; \"I don’t know. It must be something very special.\""
+        ]
+      ],
+      [
+        107,
+        108,
+        [
+          "        WindowSyncEx( 4, 0, 128, 203 ) // Zidane ; \"I see... Running a shop is a tough job, isn’t it?\""
+        ]
+      ],
+      [
+        110,
+        111,
+        [
+          "        WindowSyncEx( 4, 0, 128, 204 ) // Zidane ; \"Why does Mr. 192 call his synthesis shop ‘Black Cat’?  His cat isn’t black.\""
+        ]
+      ],
+      [
+        112,
+        113,
+        [
+          "        WindowSyncEx( 4, 0, 128, 205 ) // Zidane ; \"Mr. 32 wanted to call it the ‘Black Mage and Cat’s Synthesis Shop,’ but Mr. 192 thought the name was too long.\""
+        ]
+      ],
+      [
+        114,
+        115,
+        [
+          "        WindowSyncEx( 4, 0, 128, 206 ) // Zidane ; \"Oh, I get it now! ‘Black Cat Synthesis Shop’ is much easier to say and remember! Wow, Mr. 192 is really smart!\""
+        ]
+      ],
+      [
+        116,
+        117,
+        [
+          "        WindowSyncEx( 4, 0, 128, 245 ) // Zidane ; \"......\""
+        ]
+      ],
+      [
+        165,
+        165,
+        [
+          "    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita \"Error Env Play\" no proximo mapa",
+          "        set Field_AmbientSoundState1 = 3",
+          "    }",
+          "    if ( Field_AmbientSoundState2 < 9 ) {",
+          "        set Field_AmbientSoundState2 = 3",
+          "    }"
+        ]
+      ],
+      [
+        236,
+        236,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) { // O Fio da Nevoa: bau do Ato 1 usa bit proprio",
+          "        if ( VARL_GenBool_12849 ) {",
+          "            SetStandAnimation( 7338 ) // Dummy Open",
+          "        } else {",
+          "            SetStandAnimation( 7339 ) // Dummy Close",
+          "        }",
+          "    }"
+        ]
+      ],
+      [
+        247,
+        248,
+        [
+          "    if ( ( ( ( General_ScenarioCounter < 12000 ) && ( !VARL_GenBool_7415 ) ) || ( ( General_ScenarioCounter >= 12000 ) && ( !VARL_GenBool_12849 ) ) ) && VAR_LocUInt8_0 ) { // O Fio da Nevoa"
+        ]
+      ],
+      [
+        268,
+        268,
+        [
+          "            if ( General_ScenarioCounter >= 12000 ) { // O Fio da Nevoa: conteudo do Ato 1",
+          "                Wait( 2 )",
+          "                RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound",
+          "                WindowSync( 0, 16, 485 ) // Pao de Raiz",
+          "                LearnAbility( 5, 95 ) // Quina aprende White Wind",
+          "                WindowSync( 0, 16, 486 ) // Quina comeu e aprendeu White Wind",
+          "                set VARL_GenBool_12849 = 1 // prato 2 da Quina",
+          "            } else {"
+        ]
+      ],
+      [
+        277,
+        278,
+        [
+          "                WindowSync( 7, 0, 58 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        288,
+        289,
+        [
+          "                            WindowSync( 7, 0, 56 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        292,
+        293,
+        [
+          "                                WindowSync( 7, 0, 57 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        297,
+        298,
+        [
+          "                                WindowSync( 7, 0, 58 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        304,
+        305,
+        [
+          "                        WindowSync( 7, 0, 60 ) // \"  Cannot carry another Item.  \""
+        ]
+      ],
+      [
+        306,
+        307,
+        [
+          "                        WindowSync( 7, 0, 61 ) // \"  Cannot hold more Cards.  \""
+        ]
+      ],
+      [
+        314,
+        314,
+        [
+          "            }"
+        ]
+      ],
+      [
+        364,
+        365,
+        [
+          "    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        367,
+        374,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        375,
+        376,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        378,
+        381,
+        [
+          "    RunModelCode( 16, 571, 4, 915 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 915 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        383,
+        386,
+        [
+          "    RunModelCode( 16, 571, 13, 915 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 915 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        388,
+        391,
+        [
+          "    RunModelCode( 16, 419, 0, 915 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 915 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        393,
+        396,
+        [
+          "    RunModelCode( 16, 419, 8, 915 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 915 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        417,
+        419,
+        [
+          "        SetStandAnimation( 7024 ) // Hiza_2",
+          "        RunAnimation( 7020 ) // Hiza_1"
+        ]
+      ],
+      [
+        427,
+        429,
+        [
+          "        SetStandAnimation( 148 ) // Idle",
+          "        RunAnimation( 7022 ) // Hiza_3"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1459,
+    "tipo": "field",
+    "nome": "Mage Village/Water Mil",
+    "camada": "OFioDaNevoa",
+    "sha256_binario_us": "07f9a6e546a7169c845e8fdf0b4b8f2ef4b63c14e5078966b8bde36ab9a52a0b",
+    "original": "92991c6f519dea4727d49b15d112a43c8d82d7d62ccb2142ec022c68390365ee",
+    "final": "54c45a876ed29ea5726bf46f73b0f4fd15e07211895f02b135d0976940b06618",
+    "edicoes": [
+      [
+        40,
+        41,
+        [
+          "        InitObject( 9, 0 ) // Vivi"
+        ]
+      ],
+      [
+        642,
+        643,
+        [
+          "            TimedTurnEx( 9, 250, 16 ) // Vivi"
+        ]
+      ],
+      [
+        1106,
+        1107,
+        [
+          "            TimedTurnEx( 9, 250, 16 ) // Vivi"
+        ]
+      ],
+      [
+        1569,
+        1570,
+        [
+          "            TimedTurnEx( 9, 250, 16 ) // Vivi"
+        ]
+      ],
+      [
+        2302,
+        2302,
+        [
+          "#HW newfunction 40",
+          "Function Black_MageD_40",
+          "    set VAR_GlobInt16_40 = 0",
+          "    set VAR_GlobUInt8_42 = 0",
+          "    set VAR_GlobUInt8_44 = 0",
+          "    set VAR_GlobUInt8_45 = 50",
+          "    WindowSync( 5, 0, 254 )",
+          "    Wait( 15 )",
+          "    while ( VAR_GlobUInt8_42 < 20 ) {",
+          "        set VAR_GlobUInt8_43 = ( GetRandom % 4 )",
+          "        set VAR_GlobUInt8_46 = 0",
+          "        set VAR_GlobUInt8_47 = 0",
+          "        if ( VAR_GlobUInt8_43 == 0 ) {",
+          "            WindowAsync( 5, 0, 255 )",
+          "        }",
+          "        if ( VAR_GlobUInt8_43 == 1 ) {",
+          "            WindowAsync( 5, 0, 256 )",
+          "        }",
+          "        if ( VAR_GlobUInt8_43 == 2 ) {",
+          "            WindowAsync( 5, 0, 257 )",
+          "        }",
+          "        if ( VAR_GlobUInt8_43 == 3 ) {",
+          "            WindowAsync( 5, 0, 258 )",
+          "        }",
+          "        while ( ( VAR_GlobUInt8_47 == 0 ) && ( VAR_GlobUInt8_46 < VAR_GlobUInt8_45 ) ) {",
+          "            Wait( 1 )",
+          "            set VAR_GlobUInt8_46 += 1",
+          "            if ( IsButton(240) ) { // Up|Right|Down|Left",
+          "                set VAR_GlobUInt8_47 = 2",
+          "                if ( ( VAR_GlobUInt8_43 == 0 ) && IsButton(16) ) { // Up",
+          "                    set VAR_GlobUInt8_47 = 1",
+          "                }",
+          "                if ( ( VAR_GlobUInt8_43 == 1 ) && IsButton(32) ) { // Right",
+          "                    set VAR_GlobUInt8_47 = 1",
+          "                }",
+          "                if ( ( VAR_GlobUInt8_43 == 2 ) && IsButton(64) ) { // Down",
+          "                    set VAR_GlobUInt8_47 = 1",
+          "                }",
+          "                if ( ( VAR_GlobUInt8_43 == 3 ) && IsButton(128) ) { // Left",
+          "                    set VAR_GlobUInt8_47 = 1",
+          "                }",
+          "            }",
+          "        }",
+          "        CloseWindow( 5 )",
+          "        if ( VAR_GlobUInt8_47 == 1 ) {",
+          "            if ( VAR_GlobUInt8_44 < 5 ) {",
+          "                set VAR_GlobUInt8_44 += 1",
+          "            }",
+          "            set VAR_GlobInt16_40 += ( 10 + ( VAR_GlobUInt8_44 * 2 ) )",
+          "            RunScriptAsync( 2, 250, 40 ) // Player Character",
+          "        } else {",
+          "            set VAR_GlobUInt8_44 = 0",
+          "            RunSoundCode3( 53248, 103, 0, -128, 125 ) // Play Sound ; Ipsen's Castle",
+          "        }",
+          "        set VAR_GlobUInt8_42 += 1",
+          "        if ( VAR_GlobUInt8_45 > 20 ) {",
+          "            set VAR_GlobUInt8_45 -= 2",
+          "        }",
+          "        Wait( 25 )",
+          "    }",
+          "    Wait( 15 )",
+          "    SetTextVariable( 3, VAR_GlobInt16_40 )",
+          "    WindowSync( 0, 128, 260 )",
+          "    if ( VAR_GlobInt16_40 > VARL_GenUInt16_1602 ) {",
+          "        set VARL_GenUInt16_1602 = VAR_GlobInt16_40",
+          "        WindowSync( 0, 128, 261 )",
+          "    }",
+          "    if ( VAR_GlobInt16_40 >= 100 ) {",
+          "        if ( VARL_GenBool_12812 == 0 ) {",
+          "            set VARL_GenBool_12812 = 1",
+          "            RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate",
+          "            SetTextVariable( 0, 237 )",
+          "            AddItem( 237, 3 )",
+          "            WindowSync( 7, 0, 56 )",
+          "        }",
+          "    }",
+          "    if ( VAR_GlobInt16_40 >= 200 ) {",
+          "        if ( VARL_GenBool_12813 == 0 ) {",
+          "            set VARL_GenBool_12813 = 1",
+          "            RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate",
+          "            SetTextVariable( 0, 238 )",
+          "            AddItem( 238, 2 )",
+          "            WindowSync( 7, 0, 56 )",
+          "        }",
+          "    }",
+          "    if ( VAR_GlobInt16_40 >= 300 ) {",
+          "        if ( VARL_GenBool_12814 == 0 ) {",
+          "            set VARL_GenBool_12814 = 1",
+          "            RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate",
+          "            SetTextVariable( 0, 239 )",
+          "            AddItem( 239, 1 )",
+          "            WindowSync( 7, 0, 56 )",
+          "        }",
+          "    }",
+          "    return",
+          "",
+          ""
+        ]
+      ],
+      [
+        2378,
+        2378,
+        [
+          "        if ( VARL_GenBool_12809 == 0 ) {",
+          "            WindowSync( 0, 128, 251 )",
+          "            set VARL_GenBool_12809 = 1",
+          "        } else {",
+          "            if ( VARL_GenBool_12811 == 0 ) {",
+          "                if ( VARL_GenBool_12810 == 1 ) {",
+          "                    WindowSync( 0, 128, 253 )",
+          "                    set VARL_GenBool_12811 = 1",
+          "                    RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate",
+          "                    SetTextVariable( 0, 240 )",
+          "                    AddItem( 240, 2 )",
+          "                    WindowSync( 7, 0, 56 )",
+          "                } else {",
+          "                    WindowSync( 0, 128, 251 )",
+          "                }",
+          "            }",
+          "        }"
+        ]
+      ],
+      [
+        2694,
+        2695,
+        [
+          "Function Vivi_Init"
+        ]
+      ],
+      [
+        2719,
+        2720,
+        [
+          "    SetModel( 8, 61 ) // Vivi"
+        ]
+      ],
+      [
+        2722,
+        2729,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        2730,
+        2731,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        2733,
+        2736,
+        [
+          "    RunModelCode( 16, 571, 4, 922 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2738,
+        2741,
+        [
+          "    RunModelCode( 16, 571, 13, 922 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2743,
+        2746,
+        [
+          "    RunModelCode( 16, 419, 0, 922 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2748,
+        2751,
+        [
+          "    RunModelCode( 16, 419, 8, 922 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2768,
+        2769,
+        [
+          "Function Vivi_11"
+        ]
+      ],
+      [
+        2771,
+        2774,
+        [
+          "    RunModelCode( 16, 571, 4, 922 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2776,
+        2779,
+        [
+          "    RunModelCode( 16, 571, 13, 922 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2781,
+        2784,
+        [
+          "    RunModelCode( 16, 419, 0, 922 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2786,
+        2789,
+        [
+          "    RunModelCode( 16, 419, 8, 922 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2793,
+        2794,
+        [
+          "Function Vivi_19"
+        ]
+      ],
+      [
+        2797,
+        2799,
+        [
+          "        SetStandAnimation( 7024 ) // Hiza_2",
+          "        RunAnimation( 7020 ) // Hiza_1"
+        ]
+      ],
+      [
+        2805,
+        2806,
+        [
+          "Function Vivi_20"
+        ]
+      ],
+      [
+        2807,
+        2809,
+        [
+          "        SetStandAnimation( 148 ) // Idle",
+          "        RunAnimation( 7022 ) // Hiza_3"
+        ]
+      ],
+      [
+        2811,
+        2811,
+        [
+          "    return",
+          "",
+          "",
+          "#HW newfunction 40",
+          "Function Vivi_40",
+          "    RunAnimation( 12598 ) // Magic_Fire_M_1",
+          "    RunSoundCode3( 53248, 2490, 0, -73, 125 ) // Play Sound ; [Unknown Audio]",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 12594 ) // Magic_Fire_M_3",
+          "    RunSoundCode3( 53248, 2491, 0, -73, 125 ) // Play Sound ; [Unknown Audio]",
+          "    WaitAnimation(  )"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1461,
+    "tipo": "field",
+    "nome": "Mage Village/Event",
+    "camada": "OFioDaNevoa",
+    "sha256_binario_us": "b530cf026cf59ac12851d4593857d81eed3d8a21b28a390e99cffa3cbe9d6424",
+    "original": "95abda51acf4d6c2660cfdb14c66d80a380e2d6c21015017c7830ee82d10aece",
+    "final": "4eb2c4476e5e309339d19fc9fb9af416d416419cbd06b83270c5fb67281d21bb",
+    "edicoes": [
+      [
+        58,
+        59,
+        [
+          "        WindowAsync( 6, 0, 55 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        65,
+        66,
+        [
+          "        WindowAsync( 6, 0, 55 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        94,
+        95,
+        [
+          "    WindowAsync( 0, 16, 313 ) // \"This man had longed to find his birthplace ever since he was a small child.\""
+        ]
+      ],
+      [
+        103,
+        104,
+        [
+          "    WindowAsync( 0, 16, 314 ) // \"His birthplace.  A place he only remembered in his dreams...\""
+        ]
+      ],
+      [
+        112,
+        113,
+        [
+          "    WindowAsync( 0, 16, 315 ) // \"Why...?\""
+        ]
+      ],
+      [
+        117,
+        118,
+        [
+          "    WindowAsync( 0, 16, 316 ) // \"He wanted to know more about himself, maybe.  About his parents, the house where he was born...\""
+        ]
+      ],
+      [
+        121,
+        122,
+        [
+          "    WindowAsync( 0, 16, 317 ) // \"One day, the man left the home of his adoptive father and went on a quest to find the answer.\""
+        ]
+      ],
+      [
+        125,
+        126,
+        [
+          "    WindowAsync( 0, 16, 318 ) // \"His only clue was the blue light he saw in his dreams...\""
+        ]
+      ],
+      [
+        130,
+        131,
+        [
+          "    WindowAsync( 0, 16, 319 ) // \"A blue light?\""
+        ]
+      ],
+      [
+        141,
+        142,
+        [
+          "    WindowAsync( 0, 16, 320 ) // \"Yeah.  He thought it might be a memory of his birthplace. An ocean, maybe...?\""
+        ]
+      ],
+      [
+        147,
+        148,
+        [
+          "    WindowAsync( 0, 16, 321 ) // \"Did he find it?\""
+        ]
+      ],
+      [
+        151,
+        152,
+        [
+          "    WindowAsync( 0, 16, 322 ) // \"Hey, you’re jumping ahead. A lot of things happened along the way.\""
+        ]
+      ],
+      [
+        157,
+        158,
+        [
+          "    WindowAsync( 0, 16, 323 ) // \"Alright, we can skip ahead... No, he never found it.\""
+        ]
+      ],
+      [
+        161,
+        162,
+        [
+          "    WindowAsync( 0, 16, 324 ) // \"How could he? His only clue was a colored light.\""
+        ]
+      ],
+      [
+        170,
+        171,
+        [
+          "    WindowAsync( 0, 16, 325 ) // \"So he went back to the home of his adoptive father...\""
+        ]
+      ],
+      [
+        183,
+        184,
+        [
+          "    WindowAsync( 0, 16, 326 ) // \"What do you think his father did when he came home?\""
+        ]
+      ],
+      [
+        187,
+        188,
+        [
+          "    WindowAsync( 0, 16, 327 ) // \"...Welcomed him home?\""
+        ]
+      ],
+      [
+        193,
+        194,
+        [
+          "    WindowAsync( 0, 16, 328 ) // \"No way!The father raised his fist and beat the son he had worked so hard to raise...\""
+        ]
+      ],
+      [
+        204,
+        205,
+        [
+          "    WindowAsync( 0, 16, 333 ) // \"Why?\""
+        ]
+      ],
+      [
+        208,
+        209,
+        [
+          "    WindowAsync( 0, 16, 334 ) // \"I don’t know...\""
+        ]
+      ],
+      [
+        214,
+        215,
+        [
+          "    WindowAsync( 0, 16, 335 ) // \"But you know what surprised him even more?\""
+        ]
+      ],
+      [
+        228,
+        229,
+        [
+          "    WindowAsync( 0, 16, 336 ) // \"The father smiled, after beating up his son!Can you believe that? He just gave his son a beating.But this is what the man thought when he saw his father smile...\""
+        ]
+      ],
+      [
+        232,
+        233,
+        [
+          "    WindowAsync( 0, 16, 337 ) // \"This is my home. This is the place I call home.\""
+        ]
+      ],
+      [
+        236,
+        237,
+        [
+          "    WindowAsync( 0, 16, 338 ) // \"The man is still looking for his birthplace.  But he already has a home. Maybe...\""
+        ]
+      ],
+      [
+        249,
+        249,
+        [
+          "    if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita \"Error Env Play\" no proximo mapa",
+          "        set Field_AmbientSoundState1 = 3",
+          "    }",
+          "    if ( Field_AmbientSoundState2 < 9 ) {",
+          "        set Field_AmbientSoundState2 = 3",
+          "    }"
+        ]
+      ],
+      [
+        427,
+        428,
+        [
+          "    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        430,
+        436,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        437,
+        438,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        489,
+        491,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        498,
+        500,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        521,
+        522,
+        [
+          "    WindowAsync( 1, 128, 329 ) // \"<Wham!>\""
+        ]
+      ],
+      [
+        525,
+        526,
+        [
+          "    WindowAsync( 2, 128, 330 ) // \"<Pow!>\""
+        ]
+      ],
+      [
+        529,
+        530,
+        [
+          "    WindowAsync( 3, 128, 331 ) // \"<Whack!>\""
+        ]
+      ],
+      [
+        533,
+        534,
+        [
+          "    WindowAsync( 4, 128, 332 ) // \"<Bam!>\""
+        ]
+      ],
+      [
+        548,
+        549,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        559,
+        560,
+        [
+          "    RunAnimation( 7302 ) // Talk_3_1"
+        ]
+      ],
+      [
+        561,
+        562,
+        [
+          "    RunAnimation( 7320 ) // Talk_3_3"
+        ]
+      ]
+    ]
+  }
+]

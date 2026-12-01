@@ -1,0 +1,9 @@
+USE_BASE_SCENE
+
+OVERLAY
+CameraId: 0
+ViewportId: 0
+Position: 102, 176, 2218
+Size: 100, 32
+Image: passarela.png
+Shader: PSX/FieldMap_Abr_None

@@ -1,0 +1,226 @@
+[
+  {
+    "id": 504,
+    "tipo": "field",
+    "nome": "Cargo Ship/Engine Room",
+    "camada": "OFioDaNevoaTravessiaTeste",
+    "sha256_binario_us": "0201836d2c87c4e810a1b3ceb37503bcaad600352d9acc6f319040931c0107a0",
+    "original": "f1bfafc4b25cbba63f73b9e29922d68881098a0a8ba12eec53560883b4404343",
+    "final": "06966c9f1c68a1cee0286a06b0d506dde7ad04a9e90ec65b27c4c33cf1675a41",
+    "edicoes": [
+      [
+        4,
+        4,
+        [
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( General_FieldEntrance == 510 ) ) {",
+          "        set General_LoadedGame = 0",
+          "        set VAR_GlobBool_158 = 0",
+          "        set VAR_GlobBool_159 = 0",
+          "        set Field_AmbientSoundID1 = 65535",
+          "        set Field_AmbientSoundID2 = 65535",
+          "        set Field_AmbientSoundState1 = 0",
+          "        set Field_AmbientSoundState2 = 0",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetTriangleFlagMask( 127 )",
+          "        InitObject( 15, 0 ) // Vivi",
+          "        MoveCamera( 240, 136, 1, 0 )",
+          "        Wait( 2 )",
+          "        FadeFilter( 7, 16, -64, 0, 0, 0 )",
+          "        Wait( 18 )",
+          "        WindowSync( 0, 16, 327 )",
+          "        MoveCamera( 246, 140, 24, 8 )",
+          "        RunScriptSync( 2, 15, 19 ) // Vivi",
+          "        Wait( 25 )",
+          "        FadeFilter( 6, 20, -64, 0, 0, 0 )",
+          "        Wait( 22 )",
+          "        WindowSync( 0, 16, 328 )",
+          "        MoveCamera( 240, 136, 1, 0 )",
+          "        RunSoundCode3( 53248, 1361, 0, -128, 90 ) // Play Sound ; [Unknown Audio]",
+          "        FadeFilter( 7, 12, -64, 0, 0, 0 )",
+          "        Wait( 14 )",
+          "        WindowSync( 0, 16, 329 )",
+          "        RunScriptSync( 2, 15, 20 ) // Vivi",
+          "        WindowSync( 0, 16, 330 )",
+          "        RunScriptSync( 2, 15, 21 ) // Vivi",
+          "        FadeFilter( 6, 16, -64, 0, 0, 0 )",
+          "        Wait( 18 )",
+          "        WindowSync( 0, 16, 331 )",
+          "        set VAR_GlobBool_158 = 1",
+          "        set General_ScenarioCounter = 12005",
+          "        set General_FieldEntrance = 233",
+          "        Field( 2458 ) // Alexandria/Dock",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        39,
+        40,
+        [
+          "    InitObject( 15, 0 ) // Vivi"
+        ]
+      ],
+      [
+        630,
+        631,
+        [
+          "    RunScriptSync( 6, 15, 17 ) // Vivi"
+        ]
+      ],
+      [
+        675,
+        676,
+        [
+          "    RunScriptSync( 6, 15, 18 ) // Vivi"
+        ]
+      ],
+      [
+        720,
+        721,
+        [
+          "    RunScriptSync( 6, 15, 16 ) // Vivi"
+        ]
+      ],
+      [
+        827,
+        828,
+        [
+          "Function Vivi_Init",
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( General_FieldEntrance == 510 ) ) {",
+          "        SetModel( 8, 61 ) // Vivi",
+          "        CreateObject( -1000, 1112 )",
+          "        MoveInstantXZY( -1000, 0, 1112 )",
+          "        TurnInstant( 255 )",
+          "        SetStandAnimation( 148 ) // Idle",
+          "        SetWalkAnimation( 571 ) // Walk",
+          "        SetRunAnimation( 419 ) // Run",
+          "        SetLeftAnimation( 917 ) // Turn_L",
+          "        SetRightAnimation( 918 ) // Turn_R",
+          "        SetInactiveAnimation( 148 ) // Idle",
+          "        SetObjectLogicalSize( 8, 8, 30 )",
+          "        SetHeadFocusMask( 65, 57 )",
+          "        SetObjectSize( 255, 52, 52, 52 ) // This",
+          "        SetPathing( 0 )",
+          "        DefinePlayerCharacter(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        911,
+        912,
+        [
+          "Function Vivi_Loop",
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( General_FieldEntrance == 510 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1312,
+        1313,
+        [
+          "Function Vivi_11"
+        ]
+      ],
+      [
+        1397,
+        1398,
+        [
+          "Function Vivi_14"
+        ]
+      ],
+      [
+        1404,
+        1405,
+        [
+          "Function Vivi_15"
+        ]
+      ],
+      [
+        1421,
+        1422,
+        [
+          "Function Vivi_16"
+        ]
+      ],
+      [
+        1451,
+        1452,
+        [
+          "Function Vivi_17"
+        ]
+      ],
+      [
+        1489,
+        1490,
+        [
+          "Function Vivi_18"
+        ]
+      ],
+      [
+        1524,
+        1524,
+        [
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 19",
+          "Function Vivi_19",
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( General_FieldEntrance == 510 ) ) {",
+          "        RunAnimation( 2334 ) // Gakkari1",
+          "        WaitAnimation(  )",
+          "        SetAnimationFlags( 2, 0 )",
+          "        RunAnimation( 2338 ) // Gakkari2",
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 20",
+          "Function Vivi_20",
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( General_FieldEntrance == 510 ) ) {",
+          "        RunSoundCode3( 53248, 1361, 0, -128, 125 ) // Play Sound ; [Unknown Audio]",
+          "        MoveCamera( 254, 143, 4, 8 )",
+          "        SetAnimationFlags( 0, 0 )",
+          "        SetWalkAnimation( 419 ) // Run",
+          "        SetWalkSpeed( 60 )",
+          "        InitWalk(  )",
+          "        WalkXZY( -1000, 0, 820 )",
+          "        RunSoundCode3( 53248, 1361, 0, -128, 110 ) // Play Sound ; [Unknown Audio]",
+          "        MoveCamera( 240, 136, 10, 8 )",
+          "        SetWalkAnimation( 571 ) // Walk",
+          "        TurnInstant( 0 )",
+          "        RunAnimation( 912 ) // Break1",
+          "        WaitAnimation(  )",
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 21",
+          "Function Vivi_21",
+          "    if ( ( General_ScenarioCounter == 12010 ) && ( General_FieldEntrance == 510 ) ) {",
+          "        SetWalkAnimation( 419 ) // Run",
+          "        SetWalkSpeed( 60 )",
+          "        InitWalk(  )",
+          "        WalkXZY( -970, 0, 562 )"
+        ]
+      ],
+      [
+        1579,
+        1580,
+        [
+          "        TurnTowardObject( 15, 16 ) // Vivi"
+        ]
+      ],
+      [
+        1899,
+        1900,
+        [
+          "        TurnTowardObject( 15, 16 ) // Vivi"
+        ]
+      ]
+    ]
+  }
+]

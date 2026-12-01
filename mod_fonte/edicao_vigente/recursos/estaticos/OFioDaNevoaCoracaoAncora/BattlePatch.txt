@@ -1,0 +1,37 @@
+// Armadura de Varmont. A formação de Alexandria recua ao perder os últimos encaixes.
+== Condition: ScenarioCounter >= 12070 and FieldId = 401 ==
+== Battle: 312 ==
+BattleBackground: BBG_B046
+Runaway: True
+NoGameOver: True
+NoExp: False
+AfterEvent: False
+SpecialStart: True
+BackAttack: False
+Preemptive: False
+WinPose: False
+= Pattern: 0 =
+AP: 6
+= Enemy: 0 =
+Level: 20
+MaxHP: 3650
+MaxMP: 150
+Speed: 17
+Strength: 16
+Magic: 16
+PhysicalDefence: 10
+MagicalDefence: 11
+MaxDamageLimit: 145
+ResistStatus: Death,Petrify,GradualPetrify,Stop,Freeze,Heat,Sleep,EasyKill,Doom
+WinExp: 1440
+WinGil: 760
+WinItems: 238 255 255 255
+WinCardRate: 0
+StealItems: 255 255 255 255
+= Attack: 0 =
+Power: 27
+AddStatusNo: 0
+= Attack: 1 =
+Power: 23
+AddStatusNo: 0
+== Condition: None ==

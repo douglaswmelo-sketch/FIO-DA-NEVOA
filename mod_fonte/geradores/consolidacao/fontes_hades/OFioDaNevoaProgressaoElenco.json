@@ -1,0 +1,309 @@
+[
+  {
+    "id": 1460,
+    "tipo": "field",
+    "nome": "Mage Village/Item Shop",
+    "camada": "OFioDaNevoaProgressaoElenco",
+    "sha256_binario_us": "4a3ffaf51d9d06d925e8c15f7856912f67d28769062a38eaca21d2e3a0e96358",
+    "original": "14763f2c277a95641613354c4f4c84e5b1cee556dd968e36a1826b13e3450df1",
+    "final": "d4f587dcb9bff0ce548c4f49c2c9a566ff878fd52805285f4d91f1411af2913f",
+    "edicoes": [
+      [
+        43,
+        44,
+        [
+          "        InitObject( 14, 0 ) // Vivi"
+        ]
+      ],
+      [
+        49,
+        50,
+        [
+          "        if ( !( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13093 != 0 ) ) ) {",
+          "            InitRegion( 7, 0 ) // Region7",
+          "        }"
+        ]
+      ],
+      [
+        1191,
+        1191,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        set VAR_GlobBool_158 = 0",
+          "        DisableMove(  )",
+          "        if ( VAR_GlobBool_144 == 0 ) {",
+          "            DisableMenu(  )",
+          "        }",
+          "        SetTriangleFlagMask( 127 )",
+          "        WaitTurn(  )",
+          "        set VAR_GlobUInt8_16 = GetEntryAngle(255)",
+          "        TurnTowardObject( 250, 32 ) // Player Character",
+          "        WaitTurn(  )",
+          "        if ( VARL_GenBool_13093 != 0 ) {",
+          "            WindowSync( 0, 128, 987 )",
+          "            Wait( 3 )",
+          "            Menu( 2, 115 )",
+          "        } else {",
+          "            WindowSync( 0, 128, 490 )",
+          "            Wait( 3 )",
+          "            Menu( 2, 101 )",
+          "        }",
+          "        Wait( 3 )",
+          "        set VAR_GlobBool_158 = 1",
+          "        SetTriangleFlagMask( 255 )",
+          "        if ( VAR_GlobBool_144 == 0 ) {",
+          "            EnableMenu(  )",
+          "        }",
+          "        EnableMove(  )",
+          "        TimedTurn( VAR_GlobUInt8_16, 16 )",
+          "        WaitTurn(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1916,
+        1917,
+        [
+          "Function Vivi_Init"
+        ]
+      ],
+      [
+        1946,
+        1947,
+        [
+          "    SetModel( 8, 61 ) // Vivi"
+        ]
+      ],
+      [
+        1949,
+        1956,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        1957,
+        1958,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        1960,
+        1963,
+        [
+          "    RunModelCode( 16, 571, 4, 915 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 923 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1965,
+        1968,
+        [
+          "    RunModelCode( 16, 571, 13, 915 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 923 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1970,
+        1973,
+        [
+          "    RunModelCode( 16, 419, 0, 915 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 923 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1975,
+        1978,
+        [
+          "    RunModelCode( 16, 419, 8, 915 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 923 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1984,
+        1985,
+        [
+          "        SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        2000,
+        2001,
+        [
+          "Function Vivi_18"
+        ]
+      ],
+      [
+        2004,
+        2006,
+        [
+          "        SetStandAnimation( 7024 ) // Hiza_2",
+          "        RunAnimation( 7020 ) // Hiza_1"
+        ]
+      ],
+      [
+        2012,
+        2013,
+        [
+          "Function Vivi_19"
+        ]
+      ],
+      [
+        2014,
+        2016,
+        [
+          "        SetStandAnimation( 148 ) // Idle",
+          "        RunAnimation( 7022 ) // Hiza_3"
+        ]
+      ],
+      [
+        2022,
+        2023,
+        [
+          "Function Vivi_20"
+        ]
+      ],
+      [
+        2026,
+        2027,
+        [
+          "    SetJumpAnimation( 10281, 2, 6 ) // Ladder_1_1"
+        ]
+      ],
+      [
+        2068,
+        2069,
+        [
+          "            RunAnimation( 10277 ) // Ladder_1_2"
+        ]
+      ],
+      [
+        2076,
+        2077,
+        [
+          "        SetJumpAnimation( 10435, 2, 8 ) // Ladder_2_3"
+        ]
+      ],
+      [
+        2091,
+        2092,
+        [
+          "        SetJumpAnimation( 10279, 2, 10 ) // Ladder_1_3"
+        ]
+      ],
+      [
+        2109,
+        2110,
+        [
+          "Function Vivi_21"
+        ]
+      ],
+      [
+        2119,
+        2120,
+        [
+          "        SetJumpAnimation( 10281, 2, 6 ) // Ladder_1_1"
+        ]
+      ],
+      [
+        2135,
+        2136,
+        [
+          "        SetJumpAnimation( 10437, 3, 9 ) // Ladder_2_1"
+        ]
+      ],
+      [
+        2178,
+        2179,
+        [
+          "            RunAnimation( 10277 ) // Ladder_1_2"
+        ]
+      ],
+      [
+        2186,
+        2187,
+        [
+          "        SetJumpAnimation( 10435, 2, 8 ) // Ladder_2_3"
+        ]
+      ],
+      [
+        2201,
+        2202,
+        [
+          "        SetJumpAnimation( 10279, 2, 10 ) // Ladder_1_3"
+        ]
+      ],
+      [
+        2219,
+        2221,
+        [
+          "Function Vivi_22",
+          "    SetJumpAnimation( 11673, 8, 22 ) // Jump_2"
+        ]
+      ],
+      [
+        2239,
+        2240,
+        [
+          "Function Vivi_23"
+        ]
+      ],
+      [
+        2256,
+        2258,
+        [
+          "Function Vivi_24",
+          "    SetJumpAnimation( 11674, 8, 24 ) // Jump_3"
+        ]
+      ],
+      [
+        2275,
+        2276,
+        [
+          "Function Vivi_25"
+        ]
+      ],
+      [
+        2282,
+        2283,
+        [
+          "Function Vivi_26"
+        ]
+      ],
+      [
+        2284,
+        2285,
+        [
+          "    RunAnimation( 2157 ) // Open_Door1"
+        ]
+      ],
+      [
+        2289,
+        2291,
+        [
+          "Function Vivi_27",
+          "    SetWalkAnimation( 2155 ) // Open_Door2"
+        ]
+      ],
+      [
+        2299,
+        2300,
+        [
+          "    SetWalkAnimation( 571 ) // Walk"
+        ]
+      ]
+    ]
+  }
+]

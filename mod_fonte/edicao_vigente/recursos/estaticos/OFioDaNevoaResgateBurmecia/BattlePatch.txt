@@ -1,0 +1,46 @@
+// Escavador da escavação de Burmecia. Fundo de batalha da residência.
+== Condition: ScenarioCounter = 12070 and FieldId = 754 ==
+== Battle: 26 ==
+BattleBackground: BBG_B038
+Runaway: False
+NoGameOver: False
+AfterEvent: False
+SpecialStart: False
+BackAttack: False
+Preemptive: False
+WinPose: True
+= Pattern: 0 =
+AP: 4
+= Enemy: 0 =
+Level: 15
+MaxHP: 1400
+MaxMP: 28
+Speed: 16
+Strength: 14
+Magic: 14
+PhysicalDefence: 10
+MagicalDefence: 7
+MaxDamageLimit: 120
+WinExp: 840
+WinGil: 390
+WinItems: 237 255 255 255
+StealItems: 236 255 255 255
+WinCardRate: 0
+BlueMagic: 0
+= Attack: 0 =
+Power: 18
+= Attack: 1 =
+Power: 17
+= Attack: 2 =
+// Descarga coletiva moderada. A animação original serve para a descarga.
+ScriptId: 9
+Power: 10
+Elements: 4
+AddStatusNo: 0
+= Attack: 3 =
+// Disparo pontual. O efeito original levaria o alvo a 1 HP.
+ScriptId: 9
+Power: 14
+Elements: 4
+AddStatusNo: 0
+== Condition: None ==

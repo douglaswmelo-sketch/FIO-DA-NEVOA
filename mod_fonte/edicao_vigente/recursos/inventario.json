@@ -1,0 +1,767 @@
+{
+  "versao": 1,
+  "camadas": [
+    "OFioDaNevoaVestesGlin",
+    "OFioDaNevoaModeloGlin",
+    "OFioDaNevoaEdicaoTeste",
+    "OFioDaNevoaRevisaoCampanha",
+    "OFioDaNevoaFechoHistoria",
+    "OFioDaNevoaRevisaoArte",
+    "OFioDaNevoaProgressaoElenco",
+    "OFioDaNevoaFimAto3",
+    "OFioDaNevoaCoracaoAncora",
+    "OFioDaNevoaDueloDali",
+    "OFioDaNevoaResgateDali",
+    "OFioDaNevoaAtaqueVila",
+    "OFioDaNevoaResgateIifa",
+    "OFioDaNevoaCondeIifa",
+    "OFioDaNevoaFlorestaAto2",
+    "OFioDaNevoaCleyra",
+    "OFioDaNevoaResgateBurmecia",
+    "OFioDaNevoaPonteBurmecia",
+    "OFioDaNevoaIncursaoDali",
+    "OFioDaNevoaContraluz",
+    "OFioDaNevoaPassarela",
+    "OFioDaNevoaAteAPedra",
+    "OFioDaNevoaRetratoGlin",
+    "OFioDaNevoaLicaoGlin",
+    "OFioDaNevoaBalanceTravessia",
+    "OFioDaNevoaTravessiaTeste",
+    "OFioDaNevoa"
+  ],
+  "exportacoes": {
+    "fbx_vivi": {
+      "arquivo": "8.fbx",
+      "bytes": 38042080,
+      "sha256": "341e6efd93fb6d4f5cc2dc0684075a3e418b43378e6c91d90fccc223ae6dc065"
+    },
+    "atlas_floresta": {
+      "arquivo": "FBG_N04_EVFT_MAP072_EF_ENT_0.tex",
+      "bytes": 1586364,
+      "sha256": "4e346acb555afc73f86e9c7f6d45cdeed82ab8ee9a344a285f0369c2d3aed4e7"
+    }
+  },
+  "arquivos": [
+    {
+      "arquivo": "OFioDaNevoaVestesGlin/ModDescription.xml",
+      "bytes": 218,
+      "sha256": "f07d79f538f421a9328a1e09fffc3338853cbd904b8b9bb4ead656c1d766dacf",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaVestesGlin/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaVestesGlin/StreamingAssets/assets/resources/Models/2/14950/14950.fbx",
+      "bytes": 38043568,
+      "sha256": "84cf659def5674cdf2fc2243036e8f46d95a5d3e8d8f007c266580d6a39c8211",
+      "tipo": "vertices_editados",
+      "origem": "modelos/OFioDaNevoaVestesGlin.json"
+    },
+    {
+      "arquivo": "OFioDaNevoaVestesGlin/StreamingAssets/assets/resources/Models/2/14950/8_0.png",
+      "bytes": 90456,
+      "sha256": "8e06067ed47f21fbeb1063e7a3628e8a49efb7feab609ad20f7ed5f55b51e37d",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaVestesGlin/StreamingAssets/assets/resources/Models/2/14950/8_0.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaVestesGlin/StreamingAssets/assets/resources/Models/2/14950/8_1.png",
+      "bytes": 352610,
+      "sha256": "ab2db2004647fa24c71e57f15cb0662801f77f669190b4351d09a4b5ff6b2cd1",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaVestesGlin/StreamingAssets/assets/resources/Models/2/14950/8_1.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaVestesGlin/StreamingAssets/Data/Characters/BattleParameters.csv",
+      "bytes": 866,
+      "sha256": "ffc203d17d58d28ffc5b8625925aff03c8fbfd75bad77e252d674321f42d02d7",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaVestesGlin/StreamingAssets/Data/Characters/BattleParameters.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaVestesGlin/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaVestesGlin.dll",
+      "bytes": 18944,
+      "sha256": "1bb347d2942c262f1fc2fececdd8a6be22d5335e6b629d4f451897d92b2a6a2f",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaVestesGlin/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaVestesGlin.dll"
+    },
+    {
+      "arquivo": "OFioDaNevoaModeloGlin/DictionaryPatch.txt",
+      "bytes": 32,
+      "sha256": "1581affdf4e62d62476e5ad0297b2d961c6fb30cc54f138195ad69aa3f57c025",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaModeloGlin/DictionaryPatch.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaModeloGlin/ModDescription.xml",
+      "bytes": 222,
+      "sha256": "b582e418b82fc780fc89546878f6273b228736ced012f8ddcc99c86a6cc3ee9a",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaModeloGlin/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaModeloGlin/StreamingAssets/assets/resources/Models/2/14950/14950.fbx",
+      "bytes": 38043616,
+      "sha256": "f0236ad81ebf9b158557aa7d237d4dc59ffcb5a5afb918fddf1a3ff34d804a1d",
+      "tipo": "vertices_editados",
+      "origem": "modelos/OFioDaNevoaModeloGlin.json"
+    },
+    {
+      "arquivo": "OFioDaNevoaModeloGlin/StreamingAssets/assets/resources/Models/2/14950/8_0.png",
+      "bytes": 90083,
+      "sha256": "5516829c0a00287e03553115302478cc215fcd2b8565269baeeb15f6c77d1574",
+      "tipo": "repo",
+      "origem": "artes/glin/textura_atual/8_0.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaModeloGlin/StreamingAssets/assets/resources/Models/2/14950/8_1.png",
+      "bytes": 341330,
+      "sha256": "fd726de6e0a414516560ac11185874f47c3e535fec1f4892c8e5446337c1d7d7",
+      "tipo": "repo",
+      "origem": "artes/glin/textura_atual/8_1.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaModeloGlin/StreamingAssets/Data/Characters/BattleParameters.csv",
+      "bytes": 866,
+      "sha256": "ffc203d17d58d28ffc5b8625925aff03c8fbfd75bad77e252d674321f42d02d7",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaModeloGlin/StreamingAssets/Data/Characters/BattleParameters.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaModeloGlin/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaModeloGlin.dll",
+      "bytes": 16384,
+      "sha256": "b433fd5a6f11d3b1eaefa8ae6b9d3548176b0ba662ddf64652687153cbd0c224",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaModeloGlin/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaModeloGlin.dll"
+    },
+    {
+      "arquivo": "OFioDaNevoaEdicaoTeste/ModDescription.xml",
+      "bytes": 256,
+      "sha256": "e2d59e922dc8513dd809ec2cfdc541637eebe918e79cf6b37c3b7db38d1752d9",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaEdicaoTeste/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaEdicaoTeste/StreamingAssets/Data/Characters/BattleParameters.csv",
+      "bytes": 866,
+      "sha256": "ffc203d17d58d28ffc5b8625925aff03c8fbfd75bad77e252d674321f42d02d7",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaEdicaoTeste/StreamingAssets/Data/Characters/BattleParameters.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaEdicaoTeste/StreamingAssets/Data/Items/ItemShopPatch.txt",
+      "bytes": 384,
+      "sha256": "742fb70c6817c0a73d0857a7d711f8844b62eef677b17bbaad2991ca9940cc53",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaEdicaoTeste/StreamingAssets/Data/Items/ItemShopPatch.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaEdicaoTeste/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaEdicaoTeste.dll",
+      "bytes": 9728,
+      "sha256": "1637a43afff83bac1b5f6f00c151e7ca6b963cbb8af464bd5067541f126294f0",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaEdicaoTeste/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaEdicaoTeste.dll"
+    },
+    {
+      "arquivo": "OFioDaNevoaRevisaoCampanha/ModDescription.xml",
+      "bytes": 273,
+      "sha256": "664771924c3f317998dca1309757d563523e23237c2c4f89acdaa83eed8d70ab",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRevisaoCampanha/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaFechoHistoria/ModDescription.xml",
+      "bytes": 285,
+      "sha256": "e938f64acd128adc220669d8997a05a57797f251e8e87e558f5fa91699bfe0e9",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFechoHistoria/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaFechoHistoria/StreamingAssets/assets/resources/FieldMaps/FBG_N31_IFTR_MAP552_IF_BAS_0/FBG_N31_IFTR_MAP552_IF_BAS_0.bgx",
+      "bytes": 263,
+      "sha256": "fb07a4ab00d682acd3222e90c9886cf8f1535d57e2a9294df0520e08272de99a",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFechoHistoria/StreamingAssets/assets/resources/FieldMaps/FBG_N31_IFTR_MAP552_IF_BAS_0/FBG_N31_IFTR_MAP552_IF_BAS_0.bgx"
+    },
+    {
+      "arquivo": "OFioDaNevoaFechoHistoria/StreamingAssets/assets/resources/FieldMaps/FBG_N31_IFTR_MAP552_IF_BAS_0/raiz_fissura.png",
+      "bytes": 3479,
+      "sha256": "73007151961cf72ba700d5aa75871c67afd460ad42e08d640b52ca7ab07ee01f",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFechoHistoria/StreamingAssets/assets/resources/FieldMaps/FBG_N31_IFTR_MAP552_IF_BAS_0/raiz_fissura.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaFechoHistoria/StreamingAssets/assets/resources/FieldMaps/FBG_N31_IFTR_MAP552_IF_BAS_0/raiz_luz.png",
+      "bytes": 11293,
+      "sha256": "6e5184ced5e251560702880b0b11181952f36fd899c3595e915438d8af79b9a4",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFechoHistoria/StreamingAssets/assets/resources/FieldMaps/FBG_N31_IFTR_MAP552_IF_BAS_0/raiz_luz.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaRevisaoArte/FF9_Data/embeddedasset/ui/atlas/Icon Atlas.png",
+      "bytes": 684071,
+      "sha256": "787d1574e4188f235e58a8c7b58dc96ca3adaef1acba7848155a12871bb3958a",
+      "tipo": "repo",
+      "origem": "artes/revisao_menu/icones_revisados.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaRevisaoArte/FF9_Data/embeddedasset/ui/atlas/Icon Atlas.png.tpsheet",
+      "bytes": 4076,
+      "sha256": "a7682c5d15b443a11bd30a869b84a5e2f1121f2e5d154f06ff54b931fe80adaf",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRevisaoArte/FF9_Data/embeddedasset/ui/atlas/Icon Atlas.png.tpsheet"
+    },
+    {
+      "arquivo": "OFioDaNevoaRevisaoArte/ModDescription.xml",
+      "bytes": 239,
+      "sha256": "3d907e18f7c08b75e387657de8c09424f02cbe6fec0193006582a1c96242414e",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRevisaoArte/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaRevisaoArte/StreamingAssets/assets/resources/FieldMaps/FBG_N04_EVFT_MAP075_EF_NRV_0/FBG_N04_EVFT_MAP075_EF_NRV_0.bgx",
+      "bytes": 282,
+      "sha256": "819e621989b15b26114d80d8b3b36177e2a4bc66a3b619d80490cdd03c5f86a7",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRevisaoArte/StreamingAssets/assets/resources/FieldMaps/FBG_N04_EVFT_MAP075_EF_NRV_0/FBG_N04_EVFT_MAP075_EF_NRV_0.bgx"
+    },
+    {
+      "arquivo": "OFioDaNevoaRevisaoArte/StreamingAssets/assets/resources/FieldMaps/FBG_N04_EVFT_MAP075_EF_NRV_0/passarela_corrimao.png",
+      "bytes": 57697,
+      "sha256": "613a400937f51712946b1b5ca3e3e8e6db5b90900a6e9993338bddfeb8a1e368",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRevisaoArte/StreamingAssets/assets/resources/FieldMaps/FBG_N04_EVFT_MAP075_EF_NRV_0/passarela_corrimao.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaRevisaoArte/StreamingAssets/assets/resources/FieldMaps/FBG_N04_EVFT_MAP075_EF_NRV_0/passarela_tablado.png",
+      "bytes": 60894,
+      "sha256": "152a7bd2cc1525451d2e1b55bbe4275a12ca0565ccdfde82c068615634314111",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRevisaoArte/StreamingAssets/assets/resources/FieldMaps/FBG_N04_EVFT_MAP075_EF_NRV_0/passarela_tablado.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaProgressaoElenco/FF9_Data/embeddedasset/ui/atlas/Icon Atlas.png",
+      "bytes": 658362,
+      "sha256": "118af6102f7ba9de54e102805bb7a4537a3da9e50a13af9d3d9a0ec7104758ae",
+      "tipo": "repo",
+      "origem": "mod_fonte/geradores/progressao_elenco/arte/icones_elenco.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaProgressaoElenco/FF9_Data/embeddedasset/ui/atlas/Icon Atlas.png.tpsheet",
+      "bytes": 4076,
+      "sha256": "a7682c5d15b443a11bd30a869b84a5e2f1121f2e5d154f06ff54b931fe80adaf",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaProgressaoElenco/FF9_Data/embeddedasset/ui/atlas/Icon Atlas.png.tpsheet"
+    },
+    {
+      "arquivo": "OFioDaNevoaProgressaoElenco/ModDescription.xml",
+      "bytes": 245,
+      "sha256": "e583edbef142282560a1f5447429684d977f916f9ae5aa5a7058b27ee8668700",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaProgressaoElenco/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaProgressaoElenco/StreamingAssets/Data/Characters/Abilities/AbilityFeatures.txt",
+      "bytes": 1351,
+      "sha256": "4926b6e5cb1ce44788bf0cfbda658013e90a1f003b17ca5510a359036f6739fa",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaProgressaoElenco/StreamingAssets/Data/Characters/Abilities/AbilityFeatures.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaProgressaoElenco/StreamingAssets/Data/Items/Armors.csv",
+      "bytes": 818,
+      "sha256": "035a5660ccd5da2cb0b0a9cac90b7d0512ad71adaca0cc35fce93f23cfdd9112",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaProgressaoElenco/StreamingAssets/Data/Items/Armors.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaProgressaoElenco/StreamingAssets/Data/Items/Items.csv",
+      "bytes": 2662,
+      "sha256": "fbee4af0e2741c7785f44c5ebd451cf289f971f056d5863678b09754c0150d40",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaProgressaoElenco/StreamingAssets/Data/Items/Items.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaProgressaoElenco/StreamingAssets/Data/Items/ShopItems.csv",
+      "bytes": 346,
+      "sha256": "b6f5b68a0a7674c60926d2bedaad25b77a7a737791be3de215446ab6ea39a707",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaProgressaoElenco/StreamingAssets/Data/Items/ShopItems.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaProgressaoElenco/StreamingAssets/Data/Items/Stats.csv",
+      "bytes": 1042,
+      "sha256": "cea7fbfdab6b659ce71214914aa4aa1e0d292e84e01d867cd02b122ea9197a31",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaProgressaoElenco/StreamingAssets/Data/Items/Stats.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaFimAto3/FF9_Data/embeddedasset/ui/atlas/Icon Atlas.png",
+      "bytes": 394849,
+      "sha256": "148f74de17598eedee3ae5645d11a06337498eec9ba68ede08b7e903d02561ed",
+      "tipo": "repo",
+      "origem": "mod_fonte/geradores/fim_ato3/arte/icones_equipamento.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaFimAto3/FF9_Data/embeddedasset/ui/atlas/Icon Atlas.png.tpsheet",
+      "bytes": 2462,
+      "sha256": "1eccf707a6aac6419057fabfa143fbaf89eca9c396b418c0bbc88defea0fa979",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFimAto3/FF9_Data/embeddedasset/ui/atlas/Icon Atlas.png.tpsheet"
+    },
+    {
+      "arquivo": "OFioDaNevoaFimAto3/ModDescription.xml",
+      "bytes": 253,
+      "sha256": "5e13ec542e9b310d3e1eb92c9ca91e7b3b052fbfbf5c76512af97bee044e4283",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFimAto3/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaFimAto3/StreamingAssets/Data/Characters/Abilities/122.csv",
+      "bytes": 803,
+      "sha256": "8e8896f2b76954cfc2ef22a76c92239bc84c379fd0ccedf630226b8af84219d6",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFimAto3/StreamingAssets/Data/Characters/Abilities/122.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaFimAto3/StreamingAssets/Data/Characters/Abilities/AbilityFeatures.txt",
+      "bytes": 910,
+      "sha256": "e24b6eca0ececcb2e51a751281aa553a3d5aea141b579c5274b56a2d9d42f642",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFimAto3/StreamingAssets/Data/Characters/Abilities/AbilityFeatures.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaFimAto3/StreamingAssets/Data/Characters/CommandSets.csv",
+      "bytes": 82,
+      "sha256": "0f19c497b58de61ea3a297426125e5c600fece0ea80201ba5e1950a3e8ff5c5c",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFimAto3/StreamingAssets/Data/Characters/CommandSets.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaFimAto3/StreamingAssets/Data/Items/Armors.csv",
+      "bytes": 544,
+      "sha256": "f5d07c34d7ff5cc92e243f3f1a614170202d2dbca90d627cf79b64c01d23de48",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFimAto3/StreamingAssets/Data/Items/Armors.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaFimAto3/StreamingAssets/Data/Items/Items.csv",
+      "bytes": 3934,
+      "sha256": "373d8b4bfb5b4781f01238bfcded72c87f5dcd94ec1f6efb5487528ce44991e1",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFimAto3/StreamingAssets/Data/Items/Items.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaFimAto3/StreamingAssets/Data/Items/ShopItems.csv",
+      "bytes": 513,
+      "sha256": "5ee837094312e7fd74399b0846aeb51b8f3b70e322a9d79077ed68c9339a0c03",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFimAto3/StreamingAssets/Data/Items/ShopItems.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaFimAto3/StreamingAssets/Data/Items/Stats.csv",
+      "bytes": 694,
+      "sha256": "fb132305587c4c984af5a256f942011c2b5a051c4b8c89eebc545e149a7c88e9",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFimAto3/StreamingAssets/Data/Items/Stats.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaCoracaoAncora/BattlePatch.txt",
+      "bytes": 796,
+      "sha256": "ea14b47826dcb9dade47e2d9433a76ecd6c7ebbe1383fc39fd8eeab635411e2b",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaCoracaoAncora/BattlePatch.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaCoracaoAncora/ModDescription.xml",
+      "bytes": 290,
+      "sha256": "63ea34312f9695ca9d2aeec70df95ae7b6b9a65d7cade3361e4cc43d45d31e83",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaCoracaoAncora/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaCoracaoAncora/StreamingAssets/Data/Characters/Abilities/AbilityFeatures.txt",
+      "bytes": 1119,
+      "sha256": "5887871edff6b071cc9dfd2dd7aae8a0000475e3e503d3288862a8a7628fe7db",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaCoracaoAncora/StreamingAssets/Data/Characters/Abilities/AbilityFeatures.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaCoracaoAncora/StreamingAssets/Data/Items/Armors.csv",
+      "bytes": 653,
+      "sha256": "fdd87d3c6ad9259d61ec4d2325562c436ee0cc87d13669dbfaadc15289c83183",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaCoracaoAncora/StreamingAssets/Data/Items/Armors.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaCoracaoAncora/StreamingAssets/Data/Items/Items.csv",
+      "bytes": 2163,
+      "sha256": "144c7d215d49e79e6292db00f6a3c4432b7be140bccb57d41154fea3941eb6c9",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaCoracaoAncora/StreamingAssets/Data/Items/Items.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaCoracaoAncora/StreamingAssets/Data/Items/ShopItems.csv",
+      "bytes": 487,
+      "sha256": "3b2388b065df0ed28d95c526341f3e11e064a07fd434466e7ab05190c9abe895",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaCoracaoAncora/StreamingAssets/Data/Items/ShopItems.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaCoracaoAncora/StreamingAssets/Data/Items/Stats.csv",
+      "bytes": 845,
+      "sha256": "8b172772d924200f6572082b6c21668f60b6718687fed5caac7a9eafbe4dbd7f",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaCoracaoAncora/StreamingAssets/Data/Items/Stats.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaCoracaoAncora/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaCoracaoAncora.dll",
+      "bytes": 4608,
+      "sha256": "0f338c8316ccee0f277e0c3dcc4c67fa0dd0acf084086d804327a8357749c9a4",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaCoracaoAncora/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaCoracaoAncora.dll"
+    },
+    {
+      "arquivo": "OFioDaNevoaDueloDali/BattlePatch.txt",
+      "bytes": 1095,
+      "sha256": "d19b56be38f740310dc0c796207d8680de2cecad88ab9683b800b2765a5c8aff",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaDueloDali/BattlePatch.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaDueloDali/ModDescription.xml",
+      "bytes": 261,
+      "sha256": "9c204258693bb475a27f1466f97b35439f82fa5a3711617ff5d2c233fca63240",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaDueloDali/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaDueloDali/StreamingAssets/Data/Battle/Actions.csv",
+      "bytes": 99,
+      "sha256": "1efd5c633aa7320c67830c129dee9f7c8dab069978851eb222f82fec188f3f38",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaDueloDali/StreamingAssets/Data/Battle/Actions.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaDueloDali/StreamingAssets/Data/Characters/Abilities/121.csv",
+      "bytes": 1281,
+      "sha256": "8c66ccc249d671f80bc365d0ad8c0b83fe3b6a3d9512e86e1b8811ed2c5ad87d",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaDueloDali/StreamingAssets/Data/Characters/Abilities/121.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaDueloDali/StreamingAssets/Data/Characters/Commands.csv",
+      "bytes": 38,
+      "sha256": "668720ba7bc2672d5cb51d94c1ef1078fb35d4e65db6af25042e968955794cf4",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaDueloDali/StreamingAssets/Data/Characters/Commands.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaDueloDali/StreamingAssets/Data/Characters/CommandSets.csv",
+      "bytes": 85,
+      "sha256": "748301ca827a8c5fa93273e271080b3f9b0f42e8b13a9794e1c2920d4e9c7136",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaDueloDali/StreamingAssets/Data/Characters/CommandSets.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaDueloDali/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaDueloDali.dll",
+      "bytes": 9728,
+      "sha256": "4b6680aa644e328b827e055e447e8316223c9aa6b70d2cbcf73e97502ae5b770",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaDueloDali/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaDueloDali.dll"
+    },
+    {
+      "arquivo": "OFioDaNevoaResgateDali/ModDescription.xml",
+      "bytes": 269,
+      "sha256": "f7e54cc75a9ed9e970ecf6f811a0ae851886b37cfee528c68c7c4e508b27553a",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaResgateDali/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaAtaqueVila/ModDescription.xml",
+      "bytes": 271,
+      "sha256": "9d492abc09abd721ff11fe5c3ff5f7517f41bc43e60ac3ea1a1793b56af098eb",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaAtaqueVila/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaResgateIifa/BattlePatch.txt",
+      "bytes": 1634,
+      "sha256": "801f92bb835d90bb2cd8fcaaa38b2bfc4759502a4aaf68aaed56bbdd13496b11",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaResgateIifa/BattlePatch.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaResgateIifa/ModDescription.xml",
+      "bytes": 231,
+      "sha256": "52976d66c483d0c5a66c7377298ed545f23591daf364cb01d86e7acd2d6ded19",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaResgateIifa/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaResgateIifa/StreamingAssets/Data/Items/ShopItems.csv",
+      "bytes": 366,
+      "sha256": "e2f64b99c34e60f3ed5a3ac156e2cefe9407e0d8cc2ed063b639396feb4a9682",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaResgateIifa/StreamingAssets/Data/Items/ShopItems.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaResgateIifa/StreamingAssets/Data/Items/Synthesis.csv",
+      "bytes": 276,
+      "sha256": "7597f600d87e5afaf5b3bc268adf3e75b0ed976d71e3883f9c516a5058a57477",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaResgateIifa/StreamingAssets/Data/Items/Synthesis.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaCondeIifa/ModDescription.xml",
+      "bytes": 242,
+      "sha256": "22d5da2ff2f7426f0474a9b0871e651640c027a518f72fc717718a3bf54348ac",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaCondeIifa/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaFlorestaAto2/BattlePatch.txt",
+      "bytes": 935,
+      "sha256": "e9b58cadc20128b75be30f9985dd59d7741928d798974df3128205e8ae884918",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFlorestaAto2/BattlePatch.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaFlorestaAto2/ModDescription.xml",
+      "bytes": 248,
+      "sha256": "bc3e7a534196dba4f616604575a0488ac5b825a5a90bb7d148d32144696f4e37",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaFlorestaAto2/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaCleyra/BattlePatch.txt",
+      "bytes": 891,
+      "sha256": "982617e539ec910cfe79fbcec5c972842073322dca80437875066d972eb605e6",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaCleyra/BattlePatch.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaCleyra/ModDescription.xml",
+      "bytes": 246,
+      "sha256": "dfee66d253895660b5eb38d394cdef71804415442649d99e75a572e5d0d8bd61",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaCleyra/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaResgateBurmecia/BattlePatch.txt",
+      "bytes": 940,
+      "sha256": "359b217a3285ab928789cff6bfbbfc07188af6c2b58ae97fdff8fe06e98e3842",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaResgateBurmecia/BattlePatch.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaResgateBurmecia/ModDescription.xml",
+      "bytes": 252,
+      "sha256": "c2ce96b61acbc233b929aa03093fe27023a8aec9b264adfd9e9aa51372b7598a",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaResgateBurmecia/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaPonteBurmecia/ModDescription.xml",
+      "bytes": 245,
+      "sha256": "c9a7834a5b4f61a31b05e0b4a5bc5d4ea8c145de25fc71733661ea66e79c8d5b",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaPonteBurmecia/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaPonteBurmecia/StreamingAssets/Data/Characters/Abilities/120.csv",
+      "bytes": 25,
+      "sha256": "975f8a9b2cbc9894940cc1b81a0ed0a912c4481e7679e9ccc5c7cd7982de3b94",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaPonteBurmecia/StreamingAssets/Data/Characters/Abilities/120.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaPonteBurmecia/StreamingAssets/Data/Characters/CommandSets.csv",
+      "bytes": 193,
+      "sha256": "318c718bd0e1d23d7abe7c6fa779f22d574a0020e4b362c4cbcbfb2774a3581d",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaPonteBurmecia/StreamingAssets/Data/Characters/CommandSets.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaIncursaoDali/ModDescription.xml",
+      "bytes": 252,
+      "sha256": "8ba09463e20a105aa403d24ad502292cb49b41654ab56655fe3f488990b6d15e",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaIncursaoDali/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaContraluz/ModDescription.xml",
+      "bytes": 231,
+      "sha256": "0fd901a0ded974b34412dc17d1f0dd87a39eb02b9cfac163e0d6b2d8926236b2",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaContraluz/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaPassarela/ModDescription.xml",
+      "bytes": 235,
+      "sha256": "3b750b4daee19cbcf118d79ecc0625511fc8c26450ed3efd5a0a5f2a9aa920be",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaPassarela/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaPassarela/StreamingAssets/assets/resources/FieldMaps/FBG_N04_EVFT_MAP075_EF_NRV_0/FBG_N04_EVFT_MAP075_EF_NRV_0.bgx",
+      "bytes": 140,
+      "sha256": "0685bf591b4eadd8b4ac0dfae653ea73ea8aa451d75fa79a18ffec8f46d53dd9",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaPassarela/StreamingAssets/assets/resources/FieldMaps/FBG_N04_EVFT_MAP075_EF_NRV_0/FBG_N04_EVFT_MAP075_EF_NRV_0.bgx"
+    },
+    {
+      "arquivo": "OFioDaNevoaPassarela/StreamingAssets/assets/resources/FieldMaps/FBG_N04_EVFT_MAP075_EF_NRV_0/passarela.png",
+      "bytes": 24154,
+      "sha256": "586b99f970c90afc432da677f3b74e5c24de90ee7217ee85b8d489fd4778ff6e",
+      "tipo": "repo",
+      "origem": "artes/ate_a_pedra/passarela.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaAteAPedra/ModDescription.xml",
+      "bytes": 229,
+      "sha256": "c87fe730da4218f4a6d104eabfc2d5096154f2e3ad2fe591cdf6d28e046bbc80",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaAteAPedra/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaAteAPedra/StreamingAssets/Data/Items/Armors.csv",
+      "bytes": 19,
+      "sha256": "b2d13b3ac9f3fab06c613890729e499fa9c5f1ed5b97a4fe48d83aecc7bc4f8c",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaAteAPedra/StreamingAssets/Data/Items/Armors.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaAteAPedra/StreamingAssets/Data/Items/Items.csv",
+      "bytes": 146,
+      "sha256": "a0fa4190d4b07e1ead5c7f8085b8db08b6f8af3798d9924fb5f5fd05e73f149a",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaAteAPedra/StreamingAssets/Data/Items/Items.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaAteAPedra/StreamingAssets/Data/Items/Stats.csv",
+      "bytes": 29,
+      "sha256": "6395bcdc1a07632164b73d4b7beeb22511385d5fc194b0ee715102c4c7b9c192",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaAteAPedra/StreamingAssets/Data/Items/Stats.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaRetratoGlin/FF9_Data/EmbeddedAsset/ui/atlas/face atlas.png",
+      "bytes": 51296,
+      "sha256": "83f50679e07a0ac3f5b479f9c723c4ea5e098445d96a38e3ecfaffc3f585b1f8",
+      "tipo": "repo",
+      "origem": "artes/glin/glin_rosto_menu_132x190.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaRetratoGlin/FF9_Data/EmbeddedAsset/ui/atlas/face atlas.png.tpsheet",
+      "bytes": 100,
+      "sha256": "c1682198eb2381aba3372267bd511d9bf86eace74cd28deb7350427cf77f4c0b",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRetratoGlin/FF9_Data/EmbeddedAsset/ui/atlas/face atlas.png.tpsheet"
+    },
+    {
+      "arquivo": "OFioDaNevoaRetratoGlin/ModDescription.xml",
+      "bytes": 214,
+      "sha256": "b0141332166c3e04acba1b6588da2c32e6c46c1f0ace1c0ea34a2106cd6a9720",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRetratoGlin/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaRetratoGlin/StreamingAssets/Data/Characters/BattleParameters.csv",
+      "bytes": 869,
+      "sha256": "3049b263304665a202ab849e744a16963b1d0e2b594756b2cf9d15c14dd412b6",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRetratoGlin/StreamingAssets/Data/Characters/BattleParameters.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaRetratoGlin/StreamingAssets/Data/Characters/CharacterParameters.csv",
+      "bytes": 141,
+      "sha256": "2bab8ab0daaf100d98a8af28f8a395ff423c1de97ba27a9655e08776cf989afb",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRetratoGlin/StreamingAssets/Data/Characters/CharacterParameters.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaLicaoGlin/ModDescription.xml",
+      "bytes": 218,
+      "sha256": "1f19dd66ad9fc6e8f6e20fa03368d9ca4a8782effe081f11e8c116e291593bb2",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaLicaoGlin/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaTravessiaTeste/BattlePatch.txt",
+      "bytes": 337,
+      "sha256": "445745768123ff167316bd1165a2795ebe2f3b290de996a65a870419e76dcc38",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaTravessiaTeste/BattlePatch.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaTravessiaTeste/ModDescription.xml",
+      "bytes": 202,
+      "sha256": "c5a54815b3dff7f5487d26ec629a3a9f3af1f4f2118eba30fc38c695a9c5a8be",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaTravessiaTeste/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoa/BattlePatch.txt",
+      "bytes": 1982,
+      "sha256": "5861c0ea79827983d0086ccee597eb30395ae47981d4887362332cee66382753",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoa/BattlePatch.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoa/DictionaryPatch.txt",
+      "bytes": 134,
+      "sha256": "c5a91509959e11db7133088abca46f87a5577ce7d0aa22697c603aa03a1246ca",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoa/DictionaryPatch.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoa/ModDescription.xml",
+      "bytes": 174,
+      "sha256": "8a929b372ffdb0aff4485699a9cecc242d3b94c68f6c5098431231804bf17800",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoa/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoa/StreamingAssets/assets/resources/FieldMaps/FBG_N04_EVFT_MAP072_EF_ENT_0/atlas.tex",
+      "bytes": 1586364,
+      "sha256": "4e346acb555afc73f86e9c7f6d45cdeed82ab8ee9a344a285f0369c2d3aed4e7",
+      "tipo": "exportacao",
+      "origem": "atlas_floresta"
+    },
+    {
+      "arquivo": "OFioDaNevoa/StreamingAssets/assets/resources/Models/2/10500/8_0.png",
+      "bytes": 90083,
+      "sha256": "5516829c0a00287e03553115302478cc215fcd2b8565269baeeb15f6c77d1574",
+      "tipo": "repo",
+      "origem": "artes/glin/textura_atual/8_0.png"
+    },
+    {
+      "arquivo": "OFioDaNevoa/StreamingAssets/assets/resources/Models/2/10500/8_1.png",
+      "bytes": 341330,
+      "sha256": "fd726de6e0a414516560ac11185874f47c3e535fec1f4892c8e5446337c1d7d7",
+      "tipo": "repo",
+      "origem": "artes/glin/textura_atual/8_1.png"
+    },
+    {
+      "arquivo": "OFioDaNevoa/StreamingAssets/assets/resources/Models/2/662/662.fbx",
+      "bytes": 38042080,
+      "sha256": "341e6efd93fb6d4f5cc2dc0684075a3e418b43378e6c91d90fccc223ae6dc065",
+      "tipo": "exportacao",
+      "origem": "fbx_vivi"
+    },
+    {
+      "arquivo": "OFioDaNevoa/StreamingAssets/assets/resources/Models/2/662/8_0.png",
+      "bytes": 90083,
+      "sha256": "5516829c0a00287e03553115302478cc215fcd2b8565269baeeb15f6c77d1574",
+      "tipo": "repo",
+      "origem": "artes/glin/textura_atual/8_0.png"
+    },
+    {
+      "arquivo": "OFioDaNevoa/StreamingAssets/assets/resources/Models/2/662/8_1.png",
+      "bytes": 341330,
+      "sha256": "fd726de6e0a414516560ac11185874f47c3e535fec1f4892c8e5446337c1d7d7",
+      "tipo": "repo",
+      "origem": "artes/glin/textura_atual/8_1.png"
+    }
+  ]
+}

@@ -1,0 +1,925 @@
+[
+  {
+    "id": 1500,
+    "tipo": "field",
+    "nome": "Conde Petie/Entrance",
+    "camada": "OFioDaNevoaCondeIifa",
+    "sha256_binario_us": "c5af57974e97028ce0a3839bcf07fad9e88ae19f3c08230c4ce75f41e7434c02",
+    "original": "357c3661d5541b0c0248a20fc742e71e9de91e3d1fcdb5a07e1e7d97c6dfa555",
+    "final": "4343691fd801a05ee3bd10af5a957fd8c46f9f2bc310dd10bcd4590a8a6c3ab1",
+    "edicoes": [
+      [
+        4,
+        4,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13043 != 0 ) ) {",
+          "        set General_LoadedGame = 0",
+          "        set VAR_GlobBool_159 = 0",
+          "        set VAR_GlobBool_158 = 0",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_155 = 0",
+          "        set VAR_GlobBool_156 = 0",
+          "        set VAR_GlobUInt8_17 = 255",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetWeather( 0, 0 )",
+          "        SetRandomBattleFrequency( 0 )",
+          "        SetControlDirection( 8, 0 )",
+          "        set Field_AmbientSoundID1 = 1332",
+          "        set Field_AmbientSoundID2 = 65535",
+          "        set Field_AmbientSoundState1 = 2",
+          "        set Field_AmbientSoundState2 = 0",
+          "        InitObject( 6, 0 ) // Vivi ou Quina, conforme o estado da história",
+          "        InitRegion( 3, 0 )",
+          "        InitRegion( 4, 0 )",
+          "        RunSoundCode( 0, 90 ) // Conde Petie",
+          "        while ( SyncSounds != 0 ) {",
+          "            Wait( 1 )",
+          "        }",
+          "        set Field_MusicVolume = 125",
+          "        RunSoundCode1( 16897, 90, Field_MusicVolume )",
+          "        set VAR_GlobBool_167 = 0",
+          "        RunSoundCode3( 53376, 1332, 0, -128, 90 )",
+          "        RunSoundCode3( 54145, 1332, 0, -128, 90 )",
+          "        SetTriangleFlagMask( 255 )",
+          "        Wait( 2 )",
+          "        ShowTile( 5, 0 )",
+          "        ShowTile( 6, 0 )",
+          "        CalculateScreenPosition( 250 )",
+          "        FadeFilter( 7, 16, 255, 0, 0, 0 )",
+          "        Wait( 18 )",
+          "        if ( ( General_FieldEntrance == 699 ) && !( ( VARL_GenBool_13044 != 0 ) && ( VARL_GenBool_13045 == 0 ) ) ) {",
+          "            WindowSync( 0, 16, 360 )",
+          "        }",
+          "        if ( ( General_FieldEntrance == 4 ) && ( ( VARL_GenBool_13044 != 0 ) && ( VARL_GenBool_13045 == 0 ) ) ) {",
+          "            WindowSync( 0, 16, 361 )",
+          "        }",
+          "        set VAR_GlobBool_159 = 1",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }",
+          "    if ( General_ScenarioCounter == 12010 ) { // Travessia do Vivi: ponte de Conde Petie",
+          "        set General_LoadedGame = 0",
+          "        set VAR_GlobBool_158 = 0",
+          "        set VAR_GlobBool_159 = 0",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetControlDirection( 8, 0 )",
+          "        SetTriangleFlagMask( 127 )",
+          "        InitObject( 6, 0 ) // Vivi neste trecho",
+          "        InitObject( 12, 0 ) // Jovem anao",
+          "        InitObject( 13, 0 ) // Sacerdote",
+          "        ShowTile( 5, 0 )",
+          "        ShowTile( 6, 0 )",
+          "        RunSoundCode( 0, 90 ) // Conde Petie",
+          "        set VAR_GlobBool_167 = 0",
+          "        Wait( 4 )",
+          "        CalculateScreenPosition( 250 )",
+          "        FadeFilter( 7, 16, 255, 0, 0, 0 )",
+          "        Wait( 18 )",
+          "        WindowSync( 0, 16, 396 ) // Travessia: a ponte",
+          "        RunScriptSync( 2, 6, 40 ) // O corpo de Vivi para",
+          "        Wait( 20 )",
+          "        WindowSync( 0, 16, 397 ) // Travessia: o tempo passa",
+          "        FadeFilter( 6, 24, 255, 0, 0, 0 )",
+          "        Wait( 25 )",
+          "        RunScriptSync( 2, 12, 40 ) // O jovem anao se aproxima durante o corte",
+          "        RunScriptSync( 2, 13, 40 ) // O sacerdote o acompanha",
+          "        FadeFilter( 7, 24, 255, 0, 0, 0 )",
+          "        Wait( 25 )",
+          "        WindowSync( 0, 16, 398 ) // Travessia: as lanternas ja estao acesas",
+          "        WindowSyncEx( 12, 0, 128, 399 ) // Jovem anao",
+          "        RunScriptSync( 2, 6, 41 ) // Vivi volta a se mexer",
+          "        WindowSyncEx( 6, 0, 128, 400 ) // Vivi",
+          "        WindowSync( 0, 16, 401 ) // Travessia: a carga",
+          "        WindowSyncEx( 6, 0, 128, 402 ) // Vivi",
+          "        WindowSyncEx( 13, 0, 128, 403 ) // Sacerdote",
+          "        WindowSyncEx( 6, 0, 128, 404 ) // Vivi",
+          "        WindowSyncEx( 13, 0, 128, 405 ) // Sacerdote",
+          "        WindowSyncEx( 6, 0, 128, 406 ) // Vivi decide embarcar",
+          "        WindowSync( 0, 16, 407 ) // Dois guardas chegam para conferir a carga",
+          "        WindowSync( 0, 16, 408 ) // Guarda",
+          "        WindowSyncEx( 6, 0, 128, 409 ) // Vivi",
+          "        WindowSync( 0, 16, 410 ) // Guarda",
+          "        BattleEx( 1, 0, 271 ) // Dois guardas, forma fixa",
+          "        Wait( 2 ) // Deixa Main_Reinit devolver os atores à cena",
+          "        FadeFilter( 7, 16, 255, 0, 0, 0 )",
+          "        Wait( 18 )",
+          "        WindowSync( 0, 16, 411 ) // O jovem anao espera com o carro",
+          "        WindowSyncEx( 12, 0, 128, 412 ) // Jovem anao",
+          "        WindowSyncEx( 6, 0, 128, 413 ) // Vivi",
+          "        FadeFilter( 6, 24, 255, 0, 0, 0 )",
+          "        Wait( 25 )",
+          "        set VAR_GlobBool_167 = 1",
+          "        RunSoundCode( 265, 65535 ) // Stop Current Music",
+          "        set General_FieldEntrance = 510",
+          "        if ( Field_AmbientSoundState1 < 9 ) {",
+          "            set Field_AmbientSoundState1 = 3",
+          "        }",
+          "        if ( Field_AmbientSoundState2 < 9 ) {",
+          "            set Field_AmbientSoundState2 = 3",
+          "        }",
+          "        Field( 504 ) // Cargo Ship/Engine Room",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        68,
+        69,
+        [
+          "        WindowAsync( 6, 0, 57 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        75,
+        76,
+        [
+          "        WindowAsync( 6, 0, 57 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        108,
+        108,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13043 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        370,
+        371,
+        [
+          "        WindowSyncEx( 7, 0, 128, 102 ) // Vivi ; \"Vivi “We came all this way, and there’s  still no Mist at all...”\""
+        ]
+      ],
+      [
+        372,
+        373,
+        [
+          "        WindowSyncEx( 6, 0, 128, 103 ) // Zidane ; \"Zidane “Yeah, and what a weird-shaped...  village?  What is that thing?”\""
+        ]
+      ],
+      [
+        374,
+        375,
+        [
+          "        WindowSyncEx( 8, 0, 128, 104 ) // Dagger ; \"Dagger “Maybe it’s a  temple of some kind.”\""
+        ]
+      ],
+      [
+        377,
+        378,
+        [
+          "        WindowSyncEx( 11, 0, 128, 105 ) // Quina ; \"Quina “Is very delicious shape.  Inside might have fine cuisine!”\""
+        ]
+      ],
+      [
+        381,
+        382,
+        [
+          "        WindowSyncEx( 6, 0, 128, 106 ) // Zidane ; \"Zidane “Geez... All s/he ever thinks  about is food.”\""
+        ]
+      ],
+      [
+        384,
+        385,
+        [
+          "        WindowSyncEx( 8, 0, 128, 107 ) // Dagger ; \"Dagger “Well, all you ever think  about is girls...”\""
+        ]
+      ],
+      [
+        389,
+        390,
+        [
+          "        WindowSyncEx( 6, 0, 128, 108 ) // Zidane ; \"Zidane “Uh, that’s right!  My mind  is filled with thoughts of...you!”\""
+        ]
+      ],
+      [
+        393,
+        394,
+        [
+          "        WindowAsyncEx( 7, 1, 128, 92 ) // Vivi ; \" ... \""
+        ]
+      ],
+      [
+        395,
+        396,
+        [
+          "        WindowSyncEx( 6, 0, 128, 98 ) // Zidane ; \" ... \""
+        ]
+      ],
+      [
+        402,
+        403,
+        [
+          "        WindowSyncEx( 6, 0, 128, 109 ) // Zidane ; \"Zidane “Maybe I’m trying too hard...”\""
+        ]
+      ],
+      [
+        444,
+        445,
+        [
+          "            WindowSyncEx( 6, 0, 128, 288 ) // Zidane ; \"Zidane “So the Sanctuary is on the  other side of that valley...”\""
+        ]
+      ],
+      [
+        447,
+        448,
+        [
+          "            WindowSyncEx( 7, 0, 128, 289 ) // Vivi ; \"Vivi “But the exit leading there  from the upper floor is guarded  by a dwarf who won’t let us through.”\""
+        ]
+      ],
+      [
+        450,
+        451,
+        [
+          "            WindowSyncEx( 11, 0, 128, 290 ) // Quina ; \"Quina “Twin dwarfies block way out from shop  on right side.  No can get through.”\""
+        ]
+      ],
+      [
+        453,
+        454,
+        [
+          "            WindowSyncEx( 6, 0, 128, 291 ) // Zidane ; \"Zidane “Hmm... Well, let’s just try  to go as far as we can.”\""
+        ]
+      ],
+      [
+        474,
+        475,
+        [
+          "                WindowAsync( 6, 0, 56 ) // \"Error Set Scenario Counter() Old=0, New=0 Choose Seq=0 [BTN]: Overwrite [BTN]: Skip\""
+        ]
+      ],
+      [
+        497,
+        497,
+        [
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 10",
+          "Function Main_Reinit",
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13043 != 0 ) ) {",
+          "        SetRandomBattleFrequency( 0 )",
+          "        SetTriangleFlagMask( 255 )",
+          "        set VAR_GlobBool_158 = 1",
+          "        set VAR_GlobBool_159 = 1",
+          "        CalculateScreenPosition( 250 )",
+          "        FadeFilter( 7, 16, 255, 0, 0, 0 )",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }",
+          "    if ( General_ScenarioCounter == 12010 ) {",
+          "        set VAR_GlobBool_158 = 0",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetTriangleFlagMask( 127 )"
+        ]
+      ],
+      [
+        571,
+        571,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13043 != 0 ) ) {",
+          "        Bubble( 1 )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        613,
+        613,
+        [
+          "    }",
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        WorldMap( 9000 ) // O Fio da Nevoa: mapa sem transporte, andando a pe como Vivi",
+          "        return"
+        ]
+      ],
+      [
+        696,
+        696,
+        [
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 3",
+          "Function Region3_SpeakBTN",
+          "    ifnot ( IsMovementEnabled ) {",
+          "        return",
+          "    }",
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13043 != 0 ) ) {",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        set VAR_GlobBool_158 = 0",
+          "        set VAR_GlobBool_162 = 0",
+          "        set VAR_GlobBool_163 = 0",
+          "        CalculateExitPosition(  )",
+          "        ExitField(  )",
+          "        SetTriangleFlagMask( 127 )",
+          "        PreloadField( 5, 2850 ) // Nave de Cid",
+          "        set VAR_GlobInt16_21 = 2850",
+          "        CalculateScreenPosition( 250 )",
+          "        FadeFilter( 6, 24, 255, 0, 0, 0 )",
+          "        Wait( 25 )",
+          "        RunSoundCode( 265, 65535 ) // Stop Current Music",
+          "        RunSoundCode1( 20864, 1332, 0 ) // Stop Sound Res",
+          "        set Field_AmbientSoundState1 = 3",
+          "        set General_FieldEntrance = 694",
+          "        Field( 2850 ) // Nave de Cid",
+          "        return"
+        ]
+      ],
+      [
+        800,
+        800,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13043 != 0 ) ) {",
+          "        if ( ( VARL_GenBool_13044 != 0 ) && ( VARL_GenBool_13045 == 0 ) ) {",
+          "            SetModel( 273, 92 ) // Quina",
+          "        } else {",
+          "            SetModel( 8, 61 ) // Vivi",
+          "        }",
+          "        if ( General_FieldEntrance == 4 ) {",
+          "            CreateObject( -1566, 247 )",
+          "            TurnInstant( 0 )",
+          "        } else {",
+          "            CreateObject( -1566, -2963 )",
+          "            TurnInstant( 128 )",
+          "        }",
+          "        if ( ( VARL_GenBool_13044 != 0 ) && ( VARL_GenBool_13045 == 0 ) ) {",
+          "            SetStandAnimation( 3228 )",
+          "            SetWalkAnimation( 3237 )",
+          "            SetRunAnimation( 3230 )",
+          "            SetLeftAnimation( 3235 )",
+          "            SetRightAnimation( 3227 )",
+          "            SetHeadFocusMask( 65, 45 )",
+          "        } else {",
+          "            SetStandAnimation( 148 )",
+          "            SetWalkAnimation( 571 )",
+          "            SetRunAnimation( 419 )",
+          "            SetLeftAnimation( 917 )",
+          "            SetRightAnimation( 918 )",
+          "            SetInactiveAnimation( 912 )",
+          "            SetHeadFocusMask( 65, 57 )",
+          "        }",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetObjectFlags( 7 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        set VAR_GlobBool_158 = 1",
+          "        return",
+          "    }",
+          "    if ( General_ScenarioCounter == 12010 ) { // Travessia do Vivi",
+          "        SetModel( 8, 61 )",
+          "        CreateObject( -1566, -2963 )",
+          "        TurnInstant( 128 )",
+          "        SetStandAnimation( 148 )",
+          "        SetWalkAnimation( 571 )",
+          "        SetRunAnimation( 419 )",
+          "        SetLeftAnimation( 917 )",
+          "        SetRightAnimation( 918 )",
+          "        SetInactiveAnimation( 912 )",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetObjectFlags( 7 )",
+          "        DefinePlayerCharacter(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        903,
+        904,
+        [
+          "    WindowSync( 0, 128, 110 ) // \"Zidane “It sure is a funky shape.  Like it’s made of roots grown over the stone...  Or stones pushed in between the roots...”\""
+        ]
+      ],
+      [
+        909,
+        910,
+        [
+          "    WindowAsync( 0, 128, 111 ) // \"Zidane “I wonder how they made the roof...  Somebody really had to make an  effort to try and live there.”\""
+        ]
+      ],
+      [
+        913,
+        913,
+        [
+          "    return",
+          "",
+          "",
+          "#HW newfunction 40",
+          "Function Vivi_Travessia_Parar",
+          "    SetAnimationFlags( 1, 0 )",
+          "    SetAnimationInOut( 5, 5 )",
+          "    RunAnimation( 571 )",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 41",
+          "Function Vivi_Travessia_Voltar",
+          "    StopAnimation(  )",
+          "    SetAnimationFlags( 0, 0 )",
+          "    SetAnimationInOut( 0, 255 )",
+          "    SetStandAnimation( 148 )",
+          "    TurnInstant( Angle(GetEntryPosX(12), GetEntryPosY(12)) )"
+        ]
+      ],
+      [
+        1069,
+        1069,
+        [
+          "",
+          "",
+          "#HW newentry 12",
+          "#HW newfunction 0",
+          "Function Jovem_Anao_Init",
+          "    if ( General_ScenarioCounter == 12010 ) {",
+          "        SetModel( 422, 62 )",
+          "        CreateObject( -1918, -2927 )",
+          "        SetStandAnimation( 7275 )",
+          "        TurnInstant( Angle(GetEntryPosX(6), GetEntryPosY(6)) )",
+          "        SetObjectFlags( 14 )",
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 40",
+          "Function Jovem_Anao_Revelar",
+          "    SetObjectFlags( 7 )",
+          "    return",
+          "",
+          "",
+          "#HW newentry 13",
+          "#HW newfunction 0",
+          "Function Sacerdote_Init",
+          "    if ( General_ScenarioCounter == 12010 ) {",
+          "        SetModel( 268, 75 )",
+          "        CreateObject( -1808, -2803 )",
+          "        SetStandAnimation( 4459 )",
+          "        TurnInstant( Angle(GetEntryPosX(6), GetEntryPosY(6)) )",
+          "        SetObjectFlags( 14 )",
+          "    }",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 40",
+          "Function Sacerdote_Revelar",
+          "    SetObjectFlags( 7 )",
+          "    return"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 1501,
+    "tipo": "field",
+    "nome": "Conde Petie/Corridor",
+    "camada": "OFioDaNevoaCondeIifa",
+    "sha256_binario_us": "377fdaffb03febc98bf21fe82cfac3eb64bdaa53e129b86d4c7533f143d87f18",
+    "original": "72c32e834da73ce07c7c686faea4bc5a2703f21ecfd1c9f4b924a16954037999",
+    "final": "1a2fe0ff6cab812d23aaaab93d83d5fefc759e93ff6a330b66cc27532166bada",
+    "edicoes": [
+      [
+        8,
+        8,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13043 != 0 ) ) {",
+          "        set General_LoadedGame = 0",
+          "        set VAR_GlobBool_159 = 0",
+          "        set VAR_GlobBool_158 = 0",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_155 = 0",
+          "        set VAR_GlobBool_156 = 0",
+          "        set VAR_GlobUInt8_17 = 255",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetWeather( 0, 0 )",
+          "        SetRandomBattleFrequency( 0 )",
+          "        SetControlDirection( -14, 0 )",
+          "        set Field_AmbientSoundID1 = 1332",
+          "        set Field_AmbientSoundID2 = 65535",
+          "        set Field_AmbientSoundState1 = 2",
+          "        set Field_AmbientSoundState2 = 0",
+          "        InitObject( 14, 0 ) // Quina",
+          "        InitRegion( 8, 0 ) // Region8",
+          "        InitRegion( 9, 0 ) // Region9",
+          "        RunSoundCode( 0, 90 ) // Play Music ; Conde Petie",
+          "        while ( SyncSounds != 0 ) {",
+          "            Wait( 1 )",
+          "        }",
+          "        set Field_MusicVolume = 125",
+          "        RunSoundCode1( 16897, 90, Field_MusicVolume ) // Music Volume ; Conde Petie",
+          "        set VAR_GlobBool_167 = 0",
+          "        RunSoundCode3( 53376, 1332, 0, -128, 90 ) // Play Sound Res ; [Unknown Audio]",
+          "        RunSoundCode3( 54145, 1332, 0, -128, 90 ) // Sound Res Volume Intpl ; [Unknown Audio]",
+          "        SetTriangleFlagMask( 255 )",
+          "        Wait( 2 )",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        Wait( 18 )",
+          "        if ( ( General_FieldEntrance == 3 ) && ( !( ( VARL_GenBool_13044 != 0 ) && ( VARL_GenBool_13045 == 0 ) ) ) ) {",
+          "            WindowSync( 0, 16, 362 )",
+          "        }",
+          "        set VAR_GlobBool_159 = 1",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        43,
+        44,
+        [
+          "    InitObject( 14, 0 ) // Quina"
+        ]
+      ],
+      [
+        173,
+        173,
+        [
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13043 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        174,
+        175,
+        [
+          "        RunScriptAsync( 2, 14, 11 ) // Quina"
+        ]
+      ],
+      [
+        186,
+        187,
+        [
+          "        RunAnimationEx( 14, 201 ) // Quina ; No"
+        ]
+      ],
+      [
+        188,
+        189,
+        [
+          "        [us,uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 112 ) // Quina"
+        ]
+      ],
+      [
+        197,
+        198,
+        [
+          "        [us,uk,gr,fr,it,es] WindowAsyncEx( 14, 0, 128, 115 ) // Quina"
+        ]
+      ],
+      [
+        199,
+        200,
+        [
+          "        RunScriptAsync( 2, 14, 14 ) // Quina"
+        ]
+      ],
+      [
+        201,
+        202,
+        [
+          "        [us,uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 116 ) // Quina"
+        ]
+      ],
+      [
+        206,
+        208,
+        [
+          "        RunAnimationEx( 14, 201 ) // Quina ; No",
+          "        [us,uk,gr,fr,it,es] WindowAsyncEx( 14, 0, 128, 119 ) // Quina"
+        ]
+      ],
+      [
+        215,
+        217,
+        [
+          "        [us,uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 99 ) // Quina",
+          "        [us,uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 120 ) // Quina"
+        ]
+      ],
+      [
+        579,
+        580,
+        [
+          "            RunScriptAsync( 2, 14, 17 ) // Quina"
+        ]
+      ],
+      [
+        586,
+        588,
+        [
+          "            RunAnimationEx( 14, 189 ) // Quina ; Talk",
+          "            [us,uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 273 ) // Quina"
+        ]
+      ],
+      [
+        590,
+        591,
+        [
+          "            [us,uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 275 ) // Quina"
+        ]
+      ],
+      [
+        596,
+        597,
+        [
+          "            TimedTurnEx( 14, AngleOfVector(( GetEntryPosX(4) - GetEntryPosX(14) ), ( GetEntryPosY(4) - GetEntryPosY(14) )), 16 ) // Quina"
+        ]
+      ],
+      [
+        602,
+        603,
+        [
+          "            [us,uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 279 ) // Quina"
+        ]
+      ],
+      [
+        606,
+        607,
+        [
+          "            [us,uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 282 ) // Quina"
+        ]
+      ],
+      [
+        609,
+        612,
+        [
+          "            [us,uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 284 ) // Quina",
+          "            TimedTurnEx( 14, AngleOfVector(( GetEntryPosX(16) - GetEntryPosX(14) ), ( GetEntryPosY(16) - GetEntryPosY(14) )), 16 ) // Quina",
+          "            WaitTurnEx( 14 ) // Quina"
+        ]
+      ],
+      [
+        616,
+        617,
+        [
+          "            TimedTurnEx( 14, AngleOfVector(( GetEntryPosX(15) - GetEntryPosX(14) ), ( GetEntryPosY(15) - GetEntryPosY(14) )), 16 ) // Quina"
+        ]
+      ],
+      [
+        618,
+        619,
+        [
+          "            [us,uk,gr,fr,it,es] WindowSyncEx( 14, 0, 128, 287 ) // Quina"
+        ]
+      ],
+      [
+        696,
+        697,
+        [
+          "        RunScriptAsync( 2, 14, 11 ) // Quina"
+        ]
+      ],
+      [
+        708,
+        709,
+        [
+          "        RunAnimationEx( 14, 201 ) // Quina ; No"
+        ]
+      ],
+      [
+        710,
+        711,
+        [
+          "        [jp] WindowSyncEx( 14, 0, 128, 112 ) // Quina"
+        ]
+      ],
+      [
+        719,
+        720,
+        [
+          "        [jp] WindowAsyncEx( 14, 0, 128, 115 ) // Quina"
+        ]
+      ],
+      [
+        721,
+        722,
+        [
+          "        RunScriptAsync( 2, 14, 14 ) // Quina"
+        ]
+      ],
+      [
+        723,
+        724,
+        [
+          "        [jp] WindowSyncEx( 14, 0, 128, 116 ) // Quina"
+        ]
+      ],
+      [
+        728,
+        730,
+        [
+          "        RunAnimationEx( 14, 201 ) // Quina ; No",
+          "        [jp] WindowAsyncEx( 14, 0, 128, 119 ) // Quina"
+        ]
+      ],
+      [
+        736,
+        738,
+        [
+          "        [jp] WindowSyncEx( 14, 0, 128, 99 ) // Quina",
+          "        [jp] WindowSyncEx( 14, 0, 128, 120 ) // Quina"
+        ]
+      ],
+      [
+        1100,
+        1101,
+        [
+          "            RunScriptAsync( 2, 14, 17 ) // Quina"
+        ]
+      ],
+      [
+        1107,
+        1109,
+        [
+          "            RunAnimationEx( 14, 189 ) // Quina ; Talk",
+          "            [jp] WindowSyncEx( 14, 0, 128, 273 ) // Quina"
+        ]
+      ],
+      [
+        1111,
+        1112,
+        [
+          "            [jp] WindowSyncEx( 14, 0, 128, 275 ) // Quina"
+        ]
+      ],
+      [
+        1117,
+        1118,
+        [
+          "            TimedTurnEx( 14, AngleOfVector(( GetEntryPosX(4) - GetEntryPosX(14) ), ( GetEntryPosY(4) - GetEntryPosY(14) )), 16 ) // Quina"
+        ]
+      ],
+      [
+        1123,
+        1124,
+        [
+          "            [jp] WindowSyncEx( 14, 0, 128, 279 ) // Quina"
+        ]
+      ],
+      [
+        1127,
+        1128,
+        [
+          "            [jp] WindowSyncEx( 14, 0, 128, 282 ) // Quina"
+        ]
+      ],
+      [
+        1130,
+        1133,
+        [
+          "            [jp] WindowSyncEx( 14, 0, 128, 284 ) // Quina",
+          "            TimedTurnEx( 14, AngleOfVector(( GetEntryPosX(16) - GetEntryPosX(14) ), ( GetEntryPosY(16) - GetEntryPosY(14) )), 16 ) // Quina",
+          "            WaitTurnEx( 14 ) // Quina"
+        ]
+      ],
+      [
+        1137,
+        1138,
+        [
+          "            TimedTurnEx( 14, AngleOfVector(( GetEntryPosX(15) - GetEntryPosX(14) ), ( GetEntryPosY(15) - GetEntryPosY(14) )), 16 ) // Quina"
+        ]
+      ],
+      [
+        1139,
+        1140,
+        [
+          "            [jp] WindowSyncEx( 14, 0, 128, 287 ) // Quina"
+        ]
+      ],
+      [
+        1564,
+        1565,
+        [
+          "    TurnTowardObject( 14, 32 ) // Quina"
+        ]
+      ],
+      [
+        1579,
+        1580,
+        [
+          "    TurnTowardObject( 14, 32 ) // Quina"
+        ]
+      ],
+      [
+        1646,
+        1647,
+        [
+          "            RunScriptSync( 2, 14, 24 ) // Quina"
+        ]
+      ],
+      [
+        1654,
+        1655,
+        [
+          "        RunScriptSync( 2, 14, 25 ) // Quina"
+        ]
+      ],
+      [
+        2075,
+        2076,
+        [
+          "Function Quina_Init",
+          "    if ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13043 != 0 ) ) {",
+          "        if ( ( VARL_GenBool_13044 != 0 ) && ( VARL_GenBool_13045 == 0 ) ) {",
+          "            SetModel( 273, 92 ) // Quina",
+          "        } else {",
+          "            SetModel( 8, 61 ) // Vivi",
+          "        }",
+          "        if ( General_FieldEntrance == 12 ) {",
+          "            CreateObject( -761, 680 )",
+          "            TurnInstant( 200 )",
+          "        } else {",
+          "            CreateObject( -1011, -989 )",
+          "            TurnInstant( 128 )",
+          "        }",
+          "        if ( ( VARL_GenBool_13044 != 0 ) && ( VARL_GenBool_13045 == 0 ) ) {",
+          "            SetStandAnimation( 3228 ) // Idle",
+          "            SetWalkAnimation( 3237 ) // Walk",
+          "            SetRunAnimation( 3230 ) // Run",
+          "            SetLeftAnimation( 3235 ) // Turn_L",
+          "            SetRightAnimation( 3227 ) // Turn_R",
+          "            SetHeadFocusMask( 65, 45 )",
+          "        } else {",
+          "            SetStandAnimation( 148 ) // Idle",
+          "            SetWalkAnimation( 571 ) // Walk",
+          "            SetRunAnimation( 419 ) // Run",
+          "            SetLeftAnimation( 917 ) // Turn_L",
+          "            SetRightAnimation( 918 ) // Turn_R",
+          "            SetInactiveAnimation( 912 ) // Break1",
+          "            SetHeadFocusMask( 65, 57 )",
+          "        }",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetObjectFlags( 7 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        set VAR_GlobBool_158 = 1",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        2179,
+        2180,
+        [
+          "Function Quina_22"
+        ]
+      ],
+      [
+        2191,
+        2192,
+        [
+          "Function Quina_23"
+        ]
+      ],
+      [
+        2201,
+        2202,
+        [
+          "Function Quina_11"
+        ]
+      ],
+      [
+        2210,
+        2211,
+        [
+          "Function Quina_14"
+        ]
+      ],
+      [
+        2218,
+        2219,
+        [
+          "Function Quina_17"
+        ]
+      ],
+      [
+        2229,
+        2230,
+        [
+          "Function Quina_24"
+        ]
+      ],
+      [
+        2238,
+        2239,
+        [
+          "Function Quina_25"
+        ]
+      ]
+    ]
+  }
+]

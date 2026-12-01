@@ -1,0 +1,45 @@
+// Coração de Pedra. A formação solo de Stroper preserva a composição do grupo.
+== Condition: ScenarioCounter >= 12070 and FieldId = 257 ==
+== Battle: 119 ==
+BattleBackground: BBG_B015
+Runaway: False
+NoGameOver: False
+AfterEvent: False
+SpecialStart: False
+BackAttack: False
+Preemptive: False
+WinPose: True
+= Pattern: 0 =
+AP: 5
+= Enemy: 0 =
+Level: 18
+MaxHP: 2200
+MaxMP: 0
+Speed: 18
+Strength: 15
+Magic: 15
+PhysicalDefence: 14
+MagicalDefence: 8
+MaxDamageLimit: 140
+Category: 0
+ResistStatus: Death,Petrify,GradualPetrify
+GuardElement: 0
+AbsorbElement: 0
+HalfElement: 0
+WeakElement: 1
+WinExp: 1050
+WinGil: 480
+WinItems: 237 255 255 255
+StealItems: 236 255 255 255
+WinCardRate: 0
+BlueMagic: 0
+= Attack: 0 =
+Power: 22
+= Attack: 2 =
+// As raízes revidam com dano. A petrificação pertence à cena de campo.
+ScriptId: 9
+Power: 15
+AddStatusNo: 0
+= Attack: 3 =
+Power: 18
+== Condition: None ==

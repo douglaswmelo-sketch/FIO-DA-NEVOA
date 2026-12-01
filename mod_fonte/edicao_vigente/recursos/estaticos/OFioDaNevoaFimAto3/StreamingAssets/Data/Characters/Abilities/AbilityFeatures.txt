@@ -1,0 +1,33 @@
+>SA Global+ O Fio da Nevoa - equipamentos de meio e fim
+
+Permanent
+[code=Condition] WristId == 1420 && AccessoryId == 1421 [/code]
+[code=Magic] Magic + 1 [/code]
+
+Permanent
+[code=Condition] ArmorId == 1422 && AccessoryId == 1423 [/code]
+[code=Defence] Defence + 1 [/code]
+
+Permanent
+[code=Condition] WristId == 1424 && AccessoryId == 1425 [/code]
+[code=MaxMP] MaxMP + 5 [/code]
+
+Permanent
+[code=Condition] WristId == 1426 && AccessoryId == 1427 [/code]
+[code=MaxMP] MaxMP + 6 [/code]
+
+Permanent
+[code=Condition] WristId == 1428 && AccessoryId == 1429 [/code]
+[code=MaxHP] MaxHP + 24 [/code]
+
+Permanent
+[code=Condition] ArmorId == 1430 && AccessoryId == 1431 [/code]
+[code=MaxHP] MaxHP + 28 [/code]
+
+Permanent
+[code=Condition] WristId == 1432 && AccessoryId == 1433 [/code]
+[code=Magic] Magic + 1 [/code]
+
+Permanent
+[code=Condition] WristId == 1434 && AccessoryId == 1435 [/code]
+[code=MaxMP] MaxMP + 8 [/code]

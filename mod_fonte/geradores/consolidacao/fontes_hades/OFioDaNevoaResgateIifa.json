@@ -1,0 +1,592 @@
+[
+  {
+    "id": 1653,
+    "tipo": "field",
+    "nome": "Iifa Tree/Tree Roots",
+    "camada": "OFioDaNevoaResgateIifa",
+    "sha256_binario_us": "418e1acb291941bfcaf6e65a7d9a029afe9f1ccde909e3b19dca948a88630d3d",
+    "original": "6e92c2002f478afea6346433c511e5da71714d969496530ada8769d9307868ce",
+    "final": "b94b33abb56ab9ae973c562965a37eb55fd0adcb994275d4ee3056968f5e30af",
+    "edicoes": [
+      [
+        38,
+        41,
+        [
+          "    if ( ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13043 != 0 ) ) && ( ( VARL_GenBool_13044 != 0 ) || ( VARL_GenBool_13045 != 0 ) ) ) {",
+          "        SetRandomBattleFrequency( 0 )"
+        ]
+      ],
+      [
+        42,
+        44,
+        [
+          "        if ( General_ScenarioCounter < 6790 ) {",
+          "            SetRandomBattleFrequency( 142 )",
+          "            SetRandomBattles( 0, 117, 117, 129, 122 )",
+          "        } else {",
+          "            SetRandomBattleFrequency( 142 )",
+          "            SetRandomBattles( 0, 126, 126, 130, 123 )",
+          "        }"
+        ]
+      ],
+      [
+        45,
+        46,
+        [
+          "    InitObject( 5, 0 ) // Quina"
+        ]
+      ],
+      [
+        115,
+        115,
+        [
+          "    if ( ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13043 != 0 ) ) && ( ( VARL_GenBool_13044 != 0 ) || ( VARL_GenBool_13045 != 0 ) ) ) {",
+          "        SetRandomBattleFrequency( 0 )",
+          "        SetTriangleFlagMask( 255 )",
+          "        set VAR_GlobBool_158 = 1",
+          "        set VAR_GlobBool_159 = 1",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        249,
+        249,
+        [
+          "    if ( ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13043 != 0 ) ) && ( ( VARL_GenBool_13044 != 0 ) || ( VARL_GenBool_13045 != 0 ) ) ) {",
+          "        set VAR_GlobBool_162 = 1",
+          "        set VAR_GlobBool_163 = 1",
+          "        CalculateExitPosition(  )",
+          "        ExitField(  )",
+          "        set VAR_GlobBool_158 = 0",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetTriangleFlagMask( 127 )",
+          "        PreloadField( 5, 1651 ) // Iifa Tree/Tree Roots",
+          "        set VAR_GlobInt16_21 = 1651",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 6, 24, -1, 255, 255, 255 )",
+          "        Wait( 25 )",
+          "        set General_FieldEntrance = 707",
+          "        Field( 1651 ) // Iifa Tree/Tree Roots",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        339,
+        339,
+        [
+          "    if ( ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13043 != 0 ) ) && ( ( VARL_GenBool_13044 != 0 ) || ( VARL_GenBool_13045 != 0 ) ) ) {",
+          "        set VAR_GlobBool_162 = 1",
+          "        set VAR_GlobBool_163 = 1",
+          "        CalculateExitPosition(  )",
+          "        ExitField(  )",
+          "        set VAR_GlobBool_158 = 0",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetTriangleFlagMask( 127 )",
+          "        PreloadField( 5, 1652 ) // Iifa Tree/Roots",
+          "        set VAR_GlobInt16_21 = 1652",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 6, 24, -1, 255, 255, 255 )",
+          "        Wait( 25 )",
+          "        set General_FieldEntrance = 13",
+          "        Field( 1652 ) // Iifa Tree/Roots",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        417,
+        418,
+        [
+          "Function Quina_Init",
+          "    if ( ( ( ( General_ScenarioCounter >= 12070 ) && ( VARL_GenBool_13034 != 0 ) ) && ( VARL_GenBool_13043 != 0 ) ) && ( ( VARL_GenBool_13044 != 0 ) || ( VARL_GenBool_13045 != 0 ) ) ) {",
+          "        if ( VARL_GenBool_13045 == 0 ) {",
+          "            SetModel( 273, 92 ) // Quina",
+          "            if ( General_FieldEntrance == 12 ) {",
+          "                CreateObject( -4285, 1850 )",
+          "                TurnInstant( 204 )",
+          "            } else {",
+          "                CreateObject( 6776, 3334 )",
+          "                TurnInstant( 64 )",
+          "            }",
+          "            SetStandAnimation( 3228 ) // Idle",
+          "            SetWalkAnimation( 3237 ) // Walk",
+          "            SetRunAnimation( 3230 ) // Run",
+          "            SetLeftAnimation( 3235 ) // Turn_L",
+          "            SetRightAnimation( 3227 ) // Turn_R",
+          "        } else {",
+          "            SetModel( 8, 61 ) // Vivi",
+          "            if ( General_FieldEntrance == 12 ) {",
+          "                CreateObject( -4285, 1850 )",
+          "                TurnInstant( 204 )",
+          "            } else {",
+          "                CreateObject( 6776, 3334 )",
+          "                TurnInstant( 64 )",
+          "            }",
+          "            SetStandAnimation( 148 ) // Idle",
+          "            SetWalkAnimation( 571 ) // Walk",
+          "            SetRunAnimation( 419 ) // Run",
+          "            SetLeftAnimation( 917 ) // Turn_L",
+          "            SetRightAnimation( 918 ) // Turn_R",
+          "            SetInactiveAnimation( 912 ) // Break1",
+          "        }",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetObjectFlags( 7 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        set VAR_GlobBool_158 = 1",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        479,
+        480,
+        [
+          "Function Quina_11"
+        ]
+      ],
+      [
+        504,
+        505,
+        [
+          "Function Quina_Loop"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 2452,
+    "tipo": "field",
+    "nome": "Alexandria/Square",
+    "camada": "OFioDaNevoaResgateIifa",
+    "sha256_binario_us": "a3fb86b1f5fb41dbf1d73cc6d94c2e70d4e1f51ba0cea22c7ca8dabdd1aaac8b",
+    "original": "c77c6b16b8896c508e773674c7dedc79b4ca9823c1f0e90816b391e28a7ec7ed",
+    "final": "fa20f01b0d05dac9e7380cc1616bac2e7dad0785a69129acfa15cef996bc92ae",
+    "edicoes": [
+      [
+        50,
+        51,
+        [
+          "        InitObject( 18, 0 ) // Vivi"
+        ]
+      ],
+      [
+        70,
+        71,
+        [
+          "        InitObject( 18, 0 ) // Vivi"
+        ]
+      ],
+      [
+        733,
+        733,
+        [
+          "        return",
+          "    }",
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        set VAR_GlobBool_158 = 0",
+          "        DisableMove(  )",
+          "        if ( VAR_GlobBool_144 == 0 ) {",
+          "            DisableMenu(  )",
+          "        }",
+          "        SetTriangleFlagMask( 127 )",
+          "        WaitTurn(  )",
+          "        set VAR_GlobUInt8_16 = GetEntryAngle(255)",
+          "        TurnTowardObject( 250, 32 ) // Player Character",
+          "        WaitTurn(  )",
+          "        WindowSync( 0, 128, 320 )",
+          "        Wait( 3 )",
+          "        Menu( 2, 103 )",
+          "        Wait( 3 )",
+          "        set VAR_GlobBool_158 = 1",
+          "        SetTriangleFlagMask( 255 )",
+          "        if ( VAR_GlobBool_144 == 0 ) {",
+          "            EnableMenu(  )",
+          "        }",
+          "        EnableMove(  )",
+          "        TimedTurn( VAR_GlobUInt8_16, 16 )",
+          "        WaitTurn(  )"
+        ]
+      ],
+      [
+        1852,
+        1853,
+        [
+          "Function Vivi_Init"
+        ]
+      ],
+      [
+        1938,
+        1939,
+        [
+          "    SetModel( 8, 61 ) // Vivi"
+        ]
+      ],
+      [
+        1941,
+        1948,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 148 ) // Idle",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        1949,
+        1950,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        1952,
+        1955,
+        [
+          "    RunModelCode( 16, 571, 4, 912 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1957,
+        1960,
+        [
+          "    RunModelCode( 16, 571, 13, 912 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1962,
+        1965,
+        [
+          "    RunModelCode( 16, 419, 0, 912 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1967,
+        1970,
+        [
+          "    RunModelCode( 16, 419, 8, 912 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1975,
+        1976,
+        [
+          "Function Vivi_12"
+        ]
+      ],
+      [
+        1978,
+        1979,
+        [
+          "    RunAnimation( 7020 ) // Hiza_1"
+        ]
+      ],
+      [
+        1980,
+        1981,
+        [
+          "    SetStandAnimation( 7024 ) // Hiza_2"
+        ]
+      ],
+      [
+        2021,
+        2022,
+        [
+          "    RunAnimation( 7022 ) // Hiza_3"
+        ]
+      ],
+      [
+        2023,
+        2024,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2028,
+        2029,
+        [
+          "Function Vivi_11"
+        ]
+      ],
+      [
+        2031,
+        2034,
+        [
+          "    RunModelCode( 16, 571, 4, 912 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2036,
+        2039,
+        [
+          "    RunModelCode( 16, 571, 13, 912 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2041,
+        2044,
+        [
+          "    RunModelCode( 16, 419, 0, 912 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2046,
+        2049,
+        [
+          "    RunModelCode( 16, 419, 8, 912 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 914 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2053,
+        2054,
+        [
+          "Function Vivi_Loop"
+        ]
+      ],
+      [
+        2059,
+        2060,
+        [
+          "Function Vivi_13"
+        ]
+      ],
+      [
+        2063,
+        2064,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2071,
+        2072,
+        [
+          "Function Vivi_14"
+        ]
+      ],
+      [
+        2074,
+        2075,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 2453,
+    "tipo": "field",
+    "nome": "Alexandria/Alley",
+    "camada": "OFioDaNevoaResgateIifa",
+    "sha256_binario_us": "882f06f5585a7ed3f67a1d323ab9dd6627a7f085ce9d77e3f04a583d621d5214",
+    "original": "9a3b2d69c00d3553f7db98827431e00c6a9d8d408661872b351edf28750b1b64",
+    "final": "f9827d25bf77d8f18b452c0acd90e8b75fe3fd3a74a20637d835c9ebf674a36d",
+    "edicoes": [
+      [
+        50,
+        51,
+        [
+          "        InitObject( 10, 0 ) // Vivi"
+        ]
+      ],
+      [
+        62,
+        63,
+        [
+          "        InitObject( 10, 0 ) // Vivi"
+        ]
+      ],
+      [
+        411,
+        411,
+        [
+          "        if ( General_ScenarioCounter == 12005 ) {",
+          "            set General_FieldEntrance = 501",
+          "            Field( 1810 ) // A. Castle/Kitchen",
+          "            return",
+          "        }"
+        ]
+      ],
+      [
+        461,
+        461,
+        [
+          "        return",
+          "    }",
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        set VAR_GlobBool_158 = 0",
+          "        DisableMove(  )",
+          "        if ( VAR_GlobBool_144 == 0 ) {",
+          "            DisableMenu(  )",
+          "        }",
+          "        SetTriangleFlagMask( 127 )",
+          "        WaitTurn(  )",
+          "        set VAR_GlobUInt8_16 = GetEntryAngle(255)",
+          "        TurnTowardObject( 250, 32 ) // Player Character",
+          "        WaitTurn(  )",
+          "        WindowSync( 0, 128, 321 )",
+          "        Wait( 3 )",
+          "        Menu( 2, 105 )",
+          "        Wait( 3 )",
+          "        set VAR_GlobBool_158 = 1",
+          "        SetTriangleFlagMask( 255 )",
+          "        if ( VAR_GlobBool_144 == 0 ) {",
+          "            EnableMenu(  )",
+          "        }",
+          "        EnableMove(  )",
+          "        TimedTurn( VAR_GlobUInt8_16, 16 )",
+          "        WaitTurn(  )"
+        ]
+      ],
+      [
+        913,
+        914,
+        [
+          "Function Vivi_Init"
+        ]
+      ],
+      [
+        968,
+        969,
+        [
+          "    SetModel( 8, 61 ) // Vivi"
+        ]
+      ],
+      [
+        971,
+        978,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 148 ) // Idle",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        979,
+        980,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        982,
+        985,
+        [
+          "    RunModelCode( 16, 571, 4, 912 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 910 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        987,
+        990,
+        [
+          "    RunModelCode( 16, 571, 13, 912 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 910 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        992,
+        995,
+        [
+          "    RunModelCode( 16, 419, 0, 912 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 910 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        997,
+        1000,
+        [
+          "    RunModelCode( 16, 419, 8, 912 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 910 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1005,
+        1006,
+        [
+          "Function Vivi_11"
+        ]
+      ],
+      [
+        1008,
+        1011,
+        [
+          "    RunModelCode( 16, 571, 4, 912 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 910 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1013,
+        1016,
+        [
+          "    RunModelCode( 16, 571, 13, 912 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 910 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1018,
+        1021,
+        [
+          "    RunModelCode( 16, 419, 0, 912 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 910 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1023,
+        1026,
+        [
+          "    RunModelCode( 16, 419, 8, 912 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 910 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1030,
+        1031,
+        [
+          "Function Vivi_Loop"
+        ]
+      ]
+    ]
+  }
+]

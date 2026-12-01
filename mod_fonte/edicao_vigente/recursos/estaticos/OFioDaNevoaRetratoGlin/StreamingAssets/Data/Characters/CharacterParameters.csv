@@ -1,0 +1,2 @@
+#! AppendMode:BattleParameterFormula
+10;(ScenarioCounter >= 12000) ? 119 : ((1500 <= ScenarioCounter && ScenarioCounter < 1600) ? 17 : 16)

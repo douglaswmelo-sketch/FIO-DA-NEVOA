@@ -1,0 +1,3889 @@
+[
+  {
+    "id": 300,
+    "tipo": "field",
+    "nome": "Ice Cavern/Entrance",
+    "camada": "OFioDaNevoaRevisaoCampanha",
+    "sha256_binario_us": "ccd4c7b6611a51a866e164478fce899d79c42a5fc57654e9d05276495c68c1ec",
+    "original": "b881d3ff9e8cd89eaf10038751b3f004b474afd76c6e32b15af5776c0f6b3ac0",
+    "final": "c00f73fadc1c1e2eb2940461c5518089c68d061842c5525b35307d6ea8c37675",
+    "edicoes": [
+      [
+        0,
+        1,
+        [
+          "#HW fileid 300"
+        ]
+      ],
+      [
+        37,
+        37,
+        [
+          "    if ( General_FieldEntrance == 507 ) {",
+          "        // O FIO DA NEVOA",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        InitObject( 13, 0 ) // Vivi",
+          "        InitObject( 14, 0 ) // Quina",
+          "        InitObject( 15, 0 ) // Eiko",
+          "        RunSoundCode( 0, 60 ) // Play Music",
+          "        while ( SyncSounds != 0 ) {",
+          "            Wait( 1 )",
+          "        }",
+          "        set Field_MusicVolume = 125",
+          "        RunSoundCode1( 16897, 60, Field_MusicVolume ) // Music Volume",
+          "        set VAR_GlobBool_167 = 0",
+          "        Wait( 2 )",
+          "        if ( VAR_GlobUInt8_17 == 255 ) {",
+          "            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))",
+          "        }",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 24, VAR_GlobUInt8_17, 0, 0, 0 )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        47,
+        48,
+        [
+          "        if ( ( General_ScenarioCounter < 3900 ) || ( General_ScenarioCounter >= 12000 ) ) {"
+        ]
+      ],
+      [
+        53,
+        54,
+        [
+          "        if ( General_ScenarioCounter < 12000 ) {",
+          "            InitRegion( 2, 0 ) // Region2",
+          "        }"
+        ]
+      ],
+      [
+        105,
+        106,
+        [
+          "    if ( ( General_ScenarioCounter >= 3900 ) && ( General_ScenarioCounter < 12000 ) ) {"
+        ]
+      ],
+      [
+        146,
+        147,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        153,
+        154,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        186,
+        186,
+        [
+          "    if ( General_FieldEntrance == 507 ) {",
+          "        Wait( 20 )",
+          "        RunScriptAsync( 2, 14, 20 )",
+          "        RunScriptAsync( 2, 15, 20 )",
+          "        RunScriptAsync( 2, 13, 20 ) // entram",
+          "        Wait( 60 )",
+          "        Wait( 20 )",
+          "        WindowSyncEx( 13, 0, 128, 110 ) // Vivi: Foi aqui que eu quase congelei",
+          "        Wait( 5 )",
+          "        TimedTurnEx( 15, AngleOfVector(( GetEntryPosX(13) - GetEntryPosX(15) ), ( GetEntryPosY(13) - GetEntryPosY(15) )), 16 )",
+          "        WindowSyncEx( 15, 0, 128, 111 ) // Eiko: Carregar os outros",
+          "        Wait( 10 )",
+          "        WindowSyncEx( 13, 0, 128, 112 ) // Vivi: ...Faz.",
+          "        Wait( 15 )",
+          "        TimedTurnEx( 14, AngleOfVector(( GetEntryPosX(13) - GetEntryPosX(14) ), ( GetEntryPosY(13) - GetEntryPosY(14) )), 16 )",
+          "        WindowSyncEx( 14, 0, 128, 113 ) // Quina: comida congelada",
+          "        Wait( 10 )",
+          "        WindowSyncEx( 15, 0, 128, 114 ) // Eiko: o cristal brilha mais forte",
+          "        Wait( 10 )",
+          "        WindowSyncEx( 13, 0, 128, 115 ) // Vivi: Vamos.",
+          "        Wait( 10 )",
+          "        if ( VAR_GlobUInt8_17 == 255 ) {",
+          "            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))",
+          "        }",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 6, 32, VAR_GlobUInt8_17, 255, 255, 255 )",
+          "        Wait( 40 )",
+          "        set VAR_GlobBool_167 = 1",
+          "        RunSoundCode( 265, 65535 ) // Stop Current Music",
+          "        set General_FieldEntrance = 0",
+          "        if ( Field_AmbientSoundState1 < 9 ) { // O Fio da Nevoa: evita \"Error Env Play\" no proximo mapa",
+          "            set Field_AmbientSoundState1 = 3",
+          "        }",
+          "        if ( Field_AmbientSoundState2 < 9 ) {",
+          "            set Field_AmbientSoundState2 = 3",
+          "        }",
+          "        Field( 300 ) // Ice Cavern/Entrance (agora com controle)",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        203,
+        204,
+        [
+          "            WindowAsync( 6, 0, 52 ) // \"Error Set Scenario Counter() Old=0, New=0 Choose Seq=0 [BTN]: Overwrite [BTN]: Skip\""
+        ]
+      ],
+      [
+        382,
+        382,
+        [
+          "    }",
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        WorldMap( 9000 ) // O Fio da Nevoa: mapa sem transporte, andando a pe como Vivi",
+          "        return"
+        ]
+      ],
+      [
+        600,
+        604,
+        [
+          "            [us,uk,jp,gr,fr,it] WindowSync( 1, 128, 208 ) // \"Token “The ice inside is melting!  It’s dangerous!”\"",
+          "            [es] WindowSync( 1, 128, 207 ) // \" ─¡Se está derritiendo! ¡Si entras, serás aplastado!\"",
+          "            [us,uk,jp,gr,fr,it] WindowSync( 1, 128, 209 ) // \"Token “I’m telling you,  don’t go inside.”\"",
+          "            [es] WindowSync( 1, 128, 208 ) // \" ─Hazme caso... Detente, o te arrepentirás.\""
+        ]
+      ],
+      [
+        659,
+        659,
+        [
+          "            if ( General_ScenarioCounter >= 12000 ) {",
+          "                set VAR_LocUInt8_10 = 67",
+          "            }"
+        ]
+      ],
+      [
+        662,
+        663,
+        [
+          "                WindowAsync( 2, 8, 3 ) // \"Token “Can I help you, kupo?” Save Tent Mognet Mogshop Switch party members Debug Cancel\""
+        ]
+      ],
+      [
+        675,
+        676,
+        [
+          "                    WindowAsync( 2, 8, 4 ) // \"Token “Save, kupo?” Save Don’t save\""
+        ]
+      ],
+      [
+        709,
+        710,
+        [
+          "                        WindowAsync( 1, 128, 7 ) // \"Let’s save, kupo!\""
+        ]
+      ],
+      [
+        754,
+        755,
+        [
+          "                        WindowAsync( 1, 128, 6 ) // \"Token “You don’t have any tents, kupo!”\""
+        ]
+      ],
+      [
+        762,
+        763,
+        [
+          "                        WindowAsync( 1, 8, 5 ) // \"Token “Rest inside a tent, kupo?” (Tent(s) Remaining=0) Rest Don’t rest\""
+        ]
+      ],
+      [
+        845,
+        846,
+        [
+          "                        WindowSync( 0, 0, 10 ) // \"Old letter data. Erasing...\""
+        ]
+      ],
+      [
+        862,
+        863,
+        [
+          "                        WindowSync( 1, 128, 34 ) // \"Token “Kupo!  I’ll tell you about Mognet!”\""
+        ]
+      ],
+      [
+        864,
+        865,
+        [
+          "                            WindowSync( 1, 128, 35 ) // \"Token “Mognet is a mail delivery  system between moogles!”\""
+        ]
+      ],
+      [
+        866,
+        867,
+        [
+          "                            WindowSync( 1, 128, 36 ) // \"Token “Mognet is a mail delivery  system between moogles!”\""
+        ]
+      ],
+      [
+        868,
+        870,
+        [
+          "                        WindowSync( 1, 128, 37 ) // \"Token “We can send and receive letters  to and from moogles in other  locations!  Kupo!”\"",
+          "                        WindowSync( 1, 128, 38 ) // \"Token “But delivery has been  very sporadic lately!”\""
+        ]
+      ],
+      [
+        875,
+        876,
+        [
+          "                            WindowSync( 1, 128, 42 ) // \"Token “What’s Mognet?  I’ve never  even heard of it, kupo.”\""
+        ]
+      ],
+      [
+        899,
+        900,
+        [
+          "                            WindowAsync( 5, 8, 11 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        902,
+        903,
+        [
+          "                            WindowAsync( 5, 8, 12 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        905,
+        906,
+        [
+          "                            WindowAsync( 5, 8, 13 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        908,
+        909,
+        [
+          "                            WindowAsync( 5, 8, 14 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        911,
+        912,
+        [
+          "                            WindowAsync( 5, 8, 15 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        914,
+        915,
+        [
+          "                            WindowAsync( 5, 8, 16 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        917,
+        918,
+        [
+          "                            WindowAsync( 5, 8, 17 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        920,
+        921,
+        [
+          "                            WindowAsync( 5, 8, 18 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        938,
+        939,
+        [
+          "                            WindowAsync( 2, 8, 8 ) // \"Token “What do you want to do?  Kupo?” Give Token a letter Read mail Cancel\""
+        ]
+      ],
+      [
+        957,
+        958,
+        [
+          "                                    WindowAsync( 2, 8, 44 ) // \"Token “Which letter do you want to read?” Where Is That Item!? Letter 01 Letter 02 Letter 03 Letter 04 Letter 05 Letter 06 Letter 07 Letter 08 Letter 09 Letter 10 Letter 11 Letter 12 Letter 13 Letter 14 Cancel\""
+        ]
+      ],
+      [
+        1021,
+        1022,
+        [
+          "                                            WindowAsync( 3, 16, 48 ) // \"[IMG][IMG][IMG]From Token to Token   I understand!  Kupo!  Mognet will function again once we have some!  I think Token would know!Kupo!  Where is that item?  We need it to repair Mognet! \""
+        ]
+      ],
+      [
+        1122,
+        1123,
+        [
+          "                                    WindowSync( 0, 128, 47 ) // \"Token “A letter from Token?  Thanks, dude!”\""
+        ]
+      ],
+      [
+        1132,
+        1133,
+        [
+          "                                        WindowAsync( 3, 16, 48 ) // \"[IMG][IMG][IMG]From Token to Token   I understand!  Kupo!  Mognet will function again once we have some!  I think Token would know!Kupo!  Where is that item?  We need it to repair Mognet! \""
+        ]
+      ],
+      [
+        1339,
+        1340,
+        [
+          "                                        WindowSync( 0, 128, 49 ) // \"Token “They gotta tell me more than  ‘that item’!  Kupo!!!”\""
+        ]
+      ],
+      [
+        1343,
+        1344,
+        [
+          "                                        WindowSync( 1, 128, 27 ) // \"Token “I’ll give you this in exchange  for delivery!”\""
+        ]
+      ],
+      [
+        1348,
+        1349,
+        [
+          "                                            WindowSync( 7, 0, 54 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        1350,
+        1351,
+        [
+          "                                            WindowSync( 7, 0, 55 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        1366,
+        1368,
+        [
+          "                            WindowSync( 1, 128, 30 ) // \"Token “I want you to deliver my letter, but  you can’t hold any more, kupo.”\"",
+          "                            WindowSync( 5, 8, 31 ) // \"Throw away a letter? Throw away a letter from Token to Token Throw away a letter from Token to Token Throw away a letter from Token to Token Don’t throw away\""
+        ]
+      ],
+      [
+        1407,
+        1408,
+        [
+          "                                WindowSync( 1, 128, 32 ) // \"Token “That’s too bad, kupo...”\""
+        ]
+      ],
+      [
+        1414,
+        1415,
+        [
+          "                        WindowSync( 0, 128, 45 ) // \"Token “Hey, you gotta deliver a letter  to Token for me!  Kupo!” Sure No way\""
+        ]
+      ],
+      [
+        1659,
+        1660,
+        [
+          "                                WindowAsync( 5, 8, 11 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        1662,
+        1663,
+        [
+          "                                WindowAsync( 5, 8, 12 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1665,
+        1666,
+        [
+          "                                WindowAsync( 5, 8, 13 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1668,
+        1669,
+        [
+          "                                WindowAsync( 5, 8, 14 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1671,
+        1672,
+        [
+          "                                WindowAsync( 5, 8, 15 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        1674,
+        1675,
+        [
+          "                                WindowAsync( 5, 8, 16 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1677,
+        1678,
+        [
+          "                                WindowAsync( 5, 8, 17 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1680,
+        1681,
+        [
+          "                                WindowAsync( 5, 8, 18 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1683,
+        1684,
+        [
+          "                            WindowSync( 1, 128, 26 ) // \"Token “Thanks, kupo!”\""
+        ]
+      ],
+      [
+        1686,
+        1687,
+        [
+          "                            WindowSync( 1, 128, 33 ) // \"Token “I’m so sad, kupo...”\""
+        ]
+      ],
+      [
+        1693,
+        1694,
+        [
+          "                                WindowAsync( 1, 128, 24 ) // \"Token “Oh, I love Mognet!  Kupo!”\""
+        ]
+      ],
+      [
+        1700,
+        1701,
+        [
+          "                                    WindowAsync( 1, 128, 25 ) // \"Token “What’s Mognet?”\""
+        ]
+      ],
+      [
+        1707,
+        1708,
+        [
+          "                                        WindowAsync( 1, 128, 19 ) // \"Token “I want mail!  Kupo!”\""
+        ]
+      ],
+      [
+        1714,
+        1715,
+        [
+          "                                            WindowAsync( 1, 128, 20 ) // \"Token “I haven’t received any mail lately, kupo.”\""
+        ]
+      ],
+      [
+        1721,
+        1722,
+        [
+          "                                                WindowAsync( 1, 128, 21 ) // \"Token “Artemicion is delivering  mail again, kupo.”\""
+        ]
+      ],
+      [
+        1727,
+        1728,
+        [
+          "                                                WindowAsync( 1, 128, 22 ) // \"Token “Thanks for helping out with  the mail, kupo!”\""
+        ]
+      ],
+      [
+        1738,
+        1739,
+        [
+          "                            WindowAsync( 1, 128, 23 ) // \"Token “Oh, no...”\""
+        ]
+      ],
+      [
+        1989,
+        1990,
+        [
+          "    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        1992,
+        1999,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        2000,
+        2001,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        2003,
+        2006,
+        [
+          "    RunModelCode( 16, 571, 4, 907 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 907 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2008,
+        2011,
+        [
+          "    RunModelCode( 16, 571, 13, 907 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 907 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2013,
+        2016,
+        [
+          "    RunModelCode( 16, 419, 0, 907 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 907 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2018,
+        2021,
+        [
+          "    RunModelCode( 16, 419, 8, 907 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 907 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2049,
+        2050,
+        [
+          "    RunAnimation( 3084 ) // Look_Up_1"
+        ]
+      ],
+      [
+        2051,
+        2053,
+        [
+          "    SetStandAnimation( 3087 ) // Look_Up_2",
+          "    WindowSync( 0, 128, 82 ) // \"Zidane “This must be the cavern...”\""
+        ]
+      ],
+      [
+        2056,
+        2057,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2067,
+        2069,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2074,
+        2075,
+        [
+          "    WindowSync( 0, 128, 84 ) // \"Zidane “What’s up, Vivi?”\""
+        ]
+      ],
+      [
+        2076,
+        2078,
+        [
+          "    RunAnimation( 906 ) // Talk",
+          "    WindowSync( 0, 128, 86 ) // \"Zidane “Sure...  Is this the place?”\""
+        ]
+      ],
+      [
+        2086,
+        2088,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 98 ) // \"Zidane “Well...why don’t we  go inside?”\"",
+          "    [es] WindowAsync( 0, 128, 97 ) // \" ─De todos modos, la caverna nos espera.\""
+        ]
+      ],
+      [
+        2091,
+        2092,
+        [
+          "    RunAnimation( 906 ) // Talk"
+        ]
+      ],
+      [
+        2188,
+        2189,
+        [
+          "    WindowAsync( 1, 128, 83 ) // \"Vivi “U-Um...”\""
+        ]
+      ],
+      [
+        2194,
+        2195,
+        [
+          "    WindowAsync( 1, 128, 85 ) // \"Vivi “Have you ever heard of the Ice Cavern?”\""
+        ]
+      ],
+      [
+        2205,
+        2206,
+        [
+          "    WindowAsync( 1, 128, 87 ) // \"Vivi “I think so...  It’s supposed to be near Evil Forest.”\""
+        ]
+      ],
+      [
+        2221,
+        2222,
+        [
+          "    WindowAsync( 1, 128, 90 ) // \"Vivi “My grandpa told me  about this place.”\""
+        ]
+      ],
+      [
+        2226,
+        2227,
+        [
+          "    WindowAsync( 1, 128, 91 ) // \"Vivi “He said the cavern takes travelers  to the top of the Mist.”\""
+        ]
+      ],
+      [
+        2238,
+        2239,
+        [
+          "    WindowAsync( 1, 128, 94 ) // \"Vivi “My grandpa used to teach me lots of  things, but he passed away...”\""
+        ]
+      ],
+      [
+        2254,
+        2255,
+        [
+          "    WindowAsync( 1, 128, 96 ) // \"Vivi “Don’t worry about it.”\""
+        ]
+      ],
+      [
+        2346,
+        2347,
+        [
+          "    WindowAsync( 2, 128, 88 ) // \"Garnet “...I’ve heard of it.”\""
+        ]
+      ],
+      [
+        2350,
+        2351,
+        [
+          "    WindowAsync( 2, 128, 89 ) // \"Garnet “It’s supposed to be a beautiful  place, covered in ice.”\""
+        ]
+      ],
+      [
+        2447,
+        2448,
+        [
+          "    WindowAsync( 3, 128, 92 ) // \"Steiner “Bravo!  Master Vivi’s grandfather  must be quite a scholar!”\""
+        ]
+      ],
+      [
+        2453,
+        2454,
+        [
+          "    WindowSync( 3, 128, 93 ) // \"Steiner “We must thank him upon  escaping the Mist!”\""
+        ]
+      ],
+      [
+        2468,
+        2469,
+        [
+          "    WindowSync( 3, 128, 95 ) // \"Steiner “Oh...  Forgive my indiscretion.”\""
+        ]
+      ],
+      [
+        2489,
+        2489,
+        [
+          "",
+          "",
+          "#HW newentry 13",
+          "#HW newfunction 0",
+          "Function Vivi_Init",
+          "    set VAR_GlobInt16_0 = 65424",
+          "    set VAR_GlobInt16_4 = 5650",
+          "    set VAR_GlobInt16_6 = 0",
+          "    SetModel( 8, 61 ) // Vivi",
+          "    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )",
+          "    TurnInstant( VAR_GlobInt16_6 )",
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetObjectLogicalSize( 20, 30, 44 )",
+          "    SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "    SetHeadFocusMask( 65, 57 )",
+          "    SetWalkSpeed( 20 )",
+          "    DefinePlayerCharacter(  )",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 20",
+          "Function Vivi_20",
+          "    InitWalk(  )",
+          "    Walk( -170, 6650 )",
+          "    return",
+          "",
+          "#HW newentry 14",
+          "#HW newfunction 0",
+          "Function Quina_Init",
+          "    set VAR_GlobInt16_0 = 65316",
+          "    set VAR_GlobInt16_4 = 5450",
+          "    set VAR_GlobInt16_6 = 0",
+          "    SetModel( 273, 92 ) // Quina",
+          "    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )",
+          "    TurnInstant( VAR_GlobInt16_6 )",
+          "    SetStandAnimation( 3228 ) // Idle",
+          "    SetWalkAnimation( 3237 ) // Walk",
+          "    SetRunAnimation( 3230 ) // Run",
+          "    SetLeftAnimation( 3235 ) // Turn_L",
+          "    SetRightAnimation( 3227 ) // Turn_R",
+          "    SetObjectLogicalSize( 40, 48, 60 )",
+          "    SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "    SetHeadFocusMask( 65, 45 )",
+          "    SetWalkSpeed( 20 )",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 20",
+          "Function Quina_20",
+          "    InitWalk(  )",
+          "    Walk( -320, 6450 )",
+          "    return",
+          "",
+          "#HW newentry 15",
+          "#HW newfunction 0",
+          "Function Eiko_Init",
+          "    set VAR_GlobInt16_0 = 0",
+          "    set VAR_GlobInt16_4 = 5450",
+          "    set VAR_GlobInt16_6 = 0",
+          "    SetModel( 443, 63 ) // Eiko",
+          "    CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )",
+          "    TurnInstant( VAR_GlobInt16_6 )",
+          "    SetStandAnimation( 7503 ) // Idle",
+          "    SetWalkAnimation( 7518 ) // Walk",
+          "    SetRunAnimation( 7506 ) // Run",
+          "    SetLeftAnimation( 7516 ) // Turn_L",
+          "    SetRightAnimation( 7514 ) // Turn_R",
+          "    SetObjectLogicalSize( 20, 24, 38 )",
+          "    SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "    SetHeadFocusMask( 65, 5 )",
+          "    SetWalkSpeed( 20 )",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 20",
+          "Function Eiko_20",
+          "    InitWalk(  )",
+          "    Walk( -20, 6500 )",
+          "    return"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 302,
+    "tipo": "field",
+    "nome": "Ice Cavern/Ice Path",
+    "camada": "OFioDaNevoaRevisaoCampanha",
+    "sha256_binario_us": "ba50e8144b042b10af71a43fcc6c4ab645759ec34573ff711a6b287ae59a78ce",
+    "original": "70d09940523f36f9bb749222c99c4ba20e01e68a72f8bc236046c713510e8ac8",
+    "final": "5d2226f7efb89d0d6899ded2e8582d85e34b148aef58b19da65f4b64a66b40d7",
+    "edicoes": [
+      [
+        45,
+        46,
+        [
+          "    InitObject( 19, 0 ) // Vivi"
+        ]
+      ],
+      [
+        57,
+        60,
+        [
+          "        if ( General_ScenarioCounter < 12000 ) {",
+          "            InitObject( 20, 0 ) // Vivi",
+          "            InitObject( 22, 0 ) // Steiner_Bis",
+          "            InitObject( 21, 0 ) // Dagger",
+          "        }"
+        ]
+      ],
+      [
+        207,
+        208,
+        [
+          "    RunScriptSync( 2, 19, 17 ) // Vivi"
+        ]
+      ],
+      [
+        226,
+        227,
+        [
+          "    RunScriptSync( 2, 19, 20 ) // Vivi"
+        ]
+      ],
+      [
+        229,
+        230,
+        [
+          "    RunScriptSync( 2, 19, 22 ) // Vivi"
+        ]
+      ],
+      [
+        240,
+        241,
+        [
+          "    RunScriptSync( 2, 19, 24 ) // Vivi"
+        ]
+      ],
+      [
+        282,
+        283,
+        [
+          "    RunScriptSync( 2, 19, 17 ) // Vivi"
+        ]
+      ],
+      [
+        301,
+        302,
+        [
+          "    RunScriptSync( 2, 19, 20 ) // Vivi"
+        ]
+      ],
+      [
+        313,
+        315,
+        [
+          "    RunScriptSync( 2, 19, 26 ) // Vivi",
+          "    RunScriptAsync( 2, 19, 27 ) // Vivi"
+        ]
+      ],
+      [
+        316,
+        317,
+        [
+          "    RunScriptAsync( 2, 19, 29 ) // Vivi"
+        ]
+      ],
+      [
+        318,
+        319,
+        [
+          "    RunScriptSync( 2, 19, 30 ) // Vivi"
+        ]
+      ],
+      [
+        938,
+        938,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        if ( ( VARL_GenBool_3462 == 0 ) && IsInParty(1) ) {",
+          "            DisableMove(  )",
+          "            DisableMenu(  )",
+          "            set VAR_GlobBool_158 = 0",
+          "            set VAR_GlobBool_159 = 0",
+          "            SetTriangleFlagMask( 127 )",
+          "            RunScriptSync( 2, 250, 63 ) // Player Character",
+          "            set VAR_GlobBool_159 = 1",
+          "            set VAR_GlobBool_158 = 1",
+          "            EnableMove(  )",
+          "            SetTriangleFlagMask( 255 )",
+          "            if ( VAR_GlobBool_144 == 0 ) {",
+          "                EnableMenu(  )",
+          "            }",
+          "        }",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        963,
+        963,
+        [
+          "        return",
+          "    }",
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        if ( ( VARL_GenBool_3462 == 0 ) && IsInParty(1) ) {",
+          "            Bubble( 1 )",
+          "        }"
+        ]
+      ],
+      [
+        1136,
+        1136,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        if ( VARL_GenBool_12848 ) {",
+          "            SetStandAnimation( 7338 ) // Dummy Open",
+          "        } else {",
+          "            SetStandAnimation( 7339 ) // Dummy Close",
+          "        }",
+          "    }"
+        ]
+      ],
+      [
+        1147,
+        1148,
+        [
+          "    if ( ( ( ( General_ScenarioCounter < 12000 ) && ( !VARL_GenBool_7269 ) ) || ( ( General_ScenarioCounter >= 12000 ) && ( !VARL_GenBool_12848 ) ) ) && VAR_LocUInt8_0 ) {"
+        ]
+      ],
+      [
+        1168,
+        1169,
+        [
+          "            if ( General_ScenarioCounter >= 12000 ) {"
+        ]
+      ],
+      [
+        1171,
+        1179,
+        [
+          "                WindowSync( 0, 16, 162 )",
+          "                LearnAbility( 5, 97 )",
+          "                WindowSync( 0, 16, 163 )",
+          "                set VARL_GenBool_12848 = 1"
+        ]
+      ],
+      [
+        1180,
+        1181,
+        [
+          "                if ( 0 ) {"
+        ]
+      ],
+      [
+        1182,
+        1185,
+        [
+          "                    RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate",
+          "                    set Treasure_Gil = 64774",
+          "                    if ( ( Treasure_Gil + GetGil ) > 9999999L ) {",
+          "                        set Treasure_Gil = ( 9999999L - GetGil )",
+          "                    }",
+          "                    AddGil( Treasure_Gil )",
+          "                    SetTextVariable( 0, Treasure_Gil )",
+          "                    WindowSync( 7, 0, 56 )",
+          "                    set VARL_GenBool_7269 = 1",
+          "                } else {",
+          "                    if ( ( ( GetItemCount(238) < 99 ) && 1 ) || ( 0 && ( GetCardAmount < 100 ) ) ) {",
+          "                        Wait( 2 )",
+          "                        if ( VARL_GenBool_7269 == 0 ) {",
+          "                            RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate",
+          "                            set VARL_GenBool_7269 = 1",
+          "                            SetTextVariable( 0, 238 )",
+          "                            if ( 1 ) {",
+          "                                AddItem( 238, 1 )",
+          "                                WindowSync( 7, 0, 54 )",
+          "                            } else {",
+          "                                if ( 1 ) {",
+          "                                    AddItem( 238, 1 )",
+          "                                    WindowSync( 7, 0, 55 )",
+          "                                } else {",
+          "                                    AddGil( 16776454 )",
+          "                                    set Treasure_Item = 64774",
+          "                                    SetTextVariable( 0, Treasure_Item )",
+          "                                    WindowSync( 7, 0, 56 )",
+          "                                }",
+          "                            }",
+          "                        }",
+          "                    } else {"
+        ]
+      ],
+      [
+        1187,
+        1189,
+        [
+          "                            WindowSync( 7, 0, 58 )"
+        ]
+      ],
+      [
+        1190,
+        1199,
+        [
+          "                            WindowSync( 7, 0, 59 )"
+        ]
+      ],
+      [
+        1200,
+        1200,
+        [
+          "                        SetAnimationInOut( GetAnimDuration(7336) - 1, 0 ) // To_Open",
+          "                        SetAnimationFlags( 0, 0 )",
+          "                        RunAnimation( 7336 ) // To_Open",
+          "                        WaitAnimation(  )",
+          "                        SetAnimationInOut( 0, 255 )"
+        ]
+      ],
+      [
+        1201,
+        1213,
+        []
+      ],
+      [
+        1437,
+        1438,
+        [
+          "Function Vivi_Init"
+        ]
+      ],
+      [
+        1457,
+        1458,
+        [
+          "    SetModel( 8, 61 ) // Vivi"
+        ]
+      ],
+      [
+        1460,
+        1467,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        1468,
+        1469,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        1471,
+        1474,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1476,
+        1479,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1481,
+        1484,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1486,
+        1489,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1505,
+        1506,
+        [
+          "Function Vivi_15"
+        ]
+      ],
+      [
+        1508,
+        1511,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1513,
+        1516,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1518,
+        1521,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1523,
+        1526,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1530,
+        1531,
+        [
+          "Function Vivi_33"
+        ]
+      ],
+      [
+        1534,
+        1536,
+        [
+          "        SetStandAnimation( 7024 ) // Hiza_2",
+          "        RunAnimation( 7020 ) // Hiza_1"
+        ]
+      ],
+      [
+        1542,
+        1543,
+        [
+          "Function Vivi_34"
+        ]
+      ],
+      [
+        1544,
+        1546,
+        [
+          "        SetStandAnimation( 148 ) // Idle",
+          "        RunAnimation( 7022 ) // Hiza_3"
+        ]
+      ],
+      [
+        1552,
+        1553,
+        [
+          "Function Vivi_17"
+        ]
+      ],
+      [
+        1557,
+        1558,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1559,
+        1560,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1565,
+        1566,
+        [
+          "Function Vivi_20"
+        ]
+      ],
+      [
+        1569,
+        1570,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1574,
+        1576,
+        [
+          "Function Vivi_26",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1579,
+        1580,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1581,
+        1582,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1586,
+        1587,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1592,
+        1593,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1599,
+        1600,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1614,
+        1615,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1616,
+        1617,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1618,
+        1619,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1626,
+        1627,
+        [
+          "Function Vivi_27"
+        ]
+      ],
+      [
+        1638,
+        1639,
+        [
+          "Function Vivi_29"
+        ]
+      ],
+      [
+        1646,
+        1647,
+        [
+          "Function Vivi_37"
+        ]
+      ],
+      [
+        1653,
+        1654,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1655,
+        1656,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1662,
+        1663,
+        [
+          "Function Vivi_30"
+        ]
+      ],
+      [
+        1665,
+        1666,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1667,
+        1668,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1672,
+        1673,
+        [
+          "    RunAnimation( 7017 ) // Think_1_1"
+        ]
+      ],
+      [
+        1674,
+        1675,
+        [
+          "    RunAnimation( 7011 ) // Think_1_2"
+        ]
+      ],
+      [
+        1676,
+        1677,
+        [
+          "    RunAnimation( 7005 ) // Think_1_3"
+        ]
+      ],
+      [
+        1683,
+        1684,
+        [
+          "    RunAnimation( 906 ) // Talk"
+        ]
+      ],
+      [
+        1689,
+        1690,
+        [
+          "Function Vivi_22"
+        ]
+      ],
+      [
+        1697,
+        1699,
+        [
+          "Function Vivi_24",
+          "    RunAnimation( 914 ) // Yes"
+        ]
+      ],
+      [
+        1700,
+        1700,
+        [
+          "    return",
+          "",
+          "",
+          "#HW newfunction 63",
+          "Function Vivi_63",
+          "    TurnTowardObject( 16, 16 ) // ChestA",
+          "    WaitTurn(  )",
+          "    RunAnimation( 12598 ) // Magic_Fire_M_1",
+          "    RunSoundCode3( 53248, 2490, 0, -128, 125 ) // Play Sound ; [Unknown Audio]",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 12596 ) // Magic_Fire_M_2",
+          "    RunSoundCode3( 53248, 2491, 0, -128, 125 ) // Play Sound ; [Unknown Audio]",
+          "    RunTileAnimationEx( 0, 0, 4 )",
+          "    SetTileAnimationSpeed( 0, 96 )",
+          "    Wait( 6 )",
+          "    ResetTileAnimation( 0, 0 )",
+          "    ShowTile( 0, 0 )",
+          "    ShowTile( 4, 0 )",
+          "    RunScriptSync( 6, 16, 39 ) // ChestA",
+          "    EnablePath( 1, 1 )",
+          "    EnablePathTriangle( 192, 0 )",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 12594 ) // Magic_Fire_M_3",
+          "    WaitAnimation(  )",
+          "    set VARL_GenBool_3462 = 1"
+        ]
+      ],
+      [
+        1747,
+        1748,
+        [
+          "    TurnTowardObject( 19, 32 ) // Vivi"
+        ]
+      ],
+      [
+        1803,
+        1804,
+        [
+          "    RunScriptAsync( 2, 19, 37 ) // Vivi"
+        ]
+      ],
+      [
+        1823,
+        1824,
+        [
+          "    TurnTowardObject( 19, 32 ) // Vivi"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 303,
+    "tipo": "field",
+    "nome": "Ice Cavern/Icicle Fiel",
+    "camada": "OFioDaNevoaRevisaoCampanha",
+    "sha256_binario_us": "dcff28dd6586e98284ade96315ad023cbe0af21bc7a14e8fc382edbbe0cb71b7",
+    "original": "048d1a5206d9dc4bcc9ea47bc41a615f639feb801ad4e1a369e5008a4be383b3",
+    "final": "d4f600d81cfcc19a7b9f10148ac63230768142bafa63e3295128aead82cb19f1",
+    "edicoes": [
+      [
+        46,
+        47,
+        [
+          "    InitObject( 23, 0 ) // Vivi"
+        ]
+      ],
+      [
+        48,
+        49,
+        [
+          "    InitObject( 17, 0 ) // Book"
+        ]
+      ],
+      [
+        54,
+        57,
+        [
+          "        if ( General_ScenarioCounter < 12000 ) {",
+          "            InitObject( 24, 0 ) // Vivi",
+          "            InitObject( 26, 0 ) // Steiner_Bis",
+          "            InitObject( 25, 0 ) // Dagger",
+          "        }"
+        ]
+      ],
+      [
+        252,
+        253,
+        [
+          "    RunScriptSync( 2, 23, 21 ) // Vivi"
+        ]
+      ],
+      [
+        272,
+        273,
+        [
+          "    RunScriptSync( 2, 23, 23 ) // Vivi"
+        ]
+      ],
+      [
+        286,
+        287,
+        [
+          "    RunScriptSync( 2, 23, 27 ) // Vivi"
+        ]
+      ],
+      [
+        337,
+        338,
+        [
+          "    RunScriptSync( 2, 23, 21 ) // Vivi"
+        ]
+      ],
+      [
+        357,
+        358,
+        [
+          "    RunScriptSync( 2, 23, 23 ) // Vivi"
+        ]
+      ],
+      [
+        370,
+        372,
+        [
+          "    RunScriptSync( 2, 23, 31 ) // Vivi",
+          "    RunScriptAsync( 2, 23, 32 ) // Vivi"
+        ]
+      ],
+      [
+        373,
+        374,
+        [
+          "    RunScriptAsync( 2, 23, 34 ) // Vivi"
+        ]
+      ],
+      [
+        375,
+        376,
+        [
+          "    RunScriptSync( 2, 23, 35 ) // Vivi"
+        ]
+      ],
+      [
+        427,
+        428,
+        [
+          "    RunScriptSync( 2, 23, 38 ) // Vivi"
+        ]
+      ],
+      [
+        448,
+        449,
+        [
+          "    RunScriptSync( 2, 23, 40 ) // Vivi"
+        ]
+      ],
+      [
+        459,
+        461,
+        [
+          "    RunScriptSync( 2, 23, 42 ) // Vivi",
+          "    RunScriptAsync( 2, 23, 43 ) // Vivi"
+        ]
+      ],
+      [
+        462,
+        463,
+        [
+          "    RunScriptAsync( 2, 23, 34 ) // Vivi"
+        ]
+      ],
+      [
+        464,
+        465,
+        [
+          "    RunScriptSync( 2, 23, 46 ) // Vivi"
+        ]
+      ],
+      [
+        516,
+        517,
+        [
+          "    RunScriptSync( 2, 23, 38 ) // Vivi"
+        ]
+      ],
+      [
+        537,
+        538,
+        [
+          "    RunScriptSync( 2, 23, 49 ) // Vivi"
+        ]
+      ],
+      [
+        550,
+        551,
+        [
+          "    RunScriptSync( 2, 23, 27 ) // Vivi"
+        ]
+      ],
+      [
+        1245,
+        1245,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        if ( ( VARL_GenBool_3460 == 0 ) && IsInParty(1) ) {",
+          "            DisableMove(  )",
+          "            DisableMenu(  )",
+          "            set VAR_GlobBool_158 = 0",
+          "            set VAR_GlobBool_159 = 0",
+          "            SetTriangleFlagMask( 127 )",
+          "            RunScriptSync( 2, 250, 63 ) // Player Character",
+          "            set VAR_GlobBool_159 = 1",
+          "            set VAR_GlobBool_158 = 1",
+          "            EnableMove(  )",
+          "            SetTriangleFlagMask( 255 )",
+          "            if ( VAR_GlobBool_144 == 0 ) {",
+          "                EnableMenu(  )",
+          "            }",
+          "        }",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1272,
+        1272,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        if ( ( VARL_GenBool_3460 == 0 ) && IsInParty(1) ) {",
+          "            Bubble( 1 )",
+          "        }",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1290,
+        1290,
+        [
+          "        return",
+          "    }",
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        if ( ( ( VARL_GenBool_3461 == 0 ) && IsInParty(1) ) && ( VARL_GenBool_12832 != 0 ) ) {",
+          "            DisableMove(  )",
+          "            DisableMenu(  )",
+          "            set VAR_GlobBool_158 = 0",
+          "            set VAR_GlobBool_159 = 0",
+          "            SetTriangleFlagMask( 127 )",
+          "            RunScriptSync( 2, 250, 64 ) // Player Character",
+          "            set VAR_GlobBool_159 = 1",
+          "            set VAR_GlobBool_158 = 1",
+          "            EnableMove(  )",
+          "            SetTriangleFlagMask( 255 )",
+          "            if ( VAR_GlobBool_144 == 0 ) {",
+          "                EnableMenu(  )",
+          "            }",
+          "        }"
+        ]
+      ],
+      [
+        1321,
+        1321,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        if ( ( ( VARL_GenBool_3461 == 0 ) && IsInParty(1) ) && ( VARL_GenBool_12832 != 0 ) ) {",
+          "            Bubble( 1 )",
+          "        }",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1337,
+        1339,
+        [
+          "Function Book_Init",
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        SetModel( 233, 93 ) // Book",
+          "    } else {",
+          "        SetModel( 75, 0 ) // ChestA",
+          "    }"
+        ]
+      ],
+      [
+        1347,
+        1349,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        SetStandAnimation( 1892 ) // Dummy B",
+          "        SetWalkAnimation( 1892 ) // Dummy B",
+          "        SetRunAnimation( 1892 ) // Dummy B",
+          "        DisableShadow(  )"
+        ]
+      ],
+      [
+        1350,
+        1351,
+        [
+          "        if ( VARL_GenBool_7268 ) {",
+          "            SetStandAnimation( 7338 ) // Dummy Open",
+          "        } else {",
+          "            SetStandAnimation( 7339 ) // Dummy Close",
+          "        }"
+        ]
+      ],
+      [
+        1355,
+        1355,
+        [
+          "    if ( ( General_ScenarioCounter >= 12000 ) && VARL_GenBool_12832 ) {",
+          "        SetObjectFlags( 14 )",
+          "        set VAR_LocUInt8_0 = 0",
+          "    }"
+        ]
+      ],
+      [
+        1359,
+        1360,
+        [
+          "Function Book_Range"
+        ]
+      ],
+      [
+        1363,
+        1364,
+        [
+          "    if ( ( ( ( General_ScenarioCounter < 12000 ) && ( !VARL_GenBool_7268 ) ) || ( ( General_ScenarioCounter >= 12000 ) && ( !VARL_GenBool_12832 ) ) ) && VAR_LocUInt8_0 ) {"
+        ]
+      ],
+      [
+        1379,
+        1386,
+        [
+          "            if ( General_ScenarioCounter >= 12000 ) {"
+        ]
+      ],
+      [
+        1387,
+        1395,
+        [
+          "                WindowSync( 0, 16, 164 )",
+          "                WindowSync( 0, 16, 169 )",
+          "                WindowSync( 0, 16, 174 )",
+          "                WindowSync( 0, 16, 175 )",
+          "                WindowSync( 0, 16, 165 )",
+          "                WindowSync( 0, 16, 166 )",
+          "                WindowSync( 0, 16, 167 )",
+          "                WindowSync( 0, 16, 168 )",
+          "                WindowSync( 0, 16, 170 )",
+          "                WindowSync( 0, 16, 172 )",
+          "                WindowSync( 0, 16, 173 )",
+          "                WindowSync( 0, 16, 176 )",
+          "                set VARL_GenBool_12832 = 1",
+          "                SetObjectFlags( 14 )",
+          "                set VAR_LocUInt8_0 = 0"
+        ]
+      ],
+      [
+        1396,
+        1397,
+        [
+          "                SetAnimationFlags( 1, 0 )",
+          "                RunSoundCode3( 53248, 637, 0, -128, 125 ) // Play Sound ; [Unknown Audio]",
+          "                RunSoundCode3( 53248, 638, 0, -128, 125 ) // Play Sound ; [Unknown Audio]",
+          "                RunAnimation( 7336 ) // To_Open",
+          "                WaitAnimation(  )",
+          "                if ( 0 ) {"
+        ]
+      ],
+      [
+        1398,
+        1401,
+        [
+          "                    RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate",
+          "                    set Treasure_Gil = 64772",
+          "                    if ( ( Treasure_Gil + GetGil ) > 9999999L ) {",
+          "                        set Treasure_Gil = ( 9999999L - GetGil )",
+          "                    }",
+          "                    AddGil( Treasure_Gil )",
+          "                    SetTextVariable( 0, Treasure_Gil )",
+          "                    WindowSync( 7, 0, 56 )",
+          "                    set VARL_GenBool_7268 = 1",
+          "                } else {",
+          "                    if ( ( ( GetItemCount(236) < 99 ) && 1 ) || ( 0 && ( GetCardAmount < 100 ) ) ) {",
+          "                        Wait( 2 )",
+          "                        if ( VARL_GenBool_7268 == 0 ) {",
+          "                            RunSoundCode3( 53248, 108, 0, -128, 125 ) // Play Sound ; South Gate",
+          "                            set VARL_GenBool_7268 = 1",
+          "                            SetTextVariable( 0, 236 )",
+          "                            if ( 1 ) {",
+          "                                AddItem( 236, 1 )",
+          "                                WindowSync( 7, 0, 54 )",
+          "                            } else {",
+          "                                if ( 1 ) {",
+          "                                    AddItem( 236, 1 )",
+          "                                    WindowSync( 7, 0, 55 )",
+          "                                } else {",
+          "                                    AddGil( 16776452 )",
+          "                                    set Treasure_Item = 64772",
+          "                                    SetTextVariable( 0, Treasure_Item )",
+          "                                    WindowSync( 7, 0, 56 )",
+          "                                }",
+          "                            }",
+          "                        }",
+          "                    } else {"
+        ]
+      ],
+      [
+        1403,
+        1405,
+        [
+          "                            WindowSync( 7, 0, 58 )"
+        ]
+      ],
+      [
+        1406,
+        1415,
+        [
+          "                            WindowSync( 7, 0, 59 )"
+        ]
+      ],
+      [
+        1416,
+        1416,
+        [
+          "                        SetAnimationInOut( GetAnimDuration(7336) - 1, 0 ) // To_Open",
+          "                        SetAnimationFlags( 0, 0 )",
+          "                        RunAnimation( 7336 ) // To_Open",
+          "                        WaitAnimation(  )",
+          "                        SetAnimationInOut( 0, 255 )"
+        ]
+      ],
+      [
+        1417,
+        1429,
+        []
+      ],
+      [
+        1448,
+        1449,
+        [
+          "Function Book_61"
+        ]
+      ],
+      [
+        1455,
+        1456,
+        [
+          "Function Book_16"
+        ]
+      ],
+      [
+        1462,
+        1463,
+        [
+          "Function Book_59"
+        ]
+      ],
+      [
+        1469,
+        1470,
+        [
+          "Function Book_62"
+        ]
+      ],
+      [
+        2086,
+        2087,
+        [
+          "Function Vivi_Init"
+        ]
+      ],
+      [
+        2106,
+        2107,
+        [
+          "    SetModel( 8, 61 ) // Vivi"
+        ]
+      ],
+      [
+        2109,
+        2116,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        2117,
+        2118,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        2120,
+        2123,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2125,
+        2128,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2130,
+        2133,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2135,
+        2138,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2146,
+        2147,
+        [
+          "Function Vivi_Loop"
+        ]
+      ],
+      [
+        2161,
+        2162,
+        [
+          "Function Vivi_19"
+        ]
+      ],
+      [
+        2164,
+        2167,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2169,
+        2172,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2174,
+        2177,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2179,
+        2182,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2186,
+        2187,
+        [
+          "Function Vivi_51"
+        ]
+      ],
+      [
+        2190,
+        2192,
+        [
+          "        SetStandAnimation( 7024 ) // Hiza_2",
+          "        RunAnimation( 7020 ) // Hiza_1"
+        ]
+      ],
+      [
+        2198,
+        2199,
+        [
+          "Function Vivi_52"
+        ]
+      ],
+      [
+        2200,
+        2202,
+        [
+          "        SetStandAnimation( 148 ) // Idle",
+          "        RunAnimation( 7022 ) // Hiza_3"
+        ]
+      ],
+      [
+        2208,
+        2209,
+        [
+          "Function Vivi_21"
+        ]
+      ],
+      [
+        2213,
+        2214,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2215,
+        2216,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2221,
+        2222,
+        [
+          "Function Vivi_23"
+        ]
+      ],
+      [
+        2225,
+        2226,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2230,
+        2232,
+        [
+          "Function Vivi_31",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2235,
+        2236,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2237,
+        2238,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2247,
+        2248,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2254,
+        2255,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2269,
+        2270,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2271,
+        2272,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2273,
+        2274,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2281,
+        2282,
+        [
+          "Function Vivi_32"
+        ]
+      ],
+      [
+        2292,
+        2293,
+        [
+          "Function Vivi_34"
+        ]
+      ],
+      [
+        2299,
+        2300,
+        [
+          "Function Vivi_55"
+        ]
+      ],
+      [
+        2306,
+        2307,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2308,
+        2309,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2315,
+        2316,
+        [
+          "Function Vivi_35"
+        ]
+      ],
+      [
+        2318,
+        2319,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2320,
+        2321,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2325,
+        2326,
+        [
+          "    RunAnimation( 7017 ) // Think_1_1"
+        ]
+      ],
+      [
+        2327,
+        2328,
+        [
+          "    RunAnimation( 7011 ) // Think_1_2"
+        ]
+      ],
+      [
+        2329,
+        2330,
+        [
+          "    RunAnimation( 7005 ) // Think_1_3"
+        ]
+      ],
+      [
+        2336,
+        2337,
+        [
+          "    RunAnimation( 906 ) // Talk"
+        ]
+      ],
+      [
+        2341,
+        2342,
+        [
+          "Function Vivi_57"
+        ]
+      ],
+      [
+        2349,
+        2351,
+        [
+          "Function Vivi_27",
+          "    RunAnimation( 914 ) // Yes"
+        ]
+      ],
+      [
+        2356,
+        2357,
+        [
+          "Function Vivi_40"
+        ]
+      ],
+      [
+        2364,
+        2365,
+        [
+          "Function Vivi_38"
+        ]
+      ],
+      [
+        2367,
+        2368,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2369,
+        2370,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2375,
+        2376,
+        [
+          "Function Vivi_42"
+        ]
+      ],
+      [
+        2383,
+        2384,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2385,
+        2386,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2395,
+        2396,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2397,
+        2398,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2399,
+        2400,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2407,
+        2408,
+        [
+          "Function Vivi_43"
+        ]
+      ],
+      [
+        2418,
+        2419,
+        [
+          "Function Vivi_58"
+        ]
+      ],
+      [
+        2425,
+        2426,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2427,
+        2428,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2434,
+        2435,
+        [
+          "Function Vivi_46"
+        ]
+      ],
+      [
+        2437,
+        2438,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2439,
+        2440,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2444,
+        2445,
+        [
+          "    RunAnimation( 7017 ) // Think_1_1"
+        ]
+      ],
+      [
+        2446,
+        2447,
+        [
+          "    RunAnimation( 7011 ) // Think_1_2"
+        ]
+      ],
+      [
+        2448,
+        2449,
+        [
+          "    RunAnimation( 7005 ) // Think_1_3"
+        ]
+      ],
+      [
+        2455,
+        2456,
+        [
+          "    RunAnimation( 906 ) // Talk"
+        ]
+      ],
+      [
+        2460,
+        2461,
+        [
+          "Function Vivi_49"
+        ]
+      ],
+      [
+        2464,
+        2465,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 63",
+          "Function Vivi_63",
+          "    TurnTowardObject( 19, 16 ) // ChestA",
+          "    WaitTurn(  )",
+          "    RunAnimation( 12598 ) // Magic_Fire_M_1",
+          "    RunSoundCode3( 53248, 2490, 0, -128, 125 ) // Play Sound ; [Unknown Audio]",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 12596 ) // Magic_Fire_M_2",
+          "    RunSoundCode3( 53248, 2491, 0, -128, 125 ) // Play Sound ; [Unknown Audio]",
+          "    RunTileAnimationEx( 0, 0, 4 )",
+          "    SetTileAnimationSpeed( 0, 96 )",
+          "    Wait( 5 )",
+          "    ResetTileAnimation( 0, 0 )",
+          "    ShowTile( 0, 0 )",
+          "    ShowTile( 1, 0 )",
+          "    ShowTile( 2, 0 )",
+          "    ShowTile( 3, 0 )",
+          "    ShowTile( 4, 0 )",
+          "    RunScriptSync( 6, 19, 59 ) // ChestA",
+          "    EnablePath( 1, 1 )",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 12594 ) // Magic_Fire_M_3",
+          "    WaitAnimation(  )",
+          "    set VARL_GenBool_3460 = 1",
+          "    return",
+          "",
+          "",
+          "#HW newfunction 64",
+          "Function Vivi_64",
+          "    TimedTurn( 192, 16 )",
+          "    WaitTurn(  )",
+          "    RunAnimation( 12598 ) // Magic_Fire_M_1",
+          "    RunSoundCode3( 53248, 2490, 0, -128, 125 ) // Play Sound ; [Unknown Audio]",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 12596 ) // Magic_Fire_M_2",
+          "    RunSoundCode3( 53248, 2491, 0, -128, 125 ) // Play Sound ; [Unknown Audio]",
+          "    RunTileAnimationEx( 1, 0, 5 )",
+          "    SetTileAnimationSpeed( 1, 256 )",
+          "    Wait( 12 )",
+          "    ShowTile( 5, 0 )",
+          "    ShowTile( 10, 1 )",
+          "    EnablePath( 3, 1 )",
+          "    EnablePath( 2, 0 )",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 12594 ) // Magic_Fire_M_3",
+          "    WaitAnimation(  )",
+          "    set VARL_GenBool_3461 = 1"
+        ]
+      ],
+      [
+        2544,
+        2545,
+        [
+          "    TurnTowardObject( 23, 32 ) // Vivi"
+        ]
+      ],
+      [
+        2593,
+        2594,
+        [
+          "    RunScriptAsync( 2, 23, 55 ) // Vivi"
+        ]
+      ],
+      [
+        2645,
+        2646,
+        [
+          "    TurnTowardObject( 23, 32 ) // Vivi"
+        ]
+      ],
+      [
+        2667,
+        2668,
+        [
+          "    RunScriptAsync( 2, 23, 58 ) // Vivi"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 304,
+    "tipo": "field",
+    "nome": "Ice Cavern/Ice Path",
+    "camada": "OFioDaNevoaRevisaoCampanha",
+    "sha256_binario_us": "563048306ca92646fa5623eed2e7ccda3842cdd5c9772758e6a660c9a9151e1f",
+    "original": "e877df89514b7c2aef9e935017fa4d2178d03a63f1b03aa32c1554339e69b13b",
+    "final": "181f5d0ba6f26066d29a18f5de79fbe2a05b3083631173e55a826e9835071c71",
+    "edicoes": [
+      [
+        46,
+        47,
+        [
+          "    InitObject( 21, 0 ) // Vivi"
+        ]
+      ],
+      [
+        60,
+        63,
+        [
+          "        if ( General_ScenarioCounter < 12000 ) {",
+          "            InitObject( 22, 0 ) // Vivi",
+          "            InitObject( 24, 0 ) // Steiner_Bis",
+          "            InitObject( 23, 0 ) // Dagger",
+          "        }"
+        ]
+      ],
+      [
+        214,
+        215,
+        [
+          "    RunScriptSync( 2, 21, 17 ) // Vivi"
+        ]
+      ],
+      [
+        231,
+        232,
+        [
+          "    RunScriptSync( 2, 21, 19 ) // Vivi"
+        ]
+      ],
+      [
+        248,
+        249,
+        [
+          "    RunScriptSync( 2, 21, 23 ) // Vivi"
+        ]
+      ],
+      [
+        271,
+        272,
+        [
+          "    RunScriptSync( 2, 21, 24 ) // Vivi"
+        ]
+      ],
+      [
+        292,
+        293,
+        [
+          "    RunScriptSync( 2, 21, 17 ) // Vivi"
+        ]
+      ],
+      [
+        313,
+        314,
+        [
+          "    RunScriptSync( 2, 21, 26 ) // Vivi"
+        ]
+      ],
+      [
+        325,
+        327,
+        [
+          "    RunScriptSync( 2, 21, 27 ) // Vivi",
+          "    RunScriptAsync( 2, 21, 28 ) // Vivi"
+        ]
+      ],
+      [
+        328,
+        329,
+        [
+          "    RunScript( 2, 21, 30 ) // Vivi"
+        ]
+      ],
+      [
+        330,
+        331,
+        [
+          "    RunScriptSync( 2, 21, 31 ) // Vivi"
+        ]
+      ],
+      [
+        355,
+        356,
+        [
+          "    RunScriptSync( 2, 21, 24 ) // Vivi"
+        ]
+      ],
+      [
+        993,
+        993,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        if ( ( VARL_GenBool_3459 == 0 ) && IsInParty(1) ) {",
+          "            DisableMove(  )",
+          "            DisableMenu(  )",
+          "            set VAR_GlobBool_158 = 0",
+          "            set VAR_GlobBool_159 = 0",
+          "            SetTriangleFlagMask( 127 )",
+          "            RunScriptSync( 2, 250, 63 ) // Player Character",
+          "            set VAR_GlobBool_159 = 1",
+          "            set VAR_GlobBool_158 = 1",
+          "            EnableMove(  )",
+          "            SetTriangleFlagMask( 255 )",
+          "            if ( VAR_GlobBool_144 == 0 ) {",
+          "                EnableMenu(  )",
+          "            }",
+          "        }",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1018,
+        1018,
+        [
+          "        return",
+          "    }",
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        if ( ( VARL_GenBool_3459 == 0 ) && IsInParty(1) ) {",
+          "            Bubble( 1 )",
+          "        }"
+        ]
+      ],
+      [
+        1615,
+        1616,
+        [
+          "Function Vivi_Init"
+        ]
+      ],
+      [
+        1634,
+        1635,
+        [
+          "    SetModel( 8, 61 ) // Vivi"
+        ]
+      ],
+      [
+        1637,
+        1644,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        1645,
+        1646,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        1648,
+        1651,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1653,
+        1656,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1658,
+        1661,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1663,
+        1666,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1672,
+        1673,
+        [
+          "Function Vivi_15"
+        ]
+      ],
+      [
+        1675,
+        1678,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1680,
+        1683,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1685,
+        1688,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1690,
+        1693,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        1697,
+        1698,
+        [
+          "Function Vivi_34"
+        ]
+      ],
+      [
+        1701,
+        1703,
+        [
+          "        SetStandAnimation( 7024 ) // Hiza_2",
+          "        RunAnimation( 7020 ) // Hiza_1"
+        ]
+      ],
+      [
+        1709,
+        1710,
+        [
+          "Function Vivi_35"
+        ]
+      ],
+      [
+        1711,
+        1713,
+        [
+          "        SetStandAnimation( 148 ) // Idle",
+          "        RunAnimation( 7022 ) // Hiza_3"
+        ]
+      ],
+      [
+        1719,
+        1720,
+        [
+          "Function Vivi_Loop"
+        ]
+      ],
+      [
+        1734,
+        1735,
+        [
+          "Function Vivi_17"
+        ]
+      ],
+      [
+        1740,
+        1741,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1742,
+        1743,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1748,
+        1749,
+        [
+          "Function Vivi_26"
+        ]
+      ],
+      [
+        1752,
+        1753,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1757,
+        1759,
+        [
+          "Function Vivi_27",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1762,
+        1763,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1764,
+        1765,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1769,
+        1770,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1775,
+        1776,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1782,
+        1783,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1798,
+        1799,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1800,
+        1801,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1802,
+        1803,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1810,
+        1811,
+        [
+          "Function Vivi_28"
+        ]
+      ],
+      [
+        1823,
+        1824,
+        [
+          "Function Vivi_30"
+        ]
+      ],
+      [
+        1830,
+        1831,
+        [
+          "Function Vivi_38"
+        ]
+      ],
+      [
+        1836,
+        1837,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1838,
+        1839,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1847,
+        1848,
+        [
+          "Function Vivi_31"
+        ]
+      ],
+      [
+        1851,
+        1852,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1853,
+        1854,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1858,
+        1859,
+        [
+          "    RunAnimation( 7017 ) // Think_1_1"
+        ]
+      ],
+      [
+        1860,
+        1861,
+        [
+          "    RunAnimation( 7011 ) // Think_1_2"
+        ]
+      ],
+      [
+        1862,
+        1863,
+        [
+          "    RunAnimation( 7005 ) // Think_1_3"
+        ]
+      ],
+      [
+        1870,
+        1871,
+        [
+          "    RunAnimation( 906 ) // Talk"
+        ]
+      ],
+      [
+        1875,
+        1877,
+        [
+          "Function Vivi_19",
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        1884,
+        1886,
+        [
+          "Function Vivi_23",
+          "    RunAnimation( 914 ) // Yes"
+        ]
+      ],
+      [
+        1891,
+        1892,
+        [
+          "Function Vivi_24"
+        ]
+      ],
+      [
+        1895,
+        1895,
+        [
+          "    return",
+          "",
+          "",
+          "#HW newfunction 63",
+          "Function Vivi_63",
+          "    TimedTurn( 115, 16 )",
+          "    WaitTurn(  )",
+          "    RunAnimation( 12598 ) // Magic_Fire_M_1",
+          "    RunSoundCode3( 53248, 2490, 0, -128, 125 ) // Play Sound ; [Unknown Audio]",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 12596 ) // Magic_Fire_M_2",
+          "    RunSoundCode3( 53248, 2491, 0, -128, 125 ) // Play Sound ; [Unknown Audio]",
+          "    RunTileAnimationEx( 0, 0, 4 )",
+          "    SetTileAnimationSpeed( 0, 96 )",
+          "    Wait( 5 )",
+          "    ResetTileAnimation( 0, 0 )",
+          "    ShowTile( 0, 0 )",
+          "    ShowTile( 1, 0 )",
+          "    ShowTile( 2, 0 )",
+          "    ShowTile( 3, 0 )",
+          "    ShowTile( 4, 0 )",
+          "    EnablePath( 1, 1 )",
+          "    SetCameraBounds( 0, 0, 432, 0, 496 )",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 12594 ) // Magic_Fire_M_3",
+          "    WaitAnimation(  )",
+          "    set VARL_GenBool_3459 = 1"
+        ]
+      ],
+      [
+        1943,
+        1944,
+        [
+          "    TurnTowardObject( 21, 32 ) // Vivi"
+        ]
+      ],
+      [
+        1994,
+        1995,
+        [
+          "    RunScriptAsync( 2, 21, 38 ) // Vivi"
+        ]
+      ],
+      [
+        2014,
+        2015,
+        [
+          "    TurnTowardObject( 21, 32 ) // Vivi"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 306,
+    "tipo": "field",
+    "nome": "Ice Cavern/Cave",
+    "camada": "OFioDaNevoaRevisaoCampanha",
+    "sha256_binario_us": "662c9644d38911a3c44f43b4cca89f288e5f778ce453f7c2265b15761fda46d3",
+    "original": "e65ce9b2b0cde00e6ec1d63f046b35aa13c1236a7a2ae5129b924f9b7553d595",
+    "final": "06b2653e22d2d90d3f5cb32b7d03575eb7a30cff6d3b674919bbe798e664ba10",
+    "edicoes": [
+      [
+        0,
+        1,
+        [
+          "#HW fileid 306"
+        ]
+      ],
+      [
+        53,
+        56,
+        [
+          "        if ( General_ScenarioCounter < 12000 ) {",
+          "            InitObject( 19, 0 ) // Vivi",
+          "            InitObject( 21, 0 ) // Steiner_Bis",
+          "            InitObject( 20, 0 ) // Dagger",
+          "        }"
+        ]
+      ],
+      [
+        98,
+        99,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        105,
+        106,
+        [
+          "        WindowAsync( 6, 0, 53 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        260,
+        262,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 64, 210 ) // \"“Teach me, Mogster!” Lesson 2\"",
+          "    [es] WindowAsync( 0, 64, 209 ) // \"  ¡Explícame, Mogutaro!     (Segunda lección)  \""
+        ]
+      ],
+      [
+        356,
+        358,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 64, 210 ) // \"“Teach me, Mogster!” Lesson 2\"",
+          "    [es] WindowAsync( 0, 64, 209 ) // \"  ¡Explícame, Mogutaro!     (Segunda lección)  \""
+        ]
+      ],
+      [
+        780,
+        780,
+        [
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        if ( ( VARL_GenBool_3463 == 0 ) && IsInParty(1) ) {",
+          "            DisableMove(  )",
+          "            DisableMenu(  )",
+          "            set VAR_GlobBool_158 = 0",
+          "            set VAR_GlobBool_159 = 0",
+          "            SetTriangleFlagMask( 127 )",
+          "            RunScriptSync( 2, 250, 63 )",
+          "            set VAR_GlobBool_159 = 1",
+          "            set VAR_GlobBool_158 = 1",
+          "            EnableMove(  )",
+          "            SetTriangleFlagMask( 255 )",
+          "            if ( VAR_GlobBool_144 == 0 ) {",
+          "                EnableMenu(  )",
+          "            }",
+          "        }",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        805,
+        805,
+        [
+          "        return",
+          "    }",
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        if ( ( VARL_GenBool_3463 == 0 ) && IsInParty(1) ) {",
+          "            Bubble( 1 )",
+          "        }"
+        ]
+      ],
+      [
+        948,
+        950,
+        [
+          "        [us,uk,jp,gr,fr,it] WindowAsync( 3, 128, 104 ) // \"Hot!  Hot!  Hot!\"",
+          "        [es] WindowAsync( 3, 128, 103 ) // \"¡Me quemo, KUPÓ!\""
+        ]
+      ],
+      [
+        956,
+        958,
+        [
+          "        [us,uk,jp,gr,fr,it] WindowAsync( 3, 128, 105 ) // \"You bastards!!!\"",
+          "        [es] WindowAsync( 3, 128, 104 ) // \"¿Quién ha sido el gilip...?\""
+        ]
+      ],
+      [
+        967,
+        969,
+        [
+          "        [us,uk,jp,gr,fr,it] WindowAsync( 3, 128, 106 ) // \"Oh, I can move again! Thanks, kupo!\"",
+          "        [es] WindowAsync( 3, 128, 105 ) // \"Un momento... ¡Soy libre! ¡Gracias, KUPOPÓ!\""
+        ]
+      ],
+      [
+        1083,
+        1083,
+        [
+          "            if ( General_ScenarioCounter >= 12000 ) {",
+          "                set VAR_LocUInt8_10 = 67",
+          "            }"
+        ]
+      ],
+      [
+        1086,
+        1087,
+        [
+          "                WindowAsync( 2, 8, 3 ) // \"Token “Can I help you, kupo?” Save Tent Mognet Mogshop Switch party members Debug Cancel\""
+        ]
+      ],
+      [
+        1099,
+        1100,
+        [
+          "                    WindowAsync( 2, 8, 4 ) // \"Token “Save, kupo?” Save Don’t save\""
+        ]
+      ],
+      [
+        1133,
+        1134,
+        [
+          "                        WindowAsync( 1, 128, 7 ) // \"Let’s save, kupo!\""
+        ]
+      ],
+      [
+        1178,
+        1179,
+        [
+          "                        WindowAsync( 1, 128, 6 ) // \"Token “You don’t have any tents, kupo!”\""
+        ]
+      ],
+      [
+        1186,
+        1187,
+        [
+          "                        WindowAsync( 1, 8, 5 ) // \"Token “Rest inside a tent, kupo?” (Tent(s) Remaining=0) Rest Don’t rest\""
+        ]
+      ],
+      [
+        1269,
+        1270,
+        [
+          "                        WindowSync( 0, 0, 10 ) // \"Old letter data. Erasing...\""
+        ]
+      ],
+      [
+        1286,
+        1287,
+        [
+          "                        WindowSync( 1, 128, 34 ) // \"Token “Kupo!  I’ll tell you about Mognet!”\""
+        ]
+      ],
+      [
+        1288,
+        1289,
+        [
+          "                            WindowSync( 1, 128, 35 ) // \"Token “Mognet is a mail delivery  system between moogles!”\""
+        ]
+      ],
+      [
+        1290,
+        1291,
+        [
+          "                            WindowSync( 1, 128, 36 ) // \"Token “Mognet is a mail delivery  system between moogles!”\""
+        ]
+      ],
+      [
+        1292,
+        1294,
+        [
+          "                        WindowSync( 1, 128, 37 ) // \"Token “We can send and receive letters  to and from moogles in other  locations!  Kupo!”\"",
+          "                        WindowSync( 1, 128, 38 ) // \"Token “But delivery has been  very sporadic lately!”\""
+        ]
+      ],
+      [
+        1299,
+        1300,
+        [
+          "                            WindowSync( 1, 128, 42 ) // \"Token “What’s Mognet?  I’ve never  even heard of it, kupo.”\""
+        ]
+      ],
+      [
+        1323,
+        1324,
+        [
+          "                            WindowAsync( 5, 8, 11 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        1326,
+        1327,
+        [
+          "                            WindowAsync( 5, 8, 12 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1329,
+        1330,
+        [
+          "                            WindowAsync( 5, 8, 13 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1332,
+        1333,
+        [
+          "                            WindowAsync( 5, 8, 14 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1335,
+        1336,
+        [
+          "                            WindowAsync( 5, 8, 15 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        1338,
+        1339,
+        [
+          "                            WindowAsync( 5, 8, 16 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1341,
+        1342,
+        [
+          "                            WindowAsync( 5, 8, 17 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1344,
+        1345,
+        [
+          "                            WindowAsync( 5, 8, 18 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1362,
+        1363,
+        [
+          "                            WindowAsync( 2, 8, 8 ) // \"Token “What do you want to do?  Kupo?” Give Token a letter Read mail Cancel\""
+        ]
+      ],
+      [
+        1381,
+        1382,
+        [
+          "                                    WindowAsync( 2, 8, 44 ) // \"Token “Which letter do you want to read?” Where Is That Item!? Letter 01 Letter 02 Letter 03 Letter 04 Letter 05 Letter 06 Letter 07 Letter 08 Letter 09 Letter 10 Letter 11 Letter 12 Letter 13 Letter 14 Cancel\""
+        ]
+      ],
+      [
+        1445,
+        1446,
+        [
+          "                                            WindowAsync( 3, 16, 48 ) // \"[IMG][IMG][IMG]From Token to Token   I understand!  Kupo!  Mognet will function again once we have some!  I think Token would know!Kupo!  Where is that item?  We need it to repair Mognet! \""
+        ]
+      ],
+      [
+        1546,
+        1547,
+        [
+          "                                    WindowSync( 0, 128, 47 ) // \"Token “A letter from Token?  Thanks, dude!”\""
+        ]
+      ],
+      [
+        1556,
+        1557,
+        [
+          "                                        WindowAsync( 3, 16, 48 ) // \"[IMG][IMG][IMG]From Token to Token   I understand!  Kupo!  Mognet will function again once we have some!  I think Token would know!Kupo!  Where is that item?  We need it to repair Mognet! \""
+        ]
+      ],
+      [
+        1763,
+        1764,
+        [
+          "                                        WindowSync( 0, 128, 49 ) // \"Token “They gotta tell me more than  ‘that item’!  Kupo!!!”\""
+        ]
+      ],
+      [
+        1767,
+        1768,
+        [
+          "                                        WindowSync( 1, 128, 27 ) // \"Token “I’ll give you this in exchange  for delivery!”\""
+        ]
+      ],
+      [
+        1772,
+        1773,
+        [
+          "                                            WindowSync( 7, 0, 54 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        1774,
+        1775,
+        [
+          "                                            WindowSync( 7, 0, 55 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        1790,
+        1792,
+        [
+          "                            WindowSync( 1, 128, 30 ) // \"Token “I want you to deliver my letter, but  you can’t hold any more, kupo.”\"",
+          "                            WindowSync( 5, 8, 31 ) // \"Throw away a letter? Throw away a letter from Token to Token Throw away a letter from Token to Token Throw away a letter from Token to Token Don’t throw away\""
+        ]
+      ],
+      [
+        1831,
+        1832,
+        [
+          "                                WindowSync( 1, 128, 32 ) // \"Token “That’s too bad, kupo...”\""
+        ]
+      ],
+      [
+        1838,
+        1839,
+        [
+          "                        WindowSync( 0, 128, 45 ) // \"Token “Hey, you gotta deliver a letter  to Token for me!  Kupo!” Sure No way\""
+        ]
+      ],
+      [
+        2083,
+        2084,
+        [
+          "                                WindowAsync( 5, 8, 11 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        2086,
+        2087,
+        [
+          "                                WindowAsync( 5, 8, 12 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        2089,
+        2090,
+        [
+          "                                WindowAsync( 5, 8, 13 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        2092,
+        2093,
+        [
+          "                                WindowAsync( 5, 8, 14 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        2095,
+        2096,
+        [
+          "                                WindowAsync( 5, 8, 15 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        2098,
+        2099,
+        [
+          "                                WindowAsync( 5, 8, 16 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        2101,
+        2102,
+        [
+          "                                WindowAsync( 5, 8, 17 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        2104,
+        2105,
+        [
+          "                                WindowAsync( 5, 8, 18 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        2107,
+        2108,
+        [
+          "                            WindowSync( 1, 128, 26 ) // \"Token “Thanks, kupo!”\""
+        ]
+      ],
+      [
+        2110,
+        2111,
+        [
+          "                            WindowSync( 1, 128, 33 ) // \"Token “I’m so sad, kupo...”\""
+        ]
+      ],
+      [
+        2117,
+        2118,
+        [
+          "                                WindowAsync( 1, 128, 24 ) // \"Token “Oh, I love Mognet!  Kupo!”\""
+        ]
+      ],
+      [
+        2124,
+        2125,
+        [
+          "                                    WindowAsync( 1, 128, 25 ) // \"Token “What’s Mognet?”\""
+        ]
+      ],
+      [
+        2131,
+        2132,
+        [
+          "                                        WindowAsync( 1, 128, 19 ) // \"Token “I want mail!  Kupo!”\""
+        ]
+      ],
+      [
+        2138,
+        2139,
+        [
+          "                                            WindowAsync( 1, 128, 20 ) // \"Token “I haven’t received any mail lately, kupo.”\""
+        ]
+      ],
+      [
+        2145,
+        2146,
+        [
+          "                                                WindowAsync( 1, 128, 21 ) // \"Token “Artemicion is delivering  mail again, kupo.”\""
+        ]
+      ],
+      [
+        2151,
+        2152,
+        [
+          "                                                WindowAsync( 1, 128, 22 ) // \"Token “Thanks for helping out with  the mail, kupo!”\""
+        ]
+      ],
+      [
+        2162,
+        2163,
+        [
+          "                            WindowAsync( 1, 128, 23 ) // \"Token “Oh, no...”\""
+        ]
+      ],
+      [
+        2397,
+        2398,
+        [
+          "    SetModel( 8, 61 ) // Vivi (O Fio da Nevoa)"
+        ]
+      ],
+      [
+        2400,
+        2407,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        2408,
+        2409,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        2411,
+        2414,
+        [
+          "    RunModelCode( 16, 571, 4, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2416,
+        2419,
+        [
+          "    RunModelCode( 16, 571, 13, 913 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2421,
+        2424,
+        [
+          "    RunModelCode( 16, 419, 0, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2426,
+        2429,
+        [
+          "    RunModelCode( 16, 419, 8, 913 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 913 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        2453,
+        2456,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 184 ) // \"Zidane “Huh?  What’s this...?”\"",
+          "    [es] WindowAsync( 0, 128, 183 ) // \" ─¿Mm? ¿Y esto?\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2457,
+        2458,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2467,
+        2468,
+        [
+          "    SetStandAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2473,
+        2475,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 187 ) // \"Zidane “Hey, Vivi!”\"",
+          "    [es] WindowAsync( 0, 128, 186 ) // \" ─¡Oye, !\""
+        ]
+      ],
+      [
+        2479,
+        2482,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 200 ) // \"Zidane “Vivi, do you think you can  get him out of the ice?”\"",
+          "    [es] WindowAsync( 0, 128, 199 ) // \" ─, ¿puedes controlar tu magia para que este tío se salve?\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2483,
+        2484,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2485,
+        2486,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2516,
+        2519,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 191 ) // \"Whoa!\"",
+          "    [es] WindowAsync( 0, 128, 190 ) // \"¡Uau!\"",
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2520,
+        2521,
+        [
+          "    RunAnimation( 148 ) // Idle"
+        ]
+      ],
+      [
+        2528,
+        2531,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 202 ) // \"Zidane “I think the fire was too strong...”\"",
+          "    [es] WindowAsync( 0, 128, 201 ) // \" ─No te ha salido muy bien...\"",
+          "    RunAnimation( 7017 ) // Think_1_1"
+        ]
+      ],
+      [
+        2532,
+        2533,
+        [
+          "    RunAnimation( 7011 ) // Think_1_2"
+        ]
+      ],
+      [
+        2534,
+        2535,
+        [
+          "    RunAnimation( 7005 ) // Think_1_3"
+        ]
+      ],
+      [
+        2539,
+        2542,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 0, 128, 203 ) // \"Zidane “I’m counting on you to  save others like him, Vivi!”\"",
+          "    [es] WindowAsync( 0, 128, 202 ) // \" ─Bueno, te llamaré cuando necesite tu ayuda de nuevo.\"",
+          "    RunAnimation( 906 ) // Talk"
+        ]
+      ],
+      [
+        2556,
+        2557,
+        [
+          "    RunAnimation( 914 ) // Yes"
+        ]
+      ],
+      [
+        2580,
+        2580,
+        [
+          "    return",
+          "",
+          "",
+          "#HW newfunction 63",
+          "Function Vivi_Derreter_63",
+          "    TimedTurn( 248, 16 )",
+          "    WaitTurn(  )",
+          "    RunAnimation( 12598 )",
+          "    RunSoundCode3( 53248, 2490, 0, -128, 125 )",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 12596 )",
+          "    RunSoundCode3( 53248, 2491, 0, -128, 125 )",
+          "    SetTileColor( 3, 30, 30, 30 )",
+          "    Wait( 7 )",
+          "    SetTileColor( 3, 12, 12, 12 )",
+          "    Wait( 7 )",
+          "    ShowTile( 3, 0 )",
+          "    EnablePathTriangle( 72, 1 )",
+          "    set VARL_GlobBool_335 = 1",
+          "    set VAR_GlobUInt8_33 = 3",
+          "    while ( VARL_GlobBool_335 == 1 ) {",
+          "        Wait( 1 )",
+          "    }",
+          "    WaitAnimation(  )",
+          "    RunAnimation( 12594 )",
+          "    WaitAnimation(  )",
+          "    set VARL_GenBool_3463 = 1"
+        ]
+      ],
+      [
+        2624,
+        2626,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 188 ) // \"Vivi “Y-Yes?”\"",
+          "    [es] WindowAsync( 1, 128, 187 ) // \" ─Di... dime, .\""
+        ]
+      ],
+      [
+        2636,
+        2638,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 201 ) // \"Vivi “I can try...”\"",
+          "    [es] WindowAsync( 1, 128, 200 ) // \" ─C... creo que sí.\""
+        ]
+      ],
+      [
+        2724,
+        2726,
+        [
+          "    [us,uk,jp,gr,fr,it] WindowAsync( 1, 128, 199 ) // \"Vivi “S-Sure!”\"",
+          "    [es] WindowAsync( 1, 128, 198 ) // \" ─S... sí, claro.\""
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 311,
+    "tipo": "field",
+    "nome": "Ice Cavern/Exit",
+    "camada": "OFioDaNevoaRevisaoCampanha",
+    "sha256_binario_us": "b0a79fba10e0a6629cb4676dd9d33b1f0d8b75e6d3a84f5828415b3fba00bf94",
+    "original": "10170b105aed6a1989f9ba97c0e84f4be7e33f0997f22d8ce1154d4494abc76d",
+    "final": "cd3766108775250ef30453ca469962356a98282c4da5c96cab580fa258b97361",
+    "edicoes": [
+      [
+        8,
+        8,
+        [
+          "    if ( ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13037 == 0 ) ) && IsInParty(11) ) {",
+          "        SetCharacterData( 11, 0, 255, 255, 120 )",
+          "        LearnAbility( 11, 1 )",
+          "        set VARL_GenBool_13037 = 1",
+          "    }"
+        ]
+      ],
+      [
+        43,
+        44,
+        [
+          "    InitObject( 5, 0 ) // Vivi"
+        ]
+      ],
+      [
+        285,
+        285,
+        [
+          "    if ( General_ScenarioCounter >= 12060 ) {",
+          "        Bubble( 1 )",
+          "        return",
+          "    }",
+          "    if ( General_ScenarioCounter >= 12000 ) {",
+          "        if ( VAR_LocUInt8_0 == 0 ) {",
+          "            set VAR_LocUInt8_0 = 1",
+          "            DisableMove(  )",
+          "            WindowSync( 0, 16, 177 )",
+          "            EnableMove(  )",
+          "        }",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        324,
+        325,
+        []
+      ],
+      [
+        332,
+        332,
+        [
+          "        }",
+          "        if ( General_ScenarioCounter >= 12000 ) {",
+          "            WorldMap( 9000 ) // World Map: No Transport",
+          "            return"
+        ]
+      ],
+      [
+        457,
+        457,
+        [
+          "#HW newfunction 3",
+          "Function Region4_SpeakBTN",
+          "    if ( ( General_ScenarioCounter < 12060 ) || ( !IsMovementEnabled ) ) {",
+          "        return",
+          "    }",
+          "    DisableMove(  )",
+          "    DisableMenu(  )",
+          "    EnableDialogChoices( 3, 1 )",
+          "    WindowSync( 0, 16, 1120 )",
+          "    if ( GetDialogChoice == 0 ) {",
+          "        if ( VARL_GenBool_13035 == 0 ) {",
+          "            if ( GetItemCount(ConvertKeyItemId(1004)) == 0 ) {",
+          "                AddItem( ConvertKeyItemId(1004), 1 )",
+          "            }",
+          "            set VARL_GenBool_13035 = 1",
+          "            WindowSync( 0, 16, 280 )",
+          "        }",
+          "        RunSoundCode2( 38401, 65535, 48, 0 ) // All Sounds Adjust Volume ; [Unknown Audio]",
+          "        RunSoundCode3( 54145, 881, 0, 24, 0 ) // Sound Res Volume Intpl ; [Unknown Audio]",
+          "        CalculateExitPosition(  )",
+          "        ExitField(  )",
+          "        set VAR_GlobBool_158 = 0",
+          "        if ( VAR_GlobBool_159 == 1 ) {",
+          "            DisableMove(  )",
+          "            if ( VAR_GlobBool_144 == 0 ) {",
+          "                DisableMenu(  )",
+          "            } else {",
+          "                Wait( 1 )",
+          "            }",
+          "        }",
+          "        SetTriangleFlagMask( 127 )",
+          "        PreloadField( 5, 2850 ) // Hilda Garde 3/Bridge",
+          "        set VAR_GlobInt16_21 = 2850",
+          "        if ( VAR_GlobUInt8_17 == 255 ) {",
+          "            set AngleOfVector(( GetScreenCalculatedX - 160 ), ( GetScreenCalculatedY - 112 ))",
+          "        }",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 6, 24, VAR_GlobUInt8_17, 255, 255, 255 )",
+          "        Wait( 25 )",
+          "        if ( VAR_GlobBool_167 == 1 ) {",
+          "            RunSoundCode( 265, 65535 ) // Stop Current Music ; [Unknown Audio]",
+          "            set VAR_GlobBool_167 = 0",
+          "        }",
+          "        if ( VAR_GlobBool_162 == 0 ) {",
+          "            if ( Field_AmbientSoundState1 < 9 ) {",
+          "                set Field_AmbientSoundState1 = 3",
+          "            }",
+          "            RunSoundCode1( 20864, 881, 0 ) // Stop Sound Res ; [Unknown Audio]",
+          "        }",
+          "        if ( VAR_GlobBool_163 == 0 ) {",
+          "        }",
+          "        if ( VARL_GenBool_13034 == 0 ) {",
+          "            set VARL_GenBool_13029 = 0",
+          "            set VARL_GenBool_13030 = 0",
+          "            set VARL_GenBool_13031 = 0",
+          "            set General_FieldEntrance = 693",
+          "        } else {",
+          "            set General_FieldEntrance = 694",
+          "        }",
+          "        if ( General_ScenarioCounter == 12060 ) {",
+          "            set General_ScenarioCounter = 12070",
+          "        }",
+          "        set VARL_GenBool_13034 = 1",
+          "        Field( 2850 ) // Hilda Garde 3/Bridge",
+          "        return",
+          "    }",
+          "    EnableMenu(  )",
+          "    EnableMove(  )",
+          "    return",
+          "",
+          ""
+        ]
+      ],
+      [
+        459,
+        461,
+        [
+          "Function Vivi_Init",
+          "    if ( ( General_FieldEntrance == 10 ) || ( ( General_FieldEntrance == 682 ) && ( General_ScenarioCounter >= 12060 ) ) ) {"
+        ]
+      ],
+      [
+        471,
+        472,
+        [
+          "    SetModel( 8, 61 ) // Vivi"
+        ]
+      ],
+      [
+        474,
+        481,
+        [
+          "    SetStandAnimation( 148 ) // Idle",
+          "    SetWalkAnimation( 571 ) // Walk",
+          "    SetRunAnimation( 419 ) // Run",
+          "    SetLeftAnimation( 917 ) // Turn_L",
+          "    SetRightAnimation( 918 ) // Turn_R",
+          "    SetInactiveAnimation( 912 ) // Break1",
+          "    SetObjectLogicalSize( 20, 30, 44 )"
+        ]
+      ],
+      [
+        482,
+        483,
+        [
+          "    SetHeadFocusMask( 65, 57 )"
+        ]
+      ],
+      [
+        485,
+        488,
+        [
+          "    RunModelCode( 16, 571, 4, 907 ) // Add Sound",
+          "    RunModelCode( 17, 571, 4, 907 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 4, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        490,
+        493,
+        [
+          "    RunModelCode( 16, 571, 13, 907 ) // Add Sound",
+          "    RunModelCode( 17, 571, 13, 907 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 571, 13, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        495,
+        498,
+        [
+          "    RunModelCode( 16, 419, 0, 907 ) // Add Sound",
+          "    RunModelCode( 17, 419, 0, 907 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 0, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        500,
+        503,
+        [
+          "    RunModelCode( 16, 419, 8, 907 ) // Add Sound",
+          "    RunModelCode( 17, 419, 8, 907 ) // Add Secondary Sound",
+          "    RunModelCode( 18, 419, 8, 1 ) // Sound Random Pitch"
+        ]
+      ],
+      [
+        508,
+        509,
+        [
+          "Function Vivi_Loop"
+        ]
+      ]
+    ]
+  }
+]

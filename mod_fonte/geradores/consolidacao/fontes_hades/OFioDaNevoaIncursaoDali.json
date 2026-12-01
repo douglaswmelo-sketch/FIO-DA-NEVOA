@@ -1,0 +1,1098 @@
+[
+  {
+    "id": 404,
+    "tipo": "field",
+    "nome": "Dali/Entrance",
+    "camada": "OFioDaNevoaIncursaoDali",
+    "sha256_binario_us": "98fabc8e2150db6d9fec610721ef1dd1bc01645b319a4db43b4e6b0eb7e6a298",
+    "original": "ecdb5f26d0f345c807a55cafef87403767b854459c7ecc8c60179fc5e9891088",
+    "final": "668998a61d27c7fa768e6b027921c923e3443d6614938be927557218a5c78107",
+    "edicoes": [
+      [
+        37,
+        37,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        if ( General_FieldEntrance == 10000 ) {",
+          "            set General_FieldEntrance = 11",
+          "        }",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetControlDirection( 64, 30 )",
+          "        SetRandomBattleFrequency( 0 )",
+          "        InitObject( 9, 0 ) // Vivi",
+          "        InitRegion( 5, 0 ) // Region5",
+          "        InitRegion( 6, 0 ) // Region6",
+          "        RunSoundCode( 0, 30 ) // Play Music ; The Evil Within",
+          "        while ( SyncSounds != 0 ) {",
+          "            Wait( 1 )",
+          "        }",
+          "        set Field_MusicVolume = 125",
+          "        RunSoundCode1( 16897, 30, Field_MusicVolume ) // Music Volume ; The Evil Within",
+          "        set VAR_GlobBool_167 = 0",
+          "        set VAR_GlobBool_155 = 0",
+          "        set Field_AmbientSoundState1 = 2",
+          "        RunSoundCode3( 53376, 1492, 0, -128, 87 ) // Play Sound Res ; [Unknown Audio]",
+          "        RunSoundCode3( 54145, 1492, 0, -128, 87 ) // Sound Res Volume Intpl ; [Unknown Audio]",
+          "        Wait( 2 )",
+          "        set VAR_GlobBool_156 = 0",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_159 = 1",
+          "        set VAR_GlobBool_158 = 1",
+          "        SetTriangleFlagMask( 255 )",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        Wait( 16 )",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        40,
+        41,
+        [
+          "    InitObject( 9, 0 ) // Vivi"
+        ]
+      ],
+      [
+        145,
+        145,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        497,
+        498,
+        [
+          "    RunScriptSync( 6, 9, 18 ) // Vivi"
+        ]
+      ],
+      [
+        541,
+        541,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        InitCode( 3, 0 ) // Entry3",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        551,
+        552,
+        [
+          "    RunScriptSync( 6, 9, 20 ) // Vivi"
+        ]
+      ],
+      [
+        696,
+        697,
+        [
+          "    RunScriptSync( 4, 9, 13 ) // Vivi"
+        ]
+      ],
+      [
+        860,
+        861,
+        [
+          "Function Vivi_Init"
+        ]
+      ],
+      [
+        890,
+        890,
+        [
+          "    }",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        if ( General_FieldEntrance != 36 ) {",
+          "            set VAR_GlobInt16_0 = 63429",
+          "            set VAR_GlobInt16_4 = 459",
+          "            set VAR_GlobInt16_6 = 32",
+          "        }",
+          "        SetModel( 8, 61 ) // Vivi",
+          "        CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )",
+          "        TurnInstant( VAR_GlobInt16_6 )",
+          "        SetStandAnimation( 148 ) // Idle",
+          "        SetWalkAnimation( 571 ) // Walk",
+          "        SetRunAnimation( 419 ) // Run",
+          "        SetLeftAnimation( 917 ) // Turn_L",
+          "        SetRightAnimation( 918 ) // Turn_R",
+          "        SetInactiveAnimation( 912 ) // Break1",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetHeadFocusMask( 65, 57 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        set VAR_GlobBool_158 = 1",
+          "        return"
+        ]
+      ],
+      [
+        957,
+        958,
+        [
+          "Function Vivi_14"
+        ]
+      ],
+      [
+        969,
+        970,
+        [
+          "Function Vivi_15"
+        ]
+      ],
+      [
+        979,
+        980,
+        [
+          "Function Vivi_Loop",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1057,
+        1058,
+        [
+          "Function Vivi_16"
+        ]
+      ],
+      [
+        1064,
+        1065,
+        [
+          "Function Vivi_17"
+        ]
+      ],
+      [
+        1081,
+        1082,
+        [
+          "Function Vivi_18"
+        ]
+      ],
+      [
+        1107,
+        1108,
+        [
+          "Function Vivi_20"
+        ]
+      ],
+      [
+        1136,
+        1137,
+        [
+          "Function Vivi_13"
+        ]
+      ],
+      [
+        1308,
+        1309,
+        [
+          "        TurnTowardObject( 9, 32 ) // Vivi"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 406,
+    "tipo": "field",
+    "nome": "Dali/Underground",
+    "camada": "OFioDaNevoaIncursaoDali",
+    "sha256_binario_us": "350498ebd2bde039f33387a200d7abb7ced90a985c817d02f412bd970e9b166f",
+    "original": "6a2e80b60eb8d15f95c8184838c8e4b890a6ccf1ddee4fc691d2a75298639f34",
+    "final": "ef7b41dc7539f8644e2fa1bbd3ccb58b746001a255ef272d8a51bd835ca126fe",
+    "edicoes": [
+      [
+        37,
+        37,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        if ( General_FieldEntrance == 10000 ) {",
+          "            set General_FieldEntrance = 35",
+          "        }",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetControlDirection( 32, 32 )",
+          "        SetRandomBattleFrequency( 0 )",
+          "        InitObject( 12, 0 ) // Vivi",
+          "        InitRegion( 8, 0 ) // Region8",
+          "        InitRegion( 9, 0 ) // Region9",
+          "        RunSoundCode( 0, 30 ) // Play Music ; The Evil Within",
+          "        while ( SyncSounds != 0 ) {",
+          "            Wait( 1 )",
+          "        }",
+          "        set Field_MusicVolume = 125",
+          "        RunSoundCode1( 16897, 30, Field_MusicVolume ) // Music Volume ; The Evil Within",
+          "        set VAR_GlobBool_167 = 0",
+          "        set VAR_GlobBool_155 = 0",
+          "        set Field_AmbientSoundState1 = 2",
+          "        RunSoundCode3( 53376, 1492, 0, -128, 87 ) // Play Sound Res ; [Unknown Audio]",
+          "        RunSoundCode3( 54145, 1492, 0, -128, 87 ) // Sound Res Volume Intpl ; [Unknown Audio]",
+          "        Wait( 2 )",
+          "        set VAR_GlobBool_156 = 0",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_159 = 1",
+          "        set VAR_GlobBool_158 = 1",
+          "        SetTriangleFlagMask( 255 )",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        Wait( 16 )",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        39,
+        40,
+        [
+          "    InitObject( 12, 0 ) // Vivi"
+        ]
+      ],
+      [
+        135,
+        135,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        486,
+        487,
+        [
+          "    RunScript( 4, 12, 17 ) // Vivi"
+        ]
+      ],
+      [
+        973,
+        974,
+        [
+          "Function Vivi_Init"
+        ]
+      ],
+      [
+        986,
+        986,
+        [
+          "    }",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        SetModel( 8, 61 ) // Vivi",
+          "        CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )",
+          "        TurnInstant( VAR_GlobInt16_6 )",
+          "        SetStandAnimation( 148 ) // Idle",
+          "        SetWalkAnimation( 571 ) // Walk",
+          "        SetRunAnimation( 419 ) // Run",
+          "        SetLeftAnimation( 917 ) // Turn_L",
+          "        SetRightAnimation( 918 ) // Turn_R",
+          "        SetInactiveAnimation( 912 ) // Break1",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetHeadFocusMask( 65, 57 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        set VAR_GlobBool_158 = 1",
+          "        return"
+        ]
+      ],
+      [
+        1187,
+        1188,
+        [
+          "Function Vivi_13"
+        ]
+      ],
+      [
+        1199,
+        1200,
+        [
+          "Function Vivi_14"
+        ]
+      ],
+      [
+        1209,
+        1210,
+        [
+          "Function Vivi_Loop",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 != 0 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        1339,
+        1340,
+        [
+          "Function Vivi_15"
+        ]
+      ],
+      [
+        1346,
+        1347,
+        [
+          "Function Vivi_16"
+        ]
+      ],
+      [
+        1363,
+        1364,
+        [
+          "Function Vivi_17"
+        ]
+      ],
+      [
+        1381,
+        1382,
+        [
+          "Function Vivi_18"
+        ]
+      ],
+      [
+        1392,
+        1393,
+        [
+          "Function Vivi_19"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 407,
+    "tipo": "field",
+    "nome": "Dali/Storage Area",
+    "camada": "OFioDaNevoaIncursaoDali",
+    "sha256_binario_us": "95788b72926690b8ca4de5863b398f1b8b9ad2b7ed3a14df59c1e2a779fbf951",
+    "original": "aa4441c928bb1fd264a0e922bd1b737f55f6688e50661e0f5f5b5c5e8951e2b0",
+    "final": "a3e6094ddd5855f37b4149bab56f33612125b85c8eacd3ec467f3a702a290da8",
+    "edicoes": [
+      [
+        36,
+        36,
+        [
+          "    }",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 == 1 ) ) {",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetControlDirection( -24, -4 )",
+          "        SetRandomBattleFrequency( 0 )",
+          "        InitObject( 23, 0 ) // Vivi",
+          "        InitRegion( 20, 0 )",
+          "        InitRegion( 21, 0 )",
+          "        RunSoundCode( 0, 30 ) // The Evil Within",
+          "        while ( SyncSounds != 0 ) {",
+          "            Wait( 1 )",
+          "        }",
+          "        set Field_MusicVolume = 125",
+          "        RunSoundCode1( 16897, 30, Field_MusicVolume )",
+          "        set VAR_GlobBool_167 = 0",
+          "        EnablePath( 1, 0 )",
+          "        Wait( 2 )",
+          "        set Field_AmbientSoundState1 = 2",
+          "        RunSoundCode3( 53376, 1492, 0, -128, 87 )",
+          "        RunSoundCode3( 54145, 1492, 0, -128, 87 )",
+          "        set VAR_GlobBool_156 = 0",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_159 = 1",
+          "        set VAR_GlobBool_158 = 1",
+          "        SetTriangleFlagMask( 255 )",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, 255, 0, 0, 0 )",
+          "        Wait( 16 )",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return"
+        ]
+      ],
+      [
+        77,
+        78,
+        [
+          "        WindowAsync( 6, 0, 50 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        84,
+        85,
+        [
+          "        WindowAsync( 6, 0, 50 ) // \"Error Env Play() Slot=0\""
+        ]
+      ],
+      [
+        117,
+        117,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 == 1 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        429,
+        430,
+        [
+          "                WindowAsync( 2, 8, 3 ) // \"Token “Can I help you, kupo?” Save Tent Mognet Mogshop Switch party members Debug Cancel\""
+        ]
+      ],
+      [
+        442,
+        443,
+        [
+          "                    WindowAsync( 2, 8, 4 ) // \"Token “Save, kupo?” Save Don’t save\""
+        ]
+      ],
+      [
+        478,
+        479,
+        [
+          "                        WindowAsync( 1, 128, 7 ) // \"Let’s save, kupo!\""
+        ]
+      ],
+      [
+        525,
+        526,
+        [
+          "                        WindowAsync( 1, 128, 6 ) // \"Token “You don’t have any tents, kupo!”\""
+        ]
+      ],
+      [
+        533,
+        534,
+        [
+          "                        WindowAsync( 1, 8, 5 ) // \"Token “Rest inside a tent, kupo?” (Tent(s) Remaining=0) Rest Don’t rest\""
+        ]
+      ],
+      [
+        616,
+        617,
+        [
+          "                        WindowSync( 0, 0, 10 ) // \"Old letter data. Erasing...\""
+        ]
+      ],
+      [
+        633,
+        634,
+        [
+          "                        WindowSync( 1, 128, 34 ) // \"Token “Kupo!  I’ll tell you about Mognet!”\""
+        ]
+      ],
+      [
+        635,
+        636,
+        [
+          "                            WindowSync( 1, 128, 35 ) // \"Token “Mognet is a mail delivery  system between moogles!”\""
+        ]
+      ],
+      [
+        637,
+        638,
+        [
+          "                            WindowSync( 1, 128, 36 ) // \"Token “Mognet is a mail delivery  system between moogles!”\""
+        ]
+      ],
+      [
+        639,
+        641,
+        [
+          "                        WindowSync( 1, 128, 37 ) // \"Token “We can send and receive letters  to and from moogles in other  locations!  Kupo!”\"",
+          "                        WindowSync( 1, 128, 38 ) // \"Token “But delivery has been  very sporadic lately!”\""
+        ]
+      ],
+      [
+        646,
+        647,
+        [
+          "                            WindowSync( 1, 128, 42 ) // \"Token “What’s Mognet?  I’ve never  even heard of it, kupo.”\""
+        ]
+      ],
+      [
+        670,
+        671,
+        [
+          "                            WindowAsync( 5, 8, 11 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        673,
+        674,
+        [
+          "                            WindowAsync( 5, 8, 12 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        676,
+        677,
+        [
+          "                            WindowAsync( 5, 8, 13 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        679,
+        680,
+        [
+          "                            WindowAsync( 5, 8, 14 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        682,
+        683,
+        [
+          "                            WindowAsync( 5, 8, 15 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        685,
+        686,
+        [
+          "                            WindowAsync( 5, 8, 16 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        688,
+        689,
+        [
+          "                            WindowAsync( 5, 8, 17 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        691,
+        692,
+        [
+          "                            WindowAsync( 5, 8, 18 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        704,
+        705,
+        [
+          "                            WindowAsync( 2, 8, 8 ) // \"Token “What do you want to do?  Kupo?” Give Token a letter Read mail Cancel\""
+        ]
+      ],
+      [
+        723,
+        724,
+        [
+          "                                    WindowAsync( 2, 8, 44 ) // \"Token “Which letter do you want to read?” Letter 00 Letter 01 Letter 02 Letter 03 Letter 04 Letter 05 Letter 06 Letter 07 Letter 08 Letter 09 Letter 10 Letter 11 Letter 12 Letter 13 Letter 14 Cancel\""
+        ]
+      ],
+      [
+        1082,
+        1083,
+        [
+          "                                        WindowSync( 1, 128, 27 ) // \"Token “I’ll give you this in exchange  for delivery!”\""
+        ]
+      ],
+      [
+        1087,
+        1088,
+        [
+          "                                            WindowSync( 7, 0, 51 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        1089,
+        1090,
+        [
+          "                                            WindowSync( 7, 0, 52 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        1105,
+        1107,
+        [
+          "                            WindowSync( 1, 128, 30 ) // \"Token “I want you to deliver my letter, but  you can’t hold any more, kupo.”\"",
+          "                            WindowSync( 5, 8, 31 ) // \"Throw away a letter? Throw away a letter from Token to Token Throw away a letter from Token to Token Throw away a letter from Token to Token Don’t throw away\""
+        ]
+      ],
+      [
+        1146,
+        1147,
+        [
+          "                                WindowSync( 1, 128, 32 ) // \"Token “That’s too bad, kupo...”\""
+        ]
+      ],
+      [
+        1153,
+        1155,
+        [
+          "                        WindowSync( 0, 128, 28 ) // \"Token “I have a favor to ask, kupo!”\"",
+          "                        WindowSync( 0, 128, 29 ) // \"Token “I want you to deliver a letter to Token!” Okay No way\""
+        ]
+      ],
+      [
+        1399,
+        1400,
+        [
+          "                                WindowAsync( 5, 8, 11 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        1402,
+        1403,
+        [
+          "                                WindowAsync( 5, 8, 12 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1405,
+        1406,
+        [
+          "                                WindowAsync( 5, 8, 13 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1408,
+        1409,
+        [
+          "                                WindowAsync( 5, 8, 14 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1411,
+        1412,
+        [
+          "                                WindowAsync( 5, 8, 15 ) // \"You have no mail\""
+        ]
+      ],
+      [
+        1414,
+        1415,
+        [
+          "                                WindowAsync( 5, 8, 16 ) // \"You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1417,
+        1418,
+        [
+          "                                WindowAsync( 5, 8, 17 ) // \"You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1420,
+        1421,
+        [
+          "                                WindowAsync( 5, 8, 18 ) // \"You have a letter from Token to Token You have a letter from Token to Token You have a letter from Token to Token\""
+        ]
+      ],
+      [
+        1423,
+        1424,
+        [
+          "                            WindowSync( 1, 128, 26 ) // \"Token “Thanks, kupo!”\""
+        ]
+      ],
+      [
+        1426,
+        1427,
+        [
+          "                            WindowSync( 1, 128, 33 ) // \"Token “I’m so sad, kupo...”\""
+        ]
+      ],
+      [
+        1433,
+        1434,
+        [
+          "                                WindowAsync( 1, 128, 24 ) // \"Token “Oh, I love Mognet!  Kupo!”\""
+        ]
+      ],
+      [
+        1440,
+        1441,
+        [
+          "                                    WindowAsync( 1, 128, 25 ) // \"Token “What’s Mognet?”\""
+        ]
+      ],
+      [
+        1447,
+        1448,
+        [
+          "                                        WindowAsync( 1, 128, 19 ) // \"Token “I want mail!  Kupo!”\""
+        ]
+      ],
+      [
+        1454,
+        1455,
+        [
+          "                                            WindowAsync( 1, 128, 20 ) // \"Token “I haven’t received any mail lately, kupo.”\""
+        ]
+      ],
+      [
+        1461,
+        1462,
+        [
+          "                                                WindowAsync( 1, 128, 21 ) // \"Token “Artemicion is delivering  mail again, kupo.”\""
+        ]
+      ],
+      [
+        1467,
+        1468,
+        [
+          "                                                WindowAsync( 1, 128, 22 ) // \"Token “Thanks for helping out with  the mail, kupo!”\""
+        ]
+      ],
+      [
+        1478,
+        1479,
+        [
+          "                            WindowAsync( 1, 128, 23 ) // \"Token “Oh, no...”\""
+        ]
+      ],
+      [
+        1967,
+        1968,
+        [
+          "                WindowSync( 7, 0, 53 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        1978,
+        1979,
+        [
+          "                            WindowSync( 7, 0, 51 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        1982,
+        1983,
+        [
+          "                                WindowSync( 7, 0, 52 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        1987,
+        1988,
+        [
+          "                                WindowSync( 7, 0, 53 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        1994,
+        1995,
+        [
+          "                        WindowSync( 7, 0, 55 ) // \"  Cannot carry another Item.  \""
+        ]
+      ],
+      [
+        1996,
+        1997,
+        [
+          "                        WindowSync( 7, 0, 56 ) // \"  Cannot hold more Cards.  \""
+        ]
+      ],
+      [
+        2551,
+        2552,
+        [
+          "                WindowSync( 7, 0, 53 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        2562,
+        2563,
+        [
+          "                            WindowSync( 7, 0, 51 ) // \"  Received Item!  \""
+        ]
+      ],
+      [
+        2566,
+        2567,
+        [
+          "                                WindowSync( 7, 0, 52 ) // \"  Received Item Card!  \""
+        ]
+      ],
+      [
+        2571,
+        2572,
+        [
+          "                                WindowSync( 7, 0, 53 ) // \"  Received 0 Gil!  \""
+        ]
+      ],
+      [
+        2578,
+        2579,
+        [
+          "                        WindowSync( 7, 0, 55 ) // \"  Cannot carry another Item.  \""
+        ]
+      ],
+      [
+        2580,
+        2581,
+        [
+          "                        WindowSync( 7, 0, 56 ) // \"  Cannot hold more Cards.  \""
+        ]
+      ],
+      [
+        2652,
+        2652,
+        [
+          "    }",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 == 1 ) ) {",
+          "        SetModel( 8, 61 ) // Vivi",
+          "        CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )",
+          "        TurnInstant( VAR_GlobInt16_6 )",
+          "        SetStandAnimation( 148 )",
+          "        SetWalkAnimation( 571 )",
+          "        SetRunAnimation( 419 )",
+          "        SetLeftAnimation( 917 )",
+          "        SetRightAnimation( 918 )",
+          "        SetInactiveAnimation( 912 )",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetHeadFocusMask( 65, 57 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        set VAR_GlobBool_158 = 1",
+          "        return"
+        ]
+      ],
+      [
+        2759,
+        2762,
+        [
+          "    [us,uk] WindowSync( 2, 128, 117 ) // \"Zidane “What’s this?  It’s shaped like a coffin.”\"",
+          "    [jp,gr,fr,it] WindowSync( 2, 128, 121 ) // \" 「なんだろう 人が入れるくらい大きな箱だ……\"",
+          "    [es] WindowSync( 2, 128, 119 ) // \" ─¿Qué será? Es una caja lo bastante grande como para que quepa una persona...\""
+        ]
+      ],
+      [
+        2772,
+        2775,
+        [
+          "    [us,uk] WindowSync( 2, 128, 118 ) // \"Zidane “The wheel looks rusted over...” Kick it Leave it alone\"",
+          "    [jp,gr,fr,it] WindowSync( 2, 128, 122 ) // \" 「この滑車、サビて固まってるけど……   けってみる   何もしない\"",
+          "    [es] WindowSync( 2, 128, 120 ) // \" ─Esta polea parece trabada por el orín... Darle una patada. No hacer nada.\""
+        ]
+      ]
+    ]
+  },
+  {
+    "id": 408,
+    "tipo": "field",
+    "nome": "Dali/Storage Area",
+    "camada": "OFioDaNevoaIncursaoDali",
+    "sha256_binario_us": "4fc8bcb07190859c7f24cf0cc1aec706a634b07e6a6f61a7e31d2e920c855ac7",
+    "original": "991e33a38ef6ced1d45e7057689e9b43a6fb5f60db2248017b4c56b0644370c5",
+    "final": "05982eb5012184f71b5423283482861a2287a8721e9188011dc8e1abda5cf02a",
+    "edicoes": [
+      [
+        12,
+        13,
+        [
+          "        if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 == 1 ) ) {",
+          "            set General_FieldEntrance = 37",
+          "        } else {",
+          "            set General_FieldEntrance = 10000",
+          "        }"
+        ]
+      ],
+      [
+        41,
+        41,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 == 1 ) ) {",
+          "        DisableMove(  )",
+          "        DisableMenu(  )",
+          "        SetControlDirection( 32, 32 )",
+          "        SetRandomBattleFrequency( 0 )",
+          "        InitObject( 17, 0 ) // Vivi",
+          "        InitRegion( 14, 0 ) // Region14",
+          "        InitRegion( 13, 0 ) // Region13",
+          "        RunSoundCode( 0, 30 ) // Play Music ; The Evil Within",
+          "        while ( SyncSounds != 0 ) {",
+          "            Wait( 1 )",
+          "        }",
+          "        set Field_MusicVolume = 125",
+          "        RunSoundCode1( 16897, 30, Field_MusicVolume ) // Music Volume ; The Evil Within",
+          "        set VAR_GlobBool_167 = 0",
+          "        EnablePath( 1, 0 )",
+          "        Wait( 2 )",
+          "        set Field_AmbientSoundState1 = 2",
+          "        RunSoundCode3( 53376, 1492, 0, -128, 87 ) // Play Sound Res ; [Unknown Audio]",
+          "        RunSoundCode3( 54145, 1492, 0, -128, 87 ) // Sound Res Volume Intpl ; [Unknown Audio]",
+          "        set VAR_GlobBool_156 = 0",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_159 = 1",
+          "        set VAR_GlobBool_158 = 1",
+          "        SetTriangleFlagMask( 255 )",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        Wait( 16 )",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        43,
+        44,
+        [
+          "    InitObject( 17, 0 ) // Vivi"
+        ]
+      ],
+      [
+        119,
+        119,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 == 1 ) ) {",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        125,
+        125,
+        [
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 == 1 ) ) {",
+          "        SetRandomBattleFrequency( 0 )",
+          "        EnablePath( 1, 0 )",
+          "        set VAR_GlobBool_156 = 0",
+          "        set VAR_GlobBool_144 = 0",
+          "        set VAR_GlobBool_159 = 1",
+          "        set VAR_GlobBool_158 = 1",
+          "        SetTriangleFlagMask( 255 )",
+          "        CalculateScreenPosition( 250 ) // Player Character",
+          "        FadeFilter( 7, 16, -1, 0, 0, 0 )",
+          "        Wait( 16 )",
+          "        EnableMove(  )",
+          "        EnableMenu(  )",
+          "        return",
+          "    }"
+        ]
+      ],
+      [
+        603,
+        604,
+        [
+          "    RunScript( 6, 17, 23 ) // Vivi"
+        ]
+      ],
+      [
+        998,
+        999,
+        [
+          "Function Vivi_Init"
+        ]
+      ],
+      [
+        1010,
+        1010,
+        [
+          "    }",
+          "    if ( ( General_ScenarioCounter >= 12060 ) && ( VARL_GenBool_13029 == 1 ) ) {",
+          "        SetModel( 8, 61 ) // Vivi",
+          "        CreateObject( VAR_GlobInt16_0, VAR_GlobInt16_4 )",
+          "        TurnInstant( VAR_GlobInt16_6 )",
+          "        SetStandAnimation( 148 ) // Idle",
+          "        SetWalkAnimation( 571 ) // Walk",
+          "        SetRunAnimation( 419 ) // Run",
+          "        SetLeftAnimation( 917 ) // Turn_L",
+          "        SetRightAnimation( 918 ) // Turn_R",
+          "        SetInactiveAnimation( 912 ) // Break1",
+          "        SetObjectLogicalSize( 20, 30, 44 )",
+          "        SetAnimationStandSpeed( 14, 16, 18, 20 )",
+          "        SetHeadFocusMask( 65, 57 )",
+          "        SetPathing( 1 )",
+          "        DefinePlayerCharacter(  )",
+          "        set VAR_GlobBool_158 = 1",
+          "        return"
+        ]
+      ],
+      [
+        1207,
+        1208,
+        [
+          "Function Vivi_11"
+        ]
+      ],
+      [
+        1232,
+        1233,
+        [
+          "Function Vivi_13"
+        ]
+      ],
+      [
+        1244,
+        1245,
+        [
+          "Function Vivi_14"
+        ]
+      ],
+      [
+        1254,
+        1255,
+        [
+          "Function Vivi_Loop"
+        ]
+      ],
+      [
+        1260,
+        1261,
+        [
+          "Function Vivi_15"
+        ]
+      ],
+      [
+        1294,
+        1295,
+        [
+          "Function Vivi_16"
+        ]
+      ],
+      [
+        1328,
+        1329,
+        [
+          "Function Vivi_17"
+        ]
+      ],
+      [
+        1366,
+        1367,
+        [
+          "Function Vivi_18"
+        ]
+      ],
+      [
+        1404,
+        1405,
+        [
+          "Function Vivi_19"
+        ]
+      ],
+      [
+        1461,
+        1462,
+        [
+          "Function Vivi_20"
+        ]
+      ],
+      [
+        1518,
+        1519,
+        [
+          "Function Vivi_21"
+        ]
+      ],
+      [
+        1570,
+        1571,
+        [
+          "Function Vivi_22"
+        ]
+      ]
+    ]
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "id": 70,
+    "tipo": "field",
+    "nome": "Opening-For FMV",
+    "camada": "OFioDaNevoaBalanceTravessia",
+    "sha256_binario_us": "4b49496ddca05f2af434ce05b3b2ad7f07f6e6e484649445ffff63c0bf5e5eba",
+    "original": "c3c7653dc96091f2ccb1c536c83586e7a4a91e3fe18a1b2e375674c225c2f8b5",
+    "final": "12365098db74953198844c1ae28d42476eedf77c7036fbc13f9467375dce9e8f",
+    "edicoes": [
+      [
+        48,
+        58,
+        [
+          "        set Setting_PartyReserve = 2",
+          "        SetPartyReserve( Setting_PartyReserve )",
+          "        RemoveParty( 0 )",
+          "        RemoveParty( 2 )",
+          "        RemoveParty( 3 )",
+          "        RemoveParty( 4 )",
+          "        RemoveParty( 5 )",
+          "        RemoveParty( 6 )",
+          "        RemoveParty( 7 )",
+          "        RemoveParty( 8 )",
+          "        RemoveParty( 9 )",
+          "        RemoveParty( 10 )",
+          "        RemoveParty( 11 )",
+          "        if ( IsInParty(1) == 0 ) {",
+          "            set VAR_GlobBool_147 = AddParty(1)"
+        ]
+      ],
+      [
+        59,
+        62,
+        [
+          "        set General_ScenarioCounter = 12000",
+          "        SetCharacterLevel( 1, 12 )",
+          "        AddItem( 71, 1 )",
+          "        AddItem( 117, 1 )",
+          "        AddItem( 149, 1 )",
+          "        SetCharacterEquipment( 1, 0, 71 )",
+          "        SetCharacterEquipment( 1, 1, 117 )",
+          "        SetCharacterEquipment( 1, 3, 149 )",
+          "        LearnAbility( 1, 25 )",
+          "        LearnAbility( 1, 29 )",
+          "        LearnAbility( 1, 33 )",
+          "        LearnAbility( 1, 28 )",
+          "        SetHP( 1, 9999 )",
+          "        SetMP( 1, 999 )",
+          "        if ( GetItemCount(236) < 8 ) {",
+          "            AddItem( 236, 8 - GetItemCount(236) )"
+        ]
+      ],
+      [
+        63,
+        68,
+        [
+          "        if ( GetItemCount(237) < 2 ) {",
+          "            AddItem( 237, 2 - GetItemCount(237) )"
+        ]
+      ],
+      [
+        69,
+        72,
+        [
+          "        if ( GetItemCount(238) < 2 ) {",
+          "            AddItem( 238, 2 - GetItemCount(238) )"
+        ]
+      ],
+      [
+        73,
+        76,
+        []
+      ],
+      [
+        80,
+        82,
+        [
+          "        Wait( 2 )"
+        ]
+      ],
+      [
+        83,
+        84,
+        [
+          "        if ( Field_AmbientSoundState1 < 9 ) {",
+          "            set Field_AmbientSoundState1 = 3",
+          "        }",
+          "        if ( Field_AmbientSoundState2 < 9 ) {",
+          "            set Field_AmbientSoundState2 = 3",
+          "        }",
+          "        Field( 1462 ) // Mage Village/Event"
+        ]
+      ]
+    ]
+  }
+]

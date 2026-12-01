@@ -119,21 +119,7 @@ def zip_write(package: ZipFile, relative: str, value: Path | bytes) -> None:
                 shutil.copyfileobj(source, output)
 
 
-def export(game: Path, destination: Path, version: str, guide: Path, first: Path | None = None) -> None:
-    game = validate_game(game)
-    original = (game / 'Memoria.ini').read_bytes()
-    order = own_layers(setting(original, b'FolderNames')[2])
-    if order != own_layers(setting(original, b'Priorities')[2]):
-        raise ValueError('FolderNames e Priorities divergem na ordem da campanha.')
-    roots = {name: game / name for name in order}
-    if first is not None:
-        first = first.resolve(strict=True)
-        if first.name in roots:
-            raise ValueError('O complemento da edição já está ativo na origem.')
-        order.insert(0, first.name)
-        roots[first.name] = first
-    manifest = {'format': 1, 'version': version, 'order': order,
-                'files': {name: files_in(roots[name]) for name in order}}
+def write_archive(destination: Path, guide: Path, roots: dict[str, Path], manifest: dict) -> None:
     validate_manifest(manifest)
     if destination.exists():
         raise FileExistsError(destination)
@@ -150,6 +136,24 @@ def export(game: Path, destination: Path, version: str, guide: Path, first: Path
                 for relative in files:
                     zip_write(package, f'{MODS}/{name}/{relative}', roots[name] / relative)
         os.rename(archive, destination)
+
+
+def export(game: Path, destination: Path, version: str, guide: Path, first: Path | None = None) -> None:
+    game = validate_game(game)
+    original = (game / 'Memoria.ini').read_bytes()
+    order = own_layers(setting(original, b'FolderNames')[2])
+    if order != own_layers(setting(original, b'Priorities')[2]):
+        raise ValueError('FolderNames e Priorities divergem na ordem da campanha.')
+    roots = {name: game / name for name in order}
+    if first is not None:
+        first = first.resolve(strict=True)
+        if first.name in roots:
+            raise ValueError('O complemento da edição já está ativo na origem.')
+        order.insert(0, first.name)
+        roots[first.name] = first
+    manifest = {'format': 1, 'version': version, 'order': order,
+                'files': {name: files_in(roots[name]) for name in order}}
+    write_archive(destination, guide, roots, manifest)
 
 
 def extract_layer(package: ZipFile, name: str, expected: dict[str, str], target: Path) -> None:

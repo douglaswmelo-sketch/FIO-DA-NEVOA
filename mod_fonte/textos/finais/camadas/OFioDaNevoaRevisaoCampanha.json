@@ -1,0 +1,136 @@
+{
+  "FF9_Data/embeddedasset/text/es/field/37.mes": [
+    "[TXID=1120][STRT=191,3][FLIM]Black Mage No. 234\n",
+    "I left a blanket by the music box.\n",
+    "You can use it, Vivi.[ENDN][STRT=211,3][FLIM]Black Mage No. 234\n",
+    "Your hat rested so well that I almost\n",
+    "had to wake you both up.[ENDN][STRT=212,3][FLIM]Black Mage No. 234\n",
+    "The bed will be ready. If you change\n",
+    "your mind, just knock.[ENDN]",
+    "[TXID=1090][STRT=208,3][FLIM]Black Mage No. 78\n",
+    "A loose strap wears on you all day.\n",
+    "Vivi, can I tighten yours?[ENDN][STRT=217,3][FLIM]Black Mage No. 78\n",
+    "Lume brought the lantern from class.\n",
+    "Its handle fits his hand now.[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/es/field/8.mes": [
+    "[TXID=1120][STRT=179,4][PCHC=2,1][IMME]Cid's airship is waiting outside.\n",
+    "[CHOO][MOVE=18,0]Board Cid's airship\n",
+    "[MOVE=18,0]Stay in the cavern\n",
+    "[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/fr/field/37.mes": [
+    "[TXID=1120][STRT=191,3][FLIM]Black Mage No. 234\n",
+    "I left a blanket by the music box.\n",
+    "You can use it, Vivi.[ENDN][STRT=211,3][FLIM]Black Mage No. 234\n",
+    "Your hat rested so well that I almost\n",
+    "had to wake you both up.[ENDN][STRT=212,3][FLIM]Black Mage No. 234\n",
+    "The bed will be ready. If you change\n",
+    "your mind, just knock.[ENDN]",
+    "[TXID=1090][STRT=208,3][FLIM]Black Mage No. 78\n",
+    "A loose strap wears on you all day.\n",
+    "Vivi, can I tighten yours?[ENDN][STRT=217,3][FLIM]Black Mage No. 78\n",
+    "Lume brought the lantern from class.\n",
+    "Its handle fits his hand now.[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/fr/field/8.mes": [
+    "[TXID=1120][STRT=179,3][PCHC=2,1][IMME]Cid's airship is waiting outside.\n",
+    "[CHOO][MOVE=18,0]Board Cid's airship\n",
+    "[MOVE=18,0]Stay in the cavern[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/gr/field/37.mes": [
+    "[TXID=1120][STRT=191,3][FLIM]Black Mage No. 234\n",
+    "I left a blanket by the music box.\n",
+    "You can use it, Vivi.[ENDN][STRT=211,3][FLIM]Black Mage No. 234\n",
+    "Your hat rested so well that I almost\n",
+    "had to wake you both up.[ENDN][STRT=212,3][FLIM]Black Mage No. 234\n",
+    "The bed will be ready. If you change\n",
+    "your mind, just knock.[ENDN]",
+    "[TXID=1090][STRT=208,3][FLIM]Black Mage No. 78\n",
+    "A loose strap wears on you all day.\n",
+    "Vivi, can I tighten yours?[ENDN][STRT=217,3][FLIM]Black Mage No. 78\n",
+    "Lume brought the lantern from class.\n",
+    "Its handle fits his hand now.[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/gr/field/8.mes": [
+    "[TXID=1120][STRT=179,3][PCHC=2,1][IMME]Cid's airship is waiting outside.\n",
+    "[CHOO][MOVE=18,0]Board Cid's airship\n",
+    "[MOVE=18,0]Stay in the cavern[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/it/field/37.mes": [
+    "[TXID=1120][STRT=191,3][FLIM]Black Mage No. 234\n",
+    "I left a blanket by the music box.\n",
+    "You can use it, Vivi.[ENDN][STRT=211,3][FLIM]Black Mage No. 234\n",
+    "Your hat rested so well that I almost\n",
+    "had to wake you both up.[ENDN][STRT=212,3][FLIM]Black Mage No. 234\n",
+    "The bed will be ready. If you change\n",
+    "your mind, just knock.[ENDN]",
+    "[TXID=1090][STRT=208,3][FLIM]Black Mage No. 78\n",
+    "A loose strap wears on you all day.\n",
+    "Vivi, can I tighten yours?[ENDN][STRT=217,3][FLIM]Black Mage No. 78\n",
+    "Lume brought the lantern from class.\n",
+    "Its handle fits his hand now.[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/it/field/8.mes": [
+    "[TXID=1120][STRT=179,3][PCHC=2,1][IMME]Cid's airship is waiting outside.\n",
+    "[CHOO][MOVE=18,0]Board Cid's airship\n",
+    "[MOVE=18,0]Stay in the cavern[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/jp/field/37.mes": [
+    "[TXID=1120][STRT=191,3][FLIM]Black Mage No. 234\n",
+    "I left a blanket by the music box.\n",
+    "You can use it, Vivi.[ENDN][STRT=211,3][FLIM]Black Mage No. 234\n",
+    "Your hat rested so well that I almost\n",
+    "had to wake you both up.[ENDN][STRT=212,3][FLIM]Black Mage No. 234\n",
+    "The bed will be ready. If you change\n",
+    "your mind, just knock.[ENDN]",
+    "[TXID=1090][STRT=208,3][FLIM]Black Mage No. 78\n",
+    "A loose strap wears on you all day.\n",
+    "Vivi, can I tighten yours?[ENDN][STRT=217,3][FLIM]Black Mage No. 78\n",
+    "Lume brought the lantern from class.\n",
+    "Its handle fits his hand now.[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/jp/field/8.mes": [
+    "[TXID=1120][STRT=179,3][PCHC=2,1][IMME]Cid's airship is waiting outside.\n",
+    "[CHOO][MOVE=18,0]Board Cid's airship\n",
+    "[MOVE=18,0]Stay in the cavern[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/uk/field/37.mes": [
+    "[TXID=1120][STRT=191,3][FLIM]Black Mage No. 234\n",
+    "I left a blanket by the music box.\n",
+    "You can use it, Vivi.[ENDN][STRT=211,3][FLIM]Black Mage No. 234\n",
+    "Your hat rested so well that I almost\n",
+    "had to wake you both up.[ENDN][STRT=212,3][FLIM]Black Mage No. 234\n",
+    "The bed will be ready. If you change\n",
+    "your mind, just knock.[ENDN]",
+    "[TXID=1090][STRT=208,3][FLIM]Black Mage No. 78\n",
+    "A loose strap wears on you all day.\n",
+    "Vivi, can I tighten yours?[ENDN][STRT=217,3][FLIM]Black Mage No. 78\n",
+    "Lume brought the lantern from class.\n",
+    "Its handle fits his hand now.[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/uk/field/8.mes": [
+    "[TXID=1120][STRT=179,3][PCHC=2,1][IMME]Cid's airship is waiting outside.\n",
+    "[CHOO][MOVE=18,0]Board Cid's airship\n",
+    "[MOVE=18,0]Stay in the cavern[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/us/field/37.mes": [
+    "[TXID=1120][STRT=266,3][FLIM]Mago Negro Nº 234\n",
+    "Deixei um cobertor perto da caixa de música.\n",
+    "Pode usar, Vivi.[ENDN][STRT=194,3][FLIM]Mago Negro Nº 234\n",
+    "Seu chapéu descansou tanto que\n",
+    "quase tive de acordar os dois.[ENDN][STRT=232,3][FLIM]Mago Negro Nº 234\n",
+    "A cama fica pronta. Se mudar de ideia,\n",
+    "é só bater na porta.[ENDN]",
+    "[TXID=1090][STRT=247,3][FLIM]Mago Negro Nº 78\n",
+    "Uma alça frouxa incomoda a viagem toda.\n",
+    "Vivi, posso apertar a da sua bolsa?[ENDN][STRT=187,3][FLIM]Mago Negro Nº 78\n",
+    "Lume trouxe o lampião da aula.\n",
+    "A alça agora cabe na mão dele.[ENDN]"
+  ],
+  "FF9_Data/embeddedasset/text/us/field/8.mes": [
+    "[TXID=1120][STRT=159,3][PCHC=2,1][IMME]A nave do Cid está lá fora.\n",
+    "[CHOO][MOVE=18,0]Embarcar com Cid\n",
+    "[MOVE=18,0]Ficar na caverna[ENDN]"
+  ]
+}

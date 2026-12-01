@@ -1,0 +1,17 @@
+USE_BASE_SCENE
+
+OVERLAY
+CameraId: 0
+ViewportId: 0
+Position: 412, 219, 900
+Size: 52, 34
+Image: raiz_fissura.png
+Shader: PSX/FieldMap_Abr_None
+
+OVERLAY
+CameraId: 0
+ViewportId: 0
+Position: 412, 219, 899
+Size: 52, 34
+Image: raiz_luz.png
+Shader: PSX/FieldMap_Abr_None

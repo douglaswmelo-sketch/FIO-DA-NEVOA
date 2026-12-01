@@ -1,0 +1,49 @@
+>SA Global+ O Fio da Nevoa - equipamentos dos aliados
+
+Permanent
+[code=Condition] HeadId == 1436 && AccessoryId == 1437 [/code]
+[code=MaxMP] MaxMP + 8 [/code]
+
+Permanent
+[code=Condition] ArmorId == 1438 && AccessoryId == 1439 [/code]
+[code=Defence] Defence + 2 [/code]
+
+Permanent
+[code=Condition] WristId == 1440 && AccessoryId == 1441 [/code]
+[code=Strength] Strength + 1 [/code]
+
+Permanent
+[code=Condition] ArmorId == 1442 && AccessoryId == 1443 [/code]
+[code=Spirit] Spirit + 1 [/code]
+
+Permanent
+[code=Condition] ArmorId == 1444 && AccessoryId == 1445 [/code]
+[code=Speed] Speed + 1 [/code]
+
+Permanent
+[code=Condition] WristId == 1446 && AccessoryId == 1447 [/code]
+[code=Speed] Speed + 1 [/code]
+
+Permanent
+[code=Condition] HeadId == 1448 && AccessoryId == 1449 [/code]
+[code=MaxMP] MaxMP + 10 [/code]
+
+Permanent
+[code=Condition] ArmorId == 1450 && AccessoryId == 1451 [/code]
+[code=MaxHP] MaxHP + 32 [/code]
+
+Permanent
+[code=Condition] WristId == 1452 && AccessoryId == 1453 [/code]
+[code=Strength] Strength + 2 [/code]
+
+Permanent
+[code=Condition] ArmorId == 1454 && AccessoryId == 1455 [/code]
+[code=MaxHP] MaxHP + 28 [/code]
+
+Permanent
+[code=Condition] ArmorId == 1456 && AccessoryId == 1457 [/code]
+[code=Speed] Speed + 2 [/code]
+
+Permanent
+[code=Condition] WristId == 1458 && AccessoryId == 1459 [/code]
+[code=Strength] Strength + 2 [/code]
