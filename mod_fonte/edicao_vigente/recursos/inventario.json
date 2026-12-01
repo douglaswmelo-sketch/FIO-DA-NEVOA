@@ -1,6 +1,7 @@
 {
   "versao": 1,
   "camadas": [
+    "OFioDaNevoaRevisaoHistoria",
     "OFioDaNevoaVestesGlin",
     "OFioDaNevoaModeloGlin",
     "OFioDaNevoaEdicaoTeste",
@@ -776,6 +777,27 @@
       "sha256": "fd726de6e0a414516560ac11185874f47c3e535fec1f4892c8e5446337c1d7d7",
       "tipo": "repo",
       "origem": "artes/glin/textura_atual/8_1.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaRevisaoHistoria/BattlePatch.txt",
+      "bytes": 1259,
+      "sha256": "a7a6f238c52455b7ba947ff34d8e1bc08c59cce27e787c4abd4d69c042b55098",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRevisaoHistoria/BattlePatch.txt"
+    },
+    {
+      "arquivo": "OFioDaNevoaRevisaoHistoria/ModDescription.xml",
+      "bytes": 242,
+      "sha256": "fe04d7b064e620919d452ba2f3f554a2fa1d7c7c390bd14e0f3eceb589c542f6",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRevisaoHistoria/ModDescription.xml"
+    },
+    {
+      "arquivo": "OFioDaNevoaRevisaoHistoria/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaRevisaoHistoria.dll",
+      "bytes": 20480,
+      "sha256": "64797f7c66f281554a351b548db9b5c28e5a0293f9ea56d206c8f84bb119328b",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaRevisaoHistoria/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaRevisaoHistoria.dll"
     }
   ]
 }

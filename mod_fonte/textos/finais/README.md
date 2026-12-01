@@ -1,6 +1,6 @@
 # Textos da edição de teste
 
-Esta captura reúne **741 arquivos .mes**, distribuídos em **175 caminhos de banco**, nas **27 camadas ativas** de O Fio da Névoa. Dessas camadas, 21 têm bancos de texto. Os arquivos cobrem diálogos de campo, nomes e descrições de itens, itens-chave, habilidades e comandos. As cenas autorais usam português do Brasil em `us` e inglês em `uk`. Os demais códigos preservam os textos da edição instalada em `es`, `fr`, `gr`, `it` e `jp`.
+Esta edição reúne **839 arquivos .mes** nas **28 camadas ativas** de O Fio da Névoa. Dessas camadas, 22 têm bancos de texto. Os arquivos cobrem diálogos de campo, nomes e descrições de itens, itens-chave, habilidades e comandos. As cenas autorais usam português do Brasil em `us` e inglês em `uk`. Os demais códigos preservam os textos da edição instalada em `es`, `fr`, `gr`, `it` e `jp`.
 
 ## Reconstrução
 
@@ -17,7 +17,7 @@ python reconstruir.py --jogo "D:\Steam\steamapps\common\FINAL FANTASY IX" --said
 python reconstruir.py --jogo "D:\Steam\steamapps\common\FINAL FANTASY IX" --verificar "D:\Steam\steamapps\common\FINAL FANTASY IX"
 ```
 
-`--verificar` compara tamanho e conteúdo, acusa bancos ausentes ou extras e confere a ordem das camadas do projeto em `FolderNames` se houver um `Memoria.ini` na pasta comparada. A reconstrução dos 741 bancos foi conferida byte a byte contra a edição instalada.
+`--verificar` compara tamanho e conteúdo, acusa bancos ausentes ou extras e confere a ordem das camadas do projeto em `FolderNames` se houver um `Memoria.ini` na pasta comparada. A reconstrução dos 839 arquivos foi conferida byte a byte.
 
 ## Fontes e edição
 

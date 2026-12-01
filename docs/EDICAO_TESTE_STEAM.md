@@ -4,7 +4,7 @@ A edição `2026.11.30-teste1` inclui os três atos, a retomada de Alexandria e 
 
 Consulte o [roteiro de teste da campanha](roteiros/TESTE_CAMPANHA_COMPLETA.md) e o [estado dos capítulos e catálogos](roteiros/ESTADO_EDICAO_TESTE.md). A prioridade é testar a rota inteira e registrar o mapa e a última ação se o controle ou a história pararem de avançar.
 
-As fontes no GitHub permitem montar as 27 camadas vigentes, incluindo o modelo e o traje creme e vermelho de Glin, com os arquivos da sua própria cópia Steam. [Guia de reconstrução](https://github.com/douglaswmelo-sketch/FIO-DA-NEVOA/blob/main/docs/RECONSTRUIR_EDICAO_STEAM.md)
+As fontes no GitHub montam as 28 camadas vigentes, incluindo a revisão da história, a carta da Mognet e Guardas das Mudas. [Guia de reconstrução](https://github.com/douglaswmelo-sketch/FIO-DA-NEVOA/blob/main/docs/RECONSTRUIR_EDICAO_STEAM.md)
 
 ## Instalar o ZIP
 

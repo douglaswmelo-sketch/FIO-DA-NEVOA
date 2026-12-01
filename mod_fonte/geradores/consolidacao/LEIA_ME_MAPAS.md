@@ -1,6 +1,6 @@
 # Eventos de campo e mapa-múndi
 
-A edição reúne 74 campos e dois scripts do mapa-múndi ativos. Cada evento tem sete variantes de idioma. A receita também preserva versões de camadas de prioridade inferior, num total de 1.225 arquivos em 25 camadas.
+A edição reúne 74 campos e dois scripts do mapa-múndi ativos. Cada evento tem sete variantes de idioma. A receita também preserva as versões de camadas de prioridade inferior, num total de 1.302 arquivos.
 
 ## Reconstruir os arquivos instaláveis
 

@@ -1,0 +1,74 @@
+// Guardas das Mudas, no ninho da Floresta Petrificada.
+== Condition: ScenarioCounter >= 12070 and FieldId = 257 ==
+== Battle: 304 ==
+BattleBackground: BBG_B015
+Runaway: True
+NoGameOver: True
+NoExp: False
+AfterEvent: False
+SpecialStart: False
+BackAttack: False
+Preemptive: False
+WinPose: True
+= Pattern: 1 =
+AP: 3
+= Pattern: 2 =
+AP: 4
+= Enemy: 0 =
+Level: 14
+MaxHP: 350
+MaxMP: 30
+Speed: 15
+Strength: 11
+Magic: 11
+MaxDamageLimit: 65
+WinExp: 340
+WinGil: 85
+WinItems: 255 255 255 255
+WinCardRate: 0
+= Attack: 0 =
+Power: 14
+= Attack: 1 =
+Power: 12
+
+== Battle: 309 ==
+BattleBackground: BBG_B015
+Runaway: True
+NoGameOver: True
+NoExp: False
+AfterEvent: False
+SpecialStart: False
+BackAttack: False
+Preemptive: False
+WinPose: True
+= Pattern: 0 =
+AP: 4
+= Enemy: 0 =
+Level: 16
+MaxHP: 850
+MaxMP: 24
+Speed: 16
+Strength: 13
+Magic: 12
+MaxDamageLimit: 70
+WinExp: 930
+WinGil: 230
+WinItems: 255 255 255 255
+WinCardRate: 0
+= Attack: 0 =
+Power: 15
+= Attack: 1 =
+Power: 9
+= Attack: 2 =
+Power: 10
+AddStatusNo: 0
+== Condition: None ==
+
+// A cena de desarme entrega os suprimentos e a experiência, inclusive se a IA recuar.
+== Condition: ScenarioCounter >= 12070 and FieldId = 401 ==
+== Battle: 312 ==
+= Enemy: 0 =
+WinExp: 0
+WinGil: 0
+WinItems: 255 255 255 255
+== Condition: None ==

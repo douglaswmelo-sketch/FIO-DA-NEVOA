@@ -21,8 +21,8 @@ A documentação da primeira passagem de bastão registra a montagem inicial do 
 ## 1. O que é o projeto
 
 "O Fio da Névoa" é uma continuação de **Final Fantasy IX** (versão Steam) feita como mod pelo Douglas.
-A história se passa **um ano depois do final do jogo**: o Zidane sumiu, o Vivi está vivo mas começa a
-"travar" (o corpo para sozinho, como um relógio parando), e descobre que existe a **Âncora**, um artefato
+A história é uma continuação alternativa que começa **cerca de um ano após o desaparecimento de Zidane em Iifa**. Vivi está vivo, começa a
+"travar" (o corpo para sozinho, como um relógio parando) e descobre que existe a **Âncora**, um artefato
 do Kuja que prende a alma ao corpo, quebrado em **cinco fragmentos** (gelo, chuva, areia, montanha, raiz).
 O Vivi é o protagonista. Personagens novos: **Glin**, o mago branco (protótipo que o Kuja descartou,
 encontrado congelado na Caverna de Gelo) e o **Duque Varmont**, conselheiro que manipula a Garnet e caça os

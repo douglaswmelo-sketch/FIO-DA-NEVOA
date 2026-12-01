@@ -16,6 +16,7 @@ ARTE = 'edicao_teste/glin/ArteBatalhaGlin.cs'
 FORMA = 'edicao_teste/glin/FormaGlin.cs'
 VESTES = 'f3f7deae993a2feaf3de2acfca7c711287da8a5d'
 FONTES = {
+    'RevisaoHistoria': (None, (CHEFES, ARTE, FORMA)),
     'VestesGlin': (VESTES, (CHEFES, ARTE, FORMA)),
     'ModeloGlin': ('b9aa71995ae3f02358f47bd6548459437275f5d6', (CHEFES, ARTE, FORMA)),
     'EdicaoTeste': ('0ea9af0c61c2bf84bbff86f355b2c1d8de8ae6ed', (CHEFES, ARTE)),
@@ -83,7 +84,9 @@ def verificar_dlls(repo: Path, jogo: Path, temporario: Path) -> None:
         fontes = []
         for arquivo in arquivos:
             fonte = pasta / Path(arquivo).name
-            dados = subprocess.check_output(['git', '-C', str(repo), 'show', f'{commit}:{GERADORES}/{arquivo}'])
+            origem = Path(GERADORES) / arquivo
+            dados = (subprocess.check_output(['git', '-C', str(repo), 'show', f'{commit}:{origem.as_posix()}'])
+                     if commit else (repo / origem).read_bytes())
             fonte.write_bytes(dados)
             fontes.append(str(fonte))
         flags = []

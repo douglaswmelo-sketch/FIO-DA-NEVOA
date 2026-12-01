@@ -4,7 +4,7 @@
 
 1. Depois do ataque à Vila dos Magos, fale com Mikoto na clareira e ouça Beatrix explicar o registro. Volte à entrada da vila e embarque no balão. Na ponte, fale com Cid e escolha **Descer em Dali**. A primeira partida encena a divisão do grupo entre Dali e Alexandria e retoma o pacto de Iifa.
 2. No moinho, aproxime Vivi do **alçapão** e confirme para descer. Siga o corredor e as portas dos depósitos até a oficina. O percurso reserva a Raiz e a Flauta para os eventos que ainda dependem delas.
-3. Examine o registro na oficina. Eiko usa a luz de Carbuncle para descobrir a ligação das cápsulas e encontrar uma passagem de manutenção. A cena indispensável funciona sem o **Vidro de Contraluz**. Quem pegou o Vidro no cais pode usá-lo para ler o registro adicional e receber o **Caderno de Contraluz**. Escolha **Descer às cápsulas** no registro para seguir.
+3. Examine o registro na oficina. Carbuncle desvia o pulso da máquina e ajuda Eiko a proteger a cápsula. A descida sempre fica disponível. Quem pegou o **Vidro de Contraluz** no cais pode usá-lo para ler o registro adicional e receber o **Caderno de Anotações**. Escolha **Descer às cápsulas** no registro para seguir.
 4. Na sala das cápsulas, vá até a **válvula auxiliar** ao lado de Eiko e selecione **Isolar a cápsula**. A manutenção mantém o ar das outras cápsulas enquanto o primeiro aluno sai. Ouça o que ele viu sobre o destino dos demais. A etapa termina com a pista para o núcleo.
 5. Volte pela oficina e pelos corredores para o moinho. A porta do moinho devolve à nave. Cid permite retornar a Dali, revisitar a vila e acessar os destinos anteriores.
 

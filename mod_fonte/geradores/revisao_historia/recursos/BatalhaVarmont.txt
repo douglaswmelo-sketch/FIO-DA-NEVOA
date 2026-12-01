@@ -1,0 +1,8 @@
+// A cena de desarme entrega os suprimentos e a experiência, inclusive se a IA recuar.
+== Condition: ScenarioCounter >= 12070 and FieldId = 401 ==
+== Battle: 312 ==
+= Enemy: 0 =
+WinExp: 0
+WinGil: 0
+WinItems: 255 255 255 255
+== Condition: None ==
