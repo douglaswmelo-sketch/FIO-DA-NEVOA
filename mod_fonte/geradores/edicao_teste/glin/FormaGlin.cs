@@ -130,7 +130,37 @@ namespace FioDaNevoa.Batalhas
                 * Suave(-188f, -167f, p.y) * (1f - Suave(-151f, -135f, p.y))
                 * Suave(0f, 13f, p.z) * (1f - Suave(29f, 44f, p.z));
             Vector3 ombro = new Vector3(p.x * 0.91f, p.y, p.z * 0.91f);
-            return forma + (ombro - forma) * costura;
+            forma += (ombro - forma) * costura;
+            return CaimentoDaTunica(p, forma, pivo, regiao, lado);
+        }
+
+        private static Vector3 CaimentoDaTunica(Vector3 p, Vector3 forma, Vector3 pivo, int regiao, float lado)
+        {
+            if (regiao == Manga)
+            {
+                Vector3 eixo = EixoBraco(pivo);
+                Vector3 delta = p - pivo;
+                float comprimento = Vector3.Dot(delta, eixo);
+                Vector3 raio = delta - eixo * comprimento;
+                float bocal = Suave(13f, 51f, comprimento) * (1f - Suave(58f, 75f, comprimento));
+                forma += raio * (0.17f * bocal);
+            }
+
+            if (regiao == Bota)
+                return forma;
+            float tecido = regiao == Quadril || regiao == Coxa || regiao == Perna || regiao == Costas
+                ? 1f : Suave(-112f, -92f, p.y) * (1f - Suave(81f, 100f, lado));
+
+            // Cada painel da frente mantém o centro aberto. A faixa inferior perde força perto da sola.
+            float barra = tecido * Suave(-162f, -115f, p.y) * (1f - Suave(-73f, -19f, p.y));
+            float frente = (1f - Suave(-11f, 20f, p.z)) * Suave(19f, 44f, lado) * (1f - Suave(78f, 99f, lado));
+            float costas = Suave(23f, 53f, p.z) * (1f - Suave(76f, 96f, lado));
+            float painel = frente * barra;
+            float lateral = p.x < 0f ? -1f : 1f;
+            forma.x += lateral * 3.5f * painel;
+            forma.y += barra * (18f * frente + 7f * costas);
+            forma.z -= 3.5f * painel;
+            return forma;
         }
 
         private static Vector3 DeformarRegiao(Vector3 p, int regiao, Vector3 pivo, float lado)
@@ -191,10 +221,15 @@ namespace FioDaNevoa.Batalhas
         private static Vector3 AfinarBraco(Vector3 p, Vector3 pivo, float largura)
         {
             // O eixo longitudinal permanece no lugar para alinhar a empunhadura e o cajado.
-            Vector3 eixo = new Vector3(pivo.x < 0f ? -0.705f : 0.705f, 0.701f, 0.108f);
+            Vector3 eixo = EixoBraco(pivo);
             Vector3 delta = p - pivo;
             Vector3 radial = delta - eixo * Vector3.Dot(delta, eixo);
             return p + radial * (largura - 1f);
+        }
+
+        private static Vector3 EixoBraco(Vector3 pivo)
+        {
+            return new Vector3(pivo.x < 0f ? -0.705f : 0.705f, 0.701f, 0.108f);
         }
 
         private static float Suave(float inicio, float fim, float valor)
