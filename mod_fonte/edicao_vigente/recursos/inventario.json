@@ -127,6 +127,20 @@
       "origem": "OFioDaNevoaModeloGlin/StreamingAssets/Data/Characters/BattleParameters.csv"
     },
     {
+      "arquivo": "OFioDaNevoaModeloGlin/StreamingAssets/Data/Characters/DefaultEquipment.csv",
+      "bytes": 131,
+      "sha256": "eb3ffc14c68e66c0286ba2713a5d0108cc0bab0c25f30df5392cc92d4f467015",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaModeloGlin/StreamingAssets/Data/Characters/DefaultEquipment.csv"
+    },
+    {
+      "arquivo": "OFioDaNevoaModeloGlin/StreamingAssets/Data/Items/ItemEquipPatch.txt",
+      "bytes": 64,
+      "sha256": "975a9c49bcb50f1904920f687eb2b74abbb6b79b80b379fc9cb8fff57d588253",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaModeloGlin/StreamingAssets/Data/Items/ItemEquipPatch.txt"
+    },
+    {
       "arquivo": "OFioDaNevoaModeloGlin/StreamingAssets/Scripts/Memoria.Scripts.OFioDaNevoaModeloGlin.dll",
       "bytes": 16384,
       "sha256": "b433fd5a6f11d3b1eaefa8ae6b9d3548176b0ba662ddf64652687153cbd0c224",

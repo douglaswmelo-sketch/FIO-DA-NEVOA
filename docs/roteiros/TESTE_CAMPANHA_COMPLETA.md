@@ -7,7 +7,7 @@ Selecione **English (US)** para o português do mod e comece um **Novo Jogo**. S
 1. Conclua a aula e fale com Mikoto. Na Vila livre, confira Vivi sozinho no nível 12, a hospedaria, a síntese e o baú com 250 gil.
 2. Saia a pé. Confirme a entrada de Conde Petie, o encontro com os dois guardas na ponte, o embarque escondido e a saída pelo cais de Alexandria. Se quiser conferir o retorno da Travessia, entre novamente na Vila antes de ir a Conde Petie e saia pela mesma trilha. Os encontros aleatórios continuam no caminho.
 3. Vá à cozinha do castelo, converse com Garnet e siga para Lindblum com Quina. A conversa com Eiko abre a Caverna. Confira quem está no grupo e quem abre os baús.
-4. Na Caverna, conclua a batalha da cascata, ouça a escolha do nome de Glin e a lição de Vivi. Confira o Fragmento de Gelo, Cura e o conjunto de Glin. Na saída, escolha **Embarcar com Cid**.
+4. Na Caverna, conclua a batalha da cascata, ouça a escolha do nome de Glin e a lição de Vivi. Confira o Fragmento de Gelo e Cura. No menu de equipamento de Glin, o Manguito de Duas Linhas deve estar no pulso e o Fio de Mãos Dadas no acessório. Na saída, escolha **Embarcar com Cid**.
 
 ## Ato 2 · Burmecia, Cleyra, Floresta, Conde Petie e Iifa
 

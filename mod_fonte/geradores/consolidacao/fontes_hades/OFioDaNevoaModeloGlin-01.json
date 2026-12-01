@@ -1462,10 +1462,19 @@
     "tipo": "field",
     "nome": "Ice Cavern/Waterfall",
     "camada": "OFioDaNevoaModeloGlin",
-    "sha256_binario_us": "6bb59c5e33cd962e1fdae504dd46ebebff4cb066854f118d646857b02cccecb7",
+    "sha256_binario_us": "2d2b5b92e3e2c616bbd76a1df51de271728835bf9af45420307fe8490745a202",
     "original": "b69fde0899f168983c71450eb953752d80d720f313cde6f65b3a5c425a49af9d",
-    "final": "e2b16b172792b145498766fa8bcd6168dbf500cc2e557e22f029f47208e68961",
+    "final": "9ec03ece32901eb50be962c544d2c3f45b16e57e72b2af6442c6602557763552",
     "edicoes": [
+      [
+        2,
+        2,
+        [
+          "#HW locals",
+          "allocate 2",
+          "#HW endlocals"
+        ]
+      ],
       [
         37,
         37,
@@ -1635,7 +1644,15 @@
           "        TimedTurnEx( 5, AngleOfVector(( GetEntryPosX(10) - GetEntryPosX(5) ), ( GetEntryPosY(10) - GetEntryPosY(5) )), 16 ) // Quina",
           "        WindowSyncEx( 5, 0, 128, 145 ) // Quina",
           "        Wait( 30 )",
-          "        SetCharacterData( 11, 1, 10, 5, 120 )",
+          "        set VAR_LocUInt8_0 = GetItemCount(16)",
+          "        set VAR_LocUInt8_1 = GetItemCount(150)",
+          "        SetCharacterData( 11, 1, 16, 5, 120 )",
+          "        if ( GetItemCount(16) > VAR_LocUInt8_0 ) {",
+          "            RemoveItem( 16, 1 )",
+          "        }",
+          "        if ( GetItemCount(150) > VAR_LocUInt8_1 ) {",
+          "            RemoveItem( 150, 1 )",
+          "        }",
           "        SetRow( 11, 0 )",
           "        SetName( 11, 159 )",
           "        set VAR_GlobBool_147 = AddParty(11)",

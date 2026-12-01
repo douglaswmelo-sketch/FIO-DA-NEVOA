@@ -1,0 +1,2 @@
+// O slot de Glin pode reequipar seu bastão inicial.
+10 Add 57
