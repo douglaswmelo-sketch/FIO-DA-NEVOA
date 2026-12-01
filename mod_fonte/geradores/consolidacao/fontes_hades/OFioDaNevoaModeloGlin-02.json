@@ -320,9 +320,9 @@
     "tipo": "field",
     "nome": "Burmecia/Suburb",
     "camada": "OFioDaNevoaRevisaoHistoria",
-    "sha256_binario_us": "1c0304097e37bf8b49aa7aa57bfb6db6b855b29390220c89d38f15e97fdbc2be",
+    "sha256_binario_us": "c656b480b33273268662dae86f1d4c254e9ad715ae4d876d84ea8d85a1ff151c",
     "original": "8eed9ba659f3c41d80a71f7440016c51bbb68300a6c8f7a5bfef8e7d3443571f",
-    "final": "f08184e0c780be4f0d26ab8292215f0045cf54d435773de984ef7d234f35d5bd",
+    "final": "ace9483cb24f97f05a00faa6c386b5168c2ac67f5fa16f06fd5c11bb74e26e64",
     "edicoes": [
       [
         38,
@@ -462,7 +462,7 @@
           "            TimedTurnEx( 12, AngleOfVector(( ( 0 - 1700 ) - GetEntryPosX(12) ), ( 3700 - GetEntryPosY(12) )), 12 )",
           "            TimedTurnEx( 13, AngleOfVector(( ( 0 - 1700 ) - GetEntryPosX(13) ), ( 3700 - GetEntryPosY(13) )), 12 )",
           "            Wait( 12 )",
-          "            WindowSync( 0, 16, 1673 )",
+          "            WindowSync( 0, 0, 1673 )",
           "            TimedTurnEx( 13, AngleOfVector(( GetEntryPosX(12) - GetEntryPosX(13) ), ( GetEntryPosY(12) - GetEntryPosY(13) )), 10 )",
           "            TimedTurnEx( 12, AngleOfVector(( GetEntryPosX(13) - GetEntryPosX(12) ), ( GetEntryPosY(13) - GetEntryPosY(12) )), 10 )",
           "            Wait( 10 )",

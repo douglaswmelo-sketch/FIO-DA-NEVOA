@@ -44,6 +44,27 @@
   },
   "arquivos": [
     {
+      "arquivo": "OFioDaNevoaRevisaoHistoria/StreamingAssets/assets/resources/Models/2/14950/14950.fbx",
+      "bytes": 38039248,
+      "sha256": "fad61089c7156f07d81b84bbae336db6d9244267414941448e13ac0f12cf156b",
+      "tipo": "vertices_editados_alinhados",
+      "origem": "modelos/OFioDaNevoaVestesGlin.json"
+    },
+    {
+      "arquivo": "OFioDaNevoaRevisaoHistoria/StreamingAssets/assets/resources/Models/2/14950/8_1.png",
+      "bytes": 352610,
+      "sha256": "ab2db2004647fa24c71e57f15cb0662801f77f669190b4351d09a4b5ff6b2cd1",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaVestesGlin/StreamingAssets/assets/resources/Models/2/14950/8_1.png"
+    },
+    {
+      "arquivo": "OFioDaNevoaRevisaoHistoria/StreamingAssets/assets/resources/Models/2/14950/8_0.png",
+      "bytes": 90456,
+      "sha256": "8e06067ed47f21fbeb1063e7a3628e8a49efb7feab609ad20f7ed5f55b51e37d",
+      "tipo": "estatico",
+      "origem": "OFioDaNevoaVestesGlin/StreamingAssets/assets/resources/Models/2/14950/8_0.png"
+    },
+    {
       "arquivo": "OFioDaNevoaVestesGlin/ModDescription.xml",
       "bytes": 218,
       "sha256": "f07d79f538f421a9328a1e09fffc3338853cbd904b8b9bb4ead656c1d766dacf",

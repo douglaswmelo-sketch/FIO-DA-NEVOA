@@ -381,9 +381,9 @@
     "tipo": "field",
     "nome": "Hilda Garde 3/Bridge",
     "camada": "OFioDaNevoaRevisaoHistoria",
-    "sha256_binario_us": "aaf8d3b976331fc5e408de553b7d03efd196b9f978c26bc726650838ada48fea",
+    "sha256_binario_us": "11e398327db91d5d6a6295d2c828d0ab4ba98dbf8904c5268ca636447220ef86",
     "original": "411bedaeadfe3b654d635f25da6466d32c8212af7ec932ad03f3ec4484790ef7",
-    "final": "ea121708d938e4a310b132328c85a3cfd51b1731f420a9bd20da2fac2e7c4f54",
+    "final": "893031f6338cf02d1a757886a076c6ee41255a7beae6cc2fd11a85484633734b",
     "edicoes": [
       [
         4,
@@ -1889,7 +1889,7 @@
           "            WindowSyncEx( 5, 0, 128, 1671 )",
           "            WindowSyncEx( 7, 0, 128, 1672 )",
           "            Wait( 12 )",
-          "            WindowSync( 0, 16, 1673 )",
+          "            WindowSync( 0, 0, 1673 )",
           "            WindowSyncEx( 5, 0, 128, 1674 )",
           "            set VARL_GenBool_13201 = 1",
           "            EnableMove(  )",

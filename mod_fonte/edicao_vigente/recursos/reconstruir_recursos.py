@@ -29,9 +29,10 @@ def verificar(entrada: dict, dados: bytes) -> None:
         raise ValueError(f"{entrada['arquivo']}: esperado SHA-256 {entrada['sha256']}, recebido {sha}.")
 
 
-def aplicar_vestes(fbx: bytes, delta: Path, repo: Path) -> bytes:
+def aplicar_vestes(fbx: bytes, delta: Path, repo: Path, *, alinhar: bool = False) -> bytes:
     sys.path.insert(0, str(repo / 'mod_fonte/geradores/modelo_glin'))
     try:
+        from alinhar_fbx import alinhar_fbx
         from malha_campo import gravar_vertices, ler_geometria
     finally:
         sys.path.pop(0)
@@ -43,7 +44,8 @@ def aplicar_vestes(fbx: bytes, delta: Path, repo: Path) -> bytes:
         raise ValueError(f'As malhas do modelo exportado não correspondem a {delta.name}.')
     mudancas = [(vertices[entrada['offset']], base64.b64decode(entrada['dados'], validate=True))
                 for entrada in formatos]
-    return gravar_vertices(fbx, mudancas)
+    modelo = gravar_vertices(fbx, mudancas)
+    return alinhar_fbx(modelo) if alinhar else modelo
 
 
 def montar(repo: Path, jogo: Path, saida: Path, fbx: Path, atlas: Path) -> int:
@@ -69,8 +71,9 @@ def montar(repo: Path, jogo: Path, saida: Path, fbx: Path, atlas: Path) -> int:
         tipo, origem = entrada['tipo'], entrada['origem']
         if tipo == 'exportacao':
             dados = externos[origem]
-        elif tipo == 'vertices_editados':
-            dados = aplicar_vestes(externos['fbx_vivi'], caminho_local(FONTES, origem), repo)
+        elif tipo in ('vertices_editados', 'vertices_editados_alinhados'):
+            dados = aplicar_vestes(externos['fbx_vivi'], caminho_local(FONTES, origem), repo,
+                                  alinhar=tipo == 'vertices_editados_alinhados')
         else:
             dados = caminho_local(origens[tipo], origem).read_bytes()
         verificar(entrada, dados)

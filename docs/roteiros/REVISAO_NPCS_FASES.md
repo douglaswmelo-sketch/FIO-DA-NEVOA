@@ -27,6 +27,8 @@ A revisão acompanha 56 falas e quatro versões do menu do Cid nos bancos efetiv
 | Coração da Âncora | Acione a Luz das Estrelas depois do confronto com Varmont. | O primeiro aluno usa a contagem do resgate para ajudar outro a sair. |
 | Julgamento em Alexandria | Fale com Beatrix antes de iniciar o depoimento com Garnet. | Vivi pode comparar as duas vias da licença 27 e dizer o que mudou. As opções de voltar devolvem o controle no mesmo ponto. |
 
+As cinco cenas foram abertas no jogo em um perfil separado, com o estado de entrada de cada mapa e os eventos da edição Steam. A revisão corrigiu a pose do modelo de campo de Glin, a colisão dos primeiros passos no Gelo e a interação com Beatrix. O julgamento usa a vista alta do salão. As caixas de narração de Narel e Quina ganharam fundo opaco e as falas dos alunos em Dali apontam para quem fala.
+
 ## Percurso desde o jogo novo
 
 | Trecho conferido | Quem fala e em que momento | Revisão entregue |
